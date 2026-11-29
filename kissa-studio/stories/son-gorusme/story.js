@@ -20,7 +20,7 @@ export function build(E) {
   const { T } = E; const B = (id) => T.beats[id]; const L = (id) => T.lines[id];
   const R = E.actor('rifat'), S = E.actor('selim'), C = E.actor('cem'), N = E.actor('hemsire'), Z = E.actor('ziyaretci');
   const thermos = E.prop('thermos'), g1 = E.prop('glass1'), g2 = E.prop('glass2'), tray = E.prop('tray'), cup = E.prop('cupC'), flw = E.prop('flowers');
-  const W = E.world; const total = T.total; E.meta.duration = total + 2.4;
+  const W = E.world; const total = T.total; E.meta.duration = total + 2.1;
   const cam = (pos, look, fov = 30) => ({ pos, look, fov });
   // --- yardımcılar ---------------------------------------------------------------
   const yawOf = (dx, dz) => Math.atan2(dx, dz);
@@ -137,13 +137,13 @@ export function build(E) {
   S.key(L('b08a').start, { expr: 'smile' }); C.key(L('b08a').start, { expr: 'surprised' }); C.key(L('b08b').start, { expr: 'sad' }); S.key(L('b08c').start, { expr: 'warm' }); C.key(L('b08c').start + 0.3, { expr: 'moved' });
   // ---- b08w : Cem eşiği geçer (kapı açılır), lobi, koridor ------------------------------------
   const w8 = B('b08w'); const cx = w8.start;
-  const e1 = walk(C, cx + 0.1, [[0.1, 8.9], [0.1, 6.5]], 1.55, 0.3);
+  const e1 = walk(C, cx + 0.1, [[0.1, 8.9], [0.1, 6.7]], 1.6, 0.3);
   cup.key(cx - 0.1, { pos: [0.3, 1.0, 8.8] }); cup.key(cx + 0.1, { attach: { actor: 'cem', hand: 'R' }, attachOff: [0, -0.05, 0], rot: [0, 0, 0] });
   W.key(cx - 0.1, { doorEntrance: 0 }); W.key(cx + 0.55, { doorEntrance: 0 }); W.key(cx + 1.15, { doorEntrance: 1 }); W.key(cx + 3.6, { doorEntrance: 1 }); W.key(cx + 4.5, { doorEntrance: 0 });
-  C.key(e1 + 0.02, { pos: [0.0, 3.3] }, 'hold');
-  const e2 = walk(C, e1 + 0.03, [[0.0, 3.3], [0.0, 0.9]], 1.6, 0.2);
-  C.key(e2 + 0.03, { pos: [0.45, -4.4], yaw: PI }, 'hold');
-  const e3 = walk(C, e2 + 0.04, [[0.45, -4.4], [0.3, -7.6]], 1.55, 0.2);
+  C.key(e1 + 0.02, { pos: [0.0, 2.6] }, 'hold');
+  const e2 = walk(C, e1 + 0.03, [[0.0, 2.6], [0.0, 1.0]], 1.6, 0.2);
+  C.key(e2 + 0.03, { pos: [0.45, -4.6], yaw: PI }, 'hold');
+  const e3 = walk(C, e2 + 0.04, [[0.45, -4.6], [0.3, -7.6]], 1.6, 0.2);
   W.key(e1 - 0.2, { doorPartition: 1 }); W.key(e3 + 4, { doorPartition: 1 });
   S.show(L('b08c').end + 0.4, 0);
   // =========================== b09 : kavuşma ============================================
@@ -232,9 +232,9 @@ export function build(E) {
   const tsUpd = (base) => (el, t) => { const sec = Math.floor(base + (t - splitStart)); el.querySelector('.ts').textContent = 'PAZAR 14:58:' + String(sec % 60).padStart(2, '0'); };
   E.overlay({ t0: splitStart, t1: splitEnd + 0.05, html: cctvHTML('04', 'SERVİS KORİDORU'), css: { left: '56px', top: '56px' }, fadeIn: 0.1, fadeOut: 0.15, update: tsUpd(20) });
   E.overlay({ t0: splitStart, t1: splitEnd + 0.05, html: cctvHTML('01', 'GİRİŞ KAPISI'), css: { left: '56px', top: '1000px' }, fadeIn: 0.1, fadeOut: 0.15, update: tsUpd(20) });
-  E.overlay({ t0: cardT + 0.3, t1: total + 2.3, cls: 'card', fadeIn: 0.9, fadeOut: 0.1, css: { top: '560px' },
+  E.overlay({ t0: cardT + 0.3, t1: total + 2.0, cls: 'card', fadeIn: 0.9, fadeOut: 0.1, css: { top: '560px' },
     html: `<div class="tag">Son Görüşme</div><div class="rule"></div><div class="kissa">Bazı mesafeler,<br>kilometreyle değil,<br><em>atılmamış bir adımla</em><br>ölçülür.</div>` });
-  E.overlay({ t0: b10.end - 0.1, t1: total + 2.3, cls: 'card', fadeIn: 0.5, fadeOut: 0.1, css: { top: '1130px' },
+  E.overlay({ t0: b10.end - 0.1, t1: total + 2.0, cls: 'card', fadeIn: 0.5, fadeOut: 0.1, css: { top: '1130px' },
     html: `<div class="cta">Sen olsaydın, ilk adımı<br>sen atar mıydın?<br><span style="color:#e4b94a">Yorumda yaz.</span></div>` });
-  W.key(total + 1.9, { fade: 0.82 }); W.key(total + 2.35, { fade: 1 });
+  W.key(total + 1.9, { fade: 0.82 }); W.key(total + 2.05, { fade: 1 });
 }

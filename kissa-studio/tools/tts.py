@@ -15,9 +15,9 @@ def trim_silence(y, sr, top_db=38, pad=0.06):
     y = y[a:b].copy(); f = int(0.02 * sr)
     y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f); return y
 
-def process_voice(src, dst, v):
+def process_voice(src, dst, v, tmul=1.0):
     """ffmpeg rubberband ile ses karakteri (perde/tempo/formant) + hafif EQ ve sıkıştırma."""
-    pitch, tempo = v.get("pitch", 1.0), v.get("tempo", 1.0); formant = v.get("formant", "preserved")
+    pitch, tempo = v.get("pitch", 1.0), v.get("tempo", 1.0) * tmul; formant = v.get("formant", "preserved")
     af = f"rubberband=pitch={pitch}:tempo={tempo}:formant={formant}:pitchq=quality,highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=120:makeup=2"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", af, "-ar", "48000", "-ac", "1", dst], check=True)
 
@@ -42,6 +42,14 @@ def main():
             v = script["voices"][ln["who"]]; h = hashlib.sha1(json.dumps([ln["text"], v, script["language"]], sort_keys=True).encode()).hexdigest()[:12]
             ln["_hash"] = h
             if force or cache.get(ln["id"]) != h or not os.path.exists(os.path.join(pro_d, ln["id"] + ".wav")): todo.append(ln)
+    pc_f = os.path.join(out, "audio", "proc.json"); pc = json.load(open(pc_f)) if os.path.exists(pc_f) else {}
+    todo_ids = {l["id"] for l in todo}
+    for b in script["beats"]:
+        for ln in b["lines"]:
+            sig = f"{ln.get('tempo', 1.0)}|{json.dumps(script['voices'][ln['who']], sort_keys=True)}"
+            if ln["id"] not in todo_ids and pc.get(ln["id"]) != sig and os.path.exists(os.path.join(raw_d, ln["id"] + ".wav")):
+                process_voice(os.path.join(raw_d, ln["id"] + ".wav"), os.path.join(pro_d, ln["id"] + ".wav"), script["voices"][ln["who"]], ln.get("tempo", 1.0)); pc[ln["id"]] = sig; print("yeniden işlendi (tempo)", ln["id"], flush=True)
+    json.dump(pc, open(pc_f, "w"))
     if todo:
         import torch
         from chatterbox.mtl_tts import ChatterboxMultilingualTTS
@@ -52,7 +60,7 @@ def main():
             w = model.generate(ln["text"], language_id=script["language"], exaggeration=v["exaggeration"], cfg_weight=v["cfg_weight"], temperature=v.get("temperature", 0.8))
             y = w.squeeze().numpy().astype(np.float32); y = trim_silence(y, model.sr)
             rawp = os.path.join(raw_d, ln["id"] + ".wav"); sf.write(rawp, y, model.sr)
-            process_voice(rawp, os.path.join(pro_d, ln["id"] + ".wav"), v)
+            process_voice(rawp, os.path.join(pro_d, ln["id"] + ".wav"), v, ln.get("tempo", 1.0))
             cache[ln["id"]] = ln["_hash"]; json.dump(cache, open(cache_f, "w"))
             print(f"{ln['id']} [{ln['who']}] {len(y)/model.sr:.2f}s  üretim {time.time()-t1:.1f}s :: {ln['text'][:60]}", flush=True)
     # zaman çizelgesi + dudak zarfları

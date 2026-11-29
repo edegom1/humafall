@@ -4,7 +4,7 @@
   "who": "anlatici",
   "wer": 0.133,
   "ref": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor.",
-  "hyp": "10 bir yıldır her pazar hastaneye geliyor, kimseyi ziyaret etmiyor ama 2 bardak çay getiriyor."
+  "hyp": "11 yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor ama iki bardak çay getiriyor."
  },
  {
   "id": "b02a",
@@ -37,9 +37,9 @@
  {
   "id": "b04a",
   "who": "anlatici",
-  "wer": 0.333,
+  "wer": 0.417,
   "ref": "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
-  "hyp": "Saat 15'i ziyaret zili çaldı. Rufot amca 2. bardağı saksıya boşalttı."
+  "hyp": "Saat 15'li ziyaret sili çaldı. Rüfat amca 2. bardağı saksıya boşalttı."
  },
  {
   "id": "b04b",

@@ -6,18 +6,18 @@
   "voices": {
     "anlatici": {
       "label": "Anlatıcı",
-      "exaggeration": 0.45,
-      "cfg_weight": 0.3,
-      "temperature": 0.7,
+      "exaggeration": 0.72,
+      "cfg_weight": 0.28,
+      "temperature": 0.85,
       "pitch": 0.96,
       "tempo": 0.97,
       "seed": 11
     },
     "rifat": {
       "label": "Rıfat Amca",
-      "exaggeration": 0.4,
+      "exaggeration": 0.62,
       "cfg_weight": 0.25,
-      "temperature": 0.7,
+      "temperature": 0.85,
       "pitch": 0.84,
       "tempo": 0.9,
       "formant": "shifted",
@@ -25,9 +25,9 @@
     },
     "selim": {
       "label": "Selim",
-      "exaggeration": 0.55,
-      "cfg_weight": 0.45,
-      "temperature": 0.75,
+      "exaggeration": 0.7,
+      "cfg_weight": 0.4,
+      "temperature": 0.85,
       "pitch": 1.06,
       "tempo": 1.0,
       "formant": "shifted",
@@ -35,9 +35,9 @@
     },
     "cem": {
       "label": "Cem",
-      "exaggeration": 0.5,
-      "cfg_weight": 0.35,
-      "temperature": 0.75,
+      "exaggeration": 0.65,
+      "cfg_weight": 0.3,
+      "temperature": 0.85,
       "pitch": 0.93,
       "tempo": 0.95,
       "formant": "shifted",
@@ -52,7 +52,8 @@
         {
           "id": "b01a",
           "who": "anlatici",
-          "text": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor."
+          "text": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor.",
+          "tempo": 0.74
         }
       ]
     },
@@ -96,7 +97,7 @@
     },
     {
       "id": "b04",
-      "gap": 0.6,
+      "gap": 0.5,
       "lines": [
         {
           "id": "b04a",
@@ -105,7 +106,8 @@
           "alts": [
             "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
             "Saat on beşte zil çaldı. Rıfat Amca, ikinci bardağı saksıya boşalttı."
-          ]
+          ],
+          "tempo": 0.86
         },
         {
           "id": "b04b",
@@ -127,7 +129,7 @@
     },
     {
       "id": "b05",
-      "gap": 0.5,
+      "gap": 0.4,
       "lines": [
         {
           "id": "b05a",
@@ -153,18 +155,19 @@
     },
     {
       "id": "b06",
-      "gap": 0.8,
+      "gap": 0.5,
       "lines": [
         {
           "id": "b06a",
           "who": "anlatici",
-          "text": "Ertesi pazar Selim kameraya baktı. Kapıdaki adam yine oradaydı. Elinde soğumuş bir kâğıt bardak."
+          "text": "Ertesi pazar Selim kameraya baktı. Kapıdaki adam yine oradaydı. Elinde soğumuş bir kâğıt bardak.",
+          "tempo": 0.88
         }
       ]
     },
     {
       "id": "b07",
-      "gap": 1.2,
+      "gap": 0.9,
       "lines": [
         {
           "id": "b07a",
@@ -194,7 +197,8 @@
           "alts": [
             "Önce ben gelirsem, kaybetmiş olurum.",
             "İlk ben gelirsem, kaybetmiş olurum."
-          ]
+          ],
+          "tempo": 0.9
         },
         {
           "id": "b08c",
@@ -210,12 +214,12 @@
     {
       "id": "b08w",
       "gap": 0.15,
-      "silence": 5.2,
+      "silence": 4.3,
       "lines": []
     },
     {
       "id": "b09",
-      "gap": 0.8,
+      "gap": 0.5,
       "lines": [
         {
           "id": "b09a",
