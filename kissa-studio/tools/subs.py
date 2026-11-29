@@ -21,7 +21,7 @@ def word_times(line, text, asr_words):
     wts = [len(re.sub(r"\W", "", w)) + (4 if re.search(r"[.!?]$", w) else 2 if w.endswith(",") else 0) + 1 for w in words]; tot = sum(wts); out = []; t = st
     for w, k in zip(words, wts): d = (en - st) * k / tot; out.append((w, t, t + d)); t += d
     return out
-def chunk(words, max_chars=21, max_lines=2):
+def chunk(words, max_chars=24, max_lines=2):
     """Kelimeleri en çok 2 satır, satır başına ~21 karakter olacak şekilde gruplar; cümle sonunda böler."""
     chunks = []; cur = []; 
     def width(ws): return sum(len(w[0]) for w in ws) + max(0, len(ws) - 1)
@@ -40,19 +40,15 @@ def chunk(words, max_chars=21, max_lines=2):
     # çok kısa son parçayı öncekiyle birleştir
     if len(chunks) > 1 and len(chunks[-1]) == 1 and width(chunks[-2] + chunks[-1]) <= max_chars * 2 + 2: chunks[-2] += chunks.pop()
     return chunks
-def layout(ws, max_chars=21):
-    lines = []; ln = []
-    for x in ws:
-        if sum(len(w[0]) for w in ln) + max(0, len(ln)) + len(x[0]) <= max_chars or not ln: ln.append(x)
-        else: lines.append(ln); ln = [x]
-    lines.append(ln)
-    if len(lines) == 2 and len(lines[0]) > 1:  # dengeli bölme
-        allw = lines[0] + lines[1]; best = None
-        for i in range(1, len(allw)):
-            a, b = allw[:i], allw[i:]; wa = sum(len(w[0]) for w in a) + len(a) - 1; wb = sum(len(w[0]) for w in b) + len(b) - 1
-            if max(wa, wb) <= max_chars + 3 and (best is None or abs(wa - wb) < best[0]): best = (abs(wa - wb), a, b)
-        if best: lines = [best[1], best[2]]
-    return lines
+def layout(ws, max_chars=24):
+    """En çok 2 satır; kelimeleri satırlara dengeli böler."""
+    w = lambda x: sum(len(t[0]) for t in x) + max(0, len(x) - 1)
+    if w(ws) <= max_chars or len(ws) == 1: return [ws]
+    best = None
+    for i in range(1, len(ws)):
+        a, b = ws[:i], ws[i:]; m = max(w(a), w(b))
+        if best is None or m < best[0]: best = (m, a, b)
+    return [best[1], best[2]]
 def emph_set(emph_phrases, words):
     flags = [False] * len(words); toks = [re.sub(r"[^\wİıĞğŞşÖöÜüÇç]", "", tr_lower(w[0])) for w in words]
     for ph in emph_phrases:

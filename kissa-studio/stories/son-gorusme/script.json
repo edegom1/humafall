@@ -249,5 +249,26 @@
       ]
     }
   ],
-  "cta": "Sen olsaydın, ilk adımı sen atar mıydın? Yorumda yaz."
+  "cta": "Sen olsaydın, ilk adımı sen atar mıydın? Yorumda yaz.",
+  "emphasis": [
+    "on bir yıldır",
+    "iki bardak çay",
+    "Kimseyi ziyaret etmiyor",
+    "hastanede değil",
+    "ziyan",
+    "unutmadık",
+    "gelmeyen ben",
+    "Aynı saat",
+    "Aynı çay",
+    "Aynı kaşlar",
+    "aynı kapının iki yanında",
+    "oğlu",
+    "kaybetmiş",
+    "aynısını",
+    "Soğuk içerim",
+    "Geç kaldın"
+  ],
+  "no_subtitle": [
+    "b10a"
+  ]
 }

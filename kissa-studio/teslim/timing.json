@@ -1,0 +1,203 @@
+{
+ "beats": {
+  "b01": {
+   "start": 0.0,
+   "end": 4.489
+  },
+  "b02": {
+   "start": 4.839,
+   "end": 10.894
+  },
+  "b03": {
+   "start": 11.394,
+   "end": 21.635
+  },
+  "b04": {
+   "start": 22.235,
+   "end": 31.632
+  },
+  "b05": {
+   "start": 32.132,
+   "end": 46.335
+  },
+  "b06": {
+   "start": 47.135,
+   "end": 52.12
+  },
+  "b07": {
+   "start": 53.32,
+   "end": 60.261
+  },
+  "b08": {
+   "start": 60.711,
+   "end": 69.956
+  },
+  "b08w": {
+   "start": 70.106,
+   "end": 75.306
+  },
+  "b09": {
+   "start": 76.106,
+   "end": 81.991
+  },
+  "b10": {
+   "start": 82.691,
+   "end": 86.279
+  }
+ },
+ "lines": {
+  "b01a": {
+   "start": 0.0,
+   "end": 4.489,
+   "dur": 4.489,
+   "who": "anlatici",
+   "text": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor.",
+   "beat": "b01"
+  },
+  "b02a": {
+   "start": 4.839,
+   "end": 10.894,
+   "dur": 6.055,
+   "who": "anlatici",
+   "text": "Herkes onun bir hastayı beklediğini sanırdı. Yeni güvenlik görevlisi Selim de öyle sanıyordu.",
+   "beat": "b02"
+  },
+  "b03a": {
+   "start": 11.394,
+   "end": 14.16,
+   "dur": 2.765,
+   "who": "selim",
+   "text": "Amca, kimi bekliyorsunuz? Hangi odada yatıyor?",
+   "beat": "b03"
+  },
+  "b03b": {
+   "start": 14.41,
+   "end": 18.43,
+   "dur": 4.021,
+   "who": "rifat",
+   "text": "Hastanede yatan yok evladım. Beklediğim kişi, hastanede değil.",
+   "beat": "b03"
+  },
+  "b03c": {
+   "start": 18.58,
+   "end": 21.635,
+   "dur": 3.055,
+   "who": "selim",
+   "text": "O zaman neden her pazar buradasınız?",
+   "beat": "b03"
+  },
+  "b04a": {
+   "start": 22.235,
+   "end": 26.795,
+   "dur": 4.559,
+   "who": "anlatici",
+   "text": "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
+   "beat": "b04"
+  },
+  "b04b": {
+   "start": 26.995,
+   "end": 28.32,
+   "dur": 1.325,
+   "who": "selim",
+   "text": "Çiçeğe mi içiriyorsunuz?",
+   "beat": "b04"
+  },
+  "b04c": {
+   "start": 28.52,
+   "end": 31.632,
+   "dur": 3.113,
+   "who": "rifat",
+   "text": "Soğuyunca ziyan olmasın.",
+   "beat": "b04"
+  },
+  "b05a": {
+   "start": 32.132,
+   "end": 37.907,
+   "dur": 5.775,
+   "who": "rifat",
+   "text": "Küstük. Sebebini ikimiz de unuttuk. Ama kimin önce geleceğini unutmadık.",
+   "beat": "b05"
+  },
+  "b05b": {
+   "start": 38.107,
+   "end": 40.307,
+   "dur": 2.2,
+   "who": "selim",
+   "text": "Gelen oldu mu hiç?",
+   "beat": "b05"
+  },
+  "b05c": {
+   "start": 40.707,
+   "end": 46.335,
+   "dur": 5.628,
+   "who": "rifat",
+   "text": "On bir yıldır yok. Ama ben gelmezsem, gelmeyen ben olurum.",
+   "beat": "b05"
+  },
+  "b06a": {
+   "start": 47.135,
+   "end": 52.12,
+   "dur": 4.984,
+   "who": "anlatici",
+   "text": "Ertesi pazar Selim kameraya baktı. Kapıdaki adam yine oradaydı. Elinde soğumuş bir kâğıt bardak.",
+   "beat": "b06"
+  },
+  "b07a": {
+   "start": 53.32,
+   "end": 60.261,
+   "dur": 6.942,
+   "who": "anlatici",
+   "text": "Aynı saat. Aynı çay. Aynı kaşlar. On bir yıldır ikisi de aynı kapının iki yanında, ötekini bekliyordu.",
+   "beat": "b07"
+  },
+  "b08a": {
+   "start": 60.711,
+   "end": 63.939,
+   "dur": 3.228,
+   "who": "selim",
+   "text": "Siz Rıfat Amcanın oğlu musunuz?",
+   "beat": "b08"
+  },
+  "b08b": {
+   "start": 64.289,
+   "end": 66.324,
+   "dur": 2.035,
+   "who": "cem",
+   "text": "Ben ilk gelirsem, kaybetmiş olurum.",
+   "beat": "b08"
+  },
+  "b08c": {
+   "start": 66.624,
+   "end": 69.956,
+   "dur": 3.332,
+   "who": "selim",
+   "text": "O da aynısını söyledi.",
+   "beat": "b08"
+  },
+  "b09a": {
+   "start": 76.106,
+   "end": 79.997,
+   "dur": 3.89,
+   "who": "rifat",
+   "text": "Geç kaldın evladım. Çay soğudu.",
+   "beat": "b09"
+  },
+  "b09b": {
+   "start": 80.547,
+   "end": 81.991,
+   "dur": 1.444,
+   "who": "cem",
+   "text": "Soğuk içerim, baba.",
+   "beat": "b09"
+  },
+  "b10a": {
+   "start": 82.691,
+   "end": 86.279,
+   "dur": 3.588,
+   "who": "anlatici",
+   "text": "Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür.",
+   "beat": "b10"
+  }
+ },
+ "total": 86.279
+}

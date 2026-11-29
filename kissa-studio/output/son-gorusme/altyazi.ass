@@ -12,37 +12,34 @@ Style: Konusma,Inter,70,&H00E6F6FF,&H00E6F6FF,&H00101010,&H90000000,-1,0,0,0,100
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:01.64,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}On bir yıldır her\Npazar hastaneye
-Dialogue: 0,0:00:01.41,0:00:02.80,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}geliyor. Kimseyi\Nziyaret etmiyor.
-Dialogue: 0,0:00:02.57,0:00:03.98,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ama iki bardak\Nçay getiriyor.
-Dialogue: 0,0:00:04.79,0:00:06.98,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Herkes onun bir\Nhastayı beklediğini
-Dialogue: 0,0:00:06.75,0:00:08.70,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}sanırdı. Yeni\Ngüvenlik görevlisi
-Dialogue: 0,0:00:08.47,0:00:09.82,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Selim de öyle\Nsanıyordu.
+Dialogue: 0,0:00:00.00,0:00:01.84,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}{\c&H4AC8F3&\fscx108\fscy108}On{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}bir{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}yıldır{\c\fscx100\fscy100} her pazar\Nhastaneye geliyor.
+Dialogue: 0,0:00:01.75,0:00:02.80,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}{\c&H4AC8F3&\fscx108\fscy108}Kimseyi{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}ziyaret{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}etmiyor.{\c\fscx100\fscy100}
+Dialogue: 0,0:00:02.57,0:00:03.98,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ama {\c&H4AC8F3&\fscx108\fscy108}iki{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}bardak{\c\fscx100\fscy100}\N{\c&H4AC8F3&\fscx108\fscy108}çay{\c\fscx100\fscy100} getiriyor.
+Dialogue: 0,0:00:04.79,0:00:07.48,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Herkes onun bir hastayı\Nbeklediğini sanırdı.
+Dialogue: 0,0:00:07.39,0:00:09.82,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Yeni güvenlik görevlisi\NSelim de öyle sanıyordu.
 Dialogue: 0,0:00:11.34,0:00:13.13,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Amca, kimi\Nbekliyorsunuz?
 Dialogue: 0,0:00:13.02,0:00:14.07,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Hangi odada yatıyor?
 Dialogue: 0,0:00:14.36,0:00:16.25,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Hastanede yatan\Nyok evladım.
-Dialogue: 0,0:00:16.46,0:00:18.41,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Beklediğim kişi,\Nhastanede değil.
+Dialogue: 0,0:00:16.46,0:00:18.41,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Beklediğim kişi,\N{\c&H4AC8F3&\fscx108\fscy108}hastanede{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}değil.{\c\fscx100\fscy100}
 Dialogue: 0,0:00:18.53,0:00:20.62,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}O zaman neden her\Npazar buradasınız?
-Dialogue: 0,0:00:24.26,0:00:26.81,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Rıfat Amca ikinci\Nbardağı saksıya\Nboşalttı.
-Dialogue: 0,0:00:24.26,0:00:26.81,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Rıfat Amca ikinci\Nbardağı saksıya\Nboşalttı.
-Dialogue: 0,0:00:26.95,0:00:28.32,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Çiçeğe mi\Niçiriyorsunuz?
-Dialogue: 0,0:00:28.47,0:00:30.20,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Soğuyunca\Nziyan olmasın.
+Dialogue: 0,0:00:24.26,0:00:26.81,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Rıfat Amca ikinci\Nbardağı saksıya boşalttı.
+Dialogue: 0,0:00:24.26,0:00:26.81,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Rıfat Amca ikinci\Nbardağı saksıya boşalttı.
+Dialogue: 0,0:00:26.95,0:00:28.32,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Çiçeğe mi içiriyorsunuz?
+Dialogue: 0,0:00:28.47,0:00:30.20,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Soğuyunca {\c&H4AC8F3&\fscx108\fscy108}ziyan{\c\fscx100\fscy100} olmasın.
 Dialogue: 0,0:00:32.08,0:00:34.65,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Küstük. Sebebini\Nikimiz de unuttuk.
-Dialogue: 0,0:00:34.42,0:00:36.45,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ama kimin önce\Ngeleceğini unutmadık.
+Dialogue: 0,0:00:34.42,0:00:36.45,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ama kimin önce\Ngeleceğini {\c&H4AC8F3&\fscx108\fscy108}unutmadık.{\c\fscx100\fscy100}
 Dialogue: 0,0:00:38.06,0:00:39.21,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Gelen oldu mu hiç?
-Dialogue: 0,0:00:40.66,0:00:42.43,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}On bir yıldır yok.
-Dialogue: 0,0:00:42.20,0:00:44.67,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ama ben gelmezsem,\Ngelmeyen ben olurum.
+Dialogue: 0,0:00:40.66,0:00:42.43,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}{\c&H4AC8F3&\fscx108\fscy108}On{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}bir{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}yıldır{\c\fscx100\fscy100} yok.
+Dialogue: 0,0:00:42.20,0:00:44.67,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ama ben gelmezsem,\N{\c&H4AC8F3&\fscx108\fscy108}gelmeyen{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}ben{\c\fscx100\fscy100} olurum.
 Dialogue: 0,0:00:47.09,0:00:49.05,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ertesi pazar Selim\Nkameraya baktı.
 Dialogue: 0,0:00:49.05,0:00:50.67,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Kapıdaki adam\Nyine oradaydı.
 Dialogue: 0,0:00:50.52,0:00:52.15,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Elinde soğumuş\Nbir kâğıt bardak.
-Dialogue: 0,0:00:53.27,0:00:55.04,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Aynı saat. Aynı çay.
-Dialogue: 0,0:00:55.05,0:00:57.44,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Aynı kaşlar. On bir\Nyıldır ikisi de aynı
+Dialogue: 0,0:00:53.27,0:00:55.04,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}{\c&H4AC8F3&\fscx108\fscy108}Aynı{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}saat.{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}Aynı{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}çay.{\c\fscx100\fscy100}
+Dialogue: 0,0:00:55.05,0:00:57.44,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}{\c&H4AC8F3&\fscx108\fscy108}Aynı{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}kaşlar.{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}On{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}bir{\c\fscx100\fscy100}\N{\c&H4AC8F3&\fscx108\fscy108}yıldır{\c\fscx100\fscy100} ikisi de aynı
 Dialogue: 0,0:00:57.21,0:00:59.22,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}kapının iki yanında,\Nötekini bekliyordu.
-Dialogue: 0,0:01:00.66,0:01:02.53,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Siz Rıfat Amcanın\Noğlu musunuz?
-Dialogue: 0,0:01:04.24,0:01:06.39,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ben ilk gelirsem,\Nkaybetmiş olurum.
-Dialogue: 0,0:01:06.57,0:01:08.04,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}O da aynısını\Nsöyledi.
-Dialogue: 0,0:01:16.06,0:01:17.45,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Geç kaldın evladım.
+Dialogue: 0,0:01:00.66,0:01:02.53,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Siz Rıfat Amcanın\N{\c&H4AC8F3&\fscx108\fscy108}oğlu{\c\fscx100\fscy100} musunuz?
+Dialogue: 0,0:01:04.24,0:01:06.39,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ben ilk gelirsem,\N{\c&H4AC8F3&\fscx108\fscy108}kaybetmiş{\c\fscx100\fscy100} olurum.
+Dialogue: 0,0:01:06.57,0:01:08.04,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}O da {\c&H4AC8F3&\fscx108\fscy108}aynısını{\c\fscx100\fscy100} söyledi.
+Dialogue: 0,0:01:16.06,0:01:17.45,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}{\c&H4AC8F3&\fscx108\fscy108}Geç{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}kaldın{\c\fscx100\fscy100} evladım.
 Dialogue: 0,0:01:17.54,0:01:18.41,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Çay soğudu.
-Dialogue: 0,0:01:20.50,0:01:21.83,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Soğuk içerim, baba.
-Dialogue: 0,0:01:22.64,0:01:24.75,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Bazı mesafeler,\Nkilometreyle değil,
-Dialogue: 0,0:01:24.74,0:01:26.33,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}atılmamış bir\Nadımla ölçülür.
+Dialogue: 0,0:01:20.50,0:01:21.83,Konusma,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}{\c&H4AC8F3&\fscx108\fscy108}Soğuk{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}içerim,{\c\fscx100\fscy100} baba.

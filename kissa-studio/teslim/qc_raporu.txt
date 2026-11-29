@@ -1,0 +1,9 @@
+[OK ] çözünürlük 1080x1920 1080x1920
+[OK ] süre 75-90 sn 89.18 sn
+[OK ] 24 fps 24/1
+[OK ] ses seviyesi -19..-13 LUFS -17.65 LUFS, tepe -1.22 dBTP
+[OK ] tepe < -0.5 dBTP 
+[OK ] istenmeyen siyah kare yok (kıssa kartı öncesi) [('88.5833', '89.125')]
+[OK ] uzun ses boşluğu yok []
+[OK ] altyazı: ≤2 satır, ≤26 karakter, ≥0,6 sn 31 parça, 0 sorunlu
+[OK ] kanca: ilk 3 sn içinde konuşma başlıyor ilk satır 0.00 sn
