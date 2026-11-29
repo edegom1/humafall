@@ -3,7 +3,7 @@
 Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreleri).
 
 ## Sahne 1: Kanca: iki bardak çay
-- **Zaman:** 00,00 sn – 04,49 sn
+- **Zaman:** 00,00 sn – 06,62 sn
 - **Karakter konumları:** Servis koridoru sonu, pencere önündeki bank. Rıfat Amca banka oturmuş, sağında tepsi.
 - **Kamera:** Makro yakın plan (düşük açı) -> geniş arkadan plan (kontrajur pencere) -> tepsi makro, yüze tilt
 - **Mimikler:** Rıfat: düşünceli, bakışı bardakta; sonra sakin
@@ -15,7 +15,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Sert kesme
 
 ## Sahne 2: Herkes bir hasta bekler sanır
-- **Zaman:** 04,84 sn – 10,89 sn
+- **Zaman:** 06,97 sn – 12,05 sn
 - **Karakter konumları:** Koridor girişi; lobide güvenlik masası; dışarıda kapı önünde gri paltolu adam (ipucu)
 - **Kamera:** Koridor girişinden derinlikli geniş plan (hemşire/ziyaretçi geçer) -> Selim masada profil -> Selim'in bakışından giriş kapısı
 - **Mimikler:** Selim: nötr -> meraklı -> nötr
@@ -27,7 +27,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Kesme
 
 ## Sahne 3: "Kimi bekliyorsunuz?"
-- **Zaman:** 11,39 sn – 21,64 sn
+- **Zaman:** 12,55 sn – 22,68 sn
 - **Karakter konumları:** Bankın önü: Selim ayakta (sol), Rıfat oturur
 - **Kamera:** Karşılıklı yakın planlar, yavaş yaklaşma
 - **Mimikler:** Selim meraklı/endişeli; Rıfat sıcak -> hüzünlü
@@ -39,19 +39,19 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Kesme
 
 ## Sahne 4: Zil ve saksı
-- **Zaman:** 22,23 sn – 31,63 sn
+- **Zaman:** 23,18 sn – 33,10 sn
 - **Karakter konumları:** Bank, saksı (devasa bitki)
 - **Kamera:** Arkadan geniş -> duvar saati yakın planı (15:00) -> saksı planı alçak açı -> Selim -> Rıfat yan profil
 - **Mimikler:** Selim şaşkın; Rıfat sıcak
 - **Vücut hareketleri:** Rıfat kalkar, bardağı saksıya boşaltır, geri döner
-- **Anlatıcı:** Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.
+- **Anlatıcı:** Saat on beşte zil çaldı. Rıfat Amca, ikinci bardağı saksıya boşalttı.
 - **Diyaloglar:** Selim: Çiçeğe mi içiriyorsunuz? / Rıfat Amca: Soğuyunca ziyan olmasın.
 - **Arka plan sesleri:** Saat tik-tak, ziyaret zili, sıvı dökülmesi
 - **Müzik:** Nabız sürer, zilde kesilir
 - **Geçiş:** Saat yakın planına sert kesme
 
 ## Sahne 5: İtiraf
-- **Zaman:** 32,13 sn – 46,34 sn
+- **Zaman:** 33,50 sn – 46,55 sn
 - **Karakter konumları:** Rıfat ve Selim bankta yan yana
 - **Kamera:** Önden iki kişilik -> Rıfat yakın -> Selim yakın -> Rıfat'a yavaş yaklaşma
 - **Mimikler:** Rıfat üzgün/duygulu/yorgun; Selim endişeli
@@ -63,7 +63,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Siyaha açılıp kapanma (ertesi pazar)
 
 ## Sahne 6: Ertesi pazar, kamera kayıtları
-- **Zaman:** 47,13 sn – 52,12 sn
+- **Zaman:** 46,95 sn – 53,21 sn
 - **Karakter konumları:** Lobi, güvenlik masası; ekranda iki kamera
 - **Kamera:** Selim masada (yan) -> bölünmüş ekran CCTV (üst: koridor, alt: giriş)
 - **Mimikler:** Selim düşünceli
@@ -75,7 +75,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Bölünmüş ekran
 
 ## Sahne 7: TERS KÖŞE: aynı saat, aynı çay, aynı kaşlar
-- **Zaman:** 53,32 sn – 60,26 sn
+- **Zaman:** 53,91 sn – 60,54 sn
 - **Karakter konumları:** CCTV: Rıfat (koridor) / Cem (giriş)
 - **Kamera:** İki kameranın yüzlere yaklaşması (kaşlar) -> lobide simetrik geniş plan: Selim iki kapı arasında koşar
 - **Mimikler:** Rıfat yorgun; Cem üzgün
@@ -87,7 +87,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Bölünmüş ekrandan geniş plana
 
 ## Sahne 8: Kapının dışında
-- **Zaman:** 60,71 sn – 69,96 sn
+- **Zaman:** 60,84 sn – 72,09 sn
 - **Karakter konumları:** Giriş kapısı önü: Selim ve Cem karşı karşıya
 - **Kamera:** Omuz üstü karşılıklı yakın planlar
 - **Mimikler:** Selim gülümser; Cem şaşkın -> üzgün -> duygulu
@@ -99,7 +99,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Kesme
 
 ## Sahne 9: Eşik
-- **Zaman:** 70,11 sn – 75,31 sn
+- **Zaman:** 72,24 sn – 76,54 sn
 - **Karakter konumları:** Sensör çizgisi, lobi, koridor
 - **Kamera:** Yerden ayak planı (kapı ilk kez açılır) -> lobi takip -> koridorda uzaklaşan Cem
 - **Mimikler:** Cem duygulu
@@ -111,7 +111,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Kesme
 
 ## Sahne 10: Kavuşma
-- **Zaman:** 76,11 sn – 81,99 sn
+- **Zaman:** 77,04 sn – 82,44 sn
 - **Karakter konumları:** Rıfat bankta; Cem arkasında
 - **Kamera:** Rıfat yakın -> Rıfat bardağı omzunun üstünden uzatır -> Cem yakın
 - **Mimikler:** Rıfat duygulu/sıcak; Cem yumuşak
@@ -123,7 +123,7 @@ Format 9:16, 1080x1920, 24 fps. Süreler `timing.json`'dan (gerçek ses süreler
 - **Geçiş:** Karartma + kart
 
 ## Sahne 11: Kıssa
-- **Zaman:** 82,69 sn – 86,28 sn
+- **Zaman:** 82,94 sn – 87,81 sn
 - **Karakter konumları:** Kart üzerinde son plan (kararmış)
 - **Kamera:** Yavaş geri çekilme
 - **Mimikler:** -
