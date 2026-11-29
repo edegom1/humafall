@@ -53,7 +53,7 @@
           "id": "b01a",
           "who": "anlatici",
           "text": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor.",
-          "tempo": 0.74
+          "tempo": 0.95
         }
       ]
     },
@@ -64,7 +64,8 @@
         {
           "id": "b02a",
           "who": "anlatici",
-          "text": "Herkes onun bir hastayı beklediğini sanırdı. Yeni güvenlik görevlisi Selim de öyle sanıyordu."
+          "text": "Herkes onun bir hastayı beklediğini sanırdı. Yeni güvenlik görevlisi Selim de öyle sanıyordu.",
+          "tempo": 0.92
         }
       ]
     },
@@ -91,7 +92,8 @@
           "id": "b03c",
           "who": "selim",
           "pause": 0.15,
-          "text": "O zaman neden her pazar buradasınız?"
+          "text": "O zaman neden her pazar buradasınız?",
+          "tempo": 0.85
         }
       ]
     },
@@ -102,12 +104,12 @@
         {
           "id": "b04a",
           "who": "anlatici",
-          "text": "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
+          "text": "Saat on beşte zil çaldı. Rıfat Amca, ikinci bardağı saksıya boşalttı.",
           "alts": [
             "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
             "Saat on beşte zil çaldı. Rıfat Amca, ikinci bardağı saksıya boşalttı."
           ],
-          "tempo": 0.86
+          "tempo": 0.95
         },
         {
           "id": "b04b",
@@ -123,7 +125,8 @@
           "id": "b04c",
           "who": "rifat",
           "pause": 0.2,
-          "text": "Soğuyunca ziyan olmasın."
+          "text": "Soğuyunca ziyan olmasın.",
+          "tempo": 1.25
         }
       ]
     },
@@ -143,7 +146,8 @@
           "id": "b05b",
           "who": "selim",
           "pause": 0.2,
-          "text": "Gelen oldu mu hiç?"
+          "text": "Gelen oldu mu hiç?",
+          "tempo": 0.85
         },
         {
           "id": "b05c",
@@ -155,19 +159,19 @@
     },
     {
       "id": "b06",
-      "gap": 0.5,
+      "gap": 0.4,
       "lines": [
         {
           "id": "b06a",
           "who": "anlatici",
           "text": "Ertesi pazar Selim kameraya baktı. Kapıdaki adam yine oradaydı. Elinde soğumuş bir kâğıt bardak.",
-          "tempo": 0.88
+          "tempo": 1.0
         }
       ]
     },
     {
       "id": "b07",
-      "gap": 0.9,
+      "gap": 0.7,
       "lines": [
         {
           "id": "b07a",
@@ -178,7 +182,7 @@
     },
     {
       "id": "b08",
-      "gap": 0.45,
+      "gap": 0.3,
       "lines": [
         {
           "id": "b08a",
@@ -187,18 +191,19 @@
           "alts": [
             "Siz Rıfat Amcanın oğlu musunuz?",
             "Rıfat Amcanın oğlu sizsiniz, değil mi?"
-          ]
+          ],
+          "tempo": 1.1
         },
         {
           "id": "b08b",
           "who": "cem",
-          "pause": 0.35,
+          "pause": 0.25,
           "text": "Ben ilk gelirsem, kaybetmiş olurum.",
           "alts": [
             "Önce ben gelirsem, kaybetmiş olurum.",
             "İlk ben gelirsem, kaybetmiş olurum."
           ],
-          "tempo": 0.9
+          "tempo": 1.0
         },
         {
           "id": "b08c",
@@ -207,7 +212,8 @@
           "text": "O da aynısını söyledi.",
           "alts": [
             "Amca da aynısını söyledi."
-          ]
+          ],
+          "tempo": 1.15
         }
       ]
     },
@@ -227,12 +233,13 @@
           "text": "Geç kaldın evladım. Çay soğudu.",
           "alts": [
             "Geç kaldın evladım. Çay soğudu."
-          ]
+          ],
+          "tempo": 1.1
         },
         {
           "id": "b09b",
           "who": "cem",
-          "pause": 0.55,
+          "pause": 0.4,
           "text": "Soğuk içerim, baba.",
           "alts": [
             "Soğuk içerim, baba.",
@@ -243,12 +250,13 @@
     },
     {
       "id": "b10",
-      "gap": 0.7,
+      "gap": 0.5,
       "lines": [
         {
           "id": "b10a",
           "who": "anlatici",
-          "text": "Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür."
+          "text": "Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür.",
+          "tempo": 1.1
         }
       ]
     }

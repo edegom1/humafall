@@ -2,202 +2,202 @@
  "beats": {
   "b01": {
    "start": 0.0,
-   "end": 6.067
+   "end": 6.625
   },
   "b02": {
-   "start": 6.417,
-   "end": 12.472
+   "start": 6.975,
+   "end": 12.046
   },
   "b03": {
-   "start": 12.972,
-   "end": 23.212
+   "start": 12.546,
+   "end": 22.683
   },
   "b04": {
-   "start": 23.712,
-   "end": 33.852
+   "start": 23.183,
+   "end": 33.101
   },
   "b05": {
-   "start": 34.252,
-   "end": 48.455
+   "start": 33.501,
+   "end": 46.552
   },
   "b06": {
-   "start": 48.955,
-   "end": 54.619
+   "start": 46.952,
+   "end": 53.214
   },
   "b07": {
-   "start": 55.519,
-   "end": 62.46
+   "start": 53.914,
+   "end": 60.536
   },
   "b08": {
-   "start": 62.91,
-   "end": 72.382
+   "start": 60.836,
+   "end": 72.088
   },
   "b08w": {
-   "start": 72.532,
-   "end": 76.832
+   "start": 72.238,
+   "end": 76.538
   },
   "b09": {
-   "start": 77.332,
-   "end": 83.216
+   "start": 77.038,
+   "end": 82.44
   },
   "b10": {
-   "start": 83.916,
-   "end": 87.504
+   "start": 82.94,
+   "end": 87.814
   }
  },
  "lines": {
   "b01a": {
    "start": 0.0,
-   "end": 6.067,
-   "dur": 6.067,
+   "end": 6.625,
+   "dur": 6.625,
    "who": "anlatici",
    "text": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor.",
    "beat": "b01"
   },
   "b02a": {
-   "start": 6.417,
-   "end": 12.472,
-   "dur": 6.055,
+   "start": 6.975,
+   "end": 12.046,
+   "dur": 5.071,
    "who": "anlatici",
    "text": "Herkes onun bir hastayı beklediğini sanırdı. Yeni güvenlik görevlisi Selim de öyle sanıyordu.",
    "beat": "b02"
   },
   "b03a": {
-   "start": 12.972,
-   "end": 15.737,
-   "dur": 2.765,
+   "start": 12.546,
+   "end": 15.606,
+   "dur": 3.06,
    "who": "selim",
    "text": "Amca, kimi bekliyorsunuz? Hangi odada yatıyor?",
    "beat": "b03"
   },
   "b03b": {
-   "start": 15.987,
-   "end": 20.008,
-   "dur": 4.021,
+   "start": 15.856,
+   "end": 20.347,
+   "dur": 4.49,
    "who": "rifat",
    "text": "Hastanede yatan yok evladım. Beklediğim kişi, hastanede değil.",
    "beat": "b03"
   },
   "b03c": {
-   "start": 20.158,
-   "end": 23.212,
-   "dur": 3.055,
+   "start": 20.497,
+   "end": 22.683,
+   "dur": 2.187,
    "who": "selim",
    "text": "O zaman neden her pazar buradasınız?",
    "beat": "b03"
   },
   "b04a": {
-   "start": 23.712,
-   "end": 29.014,
-   "dur": 5.302,
+   "start": 23.183,
+   "end": 27.855,
+   "dur": 4.672,
    "who": "anlatici",
-   "text": "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
+   "text": "Saat on beşte zil çaldı. Rıfat Amca, ikinci bardağı saksıya boşalttı.",
    "beat": "b04"
   },
   "b04b": {
-   "start": 29.214,
-   "end": 30.539,
-   "dur": 1.325,
+   "start": 28.055,
+   "end": 29.754,
+   "dur": 1.699,
    "who": "selim",
    "text": "Çiçeğe mi içiriyorsunuz?",
    "beat": "b04"
   },
   "b04c": {
-   "start": 30.739,
-   "end": 33.852,
-   "dur": 3.113,
+   "start": 29.954,
+   "end": 33.101,
+   "dur": 3.147,
    "who": "rifat",
    "text": "Soğuyunca ziyan olmasın.",
    "beat": "b04"
   },
   "b05a": {
-   "start": 34.252,
-   "end": 40.027,
-   "dur": 5.775,
+   "start": 33.501,
+   "end": 38.923,
+   "dur": 5.422,
    "who": "rifat",
    "text": "Küstük. Sebebini ikimiz de unuttuk. Ama kimin önce geleceğini unutmadık.",
    "beat": "b05"
   },
   "b05b": {
-   "start": 40.227,
-   "end": 42.427,
-   "dur": 2.2,
+   "start": 39.123,
+   "end": 40.532,
+   "dur": 1.409,
    "who": "selim",
    "text": "Gelen oldu mu hiç?",
    "beat": "b05"
   },
   "b05c": {
-   "start": 42.827,
-   "end": 48.455,
-   "dur": 5.628,
+   "start": 40.932,
+   "end": 46.552,
+   "dur": 5.621,
    "who": "rifat",
    "text": "On bir yıldır yok. Ama ben gelmezsem, gelmeyen ben olurum.",
    "beat": "b05"
   },
   "b06a": {
-   "start": 48.955,
-   "end": 54.619,
-   "dur": 5.664,
+   "start": 46.952,
+   "end": 53.214,
+   "dur": 6.261,
    "who": "anlatici",
    "text": "Ertesi pazar Selim kameraya baktı. Kapıdaki adam yine oradaydı. Elinde soğumuş bir kâğıt bardak.",
    "beat": "b06"
   },
   "b07a": {
-   "start": 55.519,
-   "end": 62.46,
-   "dur": 6.942,
+   "start": 53.914,
+   "end": 60.536,
+   "dur": 6.623,
    "who": "anlatici",
    "text": "Aynı saat. Aynı çay. Aynı kaşlar. On bir yıldır ikisi de aynı kapının iki yanında, ötekini bekliyordu.",
    "beat": "b07"
   },
   "b08a": {
-   "start": 62.91,
-   "end": 66.138,
-   "dur": 3.228,
+   "start": 60.836,
+   "end": 63.891,
+   "dur": 3.055,
    "who": "selim",
    "text": "Siz Rıfat Amcanın oğlu musunuz?",
    "beat": "b08"
   },
   "b08b": {
-   "start": 66.488,
-   "end": 68.75,
-   "dur": 2.261,
+   "start": 64.141,
+   "end": 69.167,
+   "dur": 5.026,
    "who": "cem",
    "text": "Ben ilk gelirsem, kaybetmiş olurum.",
    "beat": "b08"
   },
   "b08c": {
-   "start": 69.05,
-   "end": 72.382,
-   "dur": 3.332,
+   "start": 69.467,
+   "end": 72.088,
+   "dur": 2.621,
    "who": "selim",
    "text": "O da aynısını söyledi.",
    "beat": "b08"
   },
   "b09a": {
-   "start": 77.332,
-   "end": 81.222,
-   "dur": 3.89,
+   "start": 77.038,
+   "end": 80.679,
+   "dur": 3.64,
    "who": "rifat",
    "text": "Geç kaldın evladım. Çay soğudu.",
    "beat": "b09"
   },
   "b09b": {
-   "start": 81.772,
-   "end": 83.216,
-   "dur": 1.444,
+   "start": 81.079,
+   "end": 82.44,
+   "dur": 1.361,
    "who": "cem",
    "text": "Soğuk içerim, baba.",
    "beat": "b09"
   },
   "b10a": {
-   "start": 83.916,
-   "end": 87.504,
-   "dur": 3.588,
+   "start": 82.94,
+   "end": 87.814,
+   "dur": 4.873,
    "who": "anlatici",
    "text": "Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür.",
    "beat": "b10"
   }
  },
- "total": 87.504
+ "total": 87.814
 }

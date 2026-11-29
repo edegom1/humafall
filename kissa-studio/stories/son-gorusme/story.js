@@ -20,7 +20,7 @@ export function build(E) {
   const { T } = E; const B = (id) => T.beats[id]; const L = (id) => T.lines[id];
   const R = E.actor('rifat'), S = E.actor('selim'), C = E.actor('cem'), N = E.actor('hemsire'), Z = E.actor('ziyaretci');
   const thermos = E.prop('thermos'), g1 = E.prop('glass1'), g2 = E.prop('glass2'), tray = E.prop('tray'), cup = E.prop('cupC'), flw = E.prop('flowers');
-  const W = E.world; const total = T.total; E.meta.duration = total + 2.1;
+  const W = E.world; const total = T.total; E.meta.duration = total + 1.9;
   const cam = (pos, look, fov = 30) => ({ pos, look, fov });
   // --- yardımcılar ---------------------------------------------------------------
   const yawOf = (dx, dz) => Math.atan2(dx, dz);
@@ -232,9 +232,9 @@ export function build(E) {
   const tsUpd = (base) => (el, t) => { const sec = Math.floor(base + (t - splitStart)); el.querySelector('.ts').textContent = 'PAZAR 14:58:' + String(sec % 60).padStart(2, '0'); };
   E.overlay({ t0: splitStart, t1: splitEnd + 0.05, html: cctvHTML('04', 'SERVİS KORİDORU'), css: { left: '56px', top: '56px' }, fadeIn: 0.1, fadeOut: 0.15, update: tsUpd(20) });
   E.overlay({ t0: splitStart, t1: splitEnd + 0.05, html: cctvHTML('01', 'GİRİŞ KAPISI'), css: { left: '56px', top: '1000px' }, fadeIn: 0.1, fadeOut: 0.15, update: tsUpd(20) });
-  E.overlay({ t0: cardT + 0.3, t1: total + 2.0, cls: 'card', fadeIn: 0.9, fadeOut: 0.1, css: { top: '560px' },
+  E.overlay({ t0: cardT + 0.3, t1: total + 1.8, cls: 'card', fadeIn: 0.9, fadeOut: 0.1, css: { top: '560px' },
     html: `<div class="tag">Son Görüşme</div><div class="rule"></div><div class="kissa">Bazı mesafeler,<br>kilometreyle değil,<br><em>atılmamış bir adımla</em><br>ölçülür.</div>` });
-  E.overlay({ t0: b10.end - 0.1, t1: total + 2.0, cls: 'card', fadeIn: 0.5, fadeOut: 0.1, css: { top: '1130px' },
+  E.overlay({ t0: b10.end - 0.1, t1: total + 1.8, cls: 'card', fadeIn: 0.5, fadeOut: 0.1, css: { top: '1130px' },
     html: `<div class="cta">Sen olsaydın, ilk adımı<br>sen atar mıydın?<br><span style="color:#e4b94a">Yorumda yaz.</span></div>` });
-  W.key(total + 1.9, { fade: 0.82 }); W.key(total + 2.05, { fade: 1 });
+  W.key(total + 1.9, { fade: 0.82 }); W.key(total + 1.85, { fade: 1 });
 }
