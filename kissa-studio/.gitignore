@@ -1,0 +1,11 @@
+.venv/
+.cache/
+node_modules/
+scratch/
+output/*/frames_*/
+output/*/audio/ham/
+output/*/audio/_*.wav
+output/*.log
+output/*/onizleme/
+output/*/audio/stems/
+output/*/audio/mix.wav

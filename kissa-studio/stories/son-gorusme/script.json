@@ -1,0 +1,253 @@
+{
+  "id": "son-gorusme",
+  "title": "SON GÖRÜŞME",
+  "language": "tr",
+  "logline": "Her pazar hastane koridorunda iki bardak çayla oturan yaşlı adam bir hastayı beklemiyor. Beklediği kişi, aynı saatte, aynı binanın kapısında onu bekliyor.",
+  "voices": {
+    "anlatici": {
+      "label": "Anlatıcı",
+      "exaggeration": 0.45,
+      "cfg_weight": 0.3,
+      "temperature": 0.7,
+      "pitch": 0.96,
+      "tempo": 0.97,
+      "seed": 11
+    },
+    "rifat": {
+      "label": "Rıfat Amca",
+      "exaggeration": 0.4,
+      "cfg_weight": 0.25,
+      "temperature": 0.7,
+      "pitch": 0.84,
+      "tempo": 0.9,
+      "formant": "shifted",
+      "seed": 23
+    },
+    "selim": {
+      "label": "Selim",
+      "exaggeration": 0.55,
+      "cfg_weight": 0.45,
+      "temperature": 0.75,
+      "pitch": 1.06,
+      "tempo": 1.0,
+      "formant": "shifted",
+      "seed": 37
+    },
+    "cem": {
+      "label": "Cem",
+      "exaggeration": 0.5,
+      "cfg_weight": 0.35,
+      "temperature": 0.75,
+      "pitch": 0.93,
+      "tempo": 0.95,
+      "formant": "shifted",
+      "seed": 41
+    }
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "gap": 0.0,
+      "lines": [
+        {
+          "id": "b01a",
+          "who": "anlatici",
+          "text": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor."
+        }
+      ]
+    },
+    {
+      "id": "b02",
+      "gap": 0.35,
+      "lines": [
+        {
+          "id": "b02a",
+          "who": "anlatici",
+          "text": "Herkes onun bir hastayı beklediğini sanırdı. Yeni güvenlik görevlisi Selim de öyle sanıyordu."
+        }
+      ]
+    },
+    {
+      "id": "b03",
+      "gap": 0.5,
+      "lines": [
+        {
+          "id": "b03a",
+          "who": "selim",
+          "text": "Amca, kimi bekliyorsunuz? Hangi odada yatıyor?"
+        },
+        {
+          "id": "b03b",
+          "who": "rifat",
+          "pause": 0.25,
+          "text": "Hastanede yatan yok evladım. Beklediğim kişi, hastanede değil.",
+          "alts": [
+            "Hastanede yatan yok evladım. Beklediğim kişi, hastanede değil.",
+            "Hastanede yatan kimse yok evladım. Beklediğim kişi hastanede değil."
+          ]
+        },
+        {
+          "id": "b03c",
+          "who": "selim",
+          "pause": 0.15,
+          "text": "O zaman neden her pazar buradasınız?"
+        }
+      ]
+    },
+    {
+      "id": "b04",
+      "gap": 0.6,
+      "lines": [
+        {
+          "id": "b04a",
+          "who": "anlatici",
+          "text": "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
+          "alts": [
+            "Saat on beşte ziyaret zili çaldı. Rıfat Amca ikinci bardağı saksıya boşalttı.",
+            "Saat on beşte zil çaldı. Rıfat Amca, ikinci bardağı saksıya boşalttı."
+          ]
+        },
+        {
+          "id": "b04b",
+          "who": "selim",
+          "pause": 0.2,
+          "text": "Çiçeğe mi içiriyorsunuz?",
+          "alts": [
+            "Çiçeğe mi çay veriyorsunuz?",
+            "Çiçeğe mi döküyorsunuz?"
+          ]
+        },
+        {
+          "id": "b04c",
+          "who": "rifat",
+          "pause": 0.2,
+          "text": "Soğuyunca ziyan olmasın."
+        }
+      ]
+    },
+    {
+      "id": "b05",
+      "gap": 0.5,
+      "lines": [
+        {
+          "id": "b05a",
+          "who": "rifat",
+          "text": "Küstük. Sebebini ikimiz de unuttuk. Ama kimin önce geleceğini unutmadık.",
+          "alts": [
+            "Darıldık. Sebebini ikimiz de unuttuk. Ama kimin önce geleceğini unutmadık."
+          ]
+        },
+        {
+          "id": "b05b",
+          "who": "selim",
+          "pause": 0.2,
+          "text": "Gelen oldu mu hiç?"
+        },
+        {
+          "id": "b05c",
+          "who": "rifat",
+          "pause": 0.4,
+          "text": "On bir yıldır yok. Ama ben gelmezsem, gelmeyen ben olurum."
+        }
+      ]
+    },
+    {
+      "id": "b06",
+      "gap": 0.8,
+      "lines": [
+        {
+          "id": "b06a",
+          "who": "anlatici",
+          "text": "Ertesi pazar Selim kameraya baktı. Kapıdaki adam yine oradaydı. Elinde soğumuş bir kâğıt bardak."
+        }
+      ]
+    },
+    {
+      "id": "b07",
+      "gap": 1.2,
+      "lines": [
+        {
+          "id": "b07a",
+          "who": "anlatici",
+          "text": "Aynı saat. Aynı çay. Aynı kaşlar. On bir yıldır ikisi de aynı kapının iki yanında, ötekini bekliyordu."
+        }
+      ]
+    },
+    {
+      "id": "b08",
+      "gap": 0.45,
+      "lines": [
+        {
+          "id": "b08a",
+          "who": "selim",
+          "text": "Siz Rıfat Amcanın oğlu musunuz?",
+          "alts": [
+            "Siz Rıfat Amcanın oğlu musunuz?",
+            "Rıfat Amcanın oğlu sizsiniz, değil mi?"
+          ]
+        },
+        {
+          "id": "b08b",
+          "who": "cem",
+          "pause": 0.35,
+          "text": "Ben ilk gelirsem, kaybetmiş olurum.",
+          "alts": [
+            "Önce ben gelirsem, kaybetmiş olurum.",
+            "İlk ben gelirsem, kaybetmiş olurum."
+          ]
+        },
+        {
+          "id": "b08c",
+          "who": "selim",
+          "pause": 0.3,
+          "text": "O da aynısını söyledi.",
+          "alts": [
+            "Amca da aynısını söyledi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b08w",
+      "gap": 0.15,
+      "silence": 5.2,
+      "lines": []
+    },
+    {
+      "id": "b09",
+      "gap": 0.8,
+      "lines": [
+        {
+          "id": "b09a",
+          "who": "rifat",
+          "text": "Geç kaldın evladım. Çay soğudu.",
+          "alts": [
+            "Geç kaldın evladım. Çay soğudu."
+          ]
+        },
+        {
+          "id": "b09b",
+          "who": "cem",
+          "pause": 0.55,
+          "text": "Soğuk içerim, baba.",
+          "alts": [
+            "Soğuk içerim, baba.",
+            "Soğuk da içerim baba."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b10",
+      "gap": 0.7,
+      "lines": [
+        {
+          "id": "b10a",
+          "who": "anlatici",
+          "text": "Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür."
+        }
+      ]
+    }
+  ],
+  "cta": "Sen olsaydın, ilk adımı sen atar mıydın? Yorumda yaz."
+}

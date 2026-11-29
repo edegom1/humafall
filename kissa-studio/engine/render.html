@@ -1,0 +1,39 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Kıssa Stüdyo · render</title>
+<style>
+@font-face{font-family:Inter;src:url(fonts/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Inter;src:url(fonts/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:Inter;src:url(fonts/Inter-ExtraBold.otf);font-weight:800}
+html,body{margin:0;background:#000;overflow:hidden;font-family:Inter,sans-serif}
+#stage{position:relative;overflow:hidden}
+canvas{position:absolute;left:0;top:0;width:100%;height:100%}
+#ov{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;pointer-events:none}
+.ov{position:absolute;color:#fff;opacity:0}
+.cctv{font-family:'DejaVu Sans Mono','Inter',monospace;font-weight:700;color:#d6ffe0;font-size:34px;letter-spacing:2px;text-shadow:0 0 6px rgba(120,255,160,.55);}
+.cctv .rec{display:inline-block;width:20px;height:20px;border-radius:50%;background:#ff3b30;margin-right:12px;box-shadow:0 0 10px #ff3b30;vertical-align:-2px}
+.card{left:0;right:0;text-align:center;color:#f3d27a}
+.card .tag{font-weight:800;letter-spacing:10px;font-size:34px;color:#e4b94a;text-transform:uppercase}
+.card .rule{width:140px;height:3px;margin:26px auto;background:#e4b94a;border-radius:2px}
+.card .kissa{font-weight:800;font-size:64px;line-height:1.24;color:#fff;margin:0 60px;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.card .kissa em{font-style:normal;color:#f3d27a}
+.card .cta{margin:70px 80px 0;font-weight:700;font-size:42px;line-height:1.3;color:#f3e7c4}
+.titleCard{left:0;right:0;text-align:center}
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/jsm/"}}</script></head>
+<body><div id="stage"><canvas id="c"></canvas><div id="ov"></div></div>
+<script type="module">
+import { boot } from './src/director.js';
+const q = new URLSearchParams(location.search);
+const W = +q.get('w') || 1080, H = +q.get('h') || 1920, fps = +q.get('fps') || 24;
+const st = document.getElementById('stage'); st.style.width = W + 'px'; st.style.height = H + 'px';
+document.getElementById('ov').style.transform = `scale(${W / 1080})`;
+const get = async (u) => (await fetch(u)).json();
+try {
+  const story = await import('/' + q.get('story'));
+  const timing = await get('/' + q.get('timing'));
+  const lipsync = q.get('lip') ? await get('/' + q.get('lip')) : {};
+  await document.fonts.load('800 40px Inter'); await document.fonts.load('700 40px Inter'); await document.fonts.load('400 40px Inter');
+  const app = await boot({ story, timing, lipsync, W, H, fps, canvas: document.getElementById('c'), overlayEl: document.getElementById('ov'), quality: +(q.get('q') ?? 1) });
+  window.go = (t) => app.renderFrame(t);
+  window.ready = true;
+} catch (e) { console.error('BOOT HATASI', e.stack || e); window.bootError = String(e.stack || e); }
+</script></body></html>
