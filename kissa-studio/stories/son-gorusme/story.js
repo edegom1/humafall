@@ -184,7 +184,7 @@ export function build(E) {
   // b01
   E.shot('s1a', 0, 2.1, { light: 'corridorFront', focus: [0.1, 0.8, -9.4], from: cam([0.85, 0.9, -11.0], [0.1, 0.78, -9.4], 38), to: cam([0.62, 0.86, -10.5], [0.1, 0.8, -9.4], 31), shake: 0.003, ease: 'linear' });
   E.shot('s1b', 2.1, 3.3, { light: 'corridorBack', focus: [0, 1.0, -9.2], from: cam([1.55, 1.35, -6.4], [-0.35, 1.05, -9.2], 36), to: cam([1.2, 1.3, -6.9], [-0.3, 1.05, -9.2], 34), shake: 0.004 });
-  E.shot('s1c', 3.3, b1.end + 0.35, { light: 'corridorFront', focus: [0.2, 0.7, -9.4], from: cam([0.95, 0.68, -10.0], [0.3, 0.58, -9.4], 26), to: cam([0.55, 0.95, -10.3], [0.1, 0.95, -9.5], 22), shake: 0.003 });
+  E.shot('s1c', 3.3, b1.end + 0.35, { light: 'corridorFront', focus: [0.2, 0.7, -9.4], from: cam([1.05, 0.95, -10.3], [0.25, 0.58, -9.4], 30), to: cam([0.75, 1.15, -10.5], [0.1, 0.98, -9.5], 26), shake: 0.003 });
   // b02
   E.shot('s2a', b2.start, tSw, { light: 'corridorBack', focus: [0, 1.2, -6], from: cam([0.1, 1.5, -2.85], [0.0, 1.05, -9.2], 36), to: cam([0.05, 1.5, -3.5], [-0.1, 1.0, -9.2], 34), shake: 0.004, ease: 'linear' });
   E.shot('s2b', tSw, tSw + 1.9, { light: 'lobby', focus: [-1.15, 1.3, 0.55], from: cam([0.6, 1.4, 0.95], [-1.2, 1.28, 0.55], 34), to: cam([0.45, 1.4, 0.8], [-1.2, 1.3, 0.55], 30), shake: 0.003 });
