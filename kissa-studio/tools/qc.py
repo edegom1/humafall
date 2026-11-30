@@ -16,7 +16,7 @@ def main():
     # altyazı
     ass = open(os.path.join(out, "altyazi.ass"), encoding="utf-8").read().splitlines(); evs = [x for x in ass if x.startswith("Dialogue")]; bad = 0; prev_end = 0
     def tsec(s): h, m_, s_ = s.split(":"); return int(h) * 3600 + int(m_) * 60 + float(s_)
-    for e in evs:
+    for e in [x for x in evs if ",IntroCTA," not in x]:
         p = e.split(",", 9); st, en = tsec(p[1]), tsec(p[2]); txt = re.sub(r"\{[^}]*\}", "", p[9]); lines = txt.split("\\N")
         if len(lines) > 2 or any(len(x) > 26 for x in lines) or en - st < 0.6: bad += 1
     chk("altyazı: ≤2 satır, ≤26 karakter, ≥0,6 sn", bad == 0, f"{len(evs)} parça, {bad} sorunlu")

@@ -70,6 +70,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Anlatici,Inter,70,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,430,1
+Style: IntroCTA,Inter,84,&H00FFFFFF,&H00FFFFFF,&H5A000000,&H00000000,-1,0,0,0,100,100,1,0,3,30,0,5,60,60,0,1
 Style: Konusma,Inter,70,&H00E6F6FF,&H00E6F6FF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,430,1
 
 [Events]
@@ -93,6 +94,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             text = "\\N".join(parts); n += 1
             ev.append(f"Dialogue: 0,{fmt_ass(max(0, st))},{fmt_ass(en)},{style},,0,0,0,,{{\\fad(60,70)\\fscx93\\fscy93\\t(0,130,\\fscx100\\fscy100)}}{text}")
             srt.append(f"{n}\n{fmt_srt(max(0, st))} --> {fmt_srt(en)}\n" + "\n".join(" ".join(w[0] for w in ln) for ln in lines) + "\n")
+    # --- videonun başındaki CTA (animasyonlu, yarı saydam koyu kutu) ---
+    cta = script.get("intro_cta")
+    env = os.environ.get("KISSA_CTA")
+    if env: cta = {**(cta or {"t0": 0.35, "t1": 5.35}), "lines": env.split("|")}
+    if cta:
+        L = cta["lines"]; t0, t1 = cta.get("t0", 0.35), cta.get("t1", 5.35); dur = int((t1 - t0) * 1000)
+        body = "\\N".join(("{\\c" + GOLD + "}" if i == len(L) - 1 and len(L) > 1 else "") + x + ("{\\c&HFFFFFF&}" if i == len(L) - 1 and len(L) > 1 else "") for i, x in enumerate(L))
+        ev.append(f"Dialogue: 5,{fmt_ass(t0)},{fmt_ass(t1)},IntroCTA,,0,0,0,,{{\\an5\\pos(540,1010)\\fad(380,420)\\fscx82\\fscy82\\t(0,520,\\fscx100\\fscy100)\\t(520,{dur},\\fscx106\\fscy106)}}{body}")
     # çakışmaları temizle: bir sonrakinin başlangıcı öncekinin bitişini keser
     open(os.path.join(out, "altyazi.ass"), "w", encoding="utf-8").write(hdr + "\n".join(ev) + "\n"); open(os.path.join(out, "altyazi.srt"), "w", encoding="utf-8").write("\n".join(srt))
     print(f"altyazı: {n} parça -> altyazi.ass / altyazi.srt")
