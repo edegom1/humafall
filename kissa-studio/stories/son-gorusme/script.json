@@ -286,7 +286,7 @@
   "intro_cta": {
     "lines": [
       "Sonunu kaçırma!",
-      "Takip et, devamı geliyor"
+      "Takip et, devamı var"
     ],
     "t0": 3.0,
     "t1": 5.7,
@@ -308,7 +308,8 @@
   "intro_hook": {
     "lines": [
       "SON 5 SANİYEYİ",
-      "KİMSE TAHMİN EDEMEDİ"
+      "KİMSE TAHMİN",
+      "EDEMEDİ"
     ],
     "t0": 0.1,
     "t1": 2.9,
