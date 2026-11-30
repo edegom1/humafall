@@ -5,5 +5,5 @@
 [OK ] tepe < -0.5 dBTP 
 [OK ] uzun siyah kare yok (kısa geçiş karartmaları serbest) [('46.7917', '47.2917')]
 [OK ] uzun ses boşluğu yok []
-[OK ] altyazı: ≤2 satır, ≤26 karakter, ≥0,6 sn 31 parça, 0 sorunlu
+[OK ] altyazı: ≤2 satır, ≤26 karakter, ≥0,6 sn 32 parça, 0 sorunlu
 [OK ] kanca: ilk 3 sn içinde konuşma başlıyor ilk satır 0.00 sn

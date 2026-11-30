@@ -282,5 +282,27 @@
   ],
   "no_subtitle": [
     "b10a"
-  ]
+  ],
+  "intro_cta": {
+    "lines": [
+      "Bu videoyu kaçırma!",
+      "Abone ol ve zili aç"
+    ],
+    "t0": 0.35,
+    "t1": 5.35,
+    "variants": [
+      [
+        "Serinin devamı için",
+        "ABONE OL"
+      ],
+      [
+        "Bu videoyu kaçırma!",
+        "Abone ol ve zili aç"
+      ],
+      [
+        "Her hafta yeni kıssa:",
+        "Abone ol, zili aç"
+      ]
+    ]
+  }
 }
