@@ -285,11 +285,11 @@
   ],
   "intro_cta": {
     "lines": [
-      "Bu videoyu kaçırma!",
-      "Abone ol ve zili aç"
+      "Sonunu kaçırma!",
+      "Takip et, devamı geliyor"
     ],
-    "t0": 0.35,
-    "t1": 5.35,
+    "t0": 3.0,
+    "t1": 5.7,
     "variants": [
       [
         "Serinin devamı için",
@@ -302,6 +302,28 @@
       [
         "Her hafta yeni kıssa:",
         "Abone ol, zili aç"
+      ]
+    ]
+  },
+  "intro_hook": {
+    "lines": [
+      "SON 5 SANİYEYİ",
+      "KİMSE TAHMİN EDEMEDİ"
+    ],
+    "t0": 0.1,
+    "t1": 2.9,
+    "variants": [
+      [
+        "BU ADAM 11 YILDIR",
+        "AYNI KAPIYI BEKLİYOR"
+      ],
+      [
+        "SONU HERKESİ",
+        "ŞAŞIRTTI"
+      ],
+      [
+        "İKİNCİ BARDAK ÇAY",
+        "KİMİN İÇİN?"
       ]
     ]
   }

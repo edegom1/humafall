@@ -156,6 +156,10 @@ def build(sdir):
         elif n == "cctv":
             d = e["t1"] - t; tn = tt(d); hum = (np.sin(2 * np.pi * 50 * tn) * 0.5 + np.sin(2 * np.pi * 150 * tn) * 0.2 + hp(noise(d), 4000) * 0.05); sfx.add(fade(hum, 0.1, 0.2), t, 0.12)
             bt = tt(0.12); sfx.add(np.sin(2 * np.pi * 1180 * bt) * np.minimum(1, bt / 0.004) * np.exp(-bt * 6) * 0.5, t, 0.5); sfx.add(hp(noise(0.2), 1500) * np.exp(-tt(0.2) * 20) * 0.3, t, 0.4)
+    # --- açılış hook vuruşu + CTA 'pop'
+    if script.get("intro_hook"):
+        h0 = script["intro_hook"].get("t0", 0.1); bt = tt(1.4); sfx.add(np.sin(2 * np.pi * (48 + 40 * np.exp(-bt * 9)) * bt) * np.exp(-bt * 3.2) * 0.9 + hp(noise(1.4), 1500) * np.exp(-bt * 14) * 0.25, h0, 1.0)
+        pt = tt(0.25); c0 = script.get("intro_cta", {}).get("t0", 3.0); sfx.add(np.sin(2 * np.pi * (700 + 900 * pt) * pt) * np.exp(-pt * 18) * 0.5, c0, 0.8)
     # --- müzik (özgün)
     b = lambda k: B[k]
     verb = reverb_ir(3.2, 0.03, 4500); mv = Bus(dur)

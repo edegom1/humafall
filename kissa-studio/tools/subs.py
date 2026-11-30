@@ -70,6 +70,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Anlatici,Inter,70,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,430,1
+Style: IntroHook,Inter,112,&H004AC8F3,&H004AC8F3,&H000000E0,&H00000000,-1,0,0,0,100,100,2,0,3,44,0,5,30,30,0,1
 Style: IntroCTA,Inter,104,&H00FFFFFF,&H00FFFFFF,&H33000000,&H00000000,-1,0,0,0,100,100,1,0,3,40,0,5,40,40,0,1
 Style: Konusma,Inter,70,&H00E6F6FF,&H00E6F6FF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,430,1
 
@@ -94,6 +95,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             text = "\\N".join(parts); n += 1
             ev.append(f"Dialogue: 0,{fmt_ass(max(0, st))},{fmt_ass(en)},{style},,0,0,0,,{{\\fad(60,70)\\fscx93\\fscy93\\t(0,130,\\fscx100\\fscy100)}}{text}")
             srt.append(f"{n}\n{fmt_srt(max(0, st))} --> {fmt_srt(en)}\n" + "\n".join(" ".join(w[0] for w in ln) for ln in lines) + "\n")
+    # --- videonun başındaki HOOK (merak uyandıran, önce gelir) ---
+    hk = script.get("intro_hook"); envh = os.environ.get("KISSA_HOOK")
+    if envh: hk = {**(hk or {"t0": 0.1, "t1": 2.9}), "lines": envh.split("|")}
+    if hk:
+        H = hk["lines"]; h0, h1 = hk.get("t0", 0.1), hk.get("t1", 2.9); hd = int((h1 - h0) * 1000)
+        hb = "\\N".join(("{\\c&HFFFFFF&}" if i == 0 and len(H) > 1 else "") + x + ("{\\c" + GOLD + "}" if i == 0 and len(H) > 1 else "") for i, x in enumerate(H))
+        ev.append(f"Dialogue: 6,{fmt_ass(h0)},{fmt_ass(h1)},IntroHook,,0,0,0,,{{\\an5\\pos(540,880)\\fad(120,300)\\fscx140\\fscy140\\t(0,260,\\fscx100\\fscy100)\\t(260,{hd},\\fscx108\\fscy108)\\frz-1.5}}{hb}")
     # --- videonun başındaki CTA (animasyonlu, yarı saydam koyu kutu) ---
     cta = script.get("intro_cta")
     env = os.environ.get("KISSA_CTA")
