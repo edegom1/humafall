@@ -4,31 +4,180 @@
   "language": "tr",
   "logline": "Miniş, Dubiş ve Gugiş çalıların arasından fırlayan parıltılı bir yumurta bulur; yumurta çatlarken izleyiciye iki seçenek sunulur.",
   "voices": {
-    "minis": { "label": "Miniş", "exaggeration": 0.8, "cfg_weight": 0.35, "temperature": 0.9, "pitch": 1.2, "tempo": 1.06, "formant": "shifted", "seed": 31 },
-    "dubis": { "label": "Dubiş", "exaggeration": 0.68, "cfg_weight": 0.25, "temperature": 0.9, "pitch": 0.8, "tempo": 0.9, "formant": "shifted", "seed": 47 },
-    "gugis": { "label": "Gugiş", "exaggeration": 0.72, "cfg_weight": 0.4, "temperature": 0.88, "pitch": 1.05, "tempo": 1.0, "formant": "preserved", "seed": 53 }
+    "minis": {
+      "label": "Miniş",
+      "exaggeration": 0.8,
+      "cfg_weight": 0.35,
+      "temperature": 0.9,
+      "pitch": 1.2,
+      "tempo": 1.06,
+      "formant": "shifted",
+      "seed": 31
+    },
+    "dubis": {
+      "label": "Dubiş",
+      "exaggeration": 0.68,
+      "cfg_weight": 0.25,
+      "temperature": 0.9,
+      "pitch": 0.8,
+      "tempo": 0.9,
+      "formant": "shifted",
+      "seed": 47
+    },
+    "gugis": {
+      "label": "Gugiş",
+      "exaggeration": 0.72,
+      "cfg_weight": 0.4,
+      "temperature": 0.88,
+      "pitch": 1.05,
+      "tempo": 1.0,
+      "formant": "preserved",
+      "seed": 53
+    }
   },
   "beats": [
-    { "id": "e1", "gap": 0.2, "lines": [
-      { "id": "h1", "who": "minis", "text": "Aaa! Çalıdan bir şey fırladı!", "alts": ["Aaah! Çalıdan bir şey fırladı!"] },
-      { "id": "h2", "who": "dubis", "pause": 0.15, "text": "Ay! Meyvemi düşürdüm!" },
-      { "id": "h3", "who": "gugis", "pause": 0.15, "text": "Dur, dur! Bu parlıyor!" },
-      { "id": "l01", "who": "minis", "pause": 0.5, "text": "Aa! Şuna bakın, parlıyor! Hem de bayağı parlıyor!" },
-      { "id": "l02", "who": "dubis", "pause": 0.3, "text": "Bence bu kocaman bir meyve... yenir mi acaba?", "alts": ["Bence bu kocaman bir meyve. Yenir mi acaba?"] },
-      { "id": "l03", "who": "gugis", "pause": 0.3, "text": "Meyve mi? Bir saniye, önce ben inceleyeyim." },
-      { "id": "l04", "who": "gugis", "pause": 0.6, "text": "Gagama hiç normal gelmedi bu iş... Ürperdim resmen.", "alts": ["Gagama hiç normal gelmedi bu iş. Ürperdim resmen."] },
-      { "id": "l05", "who": "dubis", "pause": 0.3, "text": "Yenmiyorsa ne işe yarıyor ki?" },
-      { "id": "l06", "who": "minis", "pause": 0.3, "text": "Hadi beklemeyelim, dokunalım!" },
-      { "id": "l07", "who": "dubis", "pause": 0.5, "text": "Ay, kaçıyor! Koşmasak olmaz mı ya, nefesim kesildi!" },
-      { "id": "l08", "who": "gugis", "pause": 0.3, "text": "Durun! Önümüzde dik bir yokuş var!" },
-      { "id": "l09", "who": "minis", "pause": 0.3, "text": "Yetişemiyorum, çok hızlı!" },
-      { "id": "l10", "who": "gugis", "pause": 0.5, "text": "Şşt! Bir ses duydum... İçinden geliyor.", "alts": ["Şşt! Bir ses duydum. İçinden geliyor."] },
-      { "id": "l11", "who": "dubis", "pause": 0.3, "text": "Ben mi korkuyorum, yoksa yer mi titriyor?" },
-      { "id": "l12", "who": "minis", "pause": 0.3, "text": "Çatlıyor! Yumurta çatlıyor!" },
-      { "id": "l13", "who": "dubis", "pause": 0.3, "text": "Şimdi ne yapacağız?!" },
-      { "id": "l14", "who": "minis", "pause": 0.4, "text": "Çabuk karar verin! Kurcalayalım mı, yoksa mağaraya mı taşıyalım?" },
-      { "id": "ca", "who": "minis", "pause": 0.3, "text": "Tamam, öyle yapıyoruz! Hadi dokunalım!" },
-      { "id": "cb", "who": "gugis", "pause": 0.3, "text": "Mantıklı. Önce güvenli mağaraya taşıyoruz." }
-    ] }
+    {
+      "id": "e1",
+      "gap": 0.2,
+      "lines": [
+        {
+          "id": "h1",
+          "who": "minis",
+          "text": "Aaa! Çalıdan bir şey fırladı!",
+          "alts": [
+            "Aaah! Çalıdan bir şey fırladı!"
+          ]
+        },
+        {
+          "id": "h2",
+          "who": "dubis",
+          "pause": 0.15,
+          "text": "Ay! Meyvemi düşürdüm!",
+          "alts": [
+            "Ay, meyvemi düşürdüm!",
+            "Ay! Meyvem! Düşürdüm!"
+          ]
+        },
+        {
+          "id": "h3",
+          "who": "gugis",
+          "pause": 0.15,
+          "text": "Dur, dur! Bu parlıyor!"
+        },
+        {
+          "id": "l01",
+          "who": "minis",
+          "pause": 0.5,
+          "text": "Aa! Şuna bakın, parlıyor! Hem de bayağı parlıyor!"
+        },
+        {
+          "id": "l02",
+          "who": "dubis",
+          "pause": 0.3,
+          "text": "Bence bu kocaman bir meyve... yenir mi acaba?",
+          "alts": [
+            "Bence bu kocaman bir meyve. Yenir mi acaba?"
+          ]
+        },
+        {
+          "id": "l03",
+          "who": "gugis",
+          "pause": 0.3,
+          "text": "Meyve mi? Bir saniye, önce ben inceleyeyim."
+        },
+        {
+          "id": "l04",
+          "who": "gugis",
+          "pause": 0.6,
+          "text": "Gagama hiç normal gelmedi bu iş... Ürperdim resmen.",
+          "alts": [
+            "Gagama hiç normal gelmedi bu iş. Ürperdim resmen."
+          ]
+        },
+        {
+          "id": "l05",
+          "who": "dubis",
+          "pause": 0.3,
+          "text": "Yenmiyorsa ne işe yarıyor ki?"
+        },
+        {
+          "id": "l06",
+          "who": "minis",
+          "pause": 0.3,
+          "text": "Hadi beklemeyelim, dokunalım!"
+        },
+        {
+          "id": "l07",
+          "who": "dubis",
+          "pause": 0.5,
+          "text": "Ay, kaçıyor! Koşmasak olmaz mı ya, nefesim kesildi!",
+          "alts": [
+            "Ay, kaçıyor! Koşmasak olmaz mı ya? Nefesim kesildi!",
+            "Kaçıyor! Koşmasak olmaz mı ya, nefesim kesildi!"
+          ]
+        },
+        {
+          "id": "l08",
+          "who": "gugis",
+          "pause": 0.3,
+          "text": "Durun! Önümüzde dik bir yokuş var!"
+        },
+        {
+          "id": "l09",
+          "who": "minis",
+          "pause": 0.3,
+          "text": "Yetişemiyorum, çok hızlı!"
+        },
+        {
+          "id": "l10",
+          "who": "gugis",
+          "pause": 0.5,
+          "text": "Şşt! Bir ses duydum... İçinden geliyor.",
+          "alts": [
+            "Şşt! Bir ses duydum. İçinden geliyor."
+          ]
+        },
+        {
+          "id": "l11",
+          "who": "dubis",
+          "pause": 0.3,
+          "text": "Ben mi korkuyorum, yoksa yer mi titriyor?"
+        },
+        {
+          "id": "l12",
+          "who": "minis",
+          "pause": 0.3,
+          "text": "Çatlıyor! Yumurta çatlıyor!"
+        },
+        {
+          "id": "l13",
+          "who": "dubis",
+          "pause": 0.3,
+          "text": "Şimdi ne yapacağız?!"
+        },
+        {
+          "id": "l14",
+          "who": "minis",
+          "pause": 0.4,
+          "text": "Çabuk karar verin! Kurcalayalım mı, yoksa mağaraya mı taşıyalım?"
+        },
+        {
+          "id": "ca",
+          "who": "minis",
+          "pause": 0.3,
+          "text": "Tamam, öyle yapıyoruz! Hadi dokunalım!",
+          "alts": [
+            "Tamam, yapıyoruz! Hadi dokunalım!",
+            "Haydi, dokunalım bakalım!"
+          ]
+        },
+        {
+          "id": "cb",
+          "who": "gugis",
+          "pause": 0.3,
+          "text": "Mantıklı. Önce güvenli mağaraya taşıyoruz."
+        }
+      ]
+    }
   ]
 }
