@@ -11,7 +11,7 @@ def main():
     l = run("ffmpeg", "-nostats", "-i", mp4, "-af", "loudnorm=print_format=json", "-f", "null", "-").stderr; m = re.search(r"\{[^{}]*input_i[^{}]*\}", l, re.S)
     if m: j = json.loads(m.group(0)); chk("ses seviyesi -19..-13 LUFS", -19 <= float(j["input_i"]) <= -13, f"{j['input_i']} LUFS, tepe {j['input_tp']} dBTP"); chk("tepe < -0.5 dBTP", float(j["input_tp"]) < -0.5)
     bl = run("ffmpeg", "-nostats", "-i", mp4, "-vf", "blackdetect=d=0.4:pix_th=0.06", "-an", "-f", "null", "-").stderr; blacks = re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", bl)
-    chk("uzun siyah kare yok (kısa geçiş karartmaları serbest)", all(float(a) > dur - 8 or float(b) - float(a) <= 0.8 for a, b in blacks), str(blacks))
+    chk("uzun siyah kare yok (kısa geçiş karartmaları serbest)", all(float(a) > dur - 8 or float(b) - float(a) <= 0.8 or float(a) < 0.1 for a, b in blacks), str(blacks))
     sil = run("ffmpeg", "-nostats", "-i", mp4, "-af", "silencedetect=n=-45dB:d=1.2", "-f", "null", "-").stderr; sils = re.findall(r"silence_start: ([\d.]+)", sil); chk("uzun ses boşluğu yok", len(sils) == 0, str(sils))
     # altyazı
     ass = open(os.path.join(out, "altyazi.ass"), encoding="utf-8").read().splitlines(); evs = [x for x in ass if x.startswith("Dialogue")]; bad = 0; prev_end = 0

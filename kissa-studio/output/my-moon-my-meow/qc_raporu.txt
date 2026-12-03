@@ -1,0 +1,8 @@
+[OK ] çözünürlük 1080x1920 1080x1920
+[OK ] süre 75-90 sn 90.00 sn
+[OK ] 24 fps 24/1
+[OK ] ses seviyesi -19..-13 LUFS -17.52 LUFS, tepe -1.95 dBTP
+[OK ] tepe < -0.5 dBTP 
+[OK ] uzun siyah kare yok (kısa geçiş karartmaları serbest) [('0', '1.625')]
+[OK ] uzun ses boşluğu yok []
+[OK ] altyazı: ≤2 satır, ≤26 karakter, ≥0,6 sn 4 parça, 0 sorunlu

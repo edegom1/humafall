@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Anlatici,Inter,70,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,430,1
+Style: IntroHook,Inter,100,&H004AC8F3,&H004AC8F3,&H000000E0,&H00000000,-1,0,0,0,100,100,2,0,3,44,0,5,30,30,0,1
+Style: IntroCTA,Inter,84,&H00FFFFFF,&H00FFFFFF,&H33000000,&H00000000,-1,0,0,0,100,100,1,0,3,40,0,5,40,40,0,1
+Style: Konusma,Inter,70,&H00E6F6FF,&H00E6F6FF,&H00101010,&H90000000,-1,0,0,0,100,100,0,0,1,7,3,2,90,90,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.25,0:00:05.46,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Her büyük fikir bir\Ntaslakla başlar.
+Dialogue: 0,0:00:08.06,0:00:10.49,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Bazılarıysa… bir\N{\c&H4AC8F3&\fscx108\fscy108}pati{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}onayıyla.{\c\fscx100\fscy100}
+Dialogue: 0,0:01:09.90,0:01:12.85,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Ve o gün anladılar:\N{\c&H4AC8F3&\fscx108\fscy108}Kediler{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}sadece{\c\fscx100\fscy100} {\c&H4AC8F3&\fscx108\fscy108}onaylamaz.{\c\fscx100\fscy100}
+Dialogue: 0,0:01:14.57,0:01:17.26,Anlatici,,0,0,0,,{\fad(60,70)\fscx93\fscy93\t(0,130,\fscx100\fscy100)}Bazen… {\c&H4AC8F3&\fscx108\fscy108}sanat{\c\fscx100\fscy100}\N{\c&H4AC8F3&\fscx108\fscy108}yönetmenliği{\c\fscx100\fscy100} de yapar.
