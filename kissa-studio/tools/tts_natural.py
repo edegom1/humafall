@@ -30,4 +30,4 @@ def main():
             sf.write(os.path.join(raw_d, ln["id"] + ".wav"), best[1], model.sr); process_voice(os.path.join(raw_d, ln["id"] + ".wav"), os.path.join(pro_d, ln["id"] + ".wav"), v, ln.get("tempo", 1.0))
             cache[ln["id"]] = hashlib.sha1(json.dumps([ln["text"], v, script["language"]], sort_keys=True).encode()).hexdigest()[:12]; json.dump(cache, open(cache_f, "w"))
             print(f"-> {ln['id']} seçildi WER={best[2]:.2f} f0std={best[3]:.2f} ({time.time()-t1:.0f}s)", flush=True)
-main()
+if __name__ == "__main__": main()

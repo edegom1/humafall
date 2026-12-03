@@ -38,7 +38,7 @@ def chunk(words, max_chars=24, max_lines=2):
         if re.search(r"[.!?]$", w[0]) and len(cur) >= 3: chunks.append(cur); cur = []
     if cur: chunks.append(cur)
     # çok kısa son parçayı öncekiyle birleştir
-    if len(chunks) > 1 and len(chunks[-1]) == 1 and width(chunks[-2] + chunks[-1]) <= max_chars * 2 + 2: chunks[-2] += chunks.pop()
+    if len(chunks) > 1 and len(chunks[-1]) == 1 and width(chunks[-2] + chunks[-1]) <= max_chars * 2 + 2: _l = chunks.pop(); chunks[-1] += _l
     return chunks
 def layout(ws, max_chars=24):
     """En çok 2 satır; kelimeleri satırlara dengeli böler."""

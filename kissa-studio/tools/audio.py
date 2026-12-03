@@ -116,6 +116,91 @@ def heart(t0, t1, bus, gain, bpm=70, g_end=1.0):
 def high_ping(f, bus, t, gain):
     tk = tt(2.6); y = np.sin(2 * np.pi * f * tk) * np.exp(-tk * 2.2) + 0.4 * np.sin(2 * np.pi * f * 2.0 * tk) * np.exp(-tk * 3.5); bus.add(y * 0.3, t, gain, rng.uniform(-0.5, 0.5))
 
+
+# ------------------------------------------------------------------ komik profil efektleri
+def sfx_stamp():
+    t = tt(0.5); thunk = np.sin(2 * np.pi * (120 - 160 * t) * t) * np.exp(-t * 22) * 0.9 + lp(noise(0.5), 500) * np.exp(-t * 45) * 0.7
+    slap = bp(noise(0.5), 700, 2600) * np.exp(-t * 90) * 0.6; squeak = np.sin(2 * np.pi * (1500 + 700 * t) * t) * np.exp(-t * 60) * 0.12; tick = hp(noise(0.5), 4500) * np.exp(-t * 220) * 0.25
+    y = thunk + slap + squeak + tick; return y / np.max(np.abs(y)) * 0.85
+def sfx_key(): t = tt(0.07); return (hp(noise(0.07), 2500) * np.exp(-t * 110) * 0.5 + np.sin(2 * np.pi * 170 * t) * np.exp(-t * 80) * 0.35) * 0.7
+def sfx_click(): t = tt(0.3); y = np.zeros(len(t)); k = tt(0.012); c = hp(noise(0.012), 2000) * np.exp(-k * 400); y[:len(c)] += c; y[int(0.07 * SR):int(0.07 * SR) + len(c)] += c * 0.8; return y * 0.9
+def sfx_whoosh(d=0.5, vol=1.0):
+    t = tt(d); fc = 350 + 4200 * (t / d) ** 2; n = noise(d); y = np.zeros(len(t)); blk = 512
+    for i in range(0, len(n), blk): c = float(np.clip(fc[min(i, len(fc) - 1)], 200, 9000)); y[i:i + blk] = signal.sosfilt(signal.butter(2, [c * 0.6, c * 1.4], 'bandpass', fs=SR, output='sos'), n[i:i + blk])
+    return y * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 1.5 * 0.7 * vol
+def sfx_screenon(): t = tt(0.8); f = 180 + 720 * (t / 0.8) ** 2; return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3) * 0.25 + hp(noise(0.8), 3000) * np.exp(-t * 14) * 0.12) * np.minimum(1, t / 0.02)
+def sfx_thud(f0=110, d=0.35, vol=1.0): t = tt(d); return (np.sin(2 * np.pi * (f0 - 50 * t) * t) * np.exp(-t * 18) + lp(noise(d), 600) * np.exp(-t * 30) * 0.6) * 0.8 * vol
+def sfx_swish(): t = tt(0.35); return bp(noise(0.35), 1500, 5000) * np.sin(np.pi * np.clip(t / 0.35, 0, 1)) ** 2 * 0.3
+def sfx_yawn(): d = 1.9; t = tt(d); env = np.sin(np.pi * np.clip(t / d, 0, 1)) ** 1.4; f = 330 - 60 * (t / d); y = (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.12 + np.sin(2 * np.pi * np.cumsum(f * 2.0) / SR) * 0.05) * env + bp(noise(d), 500, 1800) * env * 0.12; return y
+def sfx_sparkle(d=1.3):
+    out = np.zeros(int(d * SR)); r = np.random.default_rng(5)
+    for i in range(26):
+        s0 = r.uniform(0, d * 0.7); f = r.uniform(2200, 7500); k = tt(0.35); y = np.sin(2 * np.pi * f * k) * np.exp(-k * 14) * 0.14; j = int(s0 * SR); out[j:j + len(y)] += y[:len(out) - j]
+    return out
+def sfx_ding(): t = tt(1.6); return (np.sin(2 * np.pi * 1318 * t) * np.exp(-t * 3.2) + 0.5 * np.sin(2 * np.pi * 1975 * t) * np.exp(-t * 4.5) + 0.2 * np.sin(2 * np.pi * 3950 * t) * np.exp(-t * 8)) * 0.3
+def sfx_applause(d=3.8):
+    n = int(d * SR); out = np.zeros(n); r = np.random.default_rng(11); t = np.arange(n) / SR; env = np.minimum(1, t / 0.5) * np.minimum(1, (d - t) / 1.0)
+    for _ in range(int(d * 110)):
+        s0 = int(r.uniform(0, n - 2000)); k = np.arange(1800) / SR; c = bp(noise(0.04), r.uniform(900, 2500), r.uniform(3500, 6500)) if False else hp(noise(0.04), r.uniform(900, 2500)); c = c[:1800] * np.exp(-k[:len(c)] * 120); out[s0:s0 + len(c)] += c * r.uniform(0.2, 1.0)
+    return out * env * 0.18 + lp(noise(d), 4500) * env * 0.05
+def sfx_meow():
+    d = 0.95; n = int(d * SR); t = np.arange(n) / SR; u = t / d
+    f0 = np.where(u < 0.3, 480 + 520 * (u / 0.3) ** 0.8, 1000 - 560 * ((u - 0.3) / 0.7) ** 1.1) * (1 + 0.015 * np.sin(2 * np.pi * 6 * t))
+    ph = 2 * np.pi * np.cumsum(f0) / SR; src = signal.sawtooth(ph) * 0.6 + np.sin(ph) * 0.4
+    env = np.minimum(1, t / 0.04) * np.where(u < 0.3, 0.7 + 0.3 * u / 0.3, 1 - 0.9 * ((u - 0.3) / 0.7) ** 1.6)
+    y = sos_f(src, 'bandpass', [700, 1100], 1) * 1.0 + sos_f(src, 'bandpass', [1700, 2600], 1) * 0.7 + sos_f(src, 'bandpass', [3000, 4200], 1) * 0.25
+    y += bp(noise(d), 2500, 6000) * 0.05 * env; return y / np.max(np.abs(y)) * env * 0.7
+def sfx_fan(d):
+    t = tt(d); return (lp(pink(d), 500, 2) * 0.10 + np.sin(2 * np.pi * 118 * t) * 0.006 + hp(noise(d), 3500) * 0.004)
+
+# ------------------------------------------------------------------ komik müzik
+def pluck(f, d=0.5, vol=0.5, bright=1.0):
+    t = tt(d); y = (np.sin(2 * np.pi * f * t) + 0.35 * bright * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 10) + 0.12 * np.sin(2 * np.pi * 3.01 * f * t) * np.exp(-t * 18)) * np.exp(-t * (6 + f / 250)) * np.minimum(1, t / 0.003); return y * vol
+def marimba(f, d=0.6, vol=0.5): t = tt(d); return (np.sin(2 * np.pi * f * t) * np.exp(-t * 7) + 0.4 * np.sin(2 * np.pi * 4 * f * t) * np.exp(-t * 30)) * np.minimum(1, t / 0.002) * vol
+def bass(f, d=0.45, vol=0.6): t = tt(d); return (signal.sawtooth(2 * np.pi * f * t, 0.5) * 0.7 + np.sin(2 * np.pi * f * t) * 0.5) * np.exp(-t * 6) * np.minimum(1, t / 0.004) * vol
+def hat(vol=0.3): t = tt(0.06); return hp(noise(0.06), 6000) * np.exp(-t * 70) * vol
+def woodblock(vol=0.4): t = tt(0.12); return (np.sin(2 * np.pi * 900 * t) + 0.5 * np.sin(2 * np.pi * 1450 * t)) * np.exp(-t * 55) * vol
+CH = {'C': ([48, 55, 60], [60, 64, 67, 72]), 'Am': ([45, 52, 57], [57, 60, 64, 69]), 'F': ([41, 48, 53], [53, 57, 60, 65]), 'G': ([43, 50, 55], [55, 59, 62, 67])}
+def groove(mv, t0, t1, bpm, prog, vol=1.0, hats=True, wood=False, arp_dense=False):
+    beat = 60.0 / bpm; bar = 4 * beat; t = t0; i = 0
+    while t < t1 - 0.01:
+        name = prog[i % len(prog)]; bs, ar = CH[name]
+        for b in range(4):
+            tb = t + b * beat
+            if tb >= t1: break
+            if b in (0, 2): mv.add(bass(midi(bs[0]), 0.4, 0.55 * vol), tb, 0.9, -0.1)
+            if b == 3: mv.add(bass(midi(bs[1]), 0.3, 0.4 * vol), tb + beat * 0.5, 0.9, -0.1)
+            for k in range(2):  # sekizlik marimba arpejleri
+                idx = (b * 2 + k + (1 if arp_dense else 0)) % len(ar); nn = ar[idx] + (12 if (b + k) % 4 == 3 else 0)
+                mv.add(marimba(midi(nn), 0.5, 0.33 * vol), tb + k * beat / 2, 0.8, 0.25 * (1 if (b + k) % 2 else -1))
+            if hats: mv.add(hat(0.28 * vol), tb + beat * 0.5, 0.8, 0.3)
+            if wood and b in (1, 3): mv.add(woodblock(0.35 * vol), tb, 0.8, -0.3)
+        t += bar; i += 1
+def music_komik(mv, ev, B, dur):
+    # 1) açılış: loş sihirli pad + ara sıra çınlama
+    mv.add(fade(pad([midi(60), midi(64), midi(67), midi(71)], 12.0, 0.26, 900, 2.5, 2.0), 0, 0), 1.6, 0.9)
+    for tp, f in [(4.0, 1318.5), (6.2, 1568.0), (8.4, 1174.7), (10.2, 1760.0)]: high_ping(f, mv, tp, 0.2)
+    t = tt(0.9); mv.add(np.sin(2 * np.pi * (200 + 800 * (t / 0.9) ** 2) * t) * (t / 0.9) * 0.18, 10.7, 0.8)   # başlığa yükselme
+    # 2) montaj: eğlenceli grup (taslak 1-2)
+    mv.add(pluck(midi(84), 1.0, 0.5), 11.6, 0.8); mv.add(pluck(midi(72), 1.2, 0.5), 11.6, 0.8)
+    groove(mv, 12.0, 38.0, 118, ['C', 'Am', 'F', 'G'], 1.0, True, True)
+    # 3) taslak 3: esneme — seyrek ve tembel
+    groove(mv, 38.0, 46.8, 92, ['Am', 'F'], 0.6, False, False)
+    t = tt(1.3); mv.add(np.sin(2 * np.pi * np.cumsum(520 - 260 * (t / 1.3)) / SR) * np.exp(-t * 1.5) * 0.25, 41.3, 0.8)   # 'wah' kayan nota
+    groove(mv, 46.8, 51.0, 118, ['F', 'G'], 0.9, True, False)
+    # 4) taslak 4: kovalamaca — hızlı
+    groove(mv, 51.0, 65.0, 142, ['Am', 'G', 'F', 'G'], 1.1, True, True, True)
+    # 5) doruk: sakin, sıcak, yavaş
+    mv.add(fade(pad([midi(48), midi(55), midi(64), midi(67), midi(71)], 14.0, 0.34, 1100, 1.5, 2.0), 0, 0), 65.0, 0.9)
+    groove(mv, 65.2, 73.0, 76, ['C', 'Am', 'F', 'G'], 0.45, False, False)
+    # 73-74.4 sessiz asılı an, sonra son hamle
+    # 6) doruk anı: 79.4'te büyük akor + yıldız yağmuru
+    for nn, dd in [(48, 4.5), (60, 4.0), (64, 4.0), (67, 4.0), (71, 3.6), (76, 3.0)]: mv.add(piano(midi(nn), dd, 0.7), 79.4, 0.9)
+    mv.add(fade(pad([midi(48), midi(55), midi(60), midi(64), midi(67), midi(74)], 6.0, 0.5, 1800, 0.3, 2.0), 0, 0), 79.4, 0.9)
+    groove(mv, 82.0, 88.4, 118, ['C', 'F', 'G', 'C'], 1.0, True, True)
+    # final akoru ve sönüş
+    for nn, dd in [(48, 3.0), (60, 3.0), (64, 2.8), (67, 2.8), (72, 2.4)]: mv.add(pluck(midi(nn), dd, 0.6, 1.2), 88.5, 0.9)
+
 # ------------------------------------------------------------------ ana akış
 def ambience(dur, ev):
     n = int(dur * SR); t = np.arange(n) / SR
@@ -153,6 +238,22 @@ def build(sdir):
         elif n == "bench": sfx.add(sfx_bench(), t, 0.9 * v)
         elif n == "sip": sfx.add(sfx_sip(), t, 0.9 * v)
         elif n == "swell": sfx.add(sfx_swell(1.4, 1.0), t, 0.9 * v)
+        elif n == "stamp": sfx.add(sfx_stamp(), t, 0.95 * v)
+        elif n == "key": sfx.add(sfx_key() * (0.7 + 0.5 * rng.random()), t, 0.5 * v, rng.uniform(-0.3, 0.3))
+        elif n == "click": sfx.add(sfx_click(), t, 0.8 * v)
+        elif n == "whoosh": sfx.add(sfx_whoosh(0.5, 1.0), t - 0.2, 0.6 * v)
+        elif n == "screenon": sfx.add(sfx_screenon(), t, 0.7 * v)
+        elif n == "jump": sfx.add(sfx_whoosh(0.3, 0.6), t, 0.4 * v)
+        elif n == "land": sfx.add(sfx_thud(110, 0.35), t, 0.7 * v)
+        elif n == "swish": sfx.add(sfx_swish(), t, 0.8 * v)
+        elif n == "yawn": sfx.add(sfx_yawn(), t - 0.3, 0.9 * v)
+        elif n == "pawtap": sfx.add(sfx_thud(180, 0.15), t, 0.5 * v)
+        elif n == "catstep": sfx.add(sfx_thud(220, 0.1), t, 0.4 * v)
+        elif n == "sparkle": sfx.add(sfx_sparkle(1.5), t, 0.8 * v)
+        elif n == "ding": sfx.add(sfx_ding(), t, 0.6 * v)
+        elif n == "applause": sfx.add(sfx_applause(e["t1"] - t + 0.4), t, 0.9)
+        elif n == "meow": sfx.add(conv(sfx_meow(), reverb_ir(0.8, 0.01, 6000), 0.18), t, 1.0 * v)
+        elif n == "fan": sfx.add(fade(sfx_fan(e["t1"] - t), 0.5, 1.0), t, 0.9)
         elif n == "cctv":
             d = e["t1"] - t; tn = tt(d); hum = (np.sin(2 * np.pi * 50 * tn) * 0.5 + np.sin(2 * np.pi * 150 * tn) * 0.2 + hp(noise(d), 4000) * 0.05); sfx.add(fade(hum, 0.1, 0.2), t, 0.12)
             bt = tt(0.12); sfx.add(np.sin(2 * np.pi * 1180 * bt) * np.minimum(1, bt / 0.004) * np.exp(-bt * 6) * 0.5, t, 0.5); sfx.add(hp(noise(0.2), 1500) * np.exp(-tt(0.2) * 20) * 0.3, t, 0.4)
@@ -163,40 +264,44 @@ def build(sdir):
     # --- müzik (özgün)
     b = lambda k: B[k]
     verb = reverb_ir(3.2, 0.03, 4500); mv = Bus(dur)
-    # 1) gizemli düşük atmosfer: 0 -> b05
-    d1 = b("b05")["start"] + 1.0; mv.add(fade(drone(d1, 36.7, 0.9), 1.2, 2.0), 0.0, 0.55)
-    # merak: seyrek yüksek çınlamalar
-    for tp, f in [(b("b02")["start"] + 1.8, 1174.7), (b("b02")["start"] + 4.4, 1396.9), (b("b03")["start"] + 2.0, 1046.5), (b("b03")["start"] + 7.9, 1568.0), (b("b04")["start"] + 6.0, 1174.7)]: high_ping(f, mv, tp, 0.18)
-    heart(b("b03")["start"] + 1.0, b("b04")["start"] + 9.5, mv, 0.55, 66, 0.9)
-    # 2) hüzünlü piyano: b05 -> b06 başı (Am - F - C - G, çok seyrek)
-    t0 = b("b05")["start"] - 0.2; prog = [(57, [57, 64, 69, 72]), (53, [53, 60, 65, 69]), (48, [48, 55, 64, 67]), (55, [55, 62, 67, 71])]; t = t0
-    for i, (bass, ch) in enumerate(prog):
-        mv.add(piano(midi(bass - 12), 4.0, 0.62), t, 0.9, -0.2)
-        for j, nn in enumerate(ch): mv.add(piano(midi(nn), 3.0, 0.45 + 0.1 * (j == 3)), t + 0.55 + j * 0.7, 0.8, 0.1 * (j - 1.5))
-        mv.add(fade(pad([midi(n_) for n_ in ch[:3]], 4.2, 0.28, 850, 1.4, 1.8), 0, 0), t, 0.45); t += 3.4
-        if t > b("b06")["start"] - 0.2: break
-    # 3) gerilim: b06 -> sessizlik (b06 sonunda keskin kesilir)
-    tb = b("b06")["start"]; te = b("b06")["end"] + 0.1; mv.add(fade(drone(te - tb + 0.5, 36.7, 0.9), 0.5, 0.0), tb - 0.3, 0.6)
-    n_ = int((te - tb) * SR); tn = np.arange(n_) / SR; ris = hp(noise(te - tb), 1500) * (tn / (te - tb)) ** 2.2 * 0.3 + 0.0
-    sc = np.zeros(n_)
-    for f in (880.0, 932.3, 1318.5): sc += signal.sawtooth(2 * np.pi * f * (1 + 0.004 * np.sin(2 * np.pi * 5.5 * tn)) * tn) * 0.07
-    sc = lp(sc, 2600, 2) * (tn / (te - tb)) ** 1.6; mv.add(ris + sc, tb, 0.55); heart(tb, te, mv, 0.5, 78, 1.0)
-    # --- SESSİZLİK: b06 sonu .. b07a başlangıcı + 3 sn (yalnızca CCTV uğultusu)
-    # 4) twist sonrası: düşük nabız + yükselme (Selim koşarken)
-    t_hit = b("b07")["start"] + 3.1; mv.add(fade(drone(b("b08")["start"] - t_hit + 1.0, 41.2, 0.8), 1.2, 1.0), t_hit, 0.45)
-    # 5) duygusal tema: musicStart -> son
-    ms = [e for e in ev["sfx"] if e["name"] == "musicStart"][0]["t"]; tend = dur - 0.2
-    prog2 = [(45, [57, 60, 64, 69]), (41, [53, 57, 60, 65]), (48, [55, 60, 64, 67]), (43, [55, 59, 62, 67])]; t = ms - 0.1; k = 0
-    while t < b("b10")["start"] - 0.1:
-        bass, ch = prog2[k % 4]; v_ = 0.55 + 0.04 * min(8, k)
-        mv.add(piano(midi(bass), 4.4, v_), t, 0.95, -0.15)
-        for j, nn in enumerate(ch + [ch[2] + 12, ch[1] + 12]): mv.add(piano(midi(nn), 2.6, 0.38 + 0.05 * (j % 2)), t + 0.4 + j * 0.42, 0.8, 0.12 * (j % 3 - 1))
-        mv.add(pad([midi(n_ - 12) for n_ in ch[:3]] + [midi(ch[0] + 12)], 4.4, 0.34, 1100, 1.2, 1.5), t, 0.5 + 0.03 * min(8, k)); t += 3.45; k += 1
-    # final akoru: Am(add9) -> C: kıssa cümlesine denk gelir
-    t = b("b10")["start"] - 0.1
-    for nn, dd in [(45, 6.0), (57, 5.5), (64, 5.0), (69, 5.0), (72, 4.6)]: mv.add(piano(midi(nn), dd, 0.62), t + (0.0 if nn < 60 else 0.12 * (nn - 56) / 6), 0.9)
-    mv.add(pad([midi(57), midi(60), midi(64), midi(67)], dur - t, 0.4, 1400, 1.0, 3.0), t, 0.6)
-    mv.add(piano(midi(76), 4.0, 0.45), t + 2.1, 0.7, 0.2); mv.add(piano(midi(79), 4.5, 0.4), t + 3.0, 0.7, -0.2)
+    if script.get('music_profile') == 'komik':
+        music_komik(mv, ev, B, dur)
+    else:
+        # 1) gizemli düşük atmosfer: 0 -> b05
+        d1 = b("b05")["start"] + 1.0; mv.add(fade(drone(d1, 36.7, 0.9), 1.2, 2.0), 0.0, 0.55)
+        # merak: seyrek yüksek çınlamalar
+        for tp, f in [(b("b02")["start"] + 1.8, 1174.7), (b("b02")["start"] + 4.4, 1396.9), (b("b03")["start"] + 2.0, 1046.5), (b("b03")["start"] + 7.9, 1568.0), (b("b04")["start"] + 6.0, 1174.7)]: high_ping(f, mv, tp, 0.18)
+        heart(b("b03")["start"] + 1.0, b("b04")["start"] + 9.5, mv, 0.55, 66, 0.9)
+        # 2) hüzünlü piyano: b05 -> b06 başı (Am - F - C - G, çok seyrek)
+        t0 = b("b05")["start"] - 0.2; prog = [(57, [57, 64, 69, 72]), (53, [53, 60, 65, 69]), (48, [48, 55, 64, 67]), (55, [55, 62, 67, 71])]; t = t0
+        for i, (bass, ch) in enumerate(prog):
+            mv.add(piano(midi(bass - 12), 4.0, 0.62), t, 0.9, -0.2)
+            for j, nn in enumerate(ch): mv.add(piano(midi(nn), 3.0, 0.45 + 0.1 * (j == 3)), t + 0.55 + j * 0.7, 0.8, 0.1 * (j - 1.5))
+            mv.add(fade(pad([midi(n_) for n_ in ch[:3]], 4.2, 0.28, 850, 1.4, 1.8), 0, 0), t, 0.45); t += 3.4
+            if t > b("b06")["start"] - 0.2: break
+        # 3) gerilim: b06 -> sessizlik (b06 sonunda keskin kesilir)
+        tb = b("b06")["start"]; te = b("b06")["end"] + 0.1; mv.add(fade(drone(te - tb + 0.5, 36.7, 0.9), 0.5, 0.0), tb - 0.3, 0.6)
+        n_ = int((te - tb) * SR); tn = np.arange(n_) / SR; ris = hp(noise(te - tb), 1500) * (tn / (te - tb)) ** 2.2 * 0.3 + 0.0
+        sc = np.zeros(n_)
+        for f in (880.0, 932.3, 1318.5): sc += signal.sawtooth(2 * np.pi * f * (1 + 0.004 * np.sin(2 * np.pi * 5.5 * tn)) * tn) * 0.07
+        sc = lp(sc, 2600, 2) * (tn / (te - tb)) ** 1.6; mv.add(ris + sc, tb, 0.55); heart(tb, te, mv, 0.5, 78, 1.0)
+        # --- SESSİZLİK: b06 sonu .. b07a başlangıcı + 3 sn (yalnızca CCTV uğultusu)
+        # 4) twist sonrası: düşük nabız + yükselme (Selim koşarken)
+        t_hit = b("b07")["start"] + 3.1; mv.add(fade(drone(b("b08")["start"] - t_hit + 1.0, 41.2, 0.8), 1.2, 1.0), t_hit, 0.45)
+        # 5) duygusal tema: musicStart -> son
+        ms = [e for e in ev["sfx"] if e["name"] == "musicStart"][0]["t"]; tend = dur - 0.2
+        prog2 = [(45, [57, 60, 64, 69]), (41, [53, 57, 60, 65]), (48, [55, 60, 64, 67]), (43, [55, 59, 62, 67])]; t = ms - 0.1; k = 0
+        while t < b("b10")["start"] - 0.1:
+            bass, ch = prog2[k % 4]; v_ = 0.55 + 0.04 * min(8, k)
+            mv.add(piano(midi(bass), 4.4, v_), t, 0.95, -0.15)
+            for j, nn in enumerate(ch + [ch[2] + 12, ch[1] + 12]): mv.add(piano(midi(nn), 2.6, 0.38 + 0.05 * (j % 2)), t + 0.4 + j * 0.42, 0.8, 0.12 * (j % 3 - 1))
+            mv.add(pad([midi(n_ - 12) for n_ in ch[:3]] + [midi(ch[0] + 12)], 4.4, 0.34, 1100, 1.2, 1.5), t, 0.5 + 0.03 * min(8, k)); t += 3.45; k += 1
+        # final akoru: Am(add9) -> C: kıssa cümlesine denk gelir
+        t = b("b10")["start"] - 0.1
+        for nn, dd in [(45, 6.0), (57, 5.5), (64, 5.0), (69, 5.0), (72, 4.6)]: mv.add(piano(midi(nn), dd, 0.62), t + (0.0 if nn < 60 else 0.12 * (nn - 56) / 6), 0.9)
+        mv.add(pad([midi(57), midi(60), midi(64), midi(67)], dur - t, 0.4, 1400, 1.0, 3.0), t, 0.6)
+        mv.add(piano(midi(76), 4.0, 0.45), t + 2.1, 0.7, 0.2); mv.add(piano(midi(79), 4.5, 0.4), t + 3.0, 0.7, -0.2)
+
     musicb = conv(mv.b, verb, 0.30)[: mv.n]; music.b += musicb
     # --- ambiyans
     amb = ambience(dur, ev["sfx"]); ambb = Bus(dur); ambb.b += amb[: ambb.n]
@@ -208,10 +313,13 @@ def build(sdir):
     for i in range(len(gate)): cur += (gate[i] - cur) * (ka if gate[i] > cur else kr); sm[i] = cur
     duck = 1 - 0.58 * sm; music.b *= duck[:, None]; sfx.b *= (1 - 0.22 * sm)[:, None]; ambb.b *= (1 - 0.25 * sm)[:, None]
     # sessizlik penceresi: müziği sert kes
-    cut0 = b("b06")["end"] + 0.2; cut1 = b("b07")["start"] + 3.0; c0, c1 = int(cut0 * SR), int(cut1 * SR); gain = np.ones(len(music.b)); gain[c0:c1] = 0.0; fade_n = int(0.12 * SR); gain[c0 - fade_n:c0] = np.linspace(1, 0, fade_n); music.b *= gain[:, None]
+    if "b06" in B and script.get('music_profile') != 'komik':
+      cut0 = b("b06")["end"] + 0.2; cut1 = b("b07")["start"] + 3.0; c0, c1 = int(cut0 * SR), int(cut1 * SR); gain = np.ones(len(music.b)); gain[c0:c1] = 0.0; fade_n = int(0.12 * SR); gain[c0 - fade_n:c0] = np.linspace(1, 0, fade_n); music.b *= gain[:, None]
     # --- seviyeler
     tracks = {"diyalog": voices.b * db(-1.0), "muzik": music.b * db(-9.0), "efekt": sfx.b * db(-3.0), "ambiyans": ambb.b * db(-3.0)}
     mix = sum(tracks.values())
+    soft = lambda x: np.where(np.abs(x) < 0.35, x, np.sign(x) * (0.35 + 0.65 * np.tanh((np.abs(x) - 0.35) / 0.65)))   # yumuşak sınırlayıcı
+    mix = soft(mix); tracks = {k: soft(v) for k, v in tracks.items()}
     # loudness (-16 LUFS) + yumuşak sınırlayıcı
     import pyloudnorm as pyln
     meter = pyln.Meter(SR); l0 = meter.integrated_loudness(mix); g = db(-16.0 - l0); mix = mix * g

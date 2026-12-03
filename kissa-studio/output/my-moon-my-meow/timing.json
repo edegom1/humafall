@@ -1,0 +1,55 @@
+{
+ "beats": {
+  "b01": {
+   "start": 3.3,
+   "end": 10.353
+  },
+  "montaj": {
+   "start": 10.353,
+   "end": 69.353
+  },
+  "b02": {
+   "start": 69.953,
+   "end": 79.048
+  },
+  "son": {
+   "start": 79.048,
+   "end": 88.048
+  }
+ },
+ "lines": {
+  "b01a": {
+   "start": 3.3,
+   "end": 7.214,
+   "dur": 3.914,
+   "who": "anlatici",
+   "text": "Her büyük fikir bir taslakla başlar.",
+   "beat": "b01"
+  },
+  "b01b": {
+   "start": 8.114,
+   "end": 10.353,
+   "dur": 2.239,
+   "who": "anlatici",
+   "text": "Bazılarıysa… bir pati onayıyla.",
+   "beat": "b01"
+  },
+  "b02a": {
+   "start": 69.953,
+   "end": 73.718,
+   "dur": 3.765,
+   "who": "anlatici",
+   "text": "Ve o gün anladılar: Kediler sadece onaylamaz.",
+   "beat": "b02"
+  },
+  "b02b": {
+   "start": 74.618,
+   "end": 79.048,
+   "dur": 4.43,
+   "who": "anlatici",
+   "text": "Bazen… sanat yönetmenliği de yapar.",
+   "beat": "b02"
+  }
+ },
+ "total": 88.048
+}

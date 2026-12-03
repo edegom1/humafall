@@ -53,4 +53,4 @@ def main():
             print(f"  -> {ln['id']} seçildi WER={best[0]:.2f}: {best[1]}", flush=True)
         else: print(f"  -> {ln['id']} mevcut korundu", flush=True)
     json.dump(script, open(sp, "w", encoding="utf-8"), ensure_ascii=False, indent=2); json.dump(cache, open(cache_f, "w"))
-main()
+if __name__ == "__main__": main()

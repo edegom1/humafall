@@ -3,12 +3,14 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/RoomEnvironment.js';
 import { Character, EXPR, mat } from './rig.js';
 import { buildHastane } from './set_hastane.js';
+import { buildOfis } from './set_ofis.js';
+import { Cat } from './rig_cat.js';
 import { makeTeaGlass, makeThermos, makePaperCup, makeTray, makeFlowers, V } from './props.js';
 import { Track, EASE, clamp, lerp, mix, smooth } from './util.js';
 import { LIGHTS } from './lighting.js';
 import { Compositor } from './compositor.js';
 
-const SETS = { hastane: buildHastane };
+const SETS = { hastane: buildHastane, ofis: buildOfis };
 
 export async function boot({ story, timing, lipsync, W, H, fps, canvas, overlayEl, quality = 1 }) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
@@ -20,6 +22,7 @@ export async function boot({ story, timing, lipsync, W, H, fps, canvas, overlayE
   scene.environment = null;
 
   const meta = story.meta; const set = SETS[meta.set](scene);
+  if (set.bind) set.bind(meta);
   const A = {}; const actorTracks = {};
   const T = timing;
   const comp = new Compositor(renderer, W, H);
@@ -32,7 +35,7 @@ export async function boot({ story, timing, lipsync, W, H, fps, canvas, overlayE
   const lamps = [0, 1, 2].map(() => { const l = new THREE.PointLight(0xffffff, 0, 8, 2); scene.add(l); return l; });
 
   // --- karakterler -------------------------------------------------------------
-  for (const [name, spec] of Object.entries(meta.actors)) { const c = new Character({ ...spec, name }); scene.add(c.root); A[name] = c; actorTracks[name] = { trk: {}, talk: [], vis: new Track() }; }
+  for (const [name, spec] of Object.entries(meta.actors)) { const c = spec.kind === 'cat' ? new Cat({ ...spec, name }) : new Character({ ...spec, name }); scene.add(c.root); A[name] = c; actorTracks[name] = { trk: {}, talk: [], vis: new Track() }; }
   // --- nesneler ------------------------------------------------------------
   const PR = {}; const propTracks = {};
   const makers = { glass: makeTeaGlass, thermos: makeThermos, cup: makePaperCup, tray: makeTray, flowers: makeFlowers };
@@ -105,7 +108,8 @@ export async function boot({ story, timing, lipsync, W, H, fps, canvas, overlayE
       // dudak senkronu
       let talk = 0, round = 0; for (const s of tr.talk) { const e = envAt(s.id, t - s.t0); if (e > 0) { talk = Math.pow(e, 0.85); round = (Math.sin((t - s.t0) * 9.3) > 0.55 ? 0.7 : 0) * e; break; } }
       const expr = g.expr ? g.expr.eval(t, exprVec) : EXPR.neutral;
-      const st = { pos, yaw: num('yaw'), sit: num('sit'), lean: num('lean'), twist: num('twist'), walk, handT, handW, grip: { L: num('gripL', 0.15), R: num('gripR', 0.15) }, palm: { L: g.palmL?.eval(t), R: g.palmR?.eval(t) }, look, lookW: g.lookW ? g.lookW.eval(t) : 1, expr, talk, round, t, headPitch: num('headPitch'), headYaw: num('headYaw'), eyePitch: num('eyePitch'), eyeYaw: num('eyeYaw'), lapHands: g.lapHands ? g.lapHands.eval(t) : 1, seatH: num('seatH', 0.475), blink: g.blink ? g.blink.eval(t) : undefined };
+      const KNOWN = new Set(['pos','yaw','sit','lean','twist','handL','handR','hwL','hwR','gripL','gripR','palmL','palmR','look','lookW','expr','seatH','headPitch','headYaw','eyePitch','eyeYaw','lapHands','blink','y0']); const xs = {}; for (const k of Object.keys(g)) if (!KNOWN.has(k)) xs[k] = g[k].eval(t);
+      const st = { x: xs, y0: num('y0'), pos, yaw: num('yaw'), sit: num('sit'), lean: num('lean'), twist: num('twist'), walk, handT, handW, grip: { L: num('gripL', 0.15), R: num('gripR', 0.15) }, palm: { L: g.palmL?.eval(t), R: g.palmR?.eval(t) }, look, lookW: g.lookW ? g.lookW.eval(t) : 1, expr, talk, round, t, headPitch: num('headPitch'), headYaw: num('headYaw'), eyePitch: num('eyePitch'), eyeYaw: num('eyeYaw'), lapHands: g.lapHands ? g.lapHands.eval(t) : 1, seatH: num('seatH', 0.475), blink: g.blink ? g.blink.eval(t) : undefined };
       c.update(st);
     }
     for (const c of Object.values(A)) c.root.updateMatrixWorld(true);
@@ -131,8 +135,8 @@ export async function boot({ story, timing, lipsync, W, H, fps, canvas, overlayE
   }
   function applyWorld(t) {
     const w = E.world.trk; const p = {}; for (const k of Object.keys(w)) p[k] = w[k].eval(t);
-    if (w.clock && set.clock) { const c = p.clock; set.clock.userData.setTime(Math.floor(c[0]), c[1]); }
-    set.update({ doorEntrance: p.doorEntrance ?? 0, doorPartition: p.doorPartition ?? 0 }, t);
+    if (w.clock && set.clock && set.clock.userData) { const c = p.clock; set.clock.userData.setTime(Math.floor(c[0]), c[1]); }
+    set.update({ doorEntrance: p.doorEntrance ?? 0, doorPartition: p.doorPartition ?? 0, door: p.door ?? 0 }, t); if (set.updateScreens) set.updateScreens(t);
     return p;
   }
   function applyLight(shot, t) {
@@ -162,7 +166,8 @@ export async function boot({ story, timing, lipsync, W, H, fps, canvas, overlayE
     const w = applyWorld(t);
     poseProps(t); applyActors(t); attachProps(t); effectsProps(t);
     const shot = shotAt(t); const L = applyLight(shot, t);
-    const o = { exposure: (L.exposure ?? 1) * (w.exposure ?? 1), bloom: L.bloom ?? 0.35, grade: L.grade ?? {}, fade: w.fade ?? 0, flash: w.flash ?? 0, vignette: L.vignette ?? 0.35, grain: L.grain ?? 0.03, t };
+    const wm = w.warm ?? 0; let grade = L.grade ?? {}; if (wm > 0) { const GOLD = new THREE.Color(0xffc263); key.color.lerp(GOLD, wm); rim.color.lerp(GOLD, wm); rim.intensity *= 1 + wm; hemi.color.lerp(GOLD, wm * 0.4); const g0 = grade.gain ?? [1, 1, 1]; grade = { ...grade, gain: [g0[0] + 0.1 * wm, g0[1] + 0.02 * wm, g0[2] - 0.12 * wm], sat: (grade.sat ?? 1.05) + 0.12 * wm }; }
+    const o = { exposure: (L.exposure ?? 1) * (w.exposure ?? 1), bloom: (L.bloom ?? 0.35) + 0.25 * wm, grade, fade: w.fade ?? 0, flash: w.flash ?? 0, vignette: L.vignette ?? 0.35, grain: L.grain ?? 0.03, t };
     if (shot.split) { for (let i = 0; i < 2; i++) { const s = shot.split[i]; camFor(s, t, camSplit[i]); camPosNow.copy(camSplit[i].position); const Lw = applyLight({ ...shot, light: s.light ?? shot.light, focus: s.focus ?? shot.focus }, t); renderer.shadowMap.needsUpdate = true; comp.renderSplit(scene, camSplit[i], i, { ...o, cctv: true, exposure: (Lw.exposure ?? 1) * (s.exposure ?? 1) }); } comp.finishSplit(o); }
     else { camFor(shot, t, cam); if (window.__cam) { const c = window.__cam; cam.position.set(c[0], c[1], c[2]); cam.lookAt(c[3], c[4], c[5]); cam.fov = c[6] ?? 35; cam.updateProjectionMatrix(); } camPosNow.copy(cam.position); applyActors(t); attachProps(t); effectsProps(t); comp.render(scene, cam, o); }
     applyOverlays(t);

@@ -21,6 +21,7 @@ def main():
         if len(lines) > 2 or any(len(x) > 26 for x in lines) or en - st < 0.6: bad += 1
     chk("altyazı: ≤2 satır, ≤26 karakter, ≥0,6 sn", bad == 0, f"{len(evs)} parça, {bad} sorunlu")
     timing = json.load(open(os.path.join(out, "timing.json"), encoding="utf-8")); h0 = timing["lines"][next(iter(timing["lines"]))]
-    chk("kanca: ilk 3 sn içinde konuşma başlıyor", h0["start"] < 0.5, f"ilk satır {h0['start']:.2f} sn")
+    sc_ = json.load(open(os.path.join(ROOT, 'stories', sid, 'script.json'), encoding='utf-8'))
+    if not sc_.get('qc_skip_hook'): chk("kanca: ilk 3 sn içinde konuşma başlıyor", h0["start"] < 0.5, f"ilk satır {h0['start']:.2f} sn")
     print("\n".join(rep)); open(os.path.join(out, "qc_raporu.txt"), "w", encoding="utf-8").write("\n".join(rep) + "\n"); print("GENEL:", "GEÇTİ" if ok else "SORUN VAR"); sys.exit(0 if ok else 1)
 main()

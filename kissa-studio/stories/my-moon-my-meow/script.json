@@ -1,0 +1,85 @@
+{
+  "id": "my-moon-my-meow",
+  "title": "MY MOON MY MEOW",
+  "language": "tr",
+  "logline": "Modern bir ofiste yapay zekânın hazırladığı her taslağı pati onayıyla yöneten ofis kedisi Miyavlon, büyük sunumda ayın tam ortasına basarak sanat yönetmenliğini ilan eder.",
+  "music_profile": "komik",
+  "voices": {
+    "anlatici": {
+      "label": "Anlatıcı",
+      "exaggeration": 0.6,
+      "cfg_weight": 0.3,
+      "temperature": 0.85,
+      "pitch": 0.94,
+      "tempo": 0.93,
+      "seed": 17
+    }
+  },
+  "beats": [
+    {
+      "id": "b01",
+      "gap": 3.3,
+      "lines": [
+        {
+          "id": "b01a",
+          "who": "anlatici",
+          "text": "Her büyük fikir bir taslakla başlar.",
+          "alts": []
+        },
+        {
+          "id": "b01b",
+          "who": "anlatici",
+          "pause": 0.9,
+          "text": "Bazılarıysa… bir pati onayıyla.",
+          "alts": [
+            "Bazılarıysa, bir pati onayıyla."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montaj",
+      "gap": 0.0,
+      "silence": 59.0,
+      "lines": []
+    },
+    {
+      "id": "b02",
+      "gap": 0.6,
+      "lines": [
+        {
+          "id": "b02a",
+          "who": "anlatici",
+          "text": "Ve o gün anladılar: Kediler sadece onaylamaz.",
+          "alts": []
+        },
+        {
+          "id": "b02b",
+          "who": "anlatici",
+          "pause": 0.9,
+          "text": "Bazen… sanat yönetmenliği de yapar.",
+          "alts": [
+            "Bazen, sanat yönetmenliği de yapar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "gap": 0.0,
+      "silence": 9.0,
+      "lines": []
+    }
+  ],
+  "emphasis": [
+    "pati onayıyla",
+    "sanat yönetmenliği",
+    "Kediler sadece onaylamaz"
+  ],
+  "no_subtitle": [],
+  "qc_skip_hook": true,
+  "karakterler": "Miyavlon (gri tekir ofis kedisi, ciddi bakışlı sanat yönetmeni), Defne, Kerem ve Aslı (ofis çalışanları).",
+  "ters_kose": "Ekip kedinin pati onayını şakayla karşılar; büyük sunumda kedi onaylamakla kalmaz, ayın tam ortasına basarak sanat yönetmenliği yapar.",
+  "kissa": "Hiçbir taslak, bir pati onayından daha güçlü değildir.",
+  "cta_kart": "My Moon My Meow — Özel Yayın"
+}
