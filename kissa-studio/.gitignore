@@ -9,3 +9,4 @@ output/*.log
 output/*/onizleme/
 output/*/audio/stems/
 output/*/audio/mix.wav
+output/dino-ep1/
