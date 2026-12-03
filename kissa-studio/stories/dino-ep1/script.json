@@ -52,10 +52,11 @@
           "id": "h2",
           "who": "dubis",
           "pause": 0.15,
-          "text": "Ay! Meyvemi düşürdüm!",
+          "text": "Ay! Meyvem! Düşürdüm!",
           "alts": [
-            "Ay, meyvemi düşürdüm!",
-            "Ay! Meyvem! Düşürdüm!"
+            "Eyvah! Meyvem yere düştü!",
+            "Ay, meyvem yere düştü!",
+            "Vay! Meyvem düştü yere!"
           ]
         },
         {
