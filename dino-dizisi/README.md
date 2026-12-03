@@ -1,0 +1,55 @@
+# Dino Üçlüsü — İnteraktif Anime Mini Dizi (Bölüm 1: "Gizemli Parlayan Yumurta")
+
+Komedi & Slice of Life. Miniş (küçük, çevik), Dubiş (tombul, rahatına düşkün) ve Gugiş (uzun gagalı, bilmiş) bir parlayan yumurta bulur.
+Bölüm yumurtanın çatladığı en heyecanlı anda durur; izleyici **A** (kurcala) ya da **B** (mağaraya taşı) seçer, CTA ile yorumlara karar yazmaya davet edilir ve "2. Bölüm Önizleme" kartı çıkar.
+
+## Çalıştırma
+```bash
+cd dino-dizisi
+./serve.sh            # = python3 -m http.server 8080
+# tarayıcıda: http://localhost:8080
+```
+ES modülleri kullanıldığı için `index.html` dosyasını çift tıklayıp `file://` ile açmayın; yerel sunucu gerekir. Derleme adımı yoktur (saf HTML5 Canvas + JS).
+Kısayollar: **Boşluk** oynat/duraklat · **R** baştan · **M** ses · **C** altyazı · **F** tam ekran · karar anında **A / B**.
+`?autostart` parametresi (tarayıcı izin veriyorsa) bölümü otomatik başlatır.
+
+## Ses: robotik olmayan seslendirme (3 katman)
+1. **Harici doğal ses kayıtları (öncelikli):** `audio/ep1/<replik_id>.mp3|.ogg|.wav|.m4a` dosyaları sayfa açılırken otomatik algılanır
+   (HEAD isteğiyle), süreleri ölçülür; zaman çizelgesi, altyazı, konuşma balonu, ağız hareketi ve jestler **gerçek ses süresine** göre senkron çalışır.
+   Replik kimlikleri `js/episodes/ep1.js` içindeki `lines` anahtarlarıdır (`h1, h2, h3, l01 … l14, ca, cb`).
+   İsteğe bağlı `audio/ep1/manifest.json`: `{ "l01": { "dur": 3.1, "env": { "fps": 50, "env": [0..1,…] } } }` — ağız zarfı için.
+2. **Tarayıcı sesi (yedek):** Dosya yoksa Web Speech `tr-TR` sesi kullanılır; noktalamaya göre cümleler bölünür, `!` `?` `...` ve duyguya (panik, heyecan, uykulu…)
+   göre perde/hız değişir, aralara doğal duraklama konur; karaktere göre ton (Miniş yüksek/hızlı, Dubiş alçak/yavaş).
+3. **Sessiz mod:** Ses yoksa/kapalıysa tahmini sürelerle altyazı ve konuşma balonu (daktilo efekti) kusursuz çalışır.
+
+### Dahil gelen doğal sesler (nasıl üretildi)
+`audio/ep1/` içindeki kayıtlar **Chatterbox Multilingual TTS (MIT)** ile üretilmiş, ASR (Whisper) ile anlaşılırlığı doğrulanmış ve karakter başına perde/tempo ile
+farklılaştırılmış yapay seslerdir (ücretsiz, API anahtarı gerekmez). Üretim hattı `../kissa-studio` içindedir:
+```bash
+cd ../kissa-studio
+python tools/tts_natural.py stories/dino-ep1 --n 2      # adayları üret, ASR ile en anlaşılır/ifadeli olanı seç
+python tools/tts.py stories/dino-ep1                     # zaman çizelgesi + ağız zarfı
+python tools/export_web_audio.py dino-ep1 ../dino-dizisi/audio/ep1   # mp3 + manifest.json
+```
+### Kendi seslerinizi takmak
+Dosyaları `audio/ep1/` içine **replik_id.mp3** adıyla koyun (örn. `l01.mp3`), `manifest.json` varsa silin ya da süreleri güncelleyin; sayfayı yenileyin. Başka kod gerekmez.
+(ElevenLabs vb. ücretli servisler kullanılmadı; isterseniz oradan üretip aynı adlarla koyabilirsiniz.)
+
+## Mimari (yeni bölüm eklemek kolaydır)
+```
+dino-dizisi/
+  index.html  css/style.css  serve.sh
+  js/main.js                  arayüz (kontroller, karar & bitiş ekranları, kısayollar)
+  js/engine/player.js         zaman çizelgesi derleyici + 60 FPS sahne oynatıcı (cue'lar, tween, kamera, efektler, karar akışı)
+  js/engine/characters.js     Miniş/Dubiş/Gugiş çizimi (göz kırpma, nefes, yürüme, zıplama, şaşırma, gülme, gaga dürtme, ağız), yumurta, duygu ikonları
+  js/engine/background.js     derinlikli orman + mağara (parallax katmanlar, ışık huzmeleri, ateş böcekleri)
+  js/engine/audio.js          VoiceManager (harici ses algılama, TTS yedeği, ağız zarfı) + WebAudio efekt/müzik
+  js/episodes/ep1.js          BÖLÜM VERİSİ (replikler, sahneler, karar, sonuçlar)  ← yeni bölüm için bunu kopyalayın
+  js/episodes/index.js        bölüm kaydı (birden çok bölüm olunca üstte seçici görünür)
+  audio/ep1/                  replik sesleri (+ manifest.json)
+```
+**Yeni bölüm:** `js/episodes/ep2.js` oluşturun (şema `ep1.js` başında), `js/episodes/index.js` içindeki listeye ekleyin, `audioBase: 'audio/ep2/'` verin.
+Adımlar: `{ say: 'id' }` (ses bitene dek bekler), `{ wait: s }`, `{ do: 'move|emo|act|egg|cam|fx…', at: +s }`.
+
+## Lisans
+Kod: MIT. Ses üretimi: Chatterbox (MIT). Yazı tipi gömülü değil (sistem fontları: Baloo 2 varsa kullanılır).

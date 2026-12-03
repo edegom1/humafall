@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dino Üçlüsü · 1. Bölüm — Gizemli Parlayan Yumurta</title>
+<meta name="description" content="Miniş, Dubiş ve Gugiş'in interaktif anime mini dizisi: Komedi & Slice of Life. Sonunu sen seç!">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="app">
+  <header class="top"><div class="logo">🦖 <b>Dino Üçlüsü</b></div><div class="epname" id="epname"></div><select id="epselect" class="epselect" hidden></select></header>
+  <section class="stage" id="stage">
+    <canvas id="cv" aria-label="Anime sahnesi"></canvas>
+    <div class="caption" id="caption" aria-live="polite" hidden><b id="capName"></b><span id="capText"></span></div>
+    <div class="overlay start" id="startOv">
+      <div class="card">
+        <div class="kicker" id="kicker"></div><h1 id="title"></h1>
+        <p class="sub">Üç tatlı dinozor, bir gizemli yumurta… Bölüm sonunda kararı <b>sen</b> veriyorsun!</p>
+        <button class="big" id="startBtn" disabled>Yükleniyor…</button>
+        <p class="audiostat" id="audiostat"></p>
+        <p class="hint">İpucu: Ses açık olsun. Harici ses dosyaları <code>audio/ep1/</code> klasöründen otomatik bulunur.</p>
+      </div>
+    </div>
+    <div class="overlay decision" id="decOv" hidden>
+      <div class="card">
+        <div class="kicker">⏸ ÇOK HEYECANLI AN</div><h2 id="decTitle"></h2>
+        <div class="opts" id="opts"></div>
+        <p class="cta" id="decCta"></p>
+        <div class="copyrow"><span id="copyHint">Seçince yorum metnini kopyalayabilirsin.</span></div>
+      </div>
+    </div>
+    <div class="overlay endcard" id="endOv" hidden>
+      <div class="card">
+        <div class="kicker">✅ KAYDEDİLDİ</div><h2 id="endTitle"></h2>
+        <div class="preview"><div class="egg">🥚</div><div><div class="next" id="endNext"></div><p id="endTeaser"></p></div></div>
+        <p class="cta" id="endCta"></p>
+        <div class="row"><button class="big" id="copyBtn">💬 Yorum metnini kopyala</button><button class="ghost" id="againBtn">⟲ Baştan izle</button><button class="ghost" id="changeBtn">🔀 Kararı değiştir</button></div>
+      </div>
+    </div>
+  </section>
+  <nav class="controls" aria-label="Oynatıcı kontrolleri">
+    <button id="bPlay" title="Oynat / Duraklat (Boşluk)">▶</button>
+    <button id="bRestart" title="Baştan izle (R)">⟲ Baştan</button>
+    <div class="prog" id="prog"><i id="progBar"></i></div>
+    <button id="bSound" class="tog on" title="Ses aç/kapa (M)">🔊 Ses</button>
+    <button id="bSubs" class="tog on" title="Altyazı aç/kapa (C)">💬 Altyazı</button>
+    <button id="bFull" title="Tam ekran (F)">⛶</button>
+  </nav>
+  <p class="foot">Dino Üçlüsü · Komedi &amp; Slice of Life · İnteraktif mini dizi — Bölüm 1</p>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
