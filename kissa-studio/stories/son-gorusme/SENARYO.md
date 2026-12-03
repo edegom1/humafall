@@ -2,11 +2,11 @@
 
 **Özet:** Her pazar hastane koridorunda iki bardak çayla oturan yaşlı adam bir hastayı beklemiyor. Beklediği kişi, aynı saatte, aynı binanın kapısında onu bekliyor.
 
-**Karakterler:** 
+**Karakterler:** Rıfat Amca (78, her pazar bankta), Selim (26, yeni güvenlik görevlisi), Cem (≈45, kapıdaki gri paltolu adam), hemşire ve ziyaretçi (figüran).
 
-**Ters köşe / doruk:** 
+**Ters köşe / doruk:** Herkes yaşlı adamın bir hastayı beklediğini sanır; mesele "önce kim gelecek" inadıdır ve beklenen kişi de aynı saatte binanın kapısında beklemektedir. Önceden yerleştirilen ayrıntılar: iki bardak çay, saksıya dökülen çay, 15:00 zili, kapı sensörünün önünde duran adam, soğumuş kâğıt bardak, aynı kaşlar, iki kamera.
 
-**Kıssa / kapanış cümlesi:** 
+**Kıssa / kapanış cümlesi:** Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür.
 
 ---
 
@@ -65,4 +65,4 @@
 
 ## Kapanış kartı
 
-**** — Sen olsaydın, ilk adımı sen atar mıydın? Yorumda yaz.
+**Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür.** — Sen olsaydın, ilk adımı sen atar mıydın? Yorumda yaz.
