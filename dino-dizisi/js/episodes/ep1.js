@@ -9,7 +9,7 @@ export default {
   // Replik kimlikleri aynı zamanda ses dosyası adıdır: audio/ep1/<id>.mp3|.ogg|.wav|.m4a
   lines: {
     h1: { who: 'minis', text: 'Aaa! Çalıdan bir şey fırladı!', emo: 'panic' },
-    h2: { who: 'dubis', text: 'Ay! Meyvemi düşürdüm!', emo: 'panic' },
+    h2: { who: 'dubis', text: 'Ay, meyvem yere düştü!', emo: 'panic' },
     h3: { who: 'gugis', text: 'Dur, dur! Bu parlıyor!', emo: 'curious' },
     l01: { who: 'minis', text: 'Aa! Şuna bakın, parlıyor! Hem de bayağı parlıyor!', emo: 'excited' },
     l02: { who: 'dubis', text: 'Bence bu kocaman bir meyve... yenir mi acaba?', emo: 'sleepy' },

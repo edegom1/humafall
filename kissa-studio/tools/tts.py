@@ -15,10 +15,22 @@ def trim_silence(y, sr, top_db=38, pad=0.06):
     y = y[a:b].copy(); f = int(0.02 * sr)
     y[:f] *= np.linspace(0, 1, f); y[-f:] *= np.linspace(1, 0, f); return y
 
+def compress_pauses(path, max_gap=0.22, top_db=36):
+    """Ses içindeki uzun sessizlikleri (max_gap'ten uzun) kısaltır; yapay uzatılmış 'Aaa...' ve boşlukları sıkılaştırır."""
+    import librosa
+    y, sr = sf.read(path); y = y if y.ndim == 1 else y.mean(1); iv = librosa.effects.split(y, top_db=top_db, frame_length=1024, hop_length=256)
+    if len(iv) <= 1: return path
+    out = []; gap = int(max_gap * sr); keep = int(0.04 * sr)
+    for i, (a_, b_) in enumerate(iv):
+        out.append(y[max(0, a_ - keep):min(len(y), b_ + keep)])
+        if i + 1 < len(iv): sil = iv[i + 1][0] - b_; out.append(np.zeros(min(sil, gap) if sil > gap else sil, dtype=y.dtype))
+    z = np.concatenate(out); tmp = path.replace('.wav', '_pc.wav'); sf.write(tmp, z, sr); return tmp
+
 def process_voice(src, dst, v, tmul=1.0):
     """ffmpeg rubberband ile ses karakteri (perde/tempo/formant) + hafif EQ ve sıkıştırma."""
     pitch, tempo = v.get("pitch", 1.0), v.get("tempo", 1.0) * tmul; formant = v.get("formant", "preserved")
     af = f"rubberband=pitch={pitch}:tempo={tempo}:formant={formant}:pitchq=quality,highpass=f=70,acompressor=threshold=-20dB:ratio=2.2:attack=8:release=120:makeup=2"
+    if v.get("compress_pauses"): src = compress_pauses(src, v.get("max_gap", 0.22))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-af", af, "-ar", "48000", "-ac", "1", dst], check=True)
 
 def envelope(path, fps=50):

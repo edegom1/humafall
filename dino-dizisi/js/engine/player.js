@@ -23,7 +23,7 @@ export class Player {
   }
   // ---------------------------------------------------------------- derleme
   load(ep) {
-    this.ep = ep; this.compile(); this.reset(); this._applySetup(ep.initial || {}); this.drawFrame();
+    this.ep = ep; this.reset(); this._applySetup(ep.initial || {}); this.compile(); this.drawFrame();
   }
   _compileSteps(steps, start) {
     let cursor = start; const cues = [];
