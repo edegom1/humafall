@@ -92,7 +92,7 @@ export function headPos(a) { const h = SPECS[a.id].head; return { x: a.x + a.ox 
 
 // Duygu ikonları (anime): !  ?  kalp  parıltı  öfke  zzz  fikir
 export function drawEmo(ctx, a, t, now) {
-  if (!a.emo || a.hidden || a.emo === '!' || a.emo === '?') return;  // yazı/işaret (! ?) gösterilmez; yalnızca çizim ikonları (kalp, yıldız, ampul, öfke) const age = now - a.emoT; if (age > 1.8 || age < 0) return; const hp = headPos(a); const u = clamp(age / 0.18); const pop = u < 1 ? 1 + (1 - u) * 0.8 : 1; const fade = age > 1.4 ? 1 - (age - 1.4) / 0.4 : 1; const x = hp.x + 46 * a.facing, y = hp.y - 56 - Math.sin(age * 8) * 2;
+  /* yazı/işaret (! ?) gösterilmez; yalnızca çizim ikonları (kalp, yıldız, ampul, öfke) */ if (!a.emo || a.hidden || a.emo === '!' || a.emo === '?') return; const age = now - a.emoT; if (age > 1.8 || age < 0) return; const hp = headPos(a); const u = clamp(age / 0.18); const pop = u < 1 ? 1 + (1 - u) * 0.8 : 1; const fade = age > 1.4 ? 1 - (age - 1.4) / 0.4 : 1; const x = hp.x + 46 * a.facing, y = hp.y - 56 - Math.sin(age * 8) * 2;
   ctx.save(); ctx.translate(x, y); ctx.scale(pop, pop); ctx.globalAlpha = fade;
   if (a.emo === '!') { ctx.beginPath(); ctx.moveTo(-9, -34); ctx.lineTo(9, -34); ctx.lineTo(5, 6); ctx.lineTo(-5, 6); ctx.closePath(); fillStroke(ctx, '#ff3b4d', 4); ell(ctx, 0, 20, 7, 7); fillStroke(ctx, '#ff3b4d', 4); }
   else if (a.emo === '?') { ctx.font = '900 64px "Baloo 2","Trebuchet MS",sans-serif'; ctx.textAlign = 'center'; ctx.lineWidth = 8; ctx.strokeStyle = OUT; ctx.strokeText('?', 0, 14); ctx.fillStyle = '#ffd23f'; ctx.fillText('?', 0, 14); }
