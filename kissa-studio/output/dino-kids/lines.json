@@ -1,0 +1,635 @@
+{
+ "id": "ep1",
+ "lines": [
+  {
+   "id": "h1",
+   "who": "minis",
+   "text": "Aaa! Çalıdan bir şey fırladı!",
+   "emo": "panic"
+  },
+  {
+   "id": "h2",
+   "who": "dubis",
+   "text": "Ay, meyvem yere düştü!",
+   "emo": "panic"
+  },
+  {
+   "id": "h3",
+   "who": "gugis",
+   "text": "Dur, dur! Bu parlıyor!",
+   "emo": "curious"
+  },
+  {
+   "id": "a01",
+   "who": "minis",
+   "text": "Aa! Şuna bakın, parlıyor! Hem de bayağı parlıyor!",
+   "emo": "excited"
+  },
+  {
+   "id": "a02",
+   "who": "dubis",
+   "text": "Bence bu kocaman bir meyve... yenir mi acaba?",
+   "emo": "sleepy"
+  },
+  {
+   "id": "a03",
+   "who": "gugis",
+   "text": "Meyve mi? Bir saniye, önce ben inceleyeyim.",
+   "emo": "smug"
+  },
+  {
+   "id": "a04",
+   "who": "gugis",
+   "text": "Gagama hiç normal gelmedi bu iş... Ürperdim resmen.",
+   "emo": "scared"
+  },
+  {
+   "id": "a05",
+   "who": "dubis",
+   "text": "Yenmiyorsa ne işe yarıyor ki?",
+   "emo": "sleepy"
+  },
+  {
+   "id": "a06",
+   "who": "minis",
+   "text": "Hadi beklemeyelim, dokunalım!",
+   "emo": "excited"
+  },
+  {
+   "id": "a07",
+   "who": "gugis",
+   "text": "Dur bakalım küçük bey! Önce bir plan yapmamız lazım.",
+   "emo": "smug"
+  },
+  {
+   "id": "a08",
+   "who": "minis",
+   "text": "Plan mı? Ama yumurta bizi bekliyor, ben hissediyorum!",
+   "emo": "excited"
+  },
+  {
+   "id": "a09",
+   "who": "gugis",
+   "text": "Bilim böyle çalışmaz Miniş. Önce gözlem, sonra not, sonra gaga.",
+   "emo": "smug"
+  },
+  {
+   "id": "a10",
+   "who": "dubis",
+   "text": "Not mu? Ben not alırken hep uyuyakalıyorum zaten.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "a11",
+   "who": "gugis",
+   "text": "Biliyorum Dubiş. Geçen sefer bütün sayfayı salyanla ıslattın.",
+   "emo": "smug"
+  },
+  {
+   "id": "a12",
+   "who": "dubis",
+   "text": "Hey! O salya değildi, sulu boya sanatıydı!",
+   "emo": "panic"
+  },
+  {
+   "id": "a13",
+   "who": "minis",
+   "text": "Şşt! Susun bir dakika. Yumurta bizi dinliyor gibi!",
+   "emo": "curious"
+  },
+  {
+   "id": "a14",
+   "who": "gugis",
+   "text": "Yumurtanın kulağı mı olur Miniş? Dur... bir daha parladı!",
+   "emo": "curious"
+  },
+  {
+   "id": "b01",
+   "who": "gugis",
+   "text": "Birinci deney: gagayla dokunma. Hiç korkmuyorum, tamamen hazırım.",
+   "emo": "smug"
+  },
+  {
+   "id": "b02",
+   "who": "gugis",
+   "text": "Aaaa! Sanki elektrik çarptı, gagam titriyor!",
+   "emo": "panic"
+  },
+  {
+   "id": "b03",
+   "who": "minis",
+   "text": "Hahaha! Gagan vızıldıyor Gugiş!",
+   "emo": "excited"
+  },
+  {
+   "id": "b04",
+   "who": "gugis",
+   "text": "Hiç komik değil Miniş! Ben bunu deftere yazacağım: gaga, vızzz.",
+   "emo": "smug"
+  },
+  {
+   "id": "b05",
+   "who": "dubis",
+   "text": "Sıra bende. İkinci deney: tadına bakma.",
+   "emo": "happy"
+  },
+  {
+   "id": "b06",
+   "who": "gugis",
+   "text": "Dubiş, sakın yumurtayı yalama! Ya zehirliyse?",
+   "emo": "panic"
+  },
+  {
+   "id": "b07",
+   "who": "dubis",
+   "text": "Sadece minicik bir yalayış... Bu arada kokusu taze ekmek gibi.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "b08",
+   "who": "minis",
+   "text": "Ekmek gibi mi? Sen her şeyi yemek zannediyorsun Dubiş!",
+   "emo": "excited"
+  },
+  {
+   "id": "b09",
+   "who": "dubis",
+   "text": "Doğru söylüyorum! Hem sıcacık hem tatlı kokuyor.",
+   "emo": "happy"
+  },
+  {
+   "id": "b10",
+   "who": "minis",
+   "text": "Üçüncü deney benden! Sallayıp içinde ne var bakalım!",
+   "emo": "excited"
+  },
+  {
+   "id": "b11",
+   "who": "gugis",
+   "text": "Yapma! Sallama! Kırılırsa ne olur biliyor musun?",
+   "emo": "panic"
+  },
+  {
+   "id": "b12",
+   "who": "minis",
+   "text": "Ne olur?",
+   "emo": "curious"
+  },
+  {
+   "id": "b13",
+   "who": "gugis",
+   "text": "Bilmiyorum... ama kesin kötü bir şey olur!",
+   "emo": "scared"
+  },
+  {
+   "id": "b14",
+   "who": "dubis",
+   "text": "Çok bilimsel bir cevap oldu bu Gugiş.",
+   "emo": "smug"
+  },
+  {
+   "id": "b15",
+   "who": "gugis",
+   "text": "Susun biraz! Kulağımı dayayıp dinleyeceğim.",
+   "emo": "curious"
+  },
+  {
+   "id": "b16",
+   "who": "gugis",
+   "text": "Bir şey duyuyorum... tık, tık, tık... bir kalp atışı gibi!",
+   "emo": "scared"
+  },
+  {
+   "id": "b17",
+   "who": "minis",
+   "text": "Kalp mi? Yumurtanın kalbi mi var yani?",
+   "emo": "curious"
+  },
+  {
+   "id": "b18",
+   "who": "dubis",
+   "text": "O benim karnım olabilir. Çok acıktım da.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "b19",
+   "who": "gugis",
+   "text": "Hayır Dubiş! Ses yumurtadan geliyor, karnından değil!",
+   "emo": "panic"
+  },
+  {
+   "id": "c01",
+   "who": "minis",
+   "text": "Bir dakika... yumurta az önce kıpırdadı mı?",
+   "emo": "curious"
+  },
+  {
+   "id": "c02",
+   "who": "dubis",
+   "text": "Yok canım, sen yine heyecandan görüyorsun.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "c03",
+   "who": "gugis",
+   "text": "Hayır Dubiş, gerçekten kıpırdadı! Hoplayıp duruyor!",
+   "emo": "panic"
+  },
+  {
+   "id": "c04",
+   "who": "minis",
+   "text": "Kaçıyor! Yakalayın şunu!",
+   "emo": "panic"
+  },
+  {
+   "id": "c05",
+   "who": "dubis",
+   "text": "Ay, kaçıyor! Koşmasak olmaz mı ya, nefesim kesildi!",
+   "emo": "panic"
+  },
+  {
+   "id": "c06",
+   "who": "gugis",
+   "text": "Durun! Önümüzde dik bir yokuş var!",
+   "emo": "panic"
+  },
+  {
+   "id": "c07",
+   "who": "minis",
+   "text": "Yetişemiyorum, çok hızlı!",
+   "emo": "panic"
+  },
+  {
+   "id": "c08",
+   "who": "gugis",
+   "text": "Bırakın bana! Uzun bacaklarım beni hiç yanıltmaz... Aaaah!",
+   "emo": "excited"
+  },
+  {
+   "id": "c09",
+   "who": "minis",
+   "text": "Gugiş! Yine mi takıldın?",
+   "emo": "excited"
+  },
+  {
+   "id": "c10",
+   "who": "gugis",
+   "text": "Takılmadım! Yeri sadece yeni bir açıdan inceledim!",
+   "emo": "smug"
+  },
+  {
+   "id": "c11",
+   "who": "dubis",
+   "text": "Çok güzel inceledin, burnun toprağa girmiş.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "c12",
+   "who": "minis",
+   "text": "Dubiş, hadi yürü! Yumurta tepenin arkasına gidiyor!",
+   "emo": "panic"
+  },
+  {
+   "id": "c13",
+   "who": "dubis",
+   "text": "Yürüyorum, yürüyorum! Ama kalbim koşuyor, bacaklarım değil.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "c14",
+   "who": "minis",
+   "text": "Hahaha, çok komiksin! Hadi, hadi, hadi!",
+   "emo": "excited"
+  },
+  {
+   "id": "d01",
+   "who": "dubis",
+   "text": "Dur, durun... Ben oturuyorum. Beni kimse kaldıramaz.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "d02",
+   "who": "gugis",
+   "text": "Pes etmeyin... ama tamam, ben de bir saniye dinleneyim.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "d03",
+   "who": "minis",
+   "text": "Yumurtayı kaybettik mi şimdi?",
+   "emo": "scared"
+  },
+  {
+   "id": "d04",
+   "who": "dubis",
+   "text": "Kaybolan şey bulunur. Ben o yüzden yemeği hep yanımda taşırım.",
+   "emo": "happy"
+  },
+  {
+   "id": "d05",
+   "who": "gugis",
+   "text": "Mantıklı bir cümle çıktı bu ağzından. Kutlarım seni Dubiş.",
+   "emo": "smug"
+  },
+  {
+   "id": "d06",
+   "who": "dubis",
+   "text": "Teşekkür ederim. Bir de meyvem var, paylaşalım mı?",
+   "emo": "happy"
+  },
+  {
+   "id": "d07",
+   "who": "minis",
+   "text": "Meyven yere düşmüştü ya?",
+   "emo": "curious"
+  },
+  {
+   "id": "d08",
+   "who": "dubis",
+   "text": "Üç saniye kuralı! Sadece iki saniye yerde kaldı.",
+   "emo": "smug"
+  },
+  {
+   "id": "d09",
+   "who": "gugis",
+   "text": "Hayır Dubiş, o kural böyle işlemiyor!",
+   "emo": "panic"
+  },
+  {
+   "id": "d10",
+   "who": "dubis",
+   "text": "Bu kuralı ben yazdım, istediğim gibi işler.",
+   "emo": "smug"
+  },
+  {
+   "id": "d11",
+   "who": "minis",
+   "text": "Şşt! Arkamda bir şey var... sıcacık bir şey!",
+   "emo": "curious"
+  },
+  {
+   "id": "d12",
+   "who": "minis",
+   "text": "Bakın! Yumurta geri geldi, yanıma oturdu!",
+   "emo": "excited"
+  },
+  {
+   "id": "d13",
+   "who": "gugis",
+   "text": "İnanılmaz... Seni bize tercih etmesine üzülmedim, sadece şaşırdım.",
+   "emo": "smug"
+  },
+  {
+   "id": "d14",
+   "who": "dubis",
+   "text": "Belki seni sevdi Miniş. Sen de çok yumuşak bir yumurta gibisin.",
+   "emo": "happy"
+  },
+  {
+   "id": "d15",
+   "who": "minis",
+   "text": "Ona bir isim vermeliyiz! Parlak olsun mu, yoksa Yıldız mı?",
+   "emo": "excited"
+  },
+  {
+   "id": "d16",
+   "who": "dubis",
+   "text": "Ben Pasta derim. Kesinlikle Pasta.",
+   "emo": "happy"
+  },
+  {
+   "id": "d17",
+   "who": "gugis",
+   "text": "Pasta bir yumurta ismi değildir Dubiş!",
+   "emo": "panic"
+  },
+  {
+   "id": "d18",
+   "who": "minis",
+   "text": "Ama çok tatlı! Merhaba Pasta! Biz senin arkadaşlarınız!",
+   "emo": "excited"
+  },
+  {
+   "id": "d19",
+   "who": "gugis",
+   "text": "Tamam, Pasta olsun. Ama resmi kayıtlara Parlak Obje Numara Bir yazacağım.",
+   "emo": "smug"
+  },
+  {
+   "id": "e01",
+   "who": "gugis",
+   "text": "Hava kararıyor... Eve dönmemiz lazım. Ben korkmuyorum, sadece söylüyorum.",
+   "emo": "scared"
+  },
+  {
+   "id": "e02",
+   "who": "minis",
+   "text": "Bakın, ateş böcekleri! Pasta’nın ışığına geliyorlar!",
+   "emo": "excited"
+  },
+  {
+   "id": "e03",
+   "who": "dubis",
+   "text": "Ne güzel... Işıklı bir yatak odası gibi.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "e04",
+   "who": "gugis",
+   "text": "Şşt! Duydunuz mu? Çalılıktan bir hışırtı geldi!",
+   "emo": "scared"
+  },
+  {
+   "id": "e05",
+   "who": "dubis",
+   "text": "Ben değilim! Bu sefer gerçekten ben değilim!",
+   "emo": "panic"
+  },
+  {
+   "id": "e06",
+   "who": "minis",
+   "text": "Kim var orada? Çık dışarı, biz üç kişiyiz!",
+   "emo": "excited"
+  },
+  {
+   "id": "e07",
+   "who": "gugis",
+   "text": "Üç kişi değil, iki buçuk. Ben yarım sayılırım, çünkü korkuyorum!",
+   "emo": "panic"
+  },
+  {
+   "id": "e08",
+   "who": "dubis",
+   "text": "Yani şimdi korkuyorum mu diyorsun?",
+   "emo": "curious"
+  },
+  {
+   "id": "e09",
+   "who": "gugis",
+   "text": "Sadece biraz! Çok değil! Ufacık bir ürperti!",
+   "emo": "scared"
+  },
+  {
+   "id": "e10",
+   "who": "minis",
+   "text": "Bir dakika... Pasta’ya bakın! Daha çok parlıyor!",
+   "emo": "curious"
+  },
+  {
+   "id": "e11",
+   "who": "dubis",
+   "text": "Mağaraya doğru dönmüş. Orası karanlık ama...",
+   "emo": "scared"
+  },
+  {
+   "id": "e12",
+   "who": "gugis",
+   "text": "Bize bir şey göstermek istiyor gibi.",
+   "emo": "curious"
+  },
+  {
+   "id": "e13",
+   "who": "minis",
+   "text": "Hadi gidelim! Maceranın tam ortasındayız!",
+   "emo": "excited"
+  },
+  {
+   "id": "e14",
+   "who": "dubis",
+   "text": "Ben burada beklesem olmaz mı? Çantayı tutarım.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "e15",
+   "who": "gugis",
+   "text": "Çantan yok ki Dubiş.",
+   "emo": "smug"
+  },
+  {
+   "id": "e16",
+   "who": "dubis",
+   "text": "Olsun, hayali çantayı tutarım.",
+   "emo": "happy"
+  },
+  {
+   "id": "e17",
+   "who": "minis",
+   "text": "Hadi ama, hep birlikte gidiyoruz!",
+   "emo": "excited"
+  },
+  {
+   "id": "e18",
+   "who": "dubis",
+   "text": "Tamam, tamam, geliyorum. Ama ilk ben korkarsam kimse gülmesin.",
+   "emo": "scared"
+  },
+  {
+   "id": "f01",
+   "who": "minis",
+   "text": "Mağara çok büyük... İçerisi fısıldıyor gibi!",
+   "emo": "curious"
+  },
+  {
+   "id": "f02",
+   "who": "gugis",
+   "text": "Yankı! Merhaba! ...merhaba... Bu çok eğlenceli!",
+   "emo": "excited"
+  },
+  {
+   "id": "f03",
+   "who": "dubis",
+   "text": "Bir şey söyleme, yankı bana geri cevap verir.",
+   "emo": "scared"
+  },
+  {
+   "id": "f04",
+   "who": "minis",
+   "text": "Pasta, burası senin evin mi?",
+   "emo": "curious"
+  },
+  {
+   "id": "f05",
+   "who": "gugis",
+   "text": "Pasta’yı buraya kadar getirmek büyük cesaret istedi, değil mi?",
+   "emo": "smug"
+  },
+  {
+   "id": "f06",
+   "who": "dubis",
+   "text": "Cesaret mi? Ben sadece yemek kokusunu takip ettim.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "f07",
+   "who": "minis",
+   "text": "Hangi yemek kokusu? Burada yemek yok ki!",
+   "emo": "curious"
+  },
+  {
+   "id": "f08",
+   "who": "dubis",
+   "text": "Biliyorum, çok üzücü bir sürpriz oldu.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "f09",
+   "who": "gugis",
+   "text": "Şşt! Bir ses duydum... içinden geliyor.",
+   "emo": "curious"
+  },
+  {
+   "id": "f10",
+   "who": "dubis",
+   "text": "Ben mi korkuyorum, yoksa yer mi titriyor?",
+   "emo": "scared"
+  },
+  {
+   "id": "f11",
+   "who": "minis",
+   "text": "Çatlıyor! Yumurta çatlıyor!",
+   "emo": "excited"
+  },
+  {
+   "id": "f12",
+   "who": "gugis",
+   "text": "Sakin olun! Her şey kontrol altında... aslında hiçbir şey kontrol altında değil!",
+   "emo": "panic"
+  },
+  {
+   "id": "f13",
+   "who": "dubis",
+   "text": "Şimdi ne yapacağız?!",
+   "emo": "panic"
+  },
+  {
+   "id": "f14",
+   "who": "minis",
+   "text": "Işık çok güçlü! Gözlerim kamaştı!",
+   "emo": "panic"
+  },
+  {
+   "id": "f15",
+   "who": "gugis",
+   "text": "Hemen karar vermemiz lazım!",
+   "emo": "panic"
+  },
+  {
+   "id": "f16",
+   "who": "minis",
+   "text": "Çabuk karar verin! Kurcalayalım mı, yoksa mağaraya mı taşıyalım?",
+   "emo": "panic"
+  },
+  {
+   "id": "ca",
+   "who": "minis",
+   "text": "Tamam, öyle yapıyoruz! Hadi dokunalım!",
+   "emo": "excited"
+  },
+  {
+   "id": "cb",
+   "who": "gugis",
+   "text": "Mantıklı. Önce güvenli mağaraya taşıyoruz.",
+   "emo": "smug"
+  }
+ ]
+}

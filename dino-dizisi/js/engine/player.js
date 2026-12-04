@@ -17,7 +17,7 @@ export class Player {
   reset() {
     this.actors = { minis: makeActor('minis', 640, 585), dubis: makeActor('dubis', 800, 585), gugis: makeActor('gugis', 1000, 585) };
     this.egg = makeEgg(); this.fruit = { x: 0, y: 0, rot: 0, vy: 0, visible: false, rolling: false }; this.cam = { x: 700, y: 360, zoom: 1, shake: 0, bars: 0 };
-    this.tweens = []; this.timers = []; this.fx = []; this.parts = []; this.cues = []; this.ci = 0; this.t = 0; this.hold = 0; this.line = null; this.bush = { shake: 0, glow: 0 }; this.title = null; this.flash = 0; this.lineEnd = null; this.speakerId = null;
+    this.tweens = []; this.timers = []; this.fx = []; this.parts = []; this.cues = []; this.ci = 0; this.t = 0; this.hold = 0; this.line = null; this.bush = { shake: 0, glow: 0 }; this.title = null; this.dusk = 0; this.flash = 0; this.lineEnd = null; this.speakerId = null;
     this.speed = { a: 0, t0: -9 }; this.waitDecision = false; this.choice = null;
     for (const a of Object.values(this.actors)) { a.hidden = false; }
   }
@@ -96,10 +96,11 @@ export class Player {
   do_shake(c) { this.cam.shake = c.amp ?? 14; this.tw(this.cam, 'shake', 0, c.dur ?? 0.5, 'out'); }
   do_flash(c) { this.flash = c.amp ?? 1; this.tw(this, 'flash', 0, c.dur ?? 0.4, 'out'); }
   do_speed(c) { this.speed = { a: c.amp ?? 1, t0: this.now, dur: c.dur ?? 0.8, ox: c.ox ?? 0.5, oy: c.oy ?? 0.5 }; }
-  do_text(c) { this.fx.push({ type: 'text', text: c.text, x: c.x, y: c.y, color: c.color || '#ffd23f', t0: this.now, dur: c.dur ?? 1.1, size: c.size || 80, rot: c.rot ?? -0.12, world: c.world !== false }); }
+  do_text(c) { return; this.fx.push({ type: 'text', text: c.text, x: c.x, y: c.y, color: c.color || '#ffd23f', t0: this.now, dur: c.dur ?? 1.1, size: c.size || 80, rot: c.rot ?? -0.12, world: c.world !== false }); }
   do_title(c) { this.title = { text: c.text, sub: c.sub, t0: this.now, dur: c.dur ?? 2.4 }; this.audio.sfx('whoosh'); this.later(0.28, () => { this.audio.sfx('thud'); this.cam.shake = 10; this.tw(this.cam, 'shake', 0, 0.4, 'out'); }); }
   do_bush(c) { if (c.a === 'shake') { this.bush.shake = c.amp ?? 1; this.tw(this.bush, 'shake', 0, c.dur ?? 0.8, 'out'); } if (c.glow != null) this.tw(this.bush, 'glow', c.glow, c.dur ?? 0.3); }
   do_sparkles(c) { this.burst(c.x, c.y, c.n ?? 24, c.kind || 'spark'); }
+  do_dusk(c) { this.tw(this, 'dusk', c.v ?? 0, c.dur ?? 3, 'inOut'); }
   do_scene(c) { /* sahne işareti; başka etki yok */ }
   do_decision() { this.waitDecision = true; this.state = 'decision'; this.audio.music('mystery'); this.ui.onDecision?.(this.ep.decision); this.ui.onState?.('decision'); }
   do_end() { this.state = 'ended'; this.audio.music('off'); this.ui.onEnd?.(this.choice, this.ep); this.ui.onState?.('ended'); }
@@ -168,10 +169,14 @@ export class Player {
     this.bg.drawGround(ctx); this.bg.drawBush(ctx, now, this.bush.shake, this.bush.glow);
     const list = [...Object.values(this.actors).map((a) => ({ y: a.y, d: () => drawActor(ctx, a, now) })), { y: this.egg.y + 1, d: () => drawEgg(ctx, this.egg, now) }, { y: this.fruit.y, d: () => drawFruit(ctx, this.fruit) }].sort((a, b) => a.y - b.y); for (const it of list) it.d();
     for (const a of Object.values(this.actors)) drawEmo(ctx, a, now, now); this._drawParts(ctx); this._drawWorldFx(ctx, now);
-    ctx.restore(); this.bg.drawFront(ctx, camLeft, now); this.bg.drawFx(ctx, camLeft, now); ctx.restore();
+    ctx.restore(); this.bg.drawFront(ctx, camLeft, now); this.bg.drawFx(ctx, camLeft, now); ctx.restore(); this._drawDusk(ctx);
     this._drawSpeed(ctx, now); if (this.flash > 0.01) { ctx.fillStyle = `rgba(255,255,255,${this.flash})`; ctx.fillRect(0, 0, W, H); }
     this._drawVignette(ctx); if (cam.bars > 0.01) { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, cam.bars * 80); ctx.fillRect(0, H - cam.bars * 80, W, cam.bars * 80); }
-    this._drawBubble(ctx); this._drawTitle(ctx, now); this._drawScreenFx(ctx, now);
+    this._drawTitle(ctx, now); this._drawScreenFx(ctx, now);
+  }
+  _drawDusk(ctx) {
+    const d = this.dusk || 0; if (d < 0.01) return; ctx.save(); ctx.globalCompositeOperation = 'multiply'; const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, `rgba(${255 - 185 * d | 0},${255 - 170 * d | 0},${255 - 85 * d | 0},1)`); g.addColorStop(1, `rgba(${255 - 140 * d | 0},${255 - 150 * d | 0},${255 - 100 * d | 0},1)`); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
+    const e = this.egg; if (e.visible && e.glow > 0.05) { const p = this.w2s(e.x, e.y - 60 - (e.hop || 0)); ctx.save(); ctx.globalCompositeOperation = 'lighter'; const r = 260 * this.cam.zoom; const rg = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r); rg.addColorStop(0, `rgba(190,255,235,${0.55 * e.glow * Math.min(1, d + 0.3)})`); rg.addColorStop(1, 'rgba(190,255,235,0)'); ctx.fillStyle = rg; ctx.fillRect(p.x - r, p.y - r, r * 2, r * 2); ctx.restore(); }
   }
   w2s(x, y) { const c = this.cam; return { x: (x - c.x) * c.zoom + W / 2, y: (y - c.y) * c.zoom + H / 2 }; }
   _drawParts(ctx) { for (const p of this.parts) { const al = clamp(1 - p.life / p.max); ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = al; if (p.kind === 'confetti') { ctx.fillStyle = p.col; ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2); } else { star(ctx, 0, 0, p.size, 0, 4, 0.3); ctx.fillStyle = p.col; ctx.fill(); } ctx.restore(); } }
@@ -199,5 +204,5 @@ export class Player {
     ctx.restore();
   }
   // test/hata ayıklama: belirli bir ana sessizce atla
-  async seek(target) { const was = this.voice.on, wasA = this.audio.on; this.voice.on = false; this.audio.on = false; this.reset(); this._applySetup(this.ep.initial || {}); this.compile(); this.state = 'playing'; this.fast = true; const dt = 1 / 60; let guard = 0; while (this.t < target && guard++ < 60 * 400) { if (this.state === 'decision') break; this.step(dt); } this.fast = false; this.voice.on = was; this.audio.on = wasA; this.drawFrame(); }
+  async seek(target) { const was = this.voice.on, wasA = this.audio.on; this.voice.on = false; this.audio.on = false; this.reset(); this._applySetup(this.ep.initial || {}); this.compile(); this.state = 'playing'; this.fast = true; const dt = 1 / 60; let guard = 0; while (this.t < target && guard++ < 60 * 1500) { if (this.state === 'decision') break; this.step(dt); } this.fast = false; this.voice.on = was; this.audio.on = wasA; this.drawFrame(); }
 }
