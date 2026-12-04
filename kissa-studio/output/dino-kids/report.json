@@ -1,0 +1,66 @@
+{
+ "h1": {
+  "text": "Aaa! Çalıdan bir şey fırladı!",
+  "who": "minis",
+  "wer": 0.6,
+  "wps": 1.49,
+  "f0": 273,
+  "dur": 3.42
+ },
+ "h2": {
+  "text": "Ay, meyvem yere düştü!",
+  "who": "dubis",
+  "wer": 0.0,
+  "wps": 1.18,
+  "f0": 100,
+  "dur": 3.63
+ },
+ "h3": {
+  "text": "Dur, dur! Bu parlıyor!",
+  "who": "gugis",
+  "wer": 0.25,
+  "wps": 1.39,
+  "f0": 456,
+  "dur": 2.79
+ },
+ "a01": {
+  "text": "Aa! Şuna bakın, parlıyor! Hem de bayağı parlıyor!",
+  "who": "minis",
+  "wer": 0.25,
+  "wps": 1.63,
+  "f0": 345,
+  "dur": 5.35
+ },
+ "a02": {
+  "text": "Bence bu kocaman bir meyve... yenir mi acaba?",
+  "who": "dubis",
+  "wer": 0.0,
+  "wps": 2.33,
+  "f0": 180,
+  "dur": 3.51
+ },
+ "a03": {
+  "text": "Meyve mi? Bir saniye, önce ben inceleyeyim.",
+  "who": "gugis",
+  "wer": 0.29,
+  "wps": 1.79,
+  "f0": 307,
+  "dur": 3.75
+ },
+ "a04": {
+  "text": "Gagama hiç normal gelmedi bu iş... Ürperdim resmen.",
+  "who": "gugis",
+  "wer": 0.12,
+  "wps": 1.74,
+  "f0": 298,
+  "dur": 4.58
+ },
+ "a05": {
+  "text": "Yenmiyorsa ne işe yarıyor ki?",
+  "who": "dubis",
+  "wer": 0.0,
+  "wps": 1.79,
+  "f0": 192,
+  "dur": 3.02
+ }
+}
