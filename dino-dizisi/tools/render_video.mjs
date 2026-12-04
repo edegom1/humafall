@@ -36,7 +36,7 @@ let n = 0;
 async function shot() { await p.screenshot({ path: path.join(out, 'frames', String(n++).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 92 }); }
 async function frames(sec) { for (let i = 0; i < Math.round(sec * FPS); i++) { await p.evaluate(() => window.__tick()); await shot(); } }
 const state = () => p.evaluate(() => window.__player.state);
-async function until(st, max = 200) { for (let i = 0; i < max * FPS; i++) { await p.evaluate(() => window.__tick()); await shot(); if ((await state()) === st) return; } throw new Error('zaman aşımı ' + st); }
+async function until(st, max = 700) { for (let i = 0; i < max * FPS; i++) { await p.evaluate(() => window.__tick()); await shot(); if ((await state()) === st) return; } throw new Error('zaman aşımı ' + st); }
 // 1) başlat
 await p.evaluate(() => { const pl = window.__player; document.getElementById('startOv').hidden = true; pl.state = 'playing'; pl.last = performance.now(); cancelAnimationFrame(pl.raf); window.__player.audio.music('happy'); });
 await until('decision'); console.log('karar ekranı, kare', n, 'VT', (await p.evaluate(() => window.__VT)).toFixed(1));
