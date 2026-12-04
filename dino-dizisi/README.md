@@ -22,15 +22,19 @@ Kısayollar: **Boşluk** oynat/duraklat · **R** baştan · **M** ses · **C** a
    göre perde/hız değişir, aralara doğal duraklama konur; karaktere göre ton (Miniş yüksek/hızlı, Dubiş alçak/yavaş).
 3. **Sessiz mod:** Ses yoksa/kapalıysa tahmini sürelerle altyazı ve konuşma balonu (daktilo efekti) kusursuz çalışır.
 
-### Dahil gelen doğal sesler (nasıl üretildi)
-`audio/ep1/` içindeki kayıtlar **Chatterbox Multilingual TTS (MIT)** ile üretilmiş, ASR (Whisper) ile anlaşılırlığı doğrulanmış ve karakter başına perde/tempo ile
-farklılaştırılmış yapay seslerdir (ücretsiz, API anahtarı gerekmez). Üretim hattı `../kissa-studio` içindedir:
+### Dahil gelen sesler (çocuk tınılı, nasıl üretildi)
+`audio/ep1/` içindeki 105 kayıt **Chatterbox Multilingual TTS (MIT)** ile üretildi (ücretsiz, API anahtarı gerekmez). Her karakter için perdesi/formantı
+çocuk tınısına kaydırılmış kısa bir **referans ses** hazırlanır; replikler bu referansın **klonlanmasıyla** okunur, yani tonlamayı sonradan perde kaydırarak değil model
+kendi doğal tonlamasıyla üretir. Her satır için 2 aday üretilir, Whisper ile anlaşılırlık ölçülür (ortalama hata ≈ %13) ve en iyisi seçilir.
+Bu bir yapay ses modelidir; gerçek çocuk kaydı ya da profesyonel bir ses servisi (ör. ElevenLabs) ile aynı dosya adlarıyla değiştirilebilir.
 ```bash
 cd ../kissa-studio
-python tools/tts_natural.py stories/dino-ep1 --n 2      # adayları üret, ASR ile en anlaşılır/ifadeli olanı seç
-python tools/tts.py stories/dino-ep1                     # zaman çizelgesi + ağız zarfı
-python tools/export_web_audio.py dino-ep1 ../dino-dizisi/audio/ep1   # mp3 + manifest.json
+node ../dino-dizisi/tools/export_lines.mjs output/dino-kids/lines.json   # ep1.js'ten replik listesi
+python tools/kids_refs.py                                                # çocuk tınılı referanslar
+python tools/tts_kids.py output/dino-kids/lines.json --n 2               # üretim (devam ettirilebilir)
+python tools/kids_export.py ../dino-dizisi/audio/ep1                     # mp3 + manifest.json
 ```
+Ekranda karakterlerin üstünde yazı/konuşma balonu çıkmaz; yalnızca altta altyazı çubuğu vardır (C tuşuyla kapatılabilir).
 ### Kendi seslerinizi takmak
 Dosyaları `audio/ep1/` içine **replik_id.mp3** adıyla koyun (örn. `l01.mp3`), `manifest.json` varsa silin ya da süreleri güncelleyin; sayfayı yenileyin. Başka kod gerekmez.
 (ElevenLabs vb. ücretli servisler kullanılmadı; isterseniz oradan üretip aynı adlarla koyabilirsiniz.)
