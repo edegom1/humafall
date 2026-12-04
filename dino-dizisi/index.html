@@ -41,11 +41,13 @@
   <nav class="controls" aria-label="Oynatıcı kontrolleri">
     <button id="bPlay" title="Oynat / Duraklat (Boşluk)">▶</button>
     <button id="bRestart" title="Baştan izle (R)">⟲ Baştan</button>
-    <div class="prog" id="prog"><i id="progBar"></i></div>
+    <div class="prog" id="prog" title="Zaman çizelgesi (tıklayarak atla)"><i id="progBar"></i></div><span class="tcur" id="tcur">0:00 / 0:00</span>
     <button id="bSound" class="tog on" title="Ses aç/kapa (M)">🔊 Ses</button>
     <button id="bSubs" class="tog on" title="Altyazı aç/kapa (C)">💬 Altyazı</button>
+    <button id="bBub" class="tog" title="Konuşma balonu aç/kapa (N)">🗨 Balon</button>
     <button id="bFull" title="Tam ekran (F)">⛶</button>
   </nav>
+  <div class="chapters" id="chapters" aria-label="Sahneler / hızlı atlama"></div>
   <p class="foot">Dino Üçlüsü · Komedi &amp; Slice of Life · İnteraktif mini dizi — Bölüm 1</p>
 </main>
 <script type="module" src="js/main.js"></script>

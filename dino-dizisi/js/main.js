@@ -37,6 +37,13 @@ async function init() {
   $('changeBtn').onclick = async () => { $('endOv').hidden = true; $('startOv').hidden = true; player.voice.stop(); await player.seek(1e9); if (player.state !== 'decision') await player.start(); };
   $('copyBtn').onclick = async () => { const k = player.choice || localStorage.getItem(`dino.${ep.id}.choice`) || 'A'; const o = ep.outcomes[k]; const txt = ep.decision.copy(k, o); try { await navigator.clipboard.writeText(txt); $('copyBtn').textContent = '✅ Kopyalandı!'; } catch { prompt('Yorum metni:', txt); } };
   addEventListener('keydown', (e) => { if (e.target.tagName === 'SELECT') return; if (e.code === 'Space') { e.preventDefault(); $('bPlay').click(); } else if (e.key === 'r' || e.key === 'R') $('bRestart').click(); else if (e.key === 'm' || e.key === 'M') $('bSound').click(); else if (e.key === 'c' || e.key === 'C') $('bSubs').click(); else if (e.key === 'f' || e.key === 'F') $('bFull').click(); else if (player.state === 'decision' && /^[ab]$/i.test(e.key)) choose(e.key.toUpperCase()); });
-  (function prog() { const p = player; $('progBar').style.width = Math.min(100, (p.t / (p.total || 1)) * 100) + '%'; requestAnimationFrame(prog); })();
+  // ---- zaman çizelgesi: sahne işaretçileri, hızlı atlama, süre göstergesi, balon düğmesi
+  const mmss = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`; const chap = $('chapters'), prg = $('prog');
+  player.sceneMarks.forEach((m, i) => { const sc = ep.scenes[i]; const b = document.createElement('button'); b.textContent = `${mmss(m.t)} ${sc.title || sc.id}`; b.onclick = () => player.jumpTo(m.t); b.dataset.i = i; chap.appendChild(b); const u = document.createElement('u'); u.style.left = (m.t / player.total) * 100 + '%'; u.title = sc.title || sc.id; prg.appendChild(u); });
+  const skip = (d) => player.jumpTo(Math.max(0, player.t + d)); for (const [txt, d] of [['⏪ −10 sn', -10], ['+10 sn ⏩', 10]]) { const b = document.createElement('button'); b.textContent = txt; b.onclick = () => skip(d); chap.appendChild(b); }
+  prg.onclick = (e) => { const r = prg.getBoundingClientRect(); player.jumpTo(((e.clientX - r.left) / r.width) * player.total); };
+  $('bBub').onclick = () => { player.bubbles = !player.bubbles; $('bBub').classList.toggle('on', player.bubbles); };
+  addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') skip(-10); else if (e.key === 'ArrowRight') skip(10); else if ((e.key === 'n' || e.key === 'N')) $('bBub').click(); });
+  (function prog() { const p = player; $('progBar').style.width = Math.min(100, (p.t / (p.total || 1)) * 100) + '%'; $('tcur').textContent = `${mmss(p.t)} / ${mmss(p.total)}`; let ci = 0; p.sceneMarks.forEach((m, i) => { if (p.t >= m.t - 0.01) ci = i; }); chap.querySelectorAll('button[data-i]').forEach((b) => b.classList.toggle('cur', +b.dataset.i === ci)); requestAnimationFrame(prog); })();
 }
 init();

@@ -111,6 +111,13 @@ export default {
     e16: { who: 'dubis', text: 'Olsun, hayali çantayı tutarım.', emo: 'happy' },
     e17: { who: 'minis', text: 'Hadi ama, hep birlikte gidiyoruz!', emo: 'excited' },
     e18: { who: 'dubis', text: 'Tamam, tamam, geliyorum. Ama ilk ben korkarsam kimse gülmesin.', emo: 'scared' },
+    // ---- SAHNE 5b: izler ve işaretler
+    g01: { who: 'gugis', text: 'Durun! Yerde bir şey var. Bunlar ayak izleri!', emo: 'curious' },
+    g02: { who: 'minis', text: 'Kocaman izler! Üç parmaklı, bizimkilerden de büyük!', emo: 'excited' },
+    g03: { who: 'dubis', text: 'Belki biri bizden önce buradaydı. Ya da çok iri bir tavuk.', emo: 'sleepy' },
+    g04: { who: 'gugis', text: 'İzler doğrudan mağaraya gidiyor... Şu taşa bakın, üstünde parlayan işaretler var!', emo: 'scared' },
+    g05: { who: 'minis', text: 'Yumurtadaki desenlerle aynı! Bunlar bir ipucu!', emo: 'excited' },
+    g06: { who: 'gugis', text: 'Deftere not alıyorum: Parlak Obje Numara Bir, mağaranın sırrıyla bağlantılı.', emo: 'smug' },
     // ---- SAHNE 6: mağara ağzı
     f01: { who: 'minis', text: 'Mağara çok büyük... İçerisi fısıldıyor gibi!', emo: 'curious' },
     f02: { who: 'gugis', text: 'Yankı! Merhaba! ...merhaba... Bu çok eğlenceli!', emo: 'excited' },
@@ -133,7 +140,7 @@ export default {
     cb: { who: 'gugis', text: 'Mantıklı. Önce güvenli mağaraya taşıyoruz.', emo: 'smug' },
   },
   scenes: [
-    { id: 'hook', steps: [   // ---- HOOK (ilk 3-5 sn): çalı sallanır, parıltılı yumurta fırlar, üçlü panikler
+    { id: 'hook', title: 'Hook', steps: [   // ---- HOOK (ilk 3-5 sn): çalı sallanır, parıltılı yumurta fırlar, üçlü panikler
       sfx('rustle'), { do: 'bush', a: 'shake', amp: 1, dur: 0.9, glow: 0.9 }, { do: 'music', mode: 'happy' }, wait(0.55),
       egg('shoot', { x: 830 }),
       act('minis', 'scare', { at: 0.95 }), act('dubis', 'drop', { at: 0.95 }), act('gugis', 'scare', { at: 1.0, h: 30 }),
@@ -141,7 +148,7 @@ export default {
       say('h1', { at: 0.4 }), say('h2', { gap: 0.1 }), say('h3', { gap: 0.1 }),
       { do: 'title', text: 'GİZEMLİ PARLAYAN YUMURTA', sub: 'DİNO ÜÇLÜSÜ · BÖLÜM 1', dur: 2.3 }, wait(2.2) ] },
 
-    { id: 'tanisma', steps: [   // ---- SAHNE 1: karakterler yumurtayı inceler
+    { id: 'tanisma', title: 'Sahne 1 · Karşılaşma', steps: [   // ---- SAHNE 1: karakterler yumurtayı inceler
       cam({ x: 830, zoom: 1.12, dur: 1.4 }), { do: 'face', who: 'minis', dir: -1 }, mv('minis', 960, 0.9, { ease: 'out' }), act('minis', 'bounce', { n: 2, at: 0.9 }),
       say('a01', { at: 0.2 }), emo('minis', 'spark'),
       mv('dubis', 550, 2.4), { do: 'face', who: 'dubis', dir: 1, at: 2.5 }, emo('dubis', 'idea', { at: 1.0 }), say('a02', { at: 0.1 }),
@@ -159,7 +166,7 @@ export default {
       act('minis', 'arm', { v: 1, dur: 1.5, at: 0.1 }), egg('glow', { v: 0.6, dur: 0.6, at: 0.2 }), say('a13', { at: 0.1 }),
       egg('glow', { v: 1, dur: 0.3, at: 1.2 }), { do: 'sparkles', x: 830, y: 540, n: 18, at: 1.2 }, sfx('sparkle', { at: 1.2 }), emo('gugis', '!', { at: 1.3 }), say('a14', { at: 0.1 }), egg('glow', { v: 0.5, dur: 1 }) ] },
 
-    { id: 'deney', steps: [   // ---- SAHNE 2: bilimsel deneyler
+    { id: 'deney', title: 'Sahne 2 · Gözlem', steps: [   // ---- SAHNE 2: bilimsel deneyler
       cam({ x: 820, zoom: 1.25, y: 340, dur: 1.4 }), { do: 'music', mode: 'happy' },
       say('b01', { at: 0.2 }),
       act('gugis', 'poke', { at: 0.2 }), egg('wobble', { amp: 0.18, dur: 1.2, at: 0.25 }), sfx('hum', { at: 0.25 }), act('gugis', 'shiver', { dur: 1.2, at: 0.4 }), { do: 'sparkles', x: 830, y: 520, n: 20, at: 0.3 },
@@ -176,7 +183,7 @@ export default {
       emo('minis', 'idea', { at: 0.1 }), say('b17', { at: 0.1 }),
       act('dubis', 'bounce', { n: 1, at: 0.1 }), say('b18', { at: 0.1 }), act('gugis', 'arm', { v: 1, dur: 1.4, at: 0.1 }), say('b19', { at: 0.1 }), egg('glow', { v: 0.5, dur: 0.8 }) ] },
 
-    { id: 'kovalamaca', steps: [   // ---- SAHNE 3: yumurta kaçar, yokuş aşağı kovalamaca
+    { id: 'kovalamaca', title: 'Sahne 3 · Kovalamaca', steps: [   // ---- SAHNE 3: yumurta kaçar, yokuş aşağı kovalamaca
       cam({ x: 830, zoom: 1.1, y: 360, dur: 1.2 }), say('c01', { at: 0.3 }),
       egg('hop', { h: 36, at: 0.6 }), sfx('pop', { at: 0.6 }), say('c02', { at: 0.2 }), egg('hop', { h: 40, at: 0.4 }), say('c03', { at: 0.2 }),
       { do: 'music', mode: 'tense', at: 0.2 }, egg('hop', { h: 60, at: 0.2 }), act('minis', 'jump', { h: 60, at: 0.2 }), { do: 'speed', amp: 1, dur: 0.9, at: 0.4 },
@@ -190,7 +197,7 @@ export default {
       act('minis', 'laugh', { at: 0.1 }), say('c09', { at: 0.1 }), say('c10', { at: 0.1 }), act('dubis', 'laugh', { at: 0.1 }), say('c11', { at: 0.1 }),
       say('c12', { at: 0.1 }), say('c13', { at: 0.1 }), act('minis', 'jump', { h: 40, at: 0.1 }), say('c14', { at: 0.1 }), wait(0.6) ] },
 
-    { id: 'aksam', steps: [   // ---- SAHNE 4: dinlenme, yumurta geri gelir, isim koyma (akşam)
+    { id: 'aksam', title: 'Sahne 4 · Akşam', steps: [   // ---- SAHNE 4: dinlenme, yumurta geri gelir, isim koyma (akşam)
       { do: 'music', mode: 'happy' }, { do: 'dusk', v: 0.35, dur: 9 }, cam({ x: 1600, zoom: 1.2, y: 350, dur: 2.5 }),
       egg('hide'), { do: 'setup', actors: { dubis: { x: 1400, face: 1 }, gugis: { x: 1570, face: 1 }, minis: { x: 1770, face: -1 } } },
       say('d01', { at: 0.5 }), act('dubis', 'sweat', { dur: 2, at: 0 }), say('d02', { at: 0.2 }),
@@ -202,7 +209,7 @@ export default {
       say('d14', { at: 0.1 }), say('d15', { at: 0.1 }), emo('dubis', 'heart', { at: 0.1 }), say('d16', { at: 0.1 }), act('gugis', 'shiver', { dur: 1, at: 0.1 }), say('d17', { at: 0.1 }),
       act('minis', 'jump', { h: 56, at: 0.1 }), { do: 'sparkles', x: 1680, y: 520, n: 22, at: 0.2 }, say('d18', { at: 0.1 }), say('d19', { at: 0.1 }), wait(0.6) ] },
 
-    { id: 'gece', steps: [   // ---- SAHNE 5: gece, hışırtı, yumurta mağarayı gösterir
+    { id: 'gece', title: 'Sahne 5 · Gece', steps: [   // ---- SAHNE 5: gece, hışırtı, yumurta mağarayı gösterir
       { do: 'dusk', v: 0.8, dur: 6 }, cam({ x: 1620, zoom: 1.15, y: 350, dur: 2 }), egg('glow', { v: 0.9, dur: 1 }),
       say('e01', { at: 0.4 }), emo('gugis', '!', { at: 0.3 }), say('e02', { at: 0.1 }), { do: 'sparkles', x: 1680, y: 500, n: 20, at: 0.2 }, say('e03', { at: 0.1 }),
       { do: 'music', mode: 'mystery', at: 0.2 }, sfx('rustle'), { do: 'bush', a: 'shake', amp: 0.8, dur: 0.7 }, act('gugis', 'scare', { at: 0.3, h: 30 }), say('e04', { at: 0.2 }),
@@ -212,11 +219,17 @@ export default {
       cam({ x: 1700, zoom: 1.12, dur: 2.5 }), say('e11', { at: 0.2 }), say('e12', { at: 0.1 }),
       act('minis', 'jump', { h: 50, at: 0.1 }), say('e13', { at: 0.1 }), say('e14', { at: 0.1 }), say('e15', { at: 0.1 }), act('dubis', 'laugh', { at: 0.1 }), say('e16', { at: 0.1 }),
       say('e17', { at: 0.1 }), { do: 'music', mode: 'tense', at: 0.2 },
-      egg('roll', { x: 2010, dur: 8, at: 0.4 }), mv('minis', 1890, 9, { at: 0.5, ease: 'inOut' }), mv('gugis', 1770, 9.5, { at: 0.6, ease: 'inOut' }), mv('dubis', 1650, 10, { at: 0.8, ease: 'inOut' }),
-      cam({ x: 1850, zoom: 1.1, dur: 8, at: 0.5 }), say('e18', { at: 0.2 }), wait(2) ] },
+      egg('roll', { x: 1850, dur: 8, at: 0.4 }), mv('minis', 1790, 9, { at: 0.5, ease: 'inOut' }), mv('gugis', 1620, 9.5, { at: 0.6, ease: 'inOut' }), mv('dubis', 1450, 10, { at: 0.8, ease: 'inOut' }),
+      cam({ x: 1700, zoom: 1.1, dur: 8, at: 0.5 }), say('e18', { at: 0.2 }), wait(1.2) ] },
 
-    { id: 'magara', steps: [   // ---- SAHNE 6: mağara ağzı, yumurta çatlamaya başlar
-      { do: 'dusk', v: 0.88, dur: 4 }, cam({ x: 1900, zoom: 1.2, y: 330, dur: 1.8, bars: 0.6 }), { do: 'music', mode: 'mystery' }, act('dubis', 'sweat', { dur: 4 }), wait(1.0),
+    { id: 'izler', title: 'Sahne 6 · İpuçları', steps: [   // ---- SAHNE 5b: yerdeki izler ve parlayan işaretler (ipuçları)
+      cam({ x: 1730, zoom: 1.25, y: 410, dur: 2.2 }), { do: 'prop', a: 'tracks', x0: 1560, x1: 2010, n: 8 }, sfx('tick'), act('gugis', 'poke', { at: 0.3 }),
+      say('g01', { at: 0.4 }), emo('gugis', '!', { at: 0 }), act('minis', 'bounce', { n: 2, at: 0.2 }), say('g02', { at: 0.1 }), act('dubis', 'laugh', { at: 0.4 }), say('g03', { at: 0.1 }),
+      cam({ x: 1790, zoom: 1.35, y: 400, dur: 2.4 }), sfx('sparkle', { at: 0.4 }), { do: 'prop', a: 'runeGlow', v: 1, dur: 1.2, at: 0.4 }, say('g04', { at: 0.2 }), { do: 'sparkles', x: 1800, y: 450, n: 20, at: 0.5 }, act('gugis', 'scare', { at: 0.5, h: 30 }),
+      egg('glow', { v: 1, dur: 0.6 }), { do: 'prop', a: 'runeGlow', v: 1, dur: 0.8 }, act('minis', 'jump', { h: 56, at: 0.1 }), say('g05', { at: 0.2 }), act('gugis', 'arm', { v: 1, dur: 1.6, at: 0.2 }), say('g06', { at: 0.2 }), wait(0.8) ] },
+
+    { id: 'magara', title: 'Sahne 7 · Doruk', steps: [   // ---- SAHNE 6: mağara ağzı, yumurta çatlamaya başlar
+      { do: 'dusk', v: 0.88, dur: 4 }, cam({ x: 1900, zoom: 1.2, y: 330, dur: 1.8, bars: 0.6 }), { do: 'music', mode: 'mystery' }, mv('minis', 1960, 3, { ease: 'inOut' }), mv('gugis', 1790, 3.2, { ease: 'inOut' }), mv('dubis', 1620, 3.4, { ease: 'inOut' }), egg('moveTo', { x: 2060, dur: 3.2 }), act('dubis', 'sweat', { dur: 4 }), wait(1.0),
       say('f01', { at: 0.2 }), say('f02', { at: 0.1 }), act('gugis', 'bounce', { n: 2, at: 0 }), say('f03', { at: 0.1 }), act('dubis', 'shiver', { dur: 1.5, at: 0 }),
       say('f04', { at: 0.1 }), egg('glow', { v: 0.8, dur: 0.8 }), say('f05', { at: 0.1 }), say('f06', { at: 0.1 }), say('f07', { at: 0.1 }), say('f08', { at: 0.1 }),
       egg('crack', { v: 0.3, dur: 0.3, at: 0.3 }), say('f09', { at: 0.4 }),
@@ -234,12 +247,12 @@ export default {
   },
   outcomes: {
     A: { label: 'Yumurtayı hemen kurcala!', music: 'happy', steps: [
-      egg('shake', { amp: 3, dur: 1 }), mv('minis', 1930, 0.9, { ease: 'out' }), act('minis', 'arm', { v: 1, dur: 1.5, at: 0.3 }), say('ca', { at: 0.2 }),
+      egg('shake', { amp: 3, dur: 1 }), mv('minis', 1985, 0.7, { ease: 'out' }), act('minis', 'arm', { v: 1, dur: 1.5, at: 0.3 }), say('ca', { at: 0.2 }),
       egg('burst', { n: 90, kind: 'confetti', at: 0.2 }), { do: 'shake', amp: 16, dur: 0.6, at: 0.2 }, act('dubis', 'jump', { h: 70, at: 0.2 }), act('gugis', 'scare', { at: 0.2 }), wait(1.8) ],
       title: 'Seçimin kaydedildi: Yumurtayı hemen kurcala!', next: '2. Bölüm Önizleme — “Çat! İçinden Ne Çıktı?”', teaser: 'Parıltılı kabuk dağıldı, mağaranın içinden minik bir silüet üçlüye bakıyor… Ve nedense Dubiş’in meyvesini koklamaya başladı!' },
     B: { label: 'Yumurtayı güvenli mağaraya taşı!', music: 'mystery', steps: [
-      say('cb', { at: 0.1 }), mv('gugis', 1930, 1.0), mv('minis', 1890, 1.0), mv('dubis', 1830, 1.4), egg('moveTo', { x: 2130, dur: 2.6, at: 0.4 }), mv('minis', 2040, 2.2, { at: 0.4 }), mv('gugis', 2000, 2.4, { at: 0.4 }), mv('dubis', 1960, 2.6, { at: 0.4 }),
-      cam({ x: 2060, zoom: 1.25, dur: 2.6, at: 0.4 }), egg('glow', { v: 1, dur: 1.5, at: 1 }), wait(2.4) ],
+      say('cb', { at: 0.1 }), egg('moveTo', { x: 2170, dur: 3.0, at: 0.4 }), mv('minis', 2080, 2.8, { at: 0.4 }), mv('gugis', 1930, 3.0, { at: 0.4 }), mv('dubis', 1770, 3.2, { at: 0.4 }),
+      cam({ x: 2090, zoom: 1.25, dur: 3, at: 0.4 }), egg('glow', { v: 1, dur: 1.5, at: 1 }), wait(2.4) ],
       title: 'Seçimin kaydedildi: Yumurtayı güvenli mağaraya taşı!', next: '2. Bölüm Önizleme — “Mağaranın Parlayan Sırrı”', teaser: 'Mağaranın duvarlarındaki kristaller yumurtayla birlikte aynı ritimde yanıp sönüyor… Ve derinlerden kimin ayak sesleri geliyor?' },
   },
 };

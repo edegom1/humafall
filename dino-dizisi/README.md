@@ -13,6 +13,15 @@ ES modülleri kullanıldığı için `index.html` dosyasını çift tıklayıp `
 Kısayollar: **Boşluk** oynat/duraklat · **R** baştan · **M** ses · **C** altyazı · **F** tam ekran · karar anında **A / B**.
 `?autostart` parametresi (tarayıcı izin veriyorsa) bölümü otomatik başlatır.
 
+## Görsel akış (statik kadraj yok)
+- **Kamera yönetmeni:** `player._autoCam()` her bölümü derlerken, açık kamera hareketi olmayan konuşma bölümlerine ~4–5 sn'de bir otomatik hareket ekler
+  (konuşana doğru zoom-in, kaydırma, geri çekilme, çapraz sürüklenme). Üstüne sürekli hafif "el kamerası" salınımı biner. Sahne bazlı sinematik hareketler `cam`, `shake`, `speed`, `flash` cue'larıyla elle yazılır.
+- **Karakter oyunu:** göz kırpma, nefes, yürüme/sallanma, kaş oynatma, baş sallama/eğme, öne eğilme, küçük zıplama, karın sallanması (Dubiş), gaga dürtme (Gugiş), konuşana bakma; `act` makroları: zıplama, tökezleme, şaşırma, kahkaha, ter, el kaldırma.
+- **Derin arka plan:** gökyüzü + bulutlar, uzak dağlar ve dumanlı volkan, tepeler, orta plan kayalar, iki kat ağaç, ışık huzmeleri, ateş böcekleri, uçuşan yapraklar, ön plan çalılar; akşam/gece geçişi (`dusk` cue'su).
+- **İpuçları (yazısız):** dev ayak izleri (`prop tracks`) ve parlayan işaretli taş (`prop runeGlow`), yumurtanın ışığı, hız çizgileri, duygu ikonları.
+- **Zaman çizelgesi:** sahne işaretçileri (ilerleme çubuğunda sarı çizgiler), sahne butonlarıyla hızlı atlama, −10/+10 sn (←/→), çubuğa tıklayarak atlama, süre göstergesi. Süre ≈ 8 dk.
+- **Balon / altyazı:** altyazı çubuğu varsayılan açık (C), konuşma balonu varsayılan **kapalı** (N ile açılır; karakterlerin üstünde yazı istemeyenler için).
+
 ## Ses: robotik olmayan seslendirme (3 katman)
 1. **Harici doğal ses kayıtları (öncelikli):** `audio/ep1/<replik_id>.mp3|.ogg|.wav|.m4a` dosyaları sayfa açılırken otomatik algılanır
    (HEAD isteğiyle), süreleri ölçülür; zaman çizelgesi, altyazı, konuşma balonu, ağız hareketi ve jestler **gerçek ses süresine** göre senkron çalışır.

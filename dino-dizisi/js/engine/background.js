@@ -17,6 +17,15 @@ export function makeBackground(W = 1280, H = 720, WORLD = 2400) {
   const sky = layer(W, H, (c) => { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#6ec6ff'); g.addColorStop(0.55, '#c7ecff'); g.addColorStop(1, '#fff3c9'); c.fillStyle = g; c.fillRect(0, 0, W, H); glow(c, W * 0.74, H * 0.2, 260, 'rgba(255,248,200,A)', 0.9); c.beginPath(); c.arc(W * 0.74, H * 0.2, 44, 0, TAU); c.fillStyle = '#fffbe0'; c.fill(); });
   const hills = [0.12, 0.26].map((f, i) => layer(WORLD * f + W + 60, H, (c, w) => { c.fillStyle = i ? '#8fd6a3' : '#b7e4c9'; c.beginPath(); c.moveTo(0, H); for (let x = 0; x <= w; x += 20) c.lineTo(x, 400 - i * 30 + Math.sin(x * 0.006 + i * 2) * 60 + Math.sin(x * 0.017 + i) * 22); c.lineTo(w, H); c.closePath(); c.fill(); }));
   const tr = [[0.45, ['#4fb06b', '#63c27d', '#3d9a5a'], '#5a4a3a', 0.65], [0.75, ['#2f9d57', '#46b56a', '#278a4a'], '#4a3b2f', 1.0]].map(([f, leaf, trunk, sc], i) => layer(WORLD * f + W + 100, H, (c, w) => { const rr = rng(40 + i); for (let x = 20; x < w; x += 110 + rr() * 90) tree(c, x, 560 + i * 20, (300 + rr() * 150) * sc, (180 + rr() * 80) * sc, trunk, leaf, rr); }));
+  const VOLC = { x: 0, y: 250 };
+  const far = layer(WORLD * 0.05 + W + 60, H, (c, w) => {
+    const rr = rng(901); c.fillStyle = '#a9bde0'; c.beginPath(); c.moveTo(0, H); c.lineTo(0, 470);
+    for (let x = 0; x <= w; x += 30) c.lineTo(x, 440 - Math.abs(Math.sin(x * 0.011 + 1.3)) * 120 - rr() * 14); c.lineTo(w, H); c.closePath(); c.fill();
+    c.fillStyle = 'rgba(255,255,255,.55)'; for (let x = 60; x < w; x += 190) { const y = 440 - Math.abs(Math.sin(x * 0.011 + 1.3)) * 120; c.beginPath(); c.moveTo(x - 24, y + 34); c.lineTo(x, y); c.lineTo(x + 24, y + 34); c.closePath(); c.fill(); }
+    const vx = w * 0.64; VOLC.x = vx; c.beginPath(); c.moveTo(vx - 230, 520); c.lineTo(vx - 46, 250); c.lineTo(vx + 46, 250); c.lineTo(vx + 230, 520); c.closePath(); c.fillStyle = '#8e86b8'; c.fill(); c.lineWidth = 5; c.strokeStyle = 'rgba(70,50,110,.55)'; c.stroke();
+    c.beginPath(); c.ellipse(vx, 252, 54, 12, 0, 0, TAU); c.fillStyle = '#ff9a4d'; c.fill(); c.beginPath(); c.moveTo(vx - 40, 262); c.lineTo(vx - 70, 340); c.lineTo(vx - 40, 330); c.closePath(); c.fillStyle = 'rgba(255,140,70,.65)'; c.fill();
+  });
+  const rocks = layer(WORLD * 0.6 + W + 100, H, (c, w) => { const rr = rng(404); for (let i = 0; i < 16; i++) { const x = rr() * w, y = 560 + rr() * 26, s = 34 + rr() * 60; c.beginPath(); c.moveTo(x - s, y + 10); c.lineTo(x - s * 0.5, y - s * 0.7); c.lineTo(x + s * 0.2, y - s * 0.9); c.lineTo(x + s, y + 10); c.closePath(); c.fillStyle = i % 2 ? '#8c8aa3' : '#9a97b3'; c.fill(); c.lineWidth = 4; c.strokeStyle = 'rgba(40,30,70,.55)'; c.stroke(); c.fillStyle = 'rgba(255,255,255,.2)'; c.beginPath(); c.moveTo(x - s * 0.5, y - s * 0.7); c.lineTo(x + s * 0.2, y - s * 0.9); c.lineTo(x, y - s * 0.3); c.closePath(); c.fill(); } });
   const ground = layer(WORLD, H, (c, w) => {
     const g = c.createLinearGradient(0, 560, 0, H); g.addColorStop(0, '#7fd96a'); g.addColorStop(1, '#4fb25a'); c.fillStyle = g; c.beginPath(); c.moveTo(0, H); for (let x = 0; x <= w; x += 20) c.lineTo(x, groundY(x) - 28 + Math.sin(x * 0.02) * 4); c.lineTo(w, H); c.closePath(); c.fill(); c.lineWidth = 5; c.strokeStyle = '#2f8a46'; c.stroke();
     c.fillStyle = 'rgba(255,225,150,.55)'; c.beginPath(); c.moveTo(0, groundY(0) + 24); for (let x = 0; x <= w; x += 20) c.lineTo(x, groundY(x) + 22 + Math.sin(x * 0.01) * 6); for (let x = w; x >= 0; x -= 20) c.lineTo(x, groundY(x) + 70 + Math.sin(x * 0.012) * 8); c.closePath(); c.fill();
@@ -38,7 +47,9 @@ export function makeBackground(W = 1280, H = 720, WORLD = 2400) {
     WORLD, W, H,
     drawBack(ctx, camLeft, t) {
       ctx.drawImage(sky, 0, 0); cloud(ctx, ((t * 8) % (W + 400)) - 200, 120, 1); cloud(ctx, ((t * 5 + 600) % (W + 400)) - 200, 190, 0.7);
-      ctx.drawImage(hills[0], -camLeft * 0.12, 0); ctx.drawImage(hills[1], -camLeft * 0.26, 0); ctx.drawImage(tr[0], -camLeft * 0.45, 0); ctx.drawImage(tr[1], -camLeft * 0.75, 0);
+      ctx.drawImage(far, -camLeft * 0.05, 0);
+      { const vx = VOLC.x - camLeft * 0.05; for (let i = 0; i < 6; i++) { const u = ((t * 0.13 + i / 6) % 1), x = vx + Math.sin(t * 0.6 + i) * 18 + u * 70, y = 244 - u * 190, r = 22 + u * 52; ctx.beginPath(); ctx.arc(x, y, r, 0, TAU); ctx.fillStyle = `rgba(150,140,175,${0.5 * (1 - u)})`; ctx.fill(); } glow(ctx, vx, 252, 90 + Math.sin(t * 3) * 14, 'rgba(255,150,70,A)', 0.55); }
+      ctx.drawImage(hills[0], -camLeft * 0.12, 0); ctx.drawImage(hills[1], -camLeft * 0.26, 0); ctx.drawImage(tr[0], -camLeft * 0.45, 0); ctx.drawImage(rocks, -camLeft * 0.6, 0); ctx.drawImage(tr[1], -camLeft * 0.75, 0);
       ctx.save(); ctx.globalCompositeOperation = 'screen'; for (let i = 0; i < 5; i++) { const x = 760 + i * 130 - camLeft * 0.4, a = 0.07 + 0.04 * Math.sin(t * 0.9 + i); ctx.fillStyle = `rgba(255,248,200,${a})`; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + 70, 0); ctx.lineTo(x - 260, H); ctx.lineTo(x - 360, H); ctx.closePath(); ctx.fill(); } ctx.restore();
     },
     drawGround(ctx) { ctx.drawImage(ground, 0, 0); },

@@ -18,7 +18,7 @@ export class Player {
     this.actors = { minis: makeActor('minis', 640, 585), dubis: makeActor('dubis', 800, 585), gugis: makeActor('gugis', 1000, 585) };
     this.egg = makeEgg(); this.fruit = { x: 0, y: 0, rot: 0, vy: 0, visible: false, rolling: false }; this.cam = { x: 700, y: 360, zoom: 1, shake: 0, bars: 0 };
     this.tweens = []; this.timers = []; this.fx = []; this.parts = []; this.cues = []; this.ci = 0; this.t = 0; this.hold = 0; this.line = null; this.bush = { shake: 0, glow: 0 }; this.title = null; this.dusk = 0; this.flash = 0; this.lineEnd = null; this.speakerId = null;
-    this.speed = { a: 0, t0: -9 }; this.waitDecision = false; this.choice = null;
+    this.speed = { a: 0, t0: -9 }; this.waitDecision = false; this.choice = null; this.props = { tracks: [], rune: { glow: 0.12 } }; this._camBase = null; this._mt = {}; if (this.bubbles === undefined) this.bubbles = false;
     for (const a of Object.values(this.actors)) { a.hidden = false; }
   }
   // ---------------------------------------------------------------- derleme
@@ -37,13 +37,25 @@ export class Player {
   compile() {
     let cursor = 0; this.cues = []; this.sceneMarks = [];
     for (const sc of this.ep.scenes) { this.sceneMarks.push({ id: sc.id, t: cursor }); const c = this._compileSteps(sc.steps, cursor); this.cues.push(...c.cues); cursor = c.end; }
-    this.cues.sort((a, b) => a.t - b.t); this.total = cursor;
+    this.cues.sort((a, b) => a.t - b.t); this.total = cursor; this._autoCam();
+  }
+  // Sürekli görsel devinim: açık kamera hareketi olmayan konuşma bölümlerine her ~4-5 sn'de bir otomatik kamera hareketi (zoom/pan) ekler.
+  _autoCam() {
+    const explicit = this.cues.filter((c) => c.type === 'do' && c.do === 'cam').map((c) => [c.t, c.t + (c.dur ?? 1)]);
+    const busy = (t) => explicit.some(([a, b]) => t >= a - 0.2 && t <= b + 0.2); let last = -9, k = 0; const add = [];
+    for (const c of this.cues) {
+      if (c.type === 'do' && c.do === 'cam') last = c.t;
+      if (c.type !== 'say') continue;
+      if (c.t - last >= 4.2 && !busy(c.t + 0.15)) { add.push({ t: c.t + 0.15, type: 'do', do: 'camAuto', k: k++, who: c.who, dur: Math.min(5.5, c.dur + 0.4) }); last = c.t; }
+    }
+    this.cues.push(...add); this.cues.sort((a, b) => a.t - b.t); this.autoCamCount = add.length;
   }
   // ---------------------------------------------------------------- kontrol
   async start() { await this.audio.unlock(); this.audio.music('happy'); this.state = 'playing'; this.last = performance.now(); cancelAnimationFrame(this.raf); this.raf = requestAnimationFrame(this._loop); this.ui.onState?.(this.state); }
   pause() { if (this.state !== 'playing') return; this.state = 'paused'; this.voice.pause(); this.audio.music('off'); this.ui.onState?.(this.state); }
   resume() { if (this.state !== 'paused') return; this.state = this.waitDecision ? 'decision' : 'playing'; this.voice.resume(); this.audio.music(this._musicMode || 'happy'); this.last = performance.now(); this.ui.onState?.(this.state); }
   toggle() { if (this.state === 'playing' || this.state === 'decision') this.pause(); else if (this.state === 'paused') this.resume(); }
+  async jumpTo(t) { this.voice.stop(); this.audio.music('off'); this.ui.onRestart?.(); await this.seek(Math.max(0, Math.min(t, this.total - 0.05))); if (this.state === 'decision') return; await this.start(); }
   async restart() { this.voice.stop(); this.audio.music('off'); this.reset(); this._applySetup(this.ep.initial || {}); this.compile(); this.ui.onRestart?.(); await this.start(); }
   setSubs(on) { this.subs = on; this.ui.onSubs?.(on); }
   // ---------------------------------------------------------------- ana döngü
@@ -81,7 +93,7 @@ export class Player {
   _endLine() { const h = this.line; if (!h) return; const a = this.actors[h.who]; this.voice.stop(); this.line = null; this.speakerId = null; a.mouth = 0; for (const k of ['wide', 'brow', 'lid']) this.tw(a, k, k === 'lid' && a.id === 'dubis' ? 0.3 : 0, 0.5); this.tw(a, 'smile', 0.4, 0.5); this.ui.onCaption?.(null); }
   _applySetup(s) {
     for (const [id, o] of Object.entries(s.actors || {})) { const a = this.actors[id]; if (!a) continue; a.x = o.x ?? a.x; a.y = o.y ?? groundY(a.x); a.facing = o.face ?? a.facing; a.hidden = !!o.hidden; a.hold = o.hold ?? a.hold; a.scale = o.scale ?? a.scale; }
-    if (s.egg) Object.assign(this.egg, s.egg); if (s.cam) Object.assign(this.cam, s.cam); if (s.fruit) Object.assign(this.fruit, s.fruit);
+    if (s.egg) Object.assign(this.egg, s.egg); if (s.cam) { Object.assign(this.cam, s.cam); this._camBase = { x: this.cam.x, y: this.cam.y, zoom: this.cam.zoom }; } if (s.fruit) Object.assign(this.fruit, s.fruit);
   }
   do_setup(c) { this._applySetup(c); }
   do_move(c) { const a = this.actors[c.who]; this.tw(a, 'x', c.x, c.dur ?? 1, c.ease || 'inOut'); if (c.face == null && Math.abs(c.x - a.x) > 8) a.facing = Math.sign(c.x - a.x) || a.facing; if (c.face != null) a.facing = c.face; if (c.y != null) this.tw(a, 'y', c.y, c.dur ?? 1); else this.later(c.dur ?? 1, () => { a.y = groundY(a.x); }); }
@@ -92,7 +104,15 @@ export class Player {
   do_hold(c) { this.actors[c.who].hold = c.item; }
   do_sfx(c) { this.audio.sfx(c.name); }
   do_music(c) { this._musicMode = c.mode; this.audio.music(c.mode); }
-  do_cam(c) { const d = c.dur ?? 1; if (c.x != null) this.tw(this.cam, 'x', c.x, d, c.ease || 'inOut'); if (c.y != null) this.tw(this.cam, 'y', c.y, d, c.ease || 'inOut'); if (c.zoom != null) this.tw(this.cam, 'zoom', c.zoom, d, c.ease || 'inOut'); if (c.bars != null) this.tw(this.cam, 'bars', c.bars, d); }
+  do_camAuto(c) {
+    const cam = this.cam, b = this._camBase || (this._camBase = { x: cam.x, y: cam.y, zoom: cam.zoom }); const sp = this.actors[c.who]; const sx = sp ? clamp((sp.x - b.x) * 0.4, -150, 150) : 0; const d = c.dur ?? 3;
+    const P = [() => [b.x + sx, b.y, b.zoom * 1.08], () => [b.x - 70, b.y, b.zoom * 1.02], () => [b.x, b.y, b.zoom * 0.97], () => [b.x + sx * 0.6, b.y - 22, b.zoom * 1.12], () => [b.x + 75, b.y + 14, b.zoom * 1.04]];
+    const [x, y, z] = P[c.k % P.length](); this.tw(cam, 'x', x, d, 'inOut'); this.tw(cam, 'y', y, d, 'inOut'); this.tw(cam, 'zoom', z, d, 'inOut');
+  }
+  do_prop(c) {
+    const pr = this.props; if (c.a === 'tracks') { pr.tracks = []; for (let i = 0; i < (c.n || 6); i++) { const u = i / Math.max(1, (c.n || 6) - 1); const x = c.x0 + (c.x1 - c.x0) * u; pr.tracks.push({ x, y: groundY(x) + 44 + (i % 2 ? 16 : -6), rot: (i % 2 ? 0.12 : -0.1), s: 0.8 + u * 0.35, t0: this.now + i * 0.28 }); this.later(i * 0.28, () => this.audio.sfx('tick')); } } else if (c.a === 'runeGlow') { this.tw(pr.rune, 'glow', c.v ?? 1, c.dur ?? 1, 'inOut'); }
+  }
+  do_cam(c) { { const b = this._camBase || (this._camBase = { x: this.cam.x, y: this.cam.y, zoom: this.cam.zoom }); if (c.x != null) b.x = c.x; if (c.y != null) b.y = c.y; if (c.zoom != null) b.zoom = c.zoom; } const d = c.dur ?? 1; if (c.x != null) this.tw(this.cam, 'x', c.x, d, c.ease || 'inOut'); if (c.y != null) this.tw(this.cam, 'y', c.y, d, c.ease || 'inOut'); if (c.zoom != null) this.tw(this.cam, 'zoom', c.zoom, d, c.ease || 'inOut'); if (c.bars != null) this.tw(this.cam, 'bars', c.bars, d); }
   do_shake(c) { this.cam.shake = c.amp ?? 14; this.tw(this.cam, 'shake', 0, c.dur ?? 0.5, 'out'); }
   do_flash(c) { this.flash = c.amp ?? 1; this.tw(this, 'flash', 0, c.dur ?? 0.4, 'out'); }
   do_speed(c) { this.speed = { a: c.amp ?? 1, t0: this.now, dur: c.dur ?? 0.8, ox: c.ox ?? 0.5, oy: c.oy ?? 0.5 }; }
@@ -152,6 +172,7 @@ export class Player {
   _updateActors(dt) {
     const sp = this.speakerId; for (const a of Object.values(this.actors)) {
       if (a._px === undefined) a._px = a.x; const v = Math.abs(a.x - a._px) / Math.max(dt, 1e-4); a._px = a.x; const target = clamp(v / 140); a.walk = lerp(a.walk, target, 0.25); a.phase += v * dt * 0.048;
+      { const m = (this._mt[a.id] ??= { n: 0.8 + Math.random() * 2 }); if (this.state === 'playing' && !a.hidden) { m.n -= dt; if (m.n < 0) { m.n = (sp === a.id ? 1.3 : 2.1) + Math.random() * 2.2; this._micro(a, sp === a.id); } } }
       a.blinkNext -= dt; if (a.blinkNext < 0) { a.blink = 1; a.blinkNext = 2 + Math.random() * 3.5; } a.blink = Math.max(0, a.blink - dt * 9);
       if (sp === a.id && this.line) { const lt = this.t - this.line.t0; const m = this.voice.mouth(this.line, lt); a.mouth = lerp(a.mouth, m, 0.55); } else if (a.id !== sp) a.mouth = lerp(a.mouth, 0, 0.3);
       if (!this._roll) a.y = a.y; if (Math.abs(a.x - a._px) < 0.01 && !this.tweens.some((w) => w.obj === a && w.key === 'y')) a.y = lerp(a.y, groundY(a.x), 0.2);
@@ -159,26 +180,53 @@ export class Player {
     const e = this.egg; if (this._roll) { const u = clamp((this.t - this._roll.t0) / this._roll.dur); e.rot = (e.x - this._roll.x0) * 0.021; e.y = groundY(e.x); } else if (e.visible && !this.tweens.some((w) => w.obj === e && w.key === 'x')) e.y = groundY(e.x); else e.y = groundY(e.x);
     e.glowPhase += 0; const fr = this.fruit; if (fr.visible && !this.tweens.some((w) => w.obj === fr && w.key === 'y')) fr.y = groundY(fr.x) + 36;
   }
+  // Karakter mikro-oyunu: konuşurken/dinlerken kaş, baş sallama, eğilme, zıplama, karın/gaga/kuyruk hareketleri (sürekli canlılık).
+  _micro(a, speaking) {
+    const f = a.facing, W2 = this.actors; const pick = (arr) => arr[(Math.random() * arr.length) | 0]; const kind = pick(speaking ? ['nod', 'brow', 'lean', 'hop', 'tilt', 'special'] : ['nod', 'brow', 'glance', 'tilt', 'special', 'hop']);
+    switch (kind) {
+      case 'nod': this.kf(a, 'tilt', [[0, 0], [0.14, 0.08], [0.14, -0.03], [0.2, 0]]); break;
+      case 'tilt': { const d = Math.random() < 0.5 ? 1 : -1; this.kf(a, 'tilt', [[0, 0], [0.3, 0.1 * d, 'out'], [0.9, 0.1 * d], [0.4, 0, 'inOut']]); break; }
+      case 'brow': { const b = a.brow; this.tw(a, 'brow', clamp(b + 0.55, -1, 1), 0.14, 'out'); this.later(0.8, () => this.tw(a, 'brow', b, 0.3)); break; }
+      case 'lean': this.kf(a, 'ox', [[0, 0], [0.3, 12 * f, 'out'], [0.5, 0, 'inOut']]); break;
+      case 'hop': this.kf(a, 'jump', [[0, 0], [0.12, 14, 'out'], [0.16, 0, 'in']]); break;
+      case 'glance': { const sp = this.speakerId && W2[this.speakerId]; if (sp) this.tw(a, 'lookX', clamp(Math.sign(sp.x - a.x) * f * 0.9, -1, 1), 0.2); this.later(1.2, () => this.tw(a, 'lookX', 0, 0.4)); break; }
+      case 'special': if (a.id === 'gugis') { this.tw(a, 'beak', 0.35, 0.12, 'out'); this.later(0.25, () => this.tw(a, 'beak', 0, 0.25)); } else if (a.id === 'dubis') { this.kf(a, 'sy', [[0, 1], [0.2, 1.05, 'out'], [0.25, 1, 'inOut']]); } else { this.kf(a, 'jump', [[0, 0], [0.1, 10, 'out'], [0.12, 0, 'in'], [0.1, 8, 'out'], [0.12, 0, 'in']]); } break;
+    }
+  }
   _updateParts(dt) { for (let i = this.parts.length - 1; i >= 0; i--) { const p = this.parts[i]; p.life += dt; if (p.life > p.max) { this.parts.splice(i, 1); continue; } p.vy += (p.kind === 'confetti' ? 520 : 260) * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 0.985; p.rot += p.vr * dt; } for (let i = this.fx.length - 1; i >= 0; i--) if (this.now - this.fx[i].t0 > this.fx[i].dur) this.fx.splice(i, 1); }
   // ---------------------------------------------------------------- çizim
   drawFrame() {
     const ctx = this.ctx, k = this.k; ctx.setTransform(k, 0, 0, k, 0, 0); ctx.clearRect(0, 0, W, H); const now = this.now, cam = this.cam;
-    const sx = cam.shake ? (Math.random() - 0.5) * cam.shake : 0, sy = cam.shake ? (Math.random() - 0.5) * cam.shake : 0; const camLeft = cam.x - W / 2 / cam.zoom;
+    const sx = cam.shake ? (Math.random() - 0.5) * cam.shake : 0, sy = cam.shake ? (Math.random() - 0.5) * cam.shake : 0;
+    const cv = (this._cv = { x: cam.x + Math.sin(now * 0.45) * 7 + Math.sin(now * 1.1) * 2.5, y: cam.y + Math.cos(now * 0.38) * 5, zoom: cam.zoom * (1 + Math.sin(now * 0.3) * 0.006) }); const camLeft = cv.x - W / 2 / cv.zoom;
     ctx.save(); ctx.translate(sx, sy); this.bg.drawBack(ctx, camLeft, now);
-    ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(cam.zoom, cam.zoom); ctx.translate(-cam.x, -cam.y);
-    this.bg.drawGround(ctx); this.bg.drawBush(ctx, now, this.bush.shake, this.bush.glow);
+    ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(cv.zoom, cv.zoom); ctx.translate(-cv.x, -cv.y);
+    this.bg.drawGround(ctx); this.bg.drawBush(ctx, now, this.bush.shake, this.bush.glow); this._drawProps(ctx, now);
     const list = [...Object.values(this.actors).map((a) => ({ y: a.y, d: () => drawActor(ctx, a, now) })), { y: this.egg.y + 1, d: () => drawEgg(ctx, this.egg, now) }, { y: this.fruit.y, d: () => drawFruit(ctx, this.fruit) }].sort((a, b) => a.y - b.y); for (const it of list) it.d();
     for (const a of Object.values(this.actors)) drawEmo(ctx, a, now, now); this._drawParts(ctx); this._drawWorldFx(ctx, now);
     ctx.restore(); this.bg.drawFront(ctx, camLeft, now); this.bg.drawFx(ctx, camLeft, now); ctx.restore(); this._drawDusk(ctx);
     this._drawSpeed(ctx, now); if (this.flash > 0.01) { ctx.fillStyle = `rgba(255,255,255,${this.flash})`; ctx.fillRect(0, 0, W, H); }
     this._drawVignette(ctx); if (cam.bars > 0.01) { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, cam.bars * 80); ctx.fillRect(0, H - cam.bars * 80, W, cam.bars * 80); }
-    this._drawTitle(ctx, now); this._drawScreenFx(ctx, now);
+    if (this.bubbles) this._drawBubble(ctx); this._drawTitle(ctx, now); this._drawScreenFx(ctx, now);
+  }
+  _drawProps(ctx, now) {
+    const pr = this.props, rg = pr.rune.glow; const rx = 1800, ry = groundY(rx) - 4;
+    // parlayan işaretli taş (sahne dekoru; işaretler ipucu sahnesinde parlar)
+    ctx.save(); ctx.translate(rx, ry); ctx.beginPath(); ctx.moveTo(-84, 36); ctx.bezierCurveTo(-98, -60, -50, -170, 6, -176); ctx.bezierCurveTo(70, -170, 104, -70, 90, 36); ctx.closePath(); ctx.fillStyle = '#a8a5bd'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = OUT; ctx.stroke();
+    ctx.fillStyle = 'rgba(255,255,255,.22)'; ctx.beginPath(); ctx.moveTo(-60, -60); ctx.bezierCurveTo(-60, -120, -20, -160, 6, -160); ctx.lineTo(-10, -60); ctx.closePath(); ctx.fill();
+    const a = clamp(0.3 + 0.7 * rg + Math.sin(now * 3) * 0.08 * rg); ctx.save(); ctx.globalAlpha = a; ctx.strokeStyle = rg > 0.5 ? '#7bf5e0' : '#8fb6c9'; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+    ctx.beginPath(); ctx.arc(-8, -108, 24, 0, TAU); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-38, -56); ctx.lineTo(-8, -86 + 4); ctx.lineTo(24, -56); ctx.closePath(); ctx.stroke(); ctx.beginPath(); ctx.moveTo(-30, -30); ctx.quadraticCurveTo(-14, -48, 0, -30); ctx.quadraticCurveTo(14, -12, 30, -30); ctx.stroke(); ctx.restore();
+    ctx.restore(); if (rg > 0.05) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const g = ctx.createRadialGradient(rx - 8, ry - 90, 0, rx - 8, ry - 90, 190); g.addColorStop(0, `rgba(120,255,230,${0.4 * rg})`); g.addColorStop(1, 'rgba(120,255,230,0)'); ctx.fillStyle = g; ctx.fillRect(rx - 220, ry - 290, 440, 400); ctx.restore(); }
+    // dev ayak izleri
+    for (const f of pr.tracks) { const u = clamp((now - f.t0) / 0.35); if (u <= 0) continue; ctx.save(); ctx.translate(f.x, f.y); ctx.rotate(f.rot); ctx.scale(f.s * (0.6 + 0.4 * u), f.s * (0.6 + 0.4 * u) * 0.55); ctx.globalAlpha = u * 0.9;
+      ctx.fillStyle = 'rgba(86,58,34,.75)'; ell(ctx, 0, 0, 34, 28); ctx.fill(); for (const [dx, dy, r] of [[-30, -30, -0.5], [0, -42, 0], [30, -30, 0.5]]) { ctx.save(); ctx.translate(dx, dy); ctx.rotate(r); ell(ctx, 0, 0, 12, 22); ctx.fill(); ctx.restore(); }
+      if (rg > 0.3) { ctx.strokeStyle = `rgba(130,255,230,${0.5 * rg})`; ctx.lineWidth = 5; ell(ctx, 0, 0, 36, 30); ctx.stroke(); } ctx.restore(); }
   }
   _drawDusk(ctx) {
     const d = this.dusk || 0; if (d < 0.01) return; ctx.save(); ctx.globalCompositeOperation = 'multiply'; const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, `rgba(${255 - 185 * d | 0},${255 - 170 * d | 0},${255 - 85 * d | 0},1)`); g.addColorStop(1, `rgba(${255 - 140 * d | 0},${255 - 150 * d | 0},${255 - 100 * d | 0},1)`); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
     const e = this.egg; if (e.visible && e.glow > 0.05) { const p = this.w2s(e.x, e.y - 60 - (e.hop || 0)); ctx.save(); ctx.globalCompositeOperation = 'lighter'; const r = 260 * this.cam.zoom; const rg = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, r); rg.addColorStop(0, `rgba(190,255,235,${0.55 * e.glow * Math.min(1, d + 0.3)})`); rg.addColorStop(1, 'rgba(190,255,235,0)'); ctx.fillStyle = rg; ctx.fillRect(p.x - r, p.y - r, r * 2, r * 2); ctx.restore(); }
   }
-  w2s(x, y) { const c = this.cam; return { x: (x - c.x) * c.zoom + W / 2, y: (y - c.y) * c.zoom + H / 2 }; }
+  w2s(x, y) { const c = this._cv || this.cam; return { x: (x - c.x) * c.zoom + W / 2, y: (y - c.y) * c.zoom + H / 2 }; }
   _drawParts(ctx) { for (const p of this.parts) { const al = clamp(1 - p.life / p.max); ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.globalAlpha = al; if (p.kind === 'confetti') { ctx.fillStyle = p.col; ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2); } else { star(ctx, 0, 0, p.size, 0, 4, 0.3); ctx.fillStyle = p.col; ctx.fill(); } ctx.restore(); } }
   _drawWorldFx(ctx, now) { for (const f of this.fx) if (f.type === 'text' && f.world) this._drawText(ctx, f, now); }
   _drawScreenFx(ctx, now) { for (const f of this.fx) if (f.type === 'text' && !f.world) this._drawText(ctx, f, now); }
