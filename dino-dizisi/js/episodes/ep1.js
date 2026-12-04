@@ -134,10 +134,10 @@ export default {
     f13: { who: 'dubis', text: 'Şimdi ne yapacağız?!', emo: 'panic' },
     f14: { who: 'minis', text: 'Işık çok güçlü! Gözlerim kamaştı!', emo: 'panic' },
     f15: { who: 'gugis', text: 'Hemen karar vermemiz lazım!', emo: 'panic' },
-    f16: { who: 'minis', text: 'Çabuk karar verin! Kurcalayalım mı, yoksa mağaraya mı taşıyalım?', emo: 'panic' },
+    f16: { who: 'minis', text: 'Çabuk karar verin! Yumurtayı açıp içine mi bakalım, yoksa parlayan izleri takip edip kaynağını mı bulalım?', emo: 'panic' },
     // ---- SONUÇLAR
-    ca: { who: 'minis', text: 'Tamam, öyle yapıyoruz! Hadi dokunalım!', emo: 'excited' },
-    cb: { who: 'gugis', text: 'Mantıklı. Önce güvenli mağaraya taşıyoruz.', emo: 'smug' },
+    ca: { who: 'minis', text: 'Tamam, hemen açıyoruz! İçinde ne var görelim!', emo: 'excited' },
+    cb: { who: 'gugis', text: 'Mantıklı. Önce izleri takip edip kaynağını bulalım!', emo: 'smug' },
   },
   scenes: [
     { id: 'hook', title: 'Hook', steps: [   // ---- HOOK (ilk 3-5 sn): çalı sallanır, parıltılı yumurta fırlar, üçlü panikler
@@ -242,17 +242,17 @@ export default {
   // ---- FİNAL: iki karar + CTA
   decision: {
     title: 'Ne yapalım?', cta: 'Karar senin! Seçimini yap ve yorumlara A ya da B yaz — en çok oy alan seçenek 2. Bölüm’de gerçek olacak!',
-    options: [ { key: 'A', label: 'Yumurtayı hemen kurcala!', hint: 'Miniş zaten parmaklarını ovuşturuyor…' }, { key: 'B', label: 'Yumurtayı güvenli mağaraya taşı!', hint: 'Gugiş’e göre bu çok daha mantıklı…' } ],
+    options: [ { key: 'A', label: 'Yumurtayı açıp içine bak!', hint: 'Miniş zaten parmaklarını ovuşturuyor…' }, { key: 'B', label: 'Parlayan izleri takip edip kaynağını bul!', hint: 'Gugiş’e göre bu çok daha mantıklı…' } ],
     copy: (k, o) => `Dino Üçlüsü 1. Bölüm — Ben ${k} seçtim: ${o.label} 🥚`,
   },
   outcomes: {
-    A: { label: 'Yumurtayı hemen kurcala!', music: 'happy', steps: [
+    A: { label: 'Yumurtayı açıp içine bak!', music: 'happy', steps: [
       egg('shake', { amp: 3, dur: 1 }), mv('minis', 1985, 0.7, { ease: 'out' }), act('minis', 'arm', { v: 1, dur: 1.5, at: 0.3 }), say('ca', { at: 0.2 }),
       egg('burst', { n: 90, kind: 'confetti', at: 0.2 }), { do: 'shake', amp: 16, dur: 0.6, at: 0.2 }, act('dubis', 'jump', { h: 70, at: 0.2 }), act('gugis', 'scare', { at: 0.2 }), wait(1.8) ],
-      title: 'Seçimin kaydedildi: Yumurtayı hemen kurcala!', next: '2. Bölüm Önizleme — “Çat! İçinden Ne Çıktı?”', teaser: 'Parıltılı kabuk dağıldı, mağaranın içinden minik bir silüet üçlüye bakıyor… Ve nedense Dubiş’in meyvesini koklamaya başladı!' },
-    B: { label: 'Yumurtayı güvenli mağaraya taşı!', music: 'mystery', steps: [
+      title: 'Seçimin kaydedildi: Yumurtayı açıp içine bak!', next: '2. Bölüm Önizleme — “Çat! İçinden Ne Çıktı?”', teaser: 'Parıltılı kabuk dağıldı, mağaranın içinden minik bir silüet üçlüye bakıyor… Ve nedense Dubiş’in meyvesini koklamaya başladı!' },
+    B: { label: 'Parlayan izleri takip edip kaynağını bul!', music: 'mystery', steps: [
       say('cb', { at: 0.1 }), egg('moveTo', { x: 2170, dur: 3.0, at: 0.4 }), mv('minis', 2080, 2.8, { at: 0.4 }), mv('gugis', 1930, 3.0, { at: 0.4 }), mv('dubis', 1770, 3.2, { at: 0.4 }),
       cam({ x: 2090, zoom: 1.25, dur: 3, at: 0.4 }), egg('glow', { v: 1, dur: 1.5, at: 1 }), wait(2.4) ],
-      title: 'Seçimin kaydedildi: Yumurtayı güvenli mağaraya taşı!', next: '2. Bölüm Önizleme — “Mağaranın Parlayan Sırrı”', teaser: 'Mağaranın duvarlarındaki kristaller yumurtayla birlikte aynı ritimde yanıp sönüyor… Ve derinlerden kimin ayak sesleri geliyor?' },
+      title: 'Seçimin kaydedildi: Parlayan izleri takip edip kaynağını bul!', next: '2. Bölüm Önizleme — “İzlerin Ucundaki Sır”', teaser: 'Parlayan izler mağaranın derinliklerinde kristal bir kapıya çıkıyor… Ve kapının ardından kimin nefes sesi geliyor?' },
   },
 };
