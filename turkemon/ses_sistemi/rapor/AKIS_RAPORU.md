@@ -30,3 +30,11 @@ Yeni ses ÜRETİLMEDİ. Ediz/Ege/Tuğ ses kimlikleri, referanslar ve tonlar ayn�
 ## Yapılamayanlar (dürüst)
 - Chatterbox'ın kendi ürettiği hece kopukluğunu/yapay vurgusunu yeniden üretmeden gideremem; bunun için yeni üretim gerekir ve onayını bekliyorum.
 - Fısıltı satırları yapay fısıltı olduğu için işlem sınırlı.
+
+## v3 – hedefli yeniden üretim (7 şüpheli replik)
+Whisper kontrolü (v3 aracındaki bir hata yüzünden başta boş dönüyordu; düzeltildi) ile 7 replik v2-önce / v2-düzenli / v3-yeni karşılaştırıldı (`rapor/v3_karsilastirma.json`).
+- **v3 net daha iyi:** `ege_panik` (WER 0.50→0.00), `s01` (0.80/1.00→0.40) → karma sete alındı (`kutuphane/diyalog_v3_karma`, düzenli: `diyalog_v3_duzenli`).
+- **Eşit:** ege_utanc, tug_isteksiz_kabul, s07 → v2-düzenli kalır.
+- **v3 daha kötü:** ediz_heyecan ("Pashardık", çok hızlı), tug_meydan (kelime yutulmuş) → v3 kullanılmadı.
+- Sahne: `cikti/v3/v3_sahne_3_karakter_duzenli.mp3` (48.9 sn). Hiçbir orijinal dosya değiştirilmedi.
+- Not: Whisper yalnızca anlaşılırlığı ölçer; doğallığa kulak karar verir.

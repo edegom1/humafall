@@ -3,7 +3,7 @@
 (tepki aralığı 0.08-0.25 sn; bölme için eksi ofset). Efektler/Közi sesleri replik olaylarına bağlanır. Aynı replikler, aynı sıra, aynı müzik/efekt seti.
 Kullanım: sahne_kur.py <diyalog_klasörü_kodu: d|D> <çıktı.json>"""
 import sys, json, soundfile as sf, os
-D = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); K = D + "/kutuphane/"; kind = sys.argv[1]; folder = "diyalog" if kind == "d" else "diyalog_duzenli"
+D = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); K = D + "/kutuphane/"; kind = sys.argv[1]; folder = {"d":"diyalog","D":"diyalog_duzenli","V":"diyalog_v3_duzenli"}[kind]
 def dur(who, id_): y, sr = sf.read(f"{K}{folder}/{who}/v2_{id_}.wav"); return len(y) / sr
 def sd(path):
     y, sr = sf.read(K + path); return len(y) / sr

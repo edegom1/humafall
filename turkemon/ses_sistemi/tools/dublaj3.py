@@ -20,7 +20,7 @@ def hareket(y, sr):
 def uzun_bosluk(f, asr):
     """kelime İÇİ >100 ms boşluk sayısı + kelime arası >300 ms sayısı (Whisper kelime sınırlarıyla)."""
     y, sr = sf.read(f); y = y if y.ndim == 1 else y.mean(1); hop = int(sr * 0.01); rms = np.array([np.sqrt(np.mean(y[i:i + hop] ** 2)) for i in range(0, len(y) - hop, hop)]); v = rms > max(np.percentile(rms, 95) * 0.03, 1e-4); idx = np.where(v)[0]
-    segs, _ = asr.transcribe(load16(f), language="tr", beam_size=5, word_timestamps=True, condition_on_previous_text=False); words = [(w.start, w.end) for s in segs for w in s.words]; txt = " ".join(w.word.strip() for s in segs for w in s.words)
+    segs, _ = asr.transcribe(load16(f), language="tr", beam_size=5, word_timestamps=True, condition_on_previous_text=False); segs = list(segs); words = [(w.start, w.end) for s in segs for w in s.words]; txt = " ".join(w.word.strip() for s in segs for w in s.words)
     ic = ar = 0; c = 0; s0 = 0
     for i in range(idx[0], idx[-1] + 1):
         if not v[i]:

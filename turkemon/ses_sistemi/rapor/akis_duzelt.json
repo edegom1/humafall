@@ -100,14 +100,14 @@
   "unlu_sn": 2.8
  },
  "ege_panik": {
-  "once": 3.68,
-  "sonra": 3.41,
-  "kelime_ici_birlesti": 0,
-  "aralik_sikistirilan": 3,
-  "kisalan_sn": 0.13,
+  "once": 2.94,
+  "sonra": 2.7,
+  "kelime_ici_birlesti": 1,
+  "aralik_sikistirilan": 0,
+  "kisalan_sn": 0.23,
   "nefes_kisildi": 0,
-  "tempo": 1.03,
-  "unlu_sn": 3.7
+  "tempo": 1.0,
+  "unlu_sn": 4.8
  },
  "ege_saskin": {
   "once": 6.1,
@@ -140,14 +140,14 @@
   "unlu_sn": 2.3
  },
  "s01": {
-  "once": 5.0,
-  "sonra": 4.63,
+  "once": 3.75,
+  "sonra": 3.54,
   "kelime_ici_birlesti": 0,
-  "aralik_sikistirilan": 4,
-  "kisalan_sn": 0.2,
+  "aralik_sikistirilan": 1,
+  "kisalan_sn": 0.07,
   "nefes_kisildi": 0,
   "tempo": 1.03,
-  "unlu_sn": 2.9
+  "unlu_sn": 3.8
  },
  "s04": {
   "once": 2.59,
@@ -161,13 +161,13 @@
  },
  "s06": {
   "once": 3.52,
-  "sonra": 3.12,
-  "kelime_ici_birlesti": 1,
-  "aralik_sikistirilan": 1,
-  "kisalan_sn": 0.38,
+  "sonra": 3.03,
+  "kelime_ici_birlesti": 2,
+  "aralik_sikistirilan": 0,
+  "kisalan_sn": 0.47,
   "nefes_kisildi": 0,
   "tempo": 1.0,
-  "unlu_sn": 3.9
+  "unlu_sn": 4.0
  },
  "tug_ciddi": {
   "once": 2.8,
