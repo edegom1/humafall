@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#fdf6e3"><canvas id=c width=1700 height=900></canvas><script type=module>
+import { drawAlp } from '/engine/alp.js';
+const c = document.getElementById('c').getContext('2d'); c.fillStyle = '#e8f0ff'; c.fillRect(0, 0, 1700, 900);
+const poses = [
+ { face: 1, byaw: 1, head: { yaw: 0, mouth: 'closed' } },
+ { face: 1, byaw: 0.5, head: { yaw: 0.6, mouth: 'A' }, lean: 0.03 },
+ { face: 1, byaw: 0.05, head: { yaw: 1.05, mouth: 'E' }, hip: [{ a: 0.6, k: 0.2 }, { a: -0.5, k: 0.9 }], arm: [{ a: -0.6, e: 0.9 }, { a: 0.7, e: 0.6 }], lean: 0.12, scarf: 0.8 },
+ { face: 1, byaw: 1, head: { yaw: 3.14 } }];
+poses.forEach((p, i) => { c.save(); c.translate(220 + i * 420, 840); c.scale(1.2, 1.2); drawAlp(c, p); c.restore(); });
+window.__done = true;</script>

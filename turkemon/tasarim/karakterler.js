@@ -77,5 +77,5 @@ export const bozkul = (c, x, y, s = 1) => cel(c, (a, ox, oy) => _bozkul(a, ox, o
 export const nazarcik = (c, x, y, s = 1) => cel(c, (a, ox, oy) => _nazarcik(a, ox, oy, s), x, y, s);
 export const bacali = (c, x, y, s = 1) => cel(c, (a, ox, oy) => _bacali(a, ox, oy, s), x, y, s);
 export const karakonc = (c, x, y, s = 1) => cel(c, (a, ox, oy) => _karakonc(a, ox, oy, s), x, y, s);
-export const HUMANS = [['ALP', alp, 'Kahraman · 11 · Közi\'nin eğitmeni'], ['EFE', efe, 'Komik arkadaş · 11 · sakar ama kalpli'], ['TUĞ', tug, 'Rakip · 12 · sakin ve iddialı']];
+export const HUMANS = [['EDİZ', alp, 'Kahraman · 11 · Közi\'nin eğitmeni'], ['EGE', efe, 'Komik arkadaş · 11 · sakar ama kalpli'], ['TUĞ', tug, 'Rakip · 12 · sakin ve iddialı']];
 export const CREATURES = [['Közi', kozi, 'Ateş', 'Köz kuyruklu tilki yavrusu'], ['Damlu', damlu, 'Su', 'Damla gövdeli su kedisi'], ['Filiz', filiz, 'Orman', 'Tomurcuklu lale-kulaklı geyik'], ['Şimşi', simsi, 'Elektrik', 'Statik bulut kuzu'], ['Bozkul', bozkul, 'Buz', 'Kristal kürklü bozkurt yavrusu'], ['Nazarcık', nazarcik, 'Işık', 'Kanatlı göz boncuğu'], ['Bacalı', bacali, 'Toprak', 'Peri bacası şapkalı cüce'], ['Karakonç', karakonc, 'Gölge', 'Sisten utangaç hayalet']];

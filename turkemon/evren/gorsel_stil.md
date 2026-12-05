@@ -7,7 +7,7 @@
 - **Cel shading:** tek tonlu sert gölge bandı (sağ-alt), ışık kenarı (sol-üst); yumuşak gradyan yok. Uygulandı: `tasarim/karakterler.js → cel()`.
 - Doygun, sınırlı palet: karakter başına 3 ana renk + 1 vurgu; element renkleri sabit.
 - **Gözler:** iri, dikey oval; kalın üst kirpik çizgisi, gradyanlı iris, koyu gözbebeği, çift parlama (büyük + küçük). Duygu = göz şekli (şaşkın: büyür, kızgın: kaş+alt göz kapağı, mutlu: kavis, üzgün: parlama titrer).
-- Oranlar kilitli (Alp 3,5 • Efe 3 • Tuğ 4 baş boyu); yüz/saç/kıyafet değişmez.
+- Oranlar kilitli (Ediz 3,5 • Ege 3 • Tuğ 4 baş boyu); yüz/saç/kıyafet değişmez.
 - Arka planlar: anime stüdyo arka plan stili (katmanlı gökyüzü, bulut, dağ, yaprak ışık demetleri, tuşeli doku), karakterden bir ton doygunluk düşük, aynı kontur mantığı.
 
 ## Hareket dili (2D anime mantığı)

@@ -24,4 +24,4 @@ Ateş • Su • Toprak • Hava • Elektrik • Buz • Orman • Gölge • I
 - Şiddet yok: savaşlar "gösteri düellosu" gibi; yenilen Türkemon "dinlenir", kimse yaralanmaz.
 
 ## Sezon 1 ana yayı (20 bölüm)
-B1 İlk Türkemonum! → B2–5 Pınarova (ilk Ahit) → B6–9 Bacalık Vadisi → B10 Dönüm bölümü (gizem: Alp'in taşı neden farklı?) → B11–14 Pamukbasamak → B15–18 Kızıltepe → B19 Gölge Kurultayı'nın planı → B20 Yıldız Kurultayı (final, Efsanevi uyanır, sezon 2 kancası).
+B1 İlk Türkemonum! → B2–5 Pınarova (ilk Ahit) → B6–9 Bacalık Vadisi → B10 Dönüm bölümü (gizem: Ediz'in taşı neden farklı?) → B11–14 Pamukbasamak → B15–18 Kızıltepe → B19 Gölge Kurultayı'nın planı → B20 Yıldız Kurultayı (final, Efsanevi uyanır, sezon 2 kancası).

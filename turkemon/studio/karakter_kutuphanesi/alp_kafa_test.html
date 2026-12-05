@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#fdf6e3"><canvas id=c width=1600 height=900></canvas><script type=module>
+import { drawHead } from '/engine/alp.js';
+const c = document.getElementById('c').getContext('2d'); c.fillStyle = '#e8f0ff'; c.fillRect(0, 0, 1600, 900);
+const V = [[0, 'neutral', 'closed'], [0.62, 'neutral', 'A'], [1.25, 'neutral', 'E'], [3.14, 'neutral', 'closed'], [0, 'surprised', 'O'], [-0.62, 'angry', 'I'], [0, 'sad', 'U'], [0.62, 'neutral', 'open']];
+V.forEach(([yaw, emo, mouth], i) => { c.save(); c.translate(200 + (i % 4) * 400, 230 + Math.floor(i / 4) * 430); c.scale(3, 3); drawHead(c, { yaw, emo, mouth, sway: 0.03 }); c.restore(); });
+window.__done = true;</script>
