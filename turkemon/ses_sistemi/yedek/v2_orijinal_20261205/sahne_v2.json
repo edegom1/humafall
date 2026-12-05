@@ -1,0 +1,299 @@
+{
+ "sure": 58,
+ "olaylar": [
+  {
+   "k": "o",
+   "id": "ruzgar",
+   "t": 0,
+   "sure": 58,
+   "dongu": 1,
+   "db": -26,
+   "fo": 2
+  },
+  {
+   "k": "o",
+   "id": "yaprak_hisirti",
+   "t": 0,
+   "sure": 58,
+   "dongu": 1,
+   "db": -24,
+   "fo": 2
+  },
+  {
+   "k": "m",
+   "id": "macera",
+   "t": 0,
+   "sure": 12,
+   "db": -17,
+   "fi": 1.5,
+   "fo": 2.5
+  },
+  {
+   "k": "s",
+   "id": "kosu",
+   "t": 0.2,
+   "db": -12,
+   "pan": 0.5
+  },
+  {
+   "k": "d",
+   "who": "ege",
+   "id": "v2_s01",
+   "t": 1.2,
+   "pan": 0.45
+  },
+  {
+   "k": "d",
+   "who": "ediz",
+   "id": "v2_s02",
+   "t": 5.9,
+   "pan": -0.3
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "mutlu",
+   "t": 8.4,
+   "db": -3,
+   "pan": -0.5
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 10.5,
+   "sure": 14,
+   "db": -19,
+   "fi": 2.0,
+   "fo": 2.5
+  },
+  {
+   "k": "s",
+   "id": "homurtu",
+   "t": 11.4,
+   "db": -9,
+   "pan": 0.1
+  },
+  {
+   "k": "d",
+   "who": "ediz",
+   "id": "v2_s03",
+   "t": 9.8,
+   "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "darbe",
+   "t": 12.9,
+   "db": -17
+  },
+  {
+   "k": "d",
+   "who": "ege",
+   "id": "v2_s04",
+   "t": 14.9,
+   "pan": 0.5
+  },
+  {
+   "k": "d",
+   "who": "ediz",
+   "id": "v2_s05",
+   "t": 17.2,
+   "pan": -0.3
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "korku",
+   "t": 46.8,
+   "db": -3,
+   "pan": -0.5
+  },
+  {
+   "k": "d",
+   "who": "ege",
+   "id": "v2_s06",
+   "t": 19.4,
+   "pan": 0.45
+  },
+  {
+   "k": "y",
+   "who": "bacali",
+   "id": "isim",
+   "t": 22.2,
+   "pan": 0.7,
+   "db": -2
+  },
+  {
+   "k": "m",
+   "id": "tehlike",
+   "t": 21.0,
+   "sure": 6,
+   "db": -18,
+   "fi": 1.5,
+   "fo": 1.5
+  },
+  {
+   "k": "y",
+   "who": "bacali",
+   "id": "saldiri_oncesi",
+   "t": 22.9,
+   "pan": 0.7,
+   "db": -3
+  },
+  {
+   "k": "s",
+   "id": "carpisma_tas",
+   "t": 24.0,
+   "db": -8,
+   "pan": 0.5
+  },
+  {
+   "k": "m",
+   "id": "mucadele",
+   "t": 24.2,
+   "sure": 9,
+   "db": -17,
+   "fi": 0.4,
+   "fo": 2.0
+  },
+  {
+   "k": "d",
+   "who": "ediz",
+   "id": "v2_s07",
+   "t": 25.4,
+   "pan": -0.2
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "saldiri_oncesi",
+   "t": 26.0,
+   "db": -4,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "guc_biriktirme",
+   "t": 26.6,
+   "db": -8,
+   "pan": -0.4
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "guc",
+   "t": 27.7,
+   "db": -4,
+   "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "saldiri_firlatma",
+   "t": 28.7,
+   "db": -8,
+   "pan": 0.2
+  },
+  {
+   "k": "s",
+   "id": "patlama",
+   "t": 29.3,
+   "db": -6,
+   "pan": 0.6
+  },
+  {
+   "k": "s",
+   "id": "ates_puskurme",
+   "t": 29.3,
+   "db": -14,
+   "pan": 0.5
+  },
+  {
+   "k": "d",
+   "who": "ediz",
+   "id": "v2_ediz_heyecan",
+   "t": 31.6,
+   "pan": -0.3
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "mutlu",
+   "t": 32.0,
+   "db": -4,
+   "pan": -0.5
+  },
+  {
+   "k": "m",
+   "id": "zafer",
+   "t": 31.5,
+   "sure": 8,
+   "db": -18,
+   "fi": 0.8,
+   "fo": 2.0
+  },
+  {
+   "k": "s",
+   "id": "zafer_zili",
+   "t": 31.0,
+   "db": -14
+  },
+  {
+   "k": "d",
+   "who": "ege",
+   "id": "v2_ege_sevinc",
+   "t": 35.0,
+   "pan": 0.45
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 39.0,
+   "sure": 16,
+   "db": -20,
+   "fi": 2.0,
+   "fo": 3.0
+  },
+  {
+   "k": "d",
+   "who": "tug",
+   "id": "v2_tug_rekabet",
+   "t": 39.8,
+   "pan": 0.1
+  },
+  {
+   "k": "s",
+   "id": "ayak_toprak",
+   "t": 39.3,
+   "db": -14,
+   "pan": 0.3
+  },
+  {
+   "k": "d",
+   "who": "tug",
+   "id": "v2_tug_ciddi",
+   "t": 44.6,
+   "pan": 0.1
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "korku",
+   "t": 44.0,
+   "db": -4,
+   "pan": -0.5
+  },
+  {
+   "k": "d",
+   "who": "ediz",
+   "id": "v2_ediz_sefkat",
+   "t": 48.2,
+   "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "gizem_yankisi",
+   "t": 50.5,
+   "db": -18
+  }
+ ]
+}

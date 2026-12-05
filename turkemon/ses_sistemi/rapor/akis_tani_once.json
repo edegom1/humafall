@@ -1,0 +1,200 @@
+{
+ "ediz_endise": {
+  "sure": 5.32,
+  "kelime_ici": 2,
+  "kelime_arasi": 4,
+  "dijital0": 0.12,
+  "artikulasyon": 4.4,
+  "konusma_orani": 0.77,
+  "metin": "Bir dakika, orada bir şey mi var? Kızı, sen de gördün mü?"
+ },
+ "ediz_heyecan": {
+  "sure": 5.03,
+  "kelime_ici": 2,
+  "kelime_arasi": 2,
+  "dijital0": 0.06,
+  "artikulasyon": 2.3,
+  "konusma_orani": 0.8,
+  "metin": "Başardık. Közü. Başardık ya."
+ },
+ "ediz_kararli": {
+  "sure": 3.64,
+  "kelime_ici": 2,
+  "kelime_arasi": 3,
+  "dijital0": 0.07,
+  "artikulasyon": 4.0,
+  "konusma_orani": 0.76,
+  "metin": "Pes yok. Hadi közi, göster kendini."
+ },
+ "ediz_saskin": {
+  "sure": 2.1,
+  "kelime_ici": 2,
+  "kelime_arasi": 0,
+  "dijital0": 0.11,
+  "artikulasyon": 5.2,
+  "konusma_orani": 0.85,
+  "metin": "Vay be bunu nasıl yaptın sen?"
+ },
+ "ediz_sefkat": {
+  "sure": 5.38,
+  "kelime_ici": 1,
+  "kelime_arasi": 5,
+  "dijital0": 0.06,
+  "artikulasyon": 3.3,
+  "konusma_orani": 0.63,
+  "metin": "Tamam, tamam. Korkma, ben buradayım."
+ },
+ "s02": {
+  "sure": 2.5,
+  "kelime_ici": 1,
+  "kelime_arasi": 1,
+  "dijital0": 0.08,
+  "artikulasyon": 6.3,
+  "konusma_orani": 0.84,
+  "metin": "Yine mi ege, daha yeni yola çıktık."
+ },
+ "s03": {
+  "sure": 5.88,
+  "kelime_ici": 0,
+  "kelime_arasi": 5,
+  "dijital0": 0.12,
+  "artikulasyon": 0.0,
+  "konusma_orani": 0.77,
+  "metin": ""
+ },
+ "s05": {
+  "sure": 2.01,
+  "kelime_ici": 1,
+  "kelime_arasi": 1,
+  "dijital0": 0.11,
+  "artikulasyon": 1.9,
+  "konusma_orani": 0.83,
+  "metin": "Altyazı M .K."
+ },
+ "s07": {
+  "sure": 4.22,
+  "kelime_ici": 2,
+  "kelime_arasi": 5,
+  "dijital0": 0.05,
+  "artikulasyon": 3.1,
+  "konusma_orani": 0.69,
+  "metin": "Çözü şimdi Kıvılcım dansı."
+ },
+ "ege_komik": {
+  "sure": 6.78,
+  "kelime_ici": 3,
+  "kelime_arasi": 5,
+  "dijital0": 0.05,
+  "artikulasyon": 3.8,
+  "konusma_orani": 0.81,
+  "metin": "Ben mi korkuyorum? Ha ha ha! Yok ya! Dizlerim sadece dans ediyor."
+ },
+ "ege_panik": {
+  "sure": 3.68,
+  "kelime_ici": 0,
+  "kelime_arasi": 5,
+  "dijital0": 0.08,
+  "artikulasyon": 4.4,
+  "konusma_orani": 0.82,
+  "metin": "Aaa! Edis! Alkana bak! Alkana bak!"
+ },
+ "ege_saskin": {
+  "sure": 6.1,
+  "kelime_ici": 1,
+  "kelime_arasi": 3,
+  "dijital0": 0.09,
+  "artikulasyon": 3.1,
+  "konusma_orani": 0.86,
+  "metin": "Dur, dur, dur. Bu ağaç, az önce yürüme de. Değil mi?"
+ },
+ "ege_sevinc": {
+  "sure": 4.47,
+  "kelime_ici": 3,
+  "kelime_arasi": 5,
+  "dijital0": 0.07,
+  "artikulasyon": 4.2,
+  "konusma_orani": 0.8,
+  "metin": "Yaşasın. Bu çok havalıydı. Bir daha yapsana."
+ },
+ "ege_utanc": {
+  "sure": 6.09,
+  "kelime_ici": 2,
+  "kelime_arasi": 3,
+  "dijital0": 0.08,
+  "artikulasyon": 2.7,
+  "konusma_orani": 0.79,
+  "metin": "Şey, ben düşürmedim. Yer çekimi düşürdü."
+ },
+ "s01": {
+  "sure": 5.0,
+  "kelime_ici": 2,
+  "kelime_arasi": 5,
+  "dijital0": 0.08,
+  "artikulasyon": 3.8,
+  "konusma_orani": 0.79,
+  "metin": "Edeyiz, edil, bekle, sandviçlere mektuşurdum."
+ },
+ "s04": {
+  "sure": 2.59,
+  "kelime_ici": 0,
+  "kelime_arasi": 1,
+  "dijital0": 0.07,
+  "artikulasyon": 5.3,
+  "konusma_orani": 0.89,
+  "metin": "Ben duymadım. Duymak da istemiyorum."
+ },
+ "s06": {
+  "sure": 3.52,
+  "kelime_ici": 0,
+  "kelime_arasi": 2,
+  "dijital0": 0.11,
+  "artikulasyon": 0.0,
+  "konusma_orani": 0.81,
+  "metin": ""
+ },
+ "tug_ciddi": {
+  "sure": 2.8,
+  "kelime_ici": 1,
+  "kelime_arasi": 1,
+  "dijital0": 0.07,
+  "artikulasyon": 6.1,
+  "konusma_orani": 0.85,
+  "metin": "güçlü olmak şans işi değil, çalışmak lazım."
+ },
+ "tug_isteksiz_kabul": {
+  "sure": 4.65,
+  "kelime_ici": 5,
+  "kelime_arasi": 3,
+  "dijital0": 0.18,
+  "artikulasyon": 4.3,
+  "konusma_orani": 0.51,
+  "metin": "Hımm fena değilmiş. Tamam kabul."
+ },
+ "tug_kendinden_emin": {
+  "sure": 2.67,
+  "kelime_ici": 2,
+  "kelime_arasi": 0,
+  "dijital0": 0.03,
+  "artikulasyon": 7.2,
+  "konusma_orani": 0.74,
+  "metin": "yakalamak o kadar kolay mı sanıyorsun?"
+ },
+ "tug_meydan": {
+  "sure": 6.02,
+  "kelime_ici": 1,
+  "kelime_arasi": 3,
+  "dijital0": 0.06,
+  "artikulasyon": 4.3,
+  "konusma_orani": 0.62,
+  "metin": "Hazırsan başlayalım. Seni bekliyorum. Ayrıca"
+ },
+ "tug_rekabet": {
+  "sure": 4.47,
+  "kelime_ici": 3,
+  "kelime_arasi": 1,
+  "dijital0": 0.04,
+  "artikulasyon": 6.2,
+  "konusma_orani": 0.73,
+  "metin": "Bir daha ki sefere. Aaa kazanan ben olacağım Ediz."
+ }
+}
