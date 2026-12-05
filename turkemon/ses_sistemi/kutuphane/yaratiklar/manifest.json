@@ -1,0 +1,39 @@
+{
+ "kozi": {
+  "isim": {
+   "sure": 0.49
+  },
+  "cagri": {
+   "sure": 0.24
+  },
+  "heyecan": {
+   "sure": 0.81
+  },
+  "korku": {
+   "sure": 1.08
+  },
+  "yorgun": {
+   "sure": 1.59
+  },
+  "saldiri_oncesi": {
+   "sure": 1.1
+  },
+  "guc": {
+   "sure": 1.4
+  },
+  "mutlu": {
+   "sure": 1.01
+  }
+ },
+ "bacali": {
+  "isim": {
+   "sure": 0.58
+  },
+  "korku": {
+   "sure": 0.5
+  },
+  "saldiri_oncesi": {
+   "sure": 1.1
+  }
+ }
+}

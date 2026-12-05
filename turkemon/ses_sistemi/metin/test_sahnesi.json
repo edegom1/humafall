@@ -1,0 +1,12 @@
+{"id":"test_sahnesi","lines":[
+ {"id":"t01","who":"ediz","emo":"sakin","text":"Günaydın Közi! Bak, güneş yeni doğuyor."},
+ {"id":"t02","who":"ege","emo":"komik","text":"Ediz! Ediz, bekle beni! Sandviçlerimi düşürdüm!"},
+ {"id":"t03","who":"ediz","emo":"mutlu","text":"Ege, bu sabah yine mi geç kaldın?"},
+ {"id":"t04","who":"ege","emo":"komik","text":"Geç kalmadım ya, sadece biraz yavaş geldim!"},
+ {"id":"t05","who":"ediz","emo":"saskin","text":"Bir dakika... Közi, sen de mi duydun? Yerden bir ses geliyor!"},
+ {"id":"t06","who":"ege","emo":"korku","text":"Ben duymadım, duymak da istemiyorum!"},
+ {"id":"t07","who":"ediz","emo":"savas","text":"Közi, hazır ol! Kıvılcım Dansı!"},
+ {"id":"t08","who":"ediz","emo":"heyecan","text":"Harika! Bunu başardık, Közi!"},
+ {"id":"t09","who":"tug","emo":"iddiali","text":"Fena değil, Ediz. Ama asıl mücadele daha yeni başlıyor."},
+ {"id":"t10","who":"ediz","emo":"ciddi","text":"Tuğ... Demek sen de buradasın."}
+]}

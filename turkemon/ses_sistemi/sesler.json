@@ -1,0 +1,12 @@
+{
+ "_not": "Ses kimlikleri (voice bible). Tüm bölümlerde aynı kalır. pitch/formant: taban sesten rubberband kaydırması; eq: ffmpeg filtresi; hiz: konuşma temposu çarpanı.",
+ "karakterler": {
+  "ediz": {"ad":"Ediz","rol":"kahraman","pitch":1.40,"formant":1.00,"hiz":1.0,"eq":"highpass=f=90,equalizer=f=3200:t=q:w=1.2:g=2","tanim":"Cesur, enerjik, orta-tiz çocuk sesi; şaşırınca yükselir, savaşta kararlı."},
+  "ege":  {"ad":"Ege","rol":"komik arkadaş","pitch":1.68,"formant":1.14,"hiz":1.07,"eq":"highpass=f=120,equalizer=f=4200:t=q:w=1.0:g=3","tanim":"Daha ince, hızlı, oynak; şaşkınlık ve korku tepkileri abartılı."},
+  "tug":  {"ad":"Tuğ","rol":"rakip","pitch":1.17,"formant":0.95,"hiz":0.94,"eq":"highpass=f=80,equalizer=f=180:t=q:w=1.0:g=2.5,equalizer=f=5000:t=q:w=1.5:g=-2","tanim":"Daha tok ve yavaş, kendinden emin, iddialı; kısa vurgulu cümleler."}
+ },
+ "duygu": {
+  "heyecan": [0.80, 0.30], "saskin": [0.88, 0.27], "korku": [0.78, 0.30], "savas": [0.78, 0.36], "mutlu": [0.68, 0.34],
+  "sakin": [0.50, 0.42], "komik": [0.82, 0.28], "iddiali": [0.62, 0.42], "ciddi": [0.52, 0.45], "merak": [0.60, 0.38], "nötr": [0.50, 0.40]
+ }
+}
