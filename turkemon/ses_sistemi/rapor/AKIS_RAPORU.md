@@ -38,3 +38,7 @@ Whisper kontrolü (v3 aracındaki bir hata yüzünden başta boş dönüyordu; d
 - **v3 daha kötü:** ediz_heyecan ("Pashardık", çok hızlı), tug_meydan (kelime yutulmuş) → v3 kullanılmadı.
 - Sahne: `cikti/v3/v3_sahne_3_karakter_duzenli.mp3` (48.9 sn). Hiçbir orijinal dosya değiştirilmedi.
 - Not: Whisper yalnızca anlaşılırlığı ölçer; doğallığa kulak karar verir.
+
+### v3 güncelleme
+- Aday seçim formülündeki hız hedefi (5.2→3.2 ünlü/sn) düzeltildi; hızlı/kelime yutan aday artık kazanmıyor.
+- `tug_meydan` yeniden üretildi: Whisper tam metni okudu, uzun boşluk 0, 4.4→3.3 sn. Karma sete alındı (ege_panik, s01, tug_meydan). `ediz_heyecan` iyileşmediği için v2-düzenli kaldı.
