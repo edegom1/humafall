@@ -43,7 +43,7 @@ def main():
             w = model.generate(text, language_id="tr", audio_prompt_path=f"{D}/kutuphane/referans/{who}.wav", exaggeration=min(1.0, ex + 0.03 * si), cfg_weight=cfg, temperature=0.85)
             y = trim_silence(w.squeeze().numpy().astype(np.float32), sr, top_db=36, pad=0.04); c = f"{tmp}/c3.wav"; sf.write(c, y, sr)
             ic, ar, tx, dur = uzun_bosluk(c, asr); e = wer(norm(text), norm(tx)); rate = vow / dur; mv = hareket(y, sr)
-            sc = -4 * e - 1.2 * ic - 0.8 * ar - abs(rate - 5.2) * 0.5 + 0.2 * min(mv, 4)
+            sc = -4 * e - 1.2 * ic - 0.8 * ar - abs(rate - 3.2) * 0.8 + 0.2 * min(mv, 4)
             print(f"  {lid} a{si}: WER={e:.2f} kelime-içi-uzun={ic} uzun-ara={ar} ünlü/sn={rate:.1f} hareket={mv:.1f} skor={sc:.2f}", flush=True)
             if best is None or sc > best[0]: best = (sc, y, e, ic, ar, rate, mv)
         sf.write(f"{tmp}/b3.wav", best[1], sr); v = CH[who]; whisper = emo == "fisilti"; dst = f"{D}/kutuphane/diyalog_v3/{who}/v2_{lid}.wav"; os.makedirs(os.path.dirname(dst), exist_ok=True)
