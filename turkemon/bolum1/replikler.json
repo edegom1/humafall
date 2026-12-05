@@ -1,18 +1,32 @@
 {
  "lines": [
   {
-   "id": "s01_kutlu",
-   "who": "kutlu",
-   "emo": "ciddi",
-   "text": "Her yüz yılda bir | Yıldız Tuzları uyanır. | Ve bir çocuk, onları duyar.",
-   "sahne": 1
+   "id": "s00_ediz1",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Közi, | dur! | Beni tanımıyor musun?",
+   "sahne": 0
   },
   {
-   "id": "s01_nine",
-   "who": "nine",
-   "emo": "sakin",
-   "text": "Bu gece gökyüzü başka türlü parlıyor. | Bir şey değişiyor.",
-   "sahne": 1
+   "id": "s00_ege1",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Ediz, | gözleri değişti! | Sana saldıracak!",
+   "sahne": 0
+  },
+  {
+   "id": "s00_ediz2",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Hayır. | O bana asla zarar vermez.",
+   "sahne": 0
+  },
+  {
+   "id": "s00_ediz3",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Közi! | Lütfen!",
+   "sahne": 0
   },
   {
    "id": "s02_ediz1",
@@ -32,7 +46,7 @@
    "id": "s02_ege1",
    "who": "ege",
    "emo": "komik",
-   "text": "Ediz! | Bak, sıcak poğaça getirdim! | Tören heyecanı poğaçayla geçer.",
+   "text": "Ediz! | Sıcak poğaça getirdim! | Heyecan poğaçayla geçer.",
    "sahne": 2
   },
   {
@@ -53,7 +67,7 @@
    "id": "s03_ege1",
    "who": "ege",
    "emo": "saskin",
-   "text": "Şuna bak, | Damlu su fışkırtıyor. | Keşke benim de bir Türkemonum olsa.",
+   "text": "Şuna bak, | Damlu su fışkırtıyor! | Keşke benim de olsa.",
    "sahne": 3
   },
   {
@@ -137,7 +151,7 @@
    "id": "s05_ege2",
    "who": "ege",
    "emo": "komik",
-   "text": "Çantamda ekmek var. | Gerekirse korkak, ama tok olalım.",
+   "text": "Çantamda ekmek var. | Gerekirse korkak ama tok olalım.",
    "sahne": 5
   },
   {
@@ -204,10 +218,10 @@
    "sahne": 7
   },
   {
-   "id": "s07_ege2",
-   "who": "ege",
-   "emo": "komik",
-   "text": "Bu tilki cin gibi. | Ediz, bu bölüm bizim bölümümüz.",
+   "id": "s07_ediz3",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Bir isim lazım, bir çağrı! | Közlük! | Evet, Közlük!",
    "sahne": 7
   },
   {
@@ -232,13 +246,6 @@
    "sahne": 8
   },
   {
-   "id": "s08_ege2",
-   "who": "ege",
-   "emo": "panik",
-   "text": "Ay ay ay! | Önümüzde bir şey var!",
-   "sahne": 8
-  },
-  {
    "id": "s09_ediz1",
    "who": "ediz",
    "emo": "kararli",
@@ -257,6 +264,13 @@
    "who": "ege",
    "emo": "heyecan",
    "text": "Başardılar! | Ediz, | başardık!",
+   "sahne": 9
+  },
+  {
+   "id": "s09_ediz2",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Sana güvenmiştim, Közi. | Hiç şüphem yoktu.",
    "sahne": 9
   },
   {
@@ -285,6 +299,20 @@
    "who": "nine",
    "emo": "sakin",
    "text": "Önce uyu, | yarın yeni bir gün.",
+   "sahne": 10
+  },
+  {
+   "id": "s10_ediz2",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Bu bölümde sarı gözleri kaç kez gördün? | Yorumlara yaz, | Közi'ye de söyleriz!",
+   "sahne": 10
+  },
+  {
+   "id": "s10_kutlu2",
+   "who": "kutlu",
+   "emo": "ciddi",
+   "text": "Bir sonraki bölümde | Pınarova'nın ilk ahdi | bizi bekliyor.",
    "sahne": 10
   }
  ]

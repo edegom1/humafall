@@ -27,6 +27,20 @@
    "hiz": 0.94,
    "eq": "highpass=f=80,equalizer=f=180:t=q:w=1.0:g=2.5,equalizer=f=5000:t=q:w=1.5:g=-2",
    "tanim": "Daha tok ve yavaş, kendinden emin, iddialı; kısa vurgulu cümleler."
+  },
+  "kutlu": {
+   "pitch": 0.78,
+   "formant": 0.86,
+   "hiz": 0.92,
+   "eq": "highpass=f=70,equalizer=f=140:t=q:w=1.0:g=3,equalizer=f=4500:t=q:w=1.5:g=-3",
+   "not": "Kutlu Hoca: yaşlı, tok, yavaş eğitmen"
+  },
+  "nine": {
+   "pitch": 0.98,
+   "formant": 0.96,
+   "hiz": 0.93,
+   "eq": "highpass=f=100,equalizer=f=2500:t=q:w=1.2:g=2,equalizer=f=5000:t=q:w=1.5:g=-3",
+   "not": "Nine Sabiha: sıcak, yaşlı kadın"
   }
  },
  "duygu": {

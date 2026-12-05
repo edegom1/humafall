@@ -35,7 +35,7 @@ def uzun_bosluk(f, asr):
 def main():
     lines = {l["id"]: l for l in json.load(open(sys.argv[1], encoding="utf-8"))["lines"]}; ids = sys.argv[2].split(","); n = int(sys.argv[sys.argv.index("--n") + 1]) if "--n" in sys.argv else 4
     asr = WhisperModel("small", device="cpu", compute_type="int8"); from chatterbox.mtl_tts import ChatterboxMultilingualTTS; model = ChatterboxMultilingualTTS.from_pretrained(device="cpu"); sr = model.sr
-    tmp = D + "/rapor/_t"; os.makedirs(tmp, exist_ok=True); rf = D + "/rapor/v3.json"; rep = json.load(open(rf)) if os.path.exists(rf) else {}
+    tmp = D + "/rapor/_t"; os.makedirs(tmp, exist_ok=True); rf = D + "/rapor/" + os.environ.get("DUBLAJ_RAPOR", "v3") + ".json"; rep = json.load(open(rf)) if os.path.exists(rf) else {}
     for lid in ids:
         ln = lines[lid]; who = ln["who"]; emo = ln["emo"]; ex, cfg = EM3[emo] if emo in EM3 else (0.7, 0.4); text = re.sub(r"\{[^}]*\}", "", ln["text"]).replace("|", "").replace("—", "").strip(); text = re.sub(r"\s+", " ", text); best = None; t1 = time.time(); vow = sum(ch in V for ch in text.lower())
         for si in range(n):
@@ -46,8 +46,8 @@ def main():
             sc = -4 * e - 1.2 * ic - 0.8 * ar - abs(rate - 3.2) * 0.8 + 0.2 * min(mv, 4)
             print(f"  {lid} a{si}: WER={e:.2f} kelime-içi-uzun={ic} uzun-ara={ar} ünlü/sn={rate:.1f} hareket={mv:.1f} skor={sc:.2f}", flush=True)
             if best is None or sc > best[0]: best = (sc, y, e, ic, ar, rate, mv)
-        sf.write(f"{tmp}/b3.wav", best[1], sr); v = CH[who]; whisper = emo == "fisilti"; dst = f"{D}/kutuphane/diyalog_v3/{who}/v2_{lid}.wav"; os.makedirs(os.path.dirname(dst), exist_ok=True)
-        af = f"{v['eq']},acompressor=threshold=-20dB:ratio=2.2:attack=8:release=90,atempo={1.0 if whisper else TEMPO[who]},loudnorm=I={-24 if whisper else -19}:TP=-2:LRA=9"
+        sf.write(f"{tmp}/b3.wav", best[1], sr); v = CH[who]; whisper = emo == "fisilti"; dst = f"{D}/kutuphane/{os.environ.get('DUBLAJ_CIKTI', 'diyalog_v3')}/{who}/v2_{lid}.wav"; os.makedirs(os.path.dirname(dst), exist_ok=True)
+        af = f"{v['eq']},acompressor=threshold=-20dB:ratio=2.2:attack=8:release=90,atempo={1.0 if whisper else TEMPO.get(who, 1.0)},loudnorm=I={-24 if whisper else -19}:TP=-2:LRA=9"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f"{tmp}/b3.wav", "-af", af, "-ar", "24000", "-ac", "1", dst], check=True)
         rep[lid] = dict(wer=round(best[2], 2), kelime_ici_uzun=best[3], uzun_ara=best[4], unlu_sn=round(best[5], 1), hareket=round(best[6], 1)); json.dump(rep, open(rf, "w"), ensure_ascii=False, indent=1)
         print(f"-> {lid} seçildi WER={best[2]:.2f} ic={best[3]} ({time.time()-t1:.0f}s)", flush=True)
