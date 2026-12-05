@@ -1,0 +1,461 @@
+{
+ "id": "ep2",
+ "lines": [
+  {
+   "id": "h1",
+   "who": "minis",
+   "text": "Çat! Çıktı, çıktı! İçinden bir şey çıktı!",
+   "emo": "excited"
+  },
+  {
+   "id": "h2",
+   "who": "gugis",
+   "text": "Bu... bu bir yavru! Gagam şaşkınlıktan titriyor!",
+   "emo": "curious"
+  },
+  {
+   "id": "h3",
+   "who": "dubis",
+   "text": "Dur, o benim meyvemi koklıyor! Meyve bende, meyve bende!",
+   "emo": "panic"
+  },
+  {
+   "id": "a01",
+   "who": "minis",
+   "text": "Selam küçüğüm! Biz senin yeni arkadaşlarınız!",
+   "emo": "excited"
+  },
+  {
+   "id": "a02",
+   "who": "pasta",
+   "text": "Pa... pa?",
+   "emo": "curious"
+  },
+  {
+   "id": "a03",
+   "who": "gugis",
+   "text": "Konuşuyor! Bilimsel olarak tarihi bir an yaşıyoruz!",
+   "emo": "excited"
+  },
+  {
+   "id": "a04",
+   "who": "dubis",
+   "text": "Çok minik... Ben bu kadar minik bir şey hiç görmedim.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "a05",
+   "who": "pasta",
+   "text": "Mmm... meyve! Meyve!",
+   "emo": "happy"
+  },
+  {
+   "id": "a06",
+   "who": "dubis",
+   "text": "Ha! Ne akıllı, ilk kelimesi meyve bile oldu!",
+   "emo": "happy"
+  },
+  {
+   "id": "a07",
+   "who": "gugis",
+   "text": "Hayır Dubiş, ilk kelimesi \"pa\" idi. \"Meyve\" ikinci kelime.",
+   "emo": "smug"
+  },
+  {
+   "id": "a08",
+   "who": "minis",
+   "text": "Bence ona bir isim koymalıyız. Parıltılı ve tatlı bir isim!",
+   "emo": "excited"
+  },
+  {
+   "id": "a09",
+   "who": "gugis",
+   "text": "Bilimsel öneri: Kabuklu Ufaklık Üçüncü.",
+   "emo": "smug"
+  },
+  {
+   "id": "a10",
+   "who": "minis",
+   "text": "Hayır! Çok uzun. Ben bir ismi buldum: Pasta!",
+   "emo": "excited"
+  },
+  {
+   "id": "a11",
+   "who": "dubis",
+   "text": "Pasta mı? Şimdi karnım acıktı.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "a12",
+   "who": "pasta",
+   "text": "Pa-sta! Pasta! Pasta!",
+   "emo": "happy"
+  },
+  {
+   "id": "a13",
+   "who": "gugis",
+   "text": "Kabul etti! İsmini beğendi, tüyleri bile parladı!",
+   "emo": "excited"
+  },
+  {
+   "id": "a14",
+   "who": "minis",
+   "text": "Hoş geldin Pasta! Dino Üçlüsü artık dörtlü oldu!",
+   "emo": "happy"
+  },
+  {
+   "id": "b01",
+   "who": "pasta",
+   "text": "Aç! Aç! Aç!",
+   "emo": "panic"
+  },
+  {
+   "id": "b02",
+   "who": "dubis",
+   "text": "Aç mı? Ben aç mıyım? Yok, o aç! Ay, ne yapacağım?",
+   "emo": "panic"
+  },
+  {
+   "id": "b03",
+   "who": "gugis",
+   "text": "Sakin ol. Minik dinolar önce yumuşak meyve yer. Dubiş, meyveni ver.",
+   "emo": "smug"
+  },
+  {
+   "id": "b04",
+   "who": "dubis",
+   "text": "Meyvemi mi? Ama... bu benim son meyvem...",
+   "emo": "sleepy"
+  },
+  {
+   "id": "b05",
+   "who": "minis",
+   "text": "Dubiş, bebek acıkmış! Lütfen!",
+   "emo": "excited"
+  },
+  {
+   "id": "b06",
+   "who": "dubis",
+   "text": "Peki, peki. Al bakalım minik, tadını çıkar.",
+   "emo": "sleepy"
+  },
+  {
+   "id": "b07",
+   "who": "pasta",
+   "text": "Yam yam yam! Mmmm!",
+   "emo": "happy"
+  },
+  {
+   "id": "b08",
+   "who": "minis",
+   "text": "Bak, hepsini bitirdi bile! Çok iştahlı!",
+   "emo": "excited"
+  },
+  {
+   "id": "b09",
+   "who": "pasta",
+   "text": "Hık! Hık!",
+   "emo": "curious"
+  },
+  {
+   "id": "b10",
+   "who": "gugis",
+   "text": "Hıçkırık! Ve her hıçkırıkta parlıyor, gördünüz mü?",
+   "emo": "curious"
+  },
+  {
+   "id": "b11",
+   "who": "dubis",
+   "text": "Hıçkırınca ışık saçıyor! Bu çok güzel ama biraz da korkutucu.",
+   "emo": "scared"
+  },
+  {
+   "id": "b12",
+   "who": "minis",
+   "text": "Nefesini tut Pasta! Bir, iki, üç!",
+   "emo": "excited"
+  },
+  {
+   "id": "b13",
+   "who": "pasta",
+   "text": "Hık! Anne!",
+   "emo": "happy"
+  },
+  {
+   "id": "b14",
+   "who": "dubis",
+   "text": "Anne mi? Bana mı dedi? Gugiş, bana anne dedi!",
+   "emo": "panic"
+  },
+  {
+   "id": "b15",
+   "who": "gugis",
+   "text": "Muhtemelen ilk gördüğü ve meyvesini verdiği kişi sen olduğun için.",
+   "emo": "smug"
+  },
+  {
+   "id": "c01",
+   "who": "minis",
+   "text": "Hadi Pasta, seni oyun oynamaya götürelim!",
+   "emo": "excited"
+  },
+  {
+   "id": "c02",
+   "who": "pasta",
+   "text": "Oyun! Oyun!",
+   "emo": "happy"
+  },
+  {
+   "id": "c03",
+   "who": "minis",
+   "text": "Bak, saklambaç! Ben sayarım, sen saklan!",
+   "emo": "excited"
+  },
+  {
+   "id": "c04",
+   "who": "gugis",
+   "text": "Bir bebek için biraz karmaşık bir kural değil mi?",
+   "emo": "smug"
+  },
+  {
+   "id": "c05",
+   "who": "pasta",
+   "text": "Bee! Bulundum!",
+   "emo": "happy"
+  },
+  {
+   "id": "c06",
+   "who": "dubis",
+   "text": "Hadi ama, daha saklanmadın ki Pasta!",
+   "emo": "sleepy"
+  },
+  {
+   "id": "c07",
+   "who": "minis",
+   "text": "Aaa, bakın! Pasta taşın yanında durdu!",
+   "emo": "curious"
+  },
+  {
+   "id": "c08",
+   "who": "gugis",
+   "text": "Bu taş geceleri parlayan taştı, ama şimdi yine parlıyor!",
+   "emo": "curious"
+  },
+  {
+   "id": "c09",
+   "who": "pasta",
+   "text": "Işık! Ana ışık! Gel!",
+   "emo": "curious"
+  },
+  {
+   "id": "c10",
+   "who": "dubis",
+   "text": "Bizi bir yere mi götürmek istiyor?",
+   "emo": "scared"
+  },
+  {
+   "id": "c11",
+   "who": "gugis",
+   "text": "Taşın üzerindeki işaretler mağaranın girişindekilerle aynı!",
+   "emo": "curious"
+  },
+  {
+   "id": "c12",
+   "who": "minis",
+   "text": "Peki o zaman. Pasta nereye derse oraya!",
+   "emo": "excited"
+  },
+  {
+   "id": "d01",
+   "who": "minis",
+   "text": "Vay canına! Her yer parlıyor! Bu bir kristal mağarası!",
+   "emo": "excited"
+  },
+  {
+   "id": "d02",
+   "who": "dubis",
+   "text": "Çok karanlık... Dönelim mi? Ben dışarıyı daha çok seviyorum.",
+   "emo": "scared"
+  },
+  {
+   "id": "d03",
+   "who": "pasta",
+   "text": "Hık! Parla! Parla!",
+   "emo": "happy"
+  },
+  {
+   "id": "d04",
+   "who": "gugis",
+   "text": "Bakın! Pasta hıçkırdıkça kristaller de yanıp sönüyor!",
+   "emo": "curious"
+  },
+  {
+   "id": "d05",
+   "who": "minis",
+   "text": "Demek ki bu mağara Pasta’yı tanıyor!",
+   "emo": "excited"
+  },
+  {
+   "id": "d06",
+   "who": "gugis",
+   "text": "Şu dar geçitten geçelim, ışıklar oraya doğru yoğunlaşıyor.",
+   "emo": "smug"
+  },
+  {
+   "id": "d07",
+   "who": "dubis",
+   "text": "Ben bu delikten geçemem! Ben geniş ve yumuşak bir dinoyum!",
+   "emo": "panic"
+  },
+  {
+   "id": "d08",
+   "who": "minis",
+   "text": "Nefesini içine çek Dubiş! Hadi, sen yaparsın!",
+   "emo": "excited"
+  },
+  {
+   "id": "d09",
+   "who": "dubis",
+   "text": "Of... Hnnng... Sıkıştım! Karnım kaldı!",
+   "emo": "panic"
+  },
+  {
+   "id": "d10",
+   "who": "gugis",
+   "text": "Pasta, belki sen de itersen... Ne yapıyorsun?",
+   "emo": "curious"
+  },
+  {
+   "id": "d11",
+   "who": "pasta",
+   "text": "Hık! Çıkar!",
+   "emo": "happy"
+  },
+  {
+   "id": "d12",
+   "who": "dubis",
+   "text": "Ayyy! Çıktım! Hem de fırlayarak çıktım!",
+   "emo": "excited"
+  },
+  {
+   "id": "d13",
+   "who": "minis",
+   "text": "Pasta, sen hem tatlı hem de güçlüsün!",
+   "emo": "excited"
+  },
+  {
+   "id": "d14",
+   "who": "gugis",
+   "text": "Dikkat edin, önümüzde büyük bir açıklık var. Çok sessiz...",
+   "emo": "scared"
+  },
+  {
+   "id": "d15",
+   "who": "dubis",
+   "text": "Sessizlik benim en az sevdiğim şey.",
+   "emo": "scared"
+  },
+  {
+   "id": "e01",
+   "who": "minis",
+   "text": "Şu duvardaki işaretlere bakın! Hepsi Pasta’nın kabuğuna benziyor!",
+   "emo": "curious"
+  },
+  {
+   "id": "e02",
+   "who": "gugis",
+   "text": "Bir zamanlar buraya başka yumurtalar da bırakılmış olmalı.",
+   "emo": "curious"
+  },
+  {
+   "id": "e03",
+   "who": "dubis",
+   "text": "Yani Pasta’nın... kardeşleri mi var?",
+   "emo": "scared"
+  },
+  {
+   "id": "e04",
+   "who": "pasta",
+   "text": "Anne... uzak... gelir!",
+   "emo": "scared"
+  },
+  {
+   "id": "e05",
+   "who": "minis",
+   "text": "Kim geliyor Pasta? Kim?",
+   "emo": "panic"
+  },
+  {
+   "id": "e06",
+   "who": "gugis",
+   "text": "Yer titriyor... Bir şey bize doğru geliyor!",
+   "emo": "scared"
+  },
+  {
+   "id": "e07",
+   "who": "dubis",
+   "text": "Ben demiştim! Ben sessizlikten hoşlanmam demiştim!",
+   "emo": "panic"
+  },
+  {
+   "id": "e08",
+   "who": "minis",
+   "text": "Bakın, devasa bir gölge duvara yansıyor!",
+   "emo": "scared"
+  },
+  {
+   "id": "e09",
+   "who": "gugis",
+   "text": "Bu... bu bir dişi dino mu? Hem de koca bir tane!",
+   "emo": "scared"
+  },
+  {
+   "id": "e10",
+   "who": "pasta",
+   "text": "Anne! Anne!",
+   "emo": "happy"
+  },
+  {
+   "id": "e11",
+   "who": "dubis",
+   "text": "Hayır! Anne benim! Yani... Yani öyleydi!",
+   "emo": "panic"
+  },
+  {
+   "id": "e12",
+   "who": "minis",
+   "text": "Pasta’nın gerçek annesi olabilir mi?",
+   "emo": "curious"
+  },
+  {
+   "id": "e13",
+   "who": "gugis",
+   "text": "Ya da Pasta’yı geri almaya gelen biri olabilir...",
+   "emo": "scared"
+  },
+  {
+   "id": "e14",
+   "who": "pasta",
+   "text": "Hık!",
+   "emo": "curious"
+  },
+  {
+   "id": "e15",
+   "who": "minis",
+   "text": "Bir karar vermeliyiz, çabuk!",
+   "emo": "panic"
+  },
+  {
+   "id": "ca",
+   "who": "minis",
+   "text": "Pasta’nın elinden tutup gölgeyle yüzleşelim!",
+   "emo": "excited"
+  },
+  {
+   "id": "cb",
+   "who": "gugis",
+   "text": "Önce saklanıp gölgenin kim olduğunu görelim.",
+   "emo": "smug"
+  }
+ ]
+}

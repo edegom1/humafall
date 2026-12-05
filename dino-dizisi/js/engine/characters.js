@@ -5,6 +5,7 @@ import { OUT, fillStroke, ell, rrect, star, glow, mixHex } from './draw.js';
 export const SPECS = {
   minis: { id: 'minis', name: 'Miniş', color: '#2fd0b8', dark: '#1b9a8c', belly: '#d9fff4', accent: '#ffd23f', bubble: '#e9fffb', tag: '#18a898', head: { x: 12, y: -168 }, voice: { pitch: 1.55, rate: 1.15 } },
   dubis: { id: 'dubis', name: 'Dubiş', color: '#ff9eb5', dark: '#e0708f', belly: '#fff0d6', accent: '#ffcf70', bubble: '#fff1f5', tag: '#e0587f', head: { x: 36, y: -250 }, voice: { pitch: 0.75, rate: 0.88 } },
+  pasta: { id: 'pasta', name: 'Pasta', color: '#ffe27a', dark: '#f0b43c', belly: '#fffbe0', accent: '#ff9ec4', bubble: '#fffbe0', tag: '#e0a020', head: { x: 12, y: -168 }, voice: { pitch: 2.0, rate: 1.1 } },
   gugis: { id: 'gugis', name: 'Gugiş', color: '#b79bff', dark: '#8465e0', belly: '#f1e9ff', accent: '#ffbf47', bubble: '#f4efff', tag: '#7a56e0', head: { x: 70, y: -350 }, voice: { pitch: 1.1, rate: 1.0 } },
 };
 
@@ -79,7 +80,13 @@ function drawGugis(ctx, a, t, P) {
   ctx.lineWidth = 3.4; ctx.strokeStyle = '#3a3050'; for (const ex of [hx - 12, hx + 18]) { ell(ctx, ex, hy - 7, 17, 17); ctx.stroke(); } ctx.beginPath(); ctx.moveTo(hx + 4, hy - 8); ctx.lineTo(hx + 2, hy - 8); ctx.stroke();
   brow(ctx, hx - 12, hy - 28 - a.wide * 5, 18, -a.brow, 4); brow(ctx, hx + 18, hy - 30 - a.wide * 5, 18, a.brow, 4); blush(ctx, hx - 28, hy + 14, 9);
 }
-const DRAW = { minis: drawMinis, dubis: drawDubis, gugis: drawGugis };
+function drawPasta(ctx, a, t, P) {
+  drawMinis(ctx, a, t, P); const g = a.glow || 0, pulse = 0.5 + 0.5 * Math.sin(t * 4);
+  glow(ctx, 6, -80, 120 + g * 100, 'rgba(255,240,150,A)', 0.28 + g * 0.5 + pulse * 0.1);
+  for (const [x, y, r, c] of [[8, -58, 9, '#ff9ec4'], [-6, -40, 6, '#7be6d0'], [18, -76, 6, '#b79bff']]) { ell(ctx, x, y, r, r * 0.9); ctx.fillStyle = c; ctx.globalAlpha = 0.85; ctx.fill(); ctx.globalAlpha = 1; }
+  ctx.beginPath(); ctx.moveTo(-26, -138); for (let i = 0; i <= 6; i++) ctx.lineTo(-26 + i * 9.5, -138 + (i % 2 ? -10 : 6)); ctx.bezierCurveTo(40, -180, -20, -184, -26, -138); ctx.closePath(); fillStroke(ctx, '#fffbe0', 4);
+}
+const DRAW = { minis: drawMinis, dubis: drawDubis, gugis: drawGugis, pasta: drawPasta };
 
 export function drawActor(ctx, a, t) {
   if (a.hidden) return; const P = SPECS[a.id];

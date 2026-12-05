@@ -9,9 +9,9 @@ from faster_whisper import WhisperModel
 from tts import trim_silence, compress_pauses
 from tts_refine import norm, wer, load16
 from tts_natural import f0std
-OUT = f"{ROOT}/output/dino-kids"; R = f"{OUT}/refs/"; L = f"{OUT}/lines/"; os.makedirs(L, exist_ok=True)
+OUT = os.path.join(ROOT, "output", os.environ.get("KIDS_OUT", "dino-kids")); OUT = OUT; R = f"{OUT}/refs/"; L = f"{OUT}/lines/"; os.makedirs(L, exist_ok=True)
 EMO = {  # exaggeration, cfg_weight
-    "excited": (0.78, 0.30), "panic": (0.82, 0.28), "scared": (0.72, 0.33), "curious": (0.58, 0.38), "smug": (0.55, 0.40), "sleepy": (0.42, 0.45), "happy": (0.66, 0.34), "neutral": (0.5, 0.4)}
+    "baby": (0.7, 0.32), "excited": (0.78, 0.30), "panic": (0.82, 0.28), "scared": (0.72, 0.33), "curious": (0.58, 0.38), "smug": (0.55, 0.40), "sleepy": (0.42, 0.45), "happy": (0.66, 0.34), "neutral": (0.5, 0.4)}
 def main():
     lines = json.load(open(sys.argv[1], encoding="utf-8"))["lines"]; n = int(sys.argv[sys.argv.index("--n") + 1]) if "--n" in sys.argv else 2
     only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None; force = "--force" in sys.argv

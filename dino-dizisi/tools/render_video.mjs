@@ -10,7 +10,7 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
 const b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
 const p = await b.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1.5 });
 p.on('pageerror', (e) => console.log('PAGEERR', e.message));
-await p.goto(`http://localhost:${srv.address().port}/index.html`); await p.waitForFunction('window.__player');
+await p.goto(`http://localhost:${srv.address().port}/index.html?ep=${process.env.EP || "ep1"}`); await p.waitForFunction('window.__player');
 await p.addStyleTag({ content: `body{overflow:hidden}.stage{position:fixed!important;left:0;top:0;width:1280px!important;height:720px!important;border:0!important;border-radius:0!important;z-index:99999;box-shadow:none!important}#badge{position:absolute;left:18px;top:16px;z-index:50;padding:8px 18px;border-radius:999px;background:rgba(20,12,40,.78);color:#ffe27a;font:800 22px "Baloo 2","Trebuchet MS",sans-serif;border:3px solid #ffe27a;display:none}` });
 await p.evaluate(() => {
   const pl = window.__player; const L = (window.__log = []); window.__VT = 0; window.__mute = false;

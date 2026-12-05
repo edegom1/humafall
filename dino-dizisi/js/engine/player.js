@@ -3,23 +3,25 @@ import { clamp, lerp, EASE, rng, TAU } from './util.js';
 import { OUT, fillStroke, ell, rrect, star, glow } from './draw.js';
 import { SPECS, makeActor, drawActor, drawEmo, headPos, makeEgg, drawEgg, drawFruit } from './characters.js';
 import { makeBackground, groundY, BUSH, CAVE } from './background.js';
+import { makeCave } from './cave.js';
 
 const W = 1280, H = 720;
 const MOODS = { panic: { wide: 1, brow: 1, smile: -0.3, lid: 0 }, scared: { wide: 1, brow: 1, smile: -0.5, lid: 0 }, excited: { wide: 0.35, brow: -0.3, smile: 1, lid: 0 }, sleepy: { wide: 0, brow: 0.2, smile: 0.35, lid: 0.45 }, smug: { wide: 0, brow: -0.5, smile: 0.7, lid: 0.25 }, curious: { wide: 0.2, brow: 0.5, smile: 0.2, lid: 0 }, happy: { wide: 0.1, brow: -0.2, smile: 1, lid: 0 }, neutral: { wide: 0, brow: 0, smile: 0.4, lid: 0 } };
 
 export class Player {
   constructor({ canvas, audio, voice, ui }) {
-    this.cv = canvas; this.ctx = canvas.getContext('2d'); this.audio = audio; this.voice = voice; this.ui = ui || {}; this.bg = makeBackground(W, H, 2400);
+    this.cv = canvas; this.ctx = canvas.getContext('2d'); this.audio = audio; this.voice = voice; this.ui = ui || {}; this.bg = makeBackground(W, H, 2400); this.cave = makeCave(W, H, 2400);
     this.state = 'idle'; this.now = 0; this.t = 0; this.subs = true; this.last = 0; this.raf = 0; this.fast = false; this.reset();
     this._loop = this._loop.bind(this); this.resize(); addEventListener('resize', () => this.resize());
   }
   resize() { const r = this.cv.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1); this.cv.width = Math.round(r.width * dpr); this.cv.height = Math.round(r.height * dpr); this.k = this.cv.width / W; }
   reset() {
-    this.actors = { minis: makeActor('minis', 640, 585), dubis: makeActor('dubis', 800, 585), gugis: makeActor('gugis', 1000, 585) };
+    this.actors = { minis: makeActor('minis', 640, 585), dubis: makeActor('dubis', 800, 585), gugis: makeActor('gugis', 1000, 585), pasta: makeActor('pasta', 0, 585) };
+    this.actors.pasta.scale = 0.62; this.actors.pasta.hidden = true; this.scenery = 'forest'; this.caveGlow = 0.5;
     this.egg = makeEgg(); this.fruit = { x: 0, y: 0, rot: 0, vy: 0, visible: false, rolling: false }; this.cam = { x: 700, y: 360, zoom: 1, shake: 0, bars: 0 };
     this.tweens = []; this.timers = []; this.fx = []; this.parts = []; this.cues = []; this.ci = 0; this.t = 0; this.hold = 0; this.line = null; this.bush = { shake: 0, glow: 0 }; this.title = null; this.dusk = 0; this.flash = 0; this.lineEnd = null; this.speakerId = null;
     this.speed = { a: 0, t0: -9 }; this.waitDecision = false; this.choice = null; this.props = { tracks: [], rune: { glow: 0.12 } }; this._camBase = null; this._mt = {}; if (this.bubbles === undefined) this.bubbles = false;
-    for (const a of Object.values(this.actors)) { a.hidden = false; }
+    for (const a of Object.values(this.actors)) { a.hidden = a.id === 'pasta'; }
   }
   // ---------------------------------------------------------------- derleme
   load(ep) {
@@ -121,6 +123,8 @@ export class Player {
   do_bush(c) { if (c.a === 'shake') { this.bush.shake = c.amp ?? 1; this.tw(this.bush, 'shake', 0, c.dur ?? 0.8, 'out'); } if (c.glow != null) this.tw(this.bush, 'glow', c.glow, c.dur ?? 0.3); }
   do_sparkles(c) { this.burst(c.x, c.y, c.n ?? 24, c.kind || 'spark'); }
   do_dusk(c) { this.tw(this, 'dusk', c.v ?? 0, c.dur ?? 3, 'inOut'); }
+  do_scenery(c) { this.scenery = c.mode || 'forest'; if (c.glow != null) this.caveGlow = c.glow; }
+  do_cave(c) { this.tw(this, 'caveGlow', c.v ?? 0.5, c.dur ?? 1, 'inOut'); }
   do_scene(c) { /* sahne işareti; başka etki yok */ }
   do_decision() { this.waitDecision = true; this.state = 'decision'; this.audio.music('mystery'); this.ui.onDecision?.(this.ep.decision); this.ui.onState?.('decision'); }
   do_end() { this.state = 'ended'; this.audio.music('off'); this.ui.onEnd?.(this.choice, this.ep); this.ui.onState?.('ended'); }
@@ -139,6 +143,12 @@ export class Player {
       case 'arm': this.tw(a, 'armUp', c.v ?? 1, 0.2, 'out'); if (c.dur) this.later(c.dur, () => this.tw(a, 'armUp', 0, 0.3)); break;
       case 'bounce': for (let i = 0; i < (c.n || 3); i++) this.later(i * 0.34, () => { this.kf(a, 'jump', [[0, 0], [0.14, c.h ?? 34, 'out'], [0.18, 0, 'in']]); }); break;
       case 'turn': a.facing = c.dir ?? -f; break;
+      case 'show': a.hidden = false; if (c.x != null) { a.x = c.x; a.y = groundY(c.x); } if (c.face != null) a.facing = c.face; break;
+      case 'glow': this.tw(a, 'glow', c.v ?? 1, c.dur ?? 0.5); break;
+      case 'hiccup': this.kf(a, 'jump', [[0, 0], [0.1, 44, 'out'], [0.16, 0, 'in']]); this.audio.sfx('ding'); this.flash = Math.max(this.flash, 0.3); this.tw(this, 'flash', 0, 0.45, 'out'); this.burst(a.x, a.y - 60, 14, 'spark'); this.tw(a, 'glow', 1, 0.1); this.later(0.9, () => this.tw(a, 'glow', 0.35, 0.8)); break;
+      case 'squeeze': this.tw(a, 'sx', 0.8, 0.5, 'in'); this.tw(a, 'sy', 1.08, 0.5, 'in'); this.tw(a, 'shake', 4, 0.2); this.later(c.dur ?? 2, () => { this.tw(a, 'shake', 0, 0.1); }); break;
+      case 'pop': this.tw(a, 'sx', 1, 0.12, 'out'); this.tw(a, 'sy', 1, 0.12, 'out'); this.tw(a, 'shake', 0, 0.05); this.audio.sfx('pop'); this.kf(a, 'jump', [[0, 0], [0.16, 70, 'out'], [0.22, 0, 'in']]); this.cam.shake = 8; this.tw(this.cam, 'shake', 0, 0.35, 'out'); break;
+      case 'wobble': for (let i = 0; i < 6; i++) this.later(i * 0.12, () => this.tw(a, 'tilt', i % 2 ? 0.2 : -0.2, 0.1)); this.later(0.8, () => this.tw(a, 'tilt', 0, 0.2)); break;
     }
   }
   drop(a) { const fr = this.fruit; fr.visible = true; fr.x = a.x + a.facing * 86 * a.scale; fr.y = a.y - 100; fr.rot = 0; a.hold = null; this.audio.sfx('pop'); this.tw(fr, 'y', groundY(fr.x) + 36, 0.55, 'bounce'); this.tw(fr, 'x', fr.x + 80, 0.8, 'out'); this.tw(fr, 'rot', 3.5, 0.8, 'out'); }
@@ -199,12 +209,12 @@ export class Player {
     const ctx = this.ctx, k = this.k; ctx.setTransform(k, 0, 0, k, 0, 0); ctx.clearRect(0, 0, W, H); const now = this.now, cam = this.cam;
     const sx = cam.shake ? (Math.random() - 0.5) * cam.shake : 0, sy = cam.shake ? (Math.random() - 0.5) * cam.shake : 0;
     const cv = (this._cv = { x: cam.x + Math.sin(now * 0.45) * 7 + Math.sin(now * 1.1) * 2.5, y: cam.y + Math.cos(now * 0.38) * 5, zoom: cam.zoom * (1 + Math.sin(now * 0.3) * 0.006) }); const camLeft = cv.x - W / 2 / cv.zoom;
-    ctx.save(); ctx.translate(sx, sy); this.bg.drawBack(ctx, camLeft, now);
+    const CV = this.scenery === 'cave'; ctx.save(); ctx.translate(sx, sy); (CV ? this.cave : this.bg).drawBack(ctx, camLeft, now);
     ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(cv.zoom, cv.zoom); ctx.translate(-cv.x, -cv.y);
-    this.bg.drawGround(ctx); this.bg.drawBush(ctx, now, this.bush.shake, this.bush.glow); this._drawProps(ctx, now);
+    if (CV) { this.cave.drawGround(ctx); this.cave.drawWorldGlow(ctx, now, this.caveGlow); } else { this.bg.drawGround(ctx); this.bg.drawBush(ctx, now, this.bush.shake, this.bush.glow); this._drawProps(ctx, now); }
     const list = [...Object.values(this.actors).map((a) => ({ y: a.y, d: () => drawActor(ctx, a, now) })), { y: this.egg.y + 1, d: () => drawEgg(ctx, this.egg, now) }, { y: this.fruit.y, d: () => drawFruit(ctx, this.fruit) }].sort((a, b) => a.y - b.y); for (const it of list) it.d();
     for (const a of Object.values(this.actors)) drawEmo(ctx, a, now, now); this._drawParts(ctx); this._drawWorldFx(ctx, now);
-    ctx.restore(); this.bg.drawFront(ctx, camLeft, now); this.bg.drawFx(ctx, camLeft, now); ctx.restore(); this._drawDusk(ctx);
+    ctx.restore(); (CV ? this.cave : this.bg).drawFront(ctx, camLeft, now); (CV ? this.cave : this.bg).drawFx(ctx, camLeft, now); ctx.restore(); this._drawDusk(ctx);
     this._drawSpeed(ctx, now); if (this.flash > 0.01) { ctx.fillStyle = `rgba(255,255,255,${this.flash})`; ctx.fillRect(0, 0, W, H); }
     this._drawVignette(ctx); if (cam.bars > 0.01) { ctx.fillStyle = '#000'; ctx.fillRect(0, 0, W, cam.bars * 80); ctx.fillRect(0, H - cam.bars * 80, W, cam.bars * 80); }
     if (this.bubbles) this._drawBubble(ctx); this._drawTitle(ctx, now); this._drawScreenFx(ctx, now);
