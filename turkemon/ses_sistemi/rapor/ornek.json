@@ -130,5 +130,17 @@
   "dyn": 5.9,
   "wps": 1.89,
   "sure": 4.18
+ },
+ "tug_meydan": {
+  "text": "Hazırsan başlayalım. Seni bekliyorum.",
+  "who": "tug",
+  "emo": "savas",
+  "wer": 0.0,
+  "robotik": 0.0,
+  "f0med": 196,
+  "f0rng": 11.6,
+  "dyn": 5.1,
+  "wps": 1.4,
+  "sure": 3.23
  }
 }
