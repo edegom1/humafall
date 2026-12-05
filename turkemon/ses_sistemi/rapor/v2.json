@@ -1,0 +1,100 @@
+{
+ "ediz_saskin": {
+  "text": "Vay be! | Bunu nasıl yaptın sen?!",
+  "who": "ediz",
+  "emo": "saskin",
+  "sure": 2.1,
+  "gruplar": [
+   {
+    "g": "Vay be!",
+    "wer": 0.0,
+    "hareket": 2.33,
+    "wps": 3.37
+   },
+   {
+    "g": "Bunu nasıl yaptın sen?!",
+    "wer": 0.75,
+    "hareket": 5.15,
+    "wps": 2.72
+   }
+  ]
+ },
+ "ediz_heyecan": {
+  "text": "Başardık! | Közi, | başardık yaa!",
+  "who": "ediz",
+  "emo": "heyecan",
+  "sure": 5.03,
+  "gruplar": [
+   {
+    "g": "Başardık!",
+    "wer": 0.0,
+    "hareket": 3.42,
+    "wps": 0.56
+   },
+   {
+    "g": "Közi,",
+    "wer": 0.0,
+    "hareket": 7.42,
+    "wps": 0.5
+   },
+   {
+    "g": "başardık yaa!",
+    "wer": 0.5,
+    "hareket": 4.48,
+    "wps": 1.47
+   }
+  ]
+ },
+ "ediz_kararli": {
+  "text": "Pes yok! | Hadi Közi, | göster kendini!",
+  "who": "ediz",
+  "emo": "savas",
+  "sure": 3.64,
+  "gruplar": [
+   {
+    "g": "Pes yok!",
+    "wer": 0.0,
+    "hareket": 0.0,
+    "wps": 2.65
+   },
+   {
+    "g": "Hadi Közi,",
+    "wer": 0.5,
+    "hareket": 3.5,
+    "wps": 1.37
+   },
+   {
+    "g": "göster kendini!",
+    "wer": 0.0,
+    "hareket": 1.05,
+    "wps": 1.4
+   }
+  ]
+ },
+ "ediz_sefkat": {
+  "text": "Tamam tamam, | korkma. | Ben buradayım.",
+  "who": "ediz",
+  "emo": "sakin",
+  "sure": 5.38,
+  "gruplar": [
+   {
+    "g": "Tamam tamam,",
+    "wer": 0.0,
+    "hareket": 5.23,
+    "wps": 1.13
+   },
+   {
+    "g": "korkma.",
+    "wer": 0.0,
+    "hareket": 4.36,
+    "wps": 1.18
+   },
+   {
+    "g": "Ben buradayım.",
+    "wer": 0.0,
+    "hareket": 5.47,
+    "wps": 0.69
+   }
+  ]
+ }
+}
