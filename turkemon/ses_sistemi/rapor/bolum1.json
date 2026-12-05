@@ -254,9 +254,9 @@
  "s09_tug1": {
   "wer": 1.0,
   "kelime_ici_uzun": 0,
-  "uzun_ara": 3,
-  "unlu_sn": 2.3,
-  "hareket": 5.9
+  "uzun_ara": 0,
+  "unlu_sn": 2.6,
+  "hareket": 4.6
  },
  "s09_ege1": {
   "wer": 0.0,
@@ -278,5 +278,40 @@
   "uzun_ara": 0,
   "unlu_sn": 5.3,
   "hareket": 6.1
+ },
+ "s10_kutlu1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 2,
+  "unlu_sn": 3.3,
+  "hareket": 7.3
+ },
+ "s10_ediz1": {
+  "wer": 0.4,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 3.3,
+  "hareket": 3.7
+ },
+ "s10_nine1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 2.5,
+  "hareket": 9.3
+ },
+ "s10_ediz2": {
+  "wer": 0.15,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.3,
+  "hareket": 4.0
+ },
+ "s10_kutlu2": {
+  "wer": 0.22,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 6.0,
+  "hareket": 3.5
  }
 }

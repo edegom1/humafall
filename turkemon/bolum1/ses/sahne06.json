@@ -1,0 +1,105 @@
+{
+ "sure": 23.47,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "hisirdama",
+   "t": 0.6,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "korku",
+   "t": 0.6,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "who": "ediz",
+   "id": "v2_s06_ediz1",
+   "t": 1.35,
+   "pan": -0.3
+  },
+  {
+   "k": "B",
+   "who": "ege",
+   "id": "v2_s06_ege1",
+   "t": 4.95,
+   "pan": 0.4
+  },
+  {
+   "k": "B",
+   "who": "ediz",
+   "id": "v2_s06_ediz2",
+   "t": 8.2,
+   "pan": -0.3
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "cagri",
+   "t": 12.14,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "who": "ediz",
+   "id": "v2_s06_ediz3",
+   "t": 12.89,
+   "pan": -0.3
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "isim",
+   "t": 16.33,
+   "db": -2,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "sasirma_cin",
+   "t": 16.48,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "who": "ege",
+   "id": "v2_s06_ege2",
+   "t": 16.48,
+   "pan": 0.4
+  },
+  {
+   "k": "s",
+   "id": "guc_biriktirme",
+   "t": 19.97,
+   "db": -14,
+   "pan": 0.0
+  },
+  {
+   "k": "m",
+   "id": "komik",
+   "t": 0.0,
+   "db": -19,
+   "sure": 23.47,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "magara_ortam",
+   "t": 0,
+   "db": -24,
+   "sure": 23.47,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

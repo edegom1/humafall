@@ -1,0 +1,64 @@
+{
+ "sure": 28.56,
+ "olaylar": [
+  {
+   "k": "B",
+   "who": "kutlu",
+   "id": "v2_s10_kutlu1",
+   "t": 1.6,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "who": "ediz",
+   "id": "v2_s10_ediz1",
+   "t": 6.8,
+   "pan": -0.3
+  },
+  {
+   "k": "B",
+   "who": "nine",
+   "id": "v2_s10_nine1",
+   "t": 9.85,
+   "pan": -0.1
+  },
+  {
+   "k": "s",
+   "id": "gizem_yankisi",
+   "t": 13.02,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "who": "ediz",
+   "id": "v2_s10_ediz2",
+   "t": 14.02,
+   "pan": -0.3
+  },
+  {
+   "k": "B",
+   "who": "kutlu",
+   "id": "v2_s10_kutlu2",
+   "t": 18.95,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "carpisma_tas",
+   "t": 23.06,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 0.0,
+   "db": -19,
+   "sure": 28.56,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

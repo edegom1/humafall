@@ -1,0 +1,143 @@
+{
+ "sure": 22.29,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "kosu",
+   "t": 0.6,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "saldiri_oncesi",
+   "t": 0.6,
+   "db": -2,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "who": "ediz",
+   "id": "v2_s09_ediz1",
+   "t": 0.75,
+   "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "guc_biriktirme",
+   "t": 3.84,
+   "db": -8,
+   "pan": 0.0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "guc",
+   "t": 3.84,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "saldiri_firlatma",
+   "t": 4.59,
+   "db": -6,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "patlama",
+   "t": 5.39,
+   "db": -5,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "who": "tug",
+   "id": "v2_s09_tug1",
+   "t": 5.39,
+   "pan": 0.15
+  },
+  {
+   "k": "s",
+   "id": "elektrik",
+   "t": 7.55,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "darbe",
+   "t": 8.55,
+   "db": -8,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "zafer_zili",
+   "t": 9.35,
+   "db": -12,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "who": "ege",
+   "id": "v2_s09_ege1",
+   "t": 9.35,
+   "pan": 0.4
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "yorgun",
+   "t": 12.3,
+   "db": -4,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "who": "ediz",
+   "id": "v2_s09_ediz2",
+   "t": 12.45,
+   "pan": -0.3
+  },
+  {
+   "k": "B",
+   "who": "tug",
+   "id": "v2_s09_tug2",
+   "t": 16.1,
+   "pan": 0.15
+  },
+  {
+   "k": "m",
+   "id": "mucadele",
+   "t": 0.0,
+   "db": -17,
+   "sure": 9.35,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "m",
+   "id": "zafer",
+   "t": 9.35,
+   "db": -17,
+   "sure": 12.94,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "ruzgar",
+   "t": 0,
+   "db": -24,
+   "sure": 22.29,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}
