@@ -78,7 +78,7 @@ def main():
         txt = re.sub(r"\{[^}]*\}|[|—]", " ", ln["text"]); vow = sum(ch in V for ch in txt.lower()); rate = vow / (len(z) / sr)
         hedef_hiz = 4.2 if ln["emo"] in ("ciddi", "sakin", "endise", "utanc", "iddiali") else 4.8
         tmp = f"{D}/rapor/_t/ad.wav"; sf.write(tmp, z, sr); tempo = 1.0
-        if not whisper and 'tempo' not in OFF and rate < hedef_hiz: tempo = float(np.clip(hedef_hiz / rate, 1.0, 1.06))
+        if not whisper and 'tempo' not in OFF and rate < hedef_hiz: tempo = float(np.clip(hedef_hiz / rate, 1.0, 1.03 if who == 'ege' else 1.06))   # Ege zaten x1.14 üretildi
         os.makedirs(f"{go}/{who}", exist_ok=True); dst = f"{go}/{who}/v2_{lid}.wav"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"atempo={tempo:.3f}" if tempo > 1.001 else "anull", "-ar", "24000", "-ac", "1", dst], check=True)
         yy, s2 = sf.read(dst); rep[lid] = dict(once=round(len(y) / sr, 2), sonra=round(len(yy) / s2, 2), kelime_ici_birlesti=log["kelime_ici"], aralik_sikistirilan=log["kelime_arasi"], kisalan_sn=round(log["kisalan"], 2), nefes_kisildi=nb, tempo=round(tempo, 3), unlu_sn=round(rate, 1))

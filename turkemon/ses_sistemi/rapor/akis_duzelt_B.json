@@ -1,0 +1,62 @@
+{
+ "ediz_heyecan": {
+  "once": 5.03,
+  "sonra": 4.45,
+  "kelime_ici_birlesti": 1,
+  "aralik_sikistirilan": 2,
+  "kisalan_sn": 0.27,
+  "nefes_kisildi": 0,
+  "tempo": 1.06,
+  "unlu_sn": 2.1
+ },
+ "ediz_kararli": {
+  "once": 3.64,
+  "sonra": 3.13,
+  "kelime_ici_birlesti": 1,
+  "aralik_sikistirilan": 2,
+  "kisalan_sn": 0.28,
+  "nefes_kisildi": 0,
+  "tempo": 1.06,
+  "unlu_sn": 3.3
+ },
+ "ediz_sefkat": {
+  "once": 5.38,
+  "sonra": 4.29,
+  "kelime_ici_birlesti": 0,
+  "aralik_sikistirilan": 4,
+  "kisalan_sn": 0.79,
+  "nefes_kisildi": 0,
+  "tempo": 1.06,
+  "unlu_sn": 2.4
+ },
+ "s07": {
+  "once": 4.22,
+  "sonra": 3.49,
+  "kelime_ici_birlesti": 1,
+  "aralik_sikistirilan": 3,
+  "kisalan_sn": 0.47,
+  "nefes_kisildi": 0,
+  "tempo": 1.06,
+  "unlu_sn": 2.4
+ },
+ "ege_panik": {
+  "once": 3.68,
+  "sonra": 3.32,
+  "kelime_ici_birlesti": 0,
+  "aralik_sikistirilan": 3,
+  "kisalan_sn": 0.13,
+  "nefes_kisildi": 0,
+  "tempo": 1.06,
+  "unlu_sn": 3.7
+ },
+ "tug_meydan": {
+  "once": 6.02,
+  "sonra": 4.34,
+  "kelime_ici_birlesti": 1,
+  "aralik_sikistirilan": 3,
+  "kisalan_sn": 1.37,
+  "nefes_kisildi": 0,
+  "tempo": 1.06,
+  "unlu_sn": 2.8
+ }
+}
