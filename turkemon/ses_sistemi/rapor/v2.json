@@ -462,5 +462,65 @@
     "wps": 2.04
    }
   ]
+ },
+ "s05": {
+  "text": "Şşt! | Sessiz ol.",
+  "who": "ediz",
+  "emo": "fisilti",
+  "sure": 2.01,
+  "gruplar": [
+   {
+    "g": "Şşt!",
+    "wer": 1.0,
+    "hareket": 0.0,
+    "wps": 1.43
+   },
+   {
+    "g": "Sessiz ol.",
+    "wer": 0.0,
+    "hareket": 4.06,
+    "wps": 1.77
+   }
+  ]
+ },
+ "s06": {
+  "text": "Sessizim... | ama dizlerim sessiz değil.",
+  "who": "ege",
+  "emo": "fisilti",
+  "sure": 3.52,
+  "gruplar": [
+   {
+    "g": "Sessizim...",
+    "wer": 0.0,
+    "hareket": 3.89,
+    "wps": 0.73
+   },
+   {
+    "g": "ama dizlerim sessiz değil.",
+    "wer": 0.25,
+    "hareket": 3.72,
+    "wps": 2.31
+   }
+  ]
+ },
+ "s07": {
+  "text": "Közi, şimdi! | Kıvılcım Dansı!",
+  "who": "ediz",
+  "emo": "savas",
+  "sure": 4.22,
+  "gruplar": [
+   {
+    "g": "Közi, şimdi!",
+    "wer": 0.5,
+    "hareket": 5.02,
+    "wps": 1.5
+   },
+   {
+    "g": "Kıvılcım Dansı!",
+    "wer": 0.0,
+    "hareket": 7.72,
+    "wps": 0.66
+   }
+  ]
  }
 }
