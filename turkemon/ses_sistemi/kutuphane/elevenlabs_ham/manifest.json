@@ -1,0 +1,169 @@
+[
+ {
+  "id": "4jMBIJcU9WmgLAulHgit",
+  "prompt": "[surprised] Vay be! Bunu nasıl yaptın sen?!",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 2.64,
+  "http": "200"
+ },
+ {
+  "id": "RwsbZzkMdjZKu1FpjhtX",
+  "prompt": "[excited] Başardık! Közi, başardık yaa!",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 2.88,
+  "http": "200"
+ },
+ {
+  "id": "udwhiC4dsqFUzZ3PAizC",
+  "prompt": "[determined] Pes yok! Hadi Közi, göster kendini!",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 2.88,
+  "http": "200"
+ },
+ {
+  "id": "IPPriuTSAl4qPps4VyCP",
+  "prompt": "[softly] Tamam tamam, korkma. Ben buradayım.",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 2.8,
+  "http": "200"
+ },
+ {
+  "id": "LSU7GyjqYX3QcxGMnImm",
+  "prompt": "[panicking] Aaa! Ediz, arkana bak, arkana bak!",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 3.2,
+  "http": "200"
+ },
+ {
+  "id": "jOeDnFuTDPW8r2NukBdM",
+  "prompt": "[confused] Dur dur dur... bu ağaç az önce yürümedi, değil mi?",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 3.52,
+  "http": "200"
+ },
+ {
+  "id": "3cTO6DzkhJ79CmhHVikg",
+  "prompt": "[laughs] Ben mi korkuyorum? Yok ya, dizlerim sadece dans ediyor!",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 4.8,
+  "http": "200"
+ },
+ {
+  "id": "wmlvSQm7HRzrhLzJQWUY",
+  "prompt": "[giggles] Yaşasın! Bu çok havalıydı, bir daha yapsana!",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 4.24,
+  "http": "200"
+ },
+ {
+  "id": "6M2NriKqLoWkxUqmfEod",
+  "prompt": "[embarrassed] Şey... ben düşürmedim, yerçekimi düşürdü.",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 4,
+  "http": "200"
+ },
+ {
+  "id": "AKIW8hIAW5Yox9wYNjtV",
+  "prompt": "[confident] Yakalamak o kadar kolay mı sanıyorsun?",
+  "voice": "Eray - Calm",
+  "voice_id": "PVSdP0LUUCfZ4NzOELnn",
+  "sure": 2.16,
+  "http": "200"
+ },
+ {
+  "id": "stzt2jZnOyvNnQj23en3",
+  "prompt": "[smirking] Bir dahaki sefere kazanan ben olacağım, Ediz.",
+  "voice": "Eray - Calm",
+  "voice_id": "PVSdP0LUUCfZ4NzOELnn",
+  "sure": 3.52,
+  "http": "200"
+ },
+ {
+  "id": "ys4QgISLxfOctRV6q9r7",
+  "prompt": "[serious] Güçlü olmak şans işi değil. Çalışmak lazım.",
+  "voice": "Eray - Calm",
+  "voice_id": "PVSdP0LUUCfZ4NzOELnn",
+  "sure": 3.2,
+  "http": "200"
+ },
+ {
+  "id": "w26yaw5PCEmpZJ98WlHu",
+  "prompt": "[intense] Hazırsan başlayalım. Seni bekliyorum.",
+  "voice": "Eray - Calm",
+  "voice_id": "PVSdP0LUUCfZ4NzOELnn",
+  "sure": 2.72,
+  "http": "200"
+ },
+ {
+  "id": "oUejsTjP0iPXmG8xY4jm",
+  "prompt": "[surprised] Hım... fena değilmiş. [reluctantly] Tamam, kabul.",
+  "voice": "Eray - Calm",
+  "voice_id": "PVSdP0LUUCfZ4NzOELnn",
+  "sure": 3.84,
+  "http": "200"
+ },
+ {
+  "id": "d6OStsVkeSpCCq049W49",
+  "prompt": "[out of breath] Ediz! Ediz, bekle! Sandviçlerimi düşürdüm!",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 4.24,
+  "http": "200"
+ },
+ {
+  "id": "ZKqWwe8YWUfwal75U0Ri",
+  "prompt": "[amused] Yine mi Ege? Daha yeni yola çıktık!",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 2.88,
+  "http": "200"
+ },
+ {
+  "id": "L0kbBdVLPPj8QZLDrbqv",
+  "prompt": "[whispers] Bir dakika... Közi, sen de mi duydun? Yerden bir ses—",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 4.32,
+  "http": "200"
+ },
+ {
+  "id": "5jfoGFr7F7oUlnbGsNrw",
+  "prompt": "[panicking] Ben duymadım! Duymak da istemiyorum!",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 2.56,
+  "http": "200"
+ },
+ {
+  "id": "hDDyGWmUWHeG3bNiBvoX",
+  "prompt": "[whispers] Şşt! Sessiz ol.",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 1.76,
+  "http": "200"
+ },
+ {
+  "id": "TM5D3cXSL9aTvU5ncCQb",
+  "prompt": "[whispers] [trembling voice] Sessizim... ama dizlerim sessiz değil.",
+  "voice": "Semih Bal - Podcast",
+  "voice_id": "djCrLiIhRk9t9j1Zxmy4",
+  "sure": 3.68,
+  "http": "200"
+ },
+ {
+  "id": "GEOP2KtHMuBrjuGua3UG",
+  "prompt": "[shouting] Közi, şimdi! Kıvılcım Dansı!",
+  "voice": "Kirpi - Versatile",
+  "voice_id": "CoeHIrlMg4PqU3j5qSg8",
+  "sure": 2.56
+ }
+]

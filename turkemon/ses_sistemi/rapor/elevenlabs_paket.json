@@ -1,0 +1,200 @@
+{
+ "ediz_saskin": {
+  "who": "ediz",
+  "prompt": "[surprised] Vay be! Bunu nasıl yaptın sen?!",
+  "voice": "Kirpi - Versatile",
+  "f0med": 214,
+  "sure": 2.64,
+  "wer": 0.0,
+  "asr": "Vay be! Bunu nasıl yaptın sen?"
+ },
+ "ediz_heyecan": {
+  "who": "ediz",
+  "prompt": "[excited] Başardık! Közi, başardık yaa!",
+  "voice": "Kirpi - Versatile",
+  "f0med": 283,
+  "sure": 2.88,
+  "wer": 0.5,
+  "asr": "Başardık!  Közü başardık ya!"
+ },
+ "ediz_kararli": {
+  "who": "ediz",
+  "prompt": "[determined] Pes yok! Hadi Közi, göster kendini!",
+  "voice": "Kirpi - Versatile",
+  "f0med": 214,
+  "sure": 2.88,
+  "wer": 0.0,
+  "asr": "Pes yok! Hadi közi, göster kendini!"
+ },
+ "ediz_sefkat": {
+  "who": "ediz",
+  "prompt": "[softly] Tamam tamam, korkma. Ben buradayım.",
+  "voice": "Kirpi - Versatile",
+  "f0med": 103,
+  "sure": 2.8,
+  "wer": 0.0,
+  "asr": "Tamam tamam, korkma. Ben buradayım."
+ },
+ "ege_panik": {
+  "who": "ege",
+  "prompt": "[panicking] Aaa! Ediz, arkana bak, arkana bak!",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 294,
+  "sure": 3.2,
+  "wer": 0.17,
+  "asr": "Aaa! Edis arkana bak, arkana bak!"
+ },
+ "ege_saskin": {
+  "who": "ege",
+  "prompt": "[confused] Dur dur dur... bu ağaç az önce yürümedi, değil mi?",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 157,
+  "sure": 3.52,
+  "wer": 0.0,
+  "asr": "Dur dur dur, bu ağaç az önce yürümedi değil mi?"
+ },
+ "ege_komik": {
+  "who": "ege",
+  "prompt": "[laughs] Ben mi korkuyorum? Yok ya, dizlerim sadece dans ediyor!",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 173,
+  "sure": 4.8,
+  "wer": 0.11,
+  "asr": "Ben mi korkuyorum?  Yok ya, dizilerim sadece dans ediyor."
+ },
+ "ege_sevinc": {
+  "who": "ege",
+  "prompt": "[giggles] Yaşasın! Bu çok havalıydı, bir daha yapsana!",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 245,
+  "sure": 4.24,
+  "wer": 0.0,
+  "asr": "Yaşasın, bu çok havalıydı. Bir daha yapsana."
+ },
+ "ege_utanc": {
+  "who": "ege",
+  "prompt": "[embarrassed] Şey... ben düşürmedim, yerçekimi düşürdü.",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 140,
+  "sure": 4.0,
+  "wer": 0.4,
+  "asr": "Şey... Ben düşürmedim. Yer çekimi düşürdü."
+ },
+ "tug_kendinden_emin": {
+  "who": "tug",
+  "prompt": "[confident] Yakalamak o kadar kolay mı sanıyorsun?",
+  "voice": "Eray - Calm",
+  "f0med": 141,
+  "sure": 2.16,
+  "wer": 0.0,
+  "asr": "Yakalamak o kadar kolay mı sanıyorsun?"
+ },
+ "tug_rekabet": {
+  "who": "tug",
+  "prompt": "[smirking] Bir dahaki sefere kazanan ben olacağım, Ediz.",
+  "voice": "Eray - Calm",
+  "f0med": 113,
+  "sure": 3.52,
+  "wer": 0.43,
+  "asr": "Bir de iki sefere kazanan ben olacağım Edis."
+ },
+ "tug_ciddi": {
+  "who": "tug",
+  "prompt": "[serious] Güçlü olmak şans işi değil. Çalışmak lazım.",
+  "voice": "Eray - Calm",
+  "f0med": 119,
+  "sure": 3.2,
+  "wer": 0.0,
+  "asr": "Güçlü olmak şans işi değil, çalışmak lazım."
+ },
+ "tug_meydan": {
+  "who": "tug",
+  "prompt": "[intense] Hazırsan başlayalım. Seni bekliyorum.",
+  "voice": "Eray - Calm",
+  "f0med": 107,
+  "sure": 2.72,
+  "wer": 0.0,
+  "asr": "Hazırsan başlayalım. Seni bekliyorum."
+ },
+ "tug_isteksiz_kabul": {
+  "who": "tug",
+  "prompt": "[surprised] Hım... fena değilmiş. [reluctantly] Tamam, kabul.",
+  "voice": "Eray - Calm",
+  "f0med": 118,
+  "sure": 3.84,
+  "wer": 0.2,
+  "asr": "Hımm fena değilmiş.  Tamam kabul."
+ },
+ "s01": {
+  "who": "ege",
+  "prompt": "[out of breath] Ediz! Ediz, bekle! Sandviçlerimi düşürdüm!",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 281,
+  "sure": 4.24,
+  "wer": 0.4,
+  "asr": "Edis, Edis bekle sandviçlerimi düşürdüm."
+ },
+ "s02": {
+  "who": "ediz",
+  "prompt": "[amused] Yine mi Ege? Daha yeni yola çıktık!",
+  "voice": "Kirpi - Versatile",
+  "f0med": 200,
+  "sure": 2.88,
+  "wer": 0.43,
+  "asr": "Yinemeye gel. Daha yeni yola çıktık."
+ },
+ "s03": {
+  "who": "ediz",
+  "prompt": "[whispers] Bir dakika... Közi, sen de mi duydun? Yerden bir ses—",
+  "voice": "Kirpi - Versatile",
+  "f0med": 120,
+  "sure": 4.32,
+  "wer": 0.1,
+  "asr": "Bir dakika, gözü sen de mi duydun? Yerden bir ses."
+ },
+ "s04": {
+  "who": "ege",
+  "prompt": "[panicking] Ben duymadım! Duymak da istemiyorum!",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 283,
+  "sure": 2.56,
+  "wer": 0.0,
+  "asr": "Ben duymadım. Duymak da istemiyorum."
+ },
+ "s05": {
+  "who": "ediz",
+  "prompt": "[whispers] Şşt! Sessiz ol.",
+  "voice": "Kirpi - Versatile",
+  "f0med": 0,
+  "sure": 1.76,
+  "wer": 0.0,
+  "asr": "Şşt, sessiz ol."
+ },
+ "s06": {
+  "who": "ege",
+  "prompt": "[whispers] [trembling voice] Sessizim... ama dizlerim sessiz değil.",
+  "voice": "Semih Bal - Podcast",
+  "f0med": 147,
+  "sure": 3.68,
+  "wer": 0.0,
+  "asr": "Sessizim ama dizlerim sessiz değil."
+ },
+ "s07": {
+  "who": "ediz",
+  "prompt": "[shouting] Közi, şimdi! Kıvılcım Dansı!",
+  "voice": "Kirpi - Versatile",
+  "f0med": 331,
+  "sure": 2.56,
+  "wer": 0.25,
+  "asr": "Közyi şimdi Kıvılcım dansı"
+ },
+ "ediz_endise": {
+  "who": "ediz",
+  "prompt": "[nervous] Bir dakika... [whispers] orada bir şey mi var? [gasps] Közi, sen de gördün mü?!",
+  "voice": "Kirpi - Versatile",
+  "f0med": 222,
+  "sure": 5.44,
+  "wer": 0.08,
+  "asr": "Bir dakika, orada bir şey mi var?  Közü, sen de gördün mü?"
+ }
+}
