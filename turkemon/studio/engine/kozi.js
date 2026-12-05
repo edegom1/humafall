@@ -2,18 +2,21 @@
 import { part, taper, pathOf, ell, lerp, clamp, TAU, INK, glowBands } from './anime.js';
 import { tube, joint } from './alp.js';
 export const KP = { fur: '#ff8d2e', furSh: '#d9531a', furHi: '#ffb867', cream: '#fff0cf', creamSh: '#f0cfa0', sock: '#6e3320', sockSh: '#4a2014', ear: '#7a3018', iris: '#e8402a', irisDk: '#7a1e12', irisLt: '#ffb040', flame: '#ffd23a', flameO: '#ff7a1c', flameR: '#e8341a' };
-const S = KP, sd = [-1, -1.1];
+let S = KP; const sd = [-1, -1.1];
+export const BOZKUL_P = { fur: '#9aaec8', furSh: '#6a7e9e', furHi: '#d6e4f4', cream: '#f4f8ff', creamSh: '#c8d4e8', sock: '#3e4c66', sockSh: '#28334a', ear: '#3e4c66', iris: '#3ad0ff', irisDk: '#1a5a8a', irisLt: '#c8f4ff', flame: '#c8f4ff', flameO: '#7ad8ff', flameR: '#3a8ad0' };
+export const KOZI_KIZGIN = { ...KP, iris: '#ff2a2a', irisDk: '#5a0000', irisLt: '#ff9a7a' };
 function flame(ctx, x, y, h, w, t, ph = 0, layers = 3) { // sert kenarlı alev dilimi (anime)
   const cols = [S.flameR, S.flameO, S.flame, '#fff6c8'];
   for (let i = 0; i < layers; i++) { const k = 1 - i * 0.26, sw = Math.sin(t * 9 + ph + i) * w * 0.25; const pts = [[x - w * k, y], [x - w * 0.55 * k + sw * 0.3, y - h * 0.45 * k], [x + sw, y - h * k], [x + w * 0.45 * k + sw * 0.4, y - h * 0.5 * k], [x + w * k, y], [x, y + 3]]; part(ctx, pts, { fill: cols[i], lw: i === 0 ? 2.6 : 0 }); }
 }
-export function drawFlame(ctx, x, y, h, w, t, ph = 0) { flame(ctx, x, y, h, w, t, ph); }
+export function drawFlame(ctx, x, y, h, w, t, ph = 0, pal = KP) { const o = S; S = pal; flame(ctx, x, y, h, w, t, ph); S = o; }
 function leg(ctx, root, a, b, c, len1, len2, hind, shade) { // a: üst açı, b: alt, c: pençe
   const j1 = [root[0] + Math.sin(a) * len1, root[1] + Math.cos(a) * len1], j2 = [j1[0] + Math.sin(a + b) * len2, j1[1] + Math.cos(a + b) * len2];
   tube(ctx, root, j1, hind ? 20 : 15, 11, S.fur, S.furSh, hind ? 1.12 : 1.02, { sw: 5 }); tube(ctx, j1, j2, 10.5, 7.5, S.sock, S.sockSh, 1, { sw: 3 });
   ctx.save(); ctx.translate(j2[0], j2[1] + 2); ctx.rotate(-(a + b) * 0.2 + c); part(ctx, [[-9, -6], [8, -7], [20, 2], [18, 9], [-9, 9]], { fill: S.sock, shade: S.sockSh, sd, sw: 4, lw: 2.8 }); for (const x of [8, 13]) taper(ctx, [[x, 3], [x + 1, 8]], 1.6, '#2a0f08'); ctx.restore(); joint(ctx, j1, 8.5, hind ? S.fur : S.sock); return j2;
 }
 export function drawKozi(ctx, P = {}) {
+  S = P.pal || KP;
   const f = P.face ?? 1, bob = P.bob ?? 0, t = P.t ?? 0, crouch = P.crouch ?? 0, pitch = P.pitch ?? 0, g = P.gait || { fa: 0.1, fb: 0.1, ha: -0.1, hb: 0.1, fa2: -0.1, fb2: 0.1, ha2: 0.1, hb2: 0.1 };
   ctx.save(); ctx.scale(f, 1); ctx.translate(0, bob + crouch * 18); ctx.rotate(pitch);
   const sway = P.tail ?? Math.sin(t * 3) * 0.2, fl = P.flame ?? 0.5;

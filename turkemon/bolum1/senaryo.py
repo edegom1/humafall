@@ -82,9 +82,35 @@ sahne(10, "Taşın Sırrı ve Kapanış", "14:15–15:30", "Köy çınarı, gece
   ("s10_ediz2", "ediz", "saskin", "Bu bölümde sarı gözleri kaç kez gördün? | Yorumlara yaz, | Közi'ye de söyleriz!"),
   ("s10_kutlu2", "kutlu", "ciddi", "Bir sonraki bölümde | Pınarova'nın ilk ahdi | bizi bekliyor.")],
  "Gökyüzü tilt; kapanış kartı: 'Sonraki: Pınarova'nın Sırrı'", "Sarı gözler: son kareyi bu oyun kapatır")
+
+# v3 genişletme: yeni olaylar (dolgu değil). anahtar = hangi replikten SONRA gelir
+EK = {
+ "s02_nine1": [("s02_nine2", "nine", "sakin", "Deden de on bir yaşında taşını almıştı. | Taş onu bir ateşe götürmüştü."), ("s02_ediz3", "ediz", "saskin", "Ateşe mi? | Nine, bunu bana hiç anlatmadın!"), ("s02_nine3", "nine", "sakin", "Her hikâyenin bir zamanı var. | Hadi, geç kalma.")],
+ "s02_ege2": [("s02_ege3", "ege", "komik", "Poğaçanın da bir zamanı var. | O zaman şimdi!")],
+ "s03_tug2": [("s03_tug3", "tug", "iddiali", "Bozkul, | göster onlara."), ("s03_ege3", "ege", "panik", "Ay ay ay! | Burnum dondu! | Burnumu hissetmiyorum!"), ("s03_ediz2", "ediz", "komik", "Ege, burnun yerinde. | Sadece biraz mavi.")],
+ "s03_ege2": [("s03_tug4", "tug", "ciddi", "Taşını aldığında konuşuruz, Ediz. | Türkemonu olmayan düello yapamaz."), ("s03_ediz3", "ediz", "kararli", "O zaman bekle. | Bu akşam bir Türkemonum olacak.")],
+ "s04_kutlu1": [("s04_kutlu3", "kutlu", "sakin", "Taş bir emir değildir. | Bir davettir. | Dostunuz sizi seçer.")],
+ "s04_tug1": [("s04_ege2", "ege", "mutlu", "Ediz, | belki seninki bir ejderhadır!"), ("s04_tug2", "tug", "iddiali", "Ya da bir kertenkele.")],
+ "s04_kutlu2": [("s04_ediz2", "ediz", "kararli", "Ne olursa olsun, | onu bulacağım.")],
+ "s05_ege2": [("s05_ege3", "ege", "korku", "Ediz, | bir ses duydun mu? | Çalılar kıpırdıyor."), ("s05_ediz3", "ediz", "saskin", "Şşş... | Taş daha da parladı."), ("s05_ege4", "ege", "komik", "Eğer bu bir ayıysa, | ben poğaça değilim!")],
+ "s06_ediz2": [("s06_ege3", "ege", "panik", "Kaçtı! | Ediz, kaçıyor!"), ("s06_ediz4", "ediz", "heyecan", "Dur küçük! | Sana bir şey yapmayacağım!"), ("s06_ege4", "ege", "komik", "Ediz, tilki senden hızlı. | Ben ikinizden de yavaşım."), ("s06_ediz5", "ediz", "sefkat", "Bak. | Taşım sana ışık veriyor. | Korkma.")],
+ "s06_ediz3": [("s06_ediz6", "ediz", "mutlu", "Geldi! | Ege, kendisi geldi!")],
+ "s07_ediz1": [("s07_ege3", "ege", "saskin", "Kutlu Hoca, | Türkemon dostunu seçerse gelir demişti."), ("s07_ediz4", "ediz", "sefkat", "O zaman Közi beni seçti. | Ben de onu."), ("s07_ege4", "ege", "mutlu", "Ben de ikinizi seçtim. | Bu da üçlü dostluk.")],
+ "s07_ediz3": [("s07_ediz5", "ediz", "saskin", "Ama bu yanık izleri... | Közi bu kayalarda neden yalnızdı?")],
+ "s08_tug1": [("s08_ege3", "ege", "fisilti", "Ediz, | orada iki kişi var. | Sisin içinde."), ("s08_tug2", "tug", "ciddi", "Gölge Kurultayı. | Hocam onlardan bahsetmişti."), ("s08_ediz2", "ediz", "endise", "Közi titriyor. | Onu arıyorlar.")],
+ "s08_ediz1": [("s08_tug3", "tug", "iddiali", "Ediz, kaçmak yok. | Birlikte duracağız.")],
+ "s09_ediz1": [("s09_ege2", "ege", "panik", "Ediz, | arkanda! | Gölge arkanda!"), ("s09_ediz3", "ediz", "kararli", "Közi, şimdi! | Közlük!")],
+ "s09_ege1": [("s09_tug3", "tug", "ciddi", "Gölge kaçıyor. | Ama geri dönecek.")],
+ "s10_kutlu1": [("s10_ediz3", "ediz", "endise", "Hocam, | gökyüzündeki tuzlar neden çatlıyor?"), ("s10_kutlu3", "kutlu", "ciddi", "Çünkü biri onları çağırıyor. | Ve senin taşın, | bu çağrıya cevap verdi.")],
+ "s10_nine1": [("s10_nine2", "nine", "sakin", "Deden de aynı soruyu sormuştu. | Cevabı Pınarova'da bulmuştu.")],
+}
+for s_ in S:
+    yeni = []
+    for x in s_["satirlar"]: yeni.append(x); yeni += EK.get(x[0], [])
+    s_["satirlar"] = yeni
 js = {"lines": [dict(id=i, who=w, emo=e, text=t, sahne=s["no"]) for s in S for (i, w, e, t) in s["satirlar"]]}
 json.dump(js, open(D + "/replikler.json", "w"), ensure_ascii=False, indent=1)
-md = ["# TÜRKEMON – BÖLÜM 1: İLK TÜRKEMONUM! — Senaryo v2 (hook'lu)\n", "16:9, 1920x1080, 24 fps, Türkçe dublaj. Hedef ~15 dk (süre hikâyenin ihtiyacı kadar; dolgu yok).\n",
+md = ["# TÜRKEMON – BÖLÜM 1: İLK TÜRKEMONUM! — Senaryo v3 (hook'lu, genişletilmiş)\n", "16:9, 1920x1080, 24 fps, Türkçe dublaj. Hedef ~15 dk (süre hikâyenin ihtiyacı kadar; dolgu yok).\n",
       "**Tekrar izleme kancaları:** (1) Soğuk açılış yanlış anlama kurar, 9. sahne aynı anı yeni anlamla gösterir. (2) Her sahnede Karakonç'un sarı gözleri gizli. (3) 'Közlük!' çağrı sözü bölümden bölüme taşınır.\n**CTA:** Kapanışta izleyici görevi ('sarı gözleri kaç kez gördün?') + sonraki bölüm vaadi ('Pınarova'nın Sırrı') + açık gizem (taşın sırrı).\n"]
 for s in S:
     md.append(f"## Sahne {s['no']} — {s['ad']} ({s['zaman']})\n- **Yer:** {s['yer']}\n- **Müzik:** {s['muzik']} • **Ortam:** {s['ortam']}\n- **Kamera:** {s['kamera']}\n- **Gizli ayrıntı:** {s['gizli']}\n- **Özet:** {s['ozet']}\n")

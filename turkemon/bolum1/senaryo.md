@@ -1,4 +1,4 @@
-# TÜRKEMON – BÖLÜM 1: İLK TÜRKEMONUM! — Senaryo v2 (hook'lu)
+# TÜRKEMON – BÖLÜM 1: İLK TÜRKEMONUM! — Senaryo v3 (hook'lu, genişletilmiş)
 
 16:9, 1920x1080, 24 fps, Türkçe dublaj. Hedef ~15 dk (süre hikâyenin ihtiyacı kadar; dolgu yok).
 
@@ -34,9 +34,13 @@
 
   - **EDIZ** (heyecan): Aaa! — Geç kaldım, geç kaldım! — Bugün tören var!
   - **NINE** (sakin): Önce kahvaltı, sonra tören. — Aç karnına Türkemon olmaz.
+  - **NINE** (sakin): Deden de on bir yaşında taşını almıştı. — Taş onu bir ateşe götürmüştü.
+  - **EDIZ** (saskin): Ateşe mi? — Nine, bunu bana hiç anlatmadın!
+  - **NINE** (sakin): Her hikâyenin bir zamanı var. — Hadi, geç kalma.
   - **EGE** (komik): Ediz! — Sıcak poğaça getirdim! — Heyecan poğaçayla geçer.
   - **EDIZ** (mutlu): Ege, sen hiç mi heyecanlanmıyorsun?
   - **EGE** (komik): Ben heyecanlanınca acıkıyorum. — O yüzden sürekli heyecanlıyım.
+  - **EGE** (komik): Poğaçanın da bir zamanı var. — O zaman şimdi!
 
 ## Sahne 3 — Meydan ve Tuğ (03:00–04:30)
 - **Yer:** Köy meydanı
@@ -49,7 +53,12 @@
   - **TUG** (iddiali): Bakın kim gelmiş. — Ediz, Boncuk Taşını bulabildin mi?
   - **EDIZ** (kararli): Tuğ! — Bugün benim günüm. — Göreceksin.
   - **TUG** (ciddi): Bunu bekliyordum. — Şanslısın.
+  - **TUG** (iddiali): Bozkul, — göster onlara.
+  - **EGE** (panik): Ay ay ay! — Burnum dondu! — Burnumu hissetmiyorum!
+  - **EDIZ** (komik): Ege, burnun yerinde. — Sadece biraz mavi.
   - **EGE** (komik): Şans demişken, — benim poğaçam hâlâ sıcak.
+  - **TUG** (ciddi): Taşını aldığında konuşuruz, Ediz. — Türkemonu olmayan düello yapamaz.
+  - **EDIZ** (kararli): O zaman bekle. — Bu akşam bir Türkemonum olacak.
 
 ## Sahne 4 — Boncuk Taş Töreni (04:30–06:30)
 - **Yer:** Köy çınarı
@@ -59,10 +68,14 @@
 - **Özet:** Kutlu Hoca ahdi anlatır; çocuklara taş verilir. Ediz'in taşı titrer ve ışık kuzeye doğru uzanır. Hoca bir an donar, sonra 'ışığı takip et' der.
 
   - **KUTLU** (sakin): Çocuklar, — Anadiyar'da herkesin bir dostu vardır. — Taş sizi, dostunuza çağırır.
+  - **KUTLU** (sakin): Taş bir emir değildir. — Bir davettir. — Dostunuz sizi seçer.
   - **EGE** (saskin): Benimki mavi! — Ay ay ay, — taşım parlıyor!
   - **TUG** (ciddi): Benimkini zaten biliyordum.
+  - **EGE** (mutlu): Ediz, — belki seninki bir ejderhadır!
+  - **TUG** (iddiali): Ya da bir kertenkele.
   - **EDIZ** (saskin): Benim taşım... — neden böyle sallanıyor?
   - **KUTLU** (endise): Ediz... — Bu taş başka bir yerden çağrılıyor. — Işığı takip et. — Ama dikkatli ol.
+  - **EDIZ** (kararli): Ne olursa olsun, — onu bulacağım.
 
 ## Sahne 5 — Işığı Takip (06:30–07:45)
 - **Yer:** Bozkır kıyısı, kayalık yol
@@ -74,6 +87,9 @@
   - **EGE** (endise): Ediz, — geri dönelim mi? — Bu yer biraz ürkütücü.
   - **EDIZ** (kararli): Taş burayı gösteriyor. — Yarım kalmayacağım.
   - **EGE** (komik): Çantamda ekmek var. — Gerekirse korkak ama tok olalım.
+  - **EGE** (korku): Ediz, — bir ses duydun mu? — Çalılar kıpırdıyor.
+  - **EDIZ** (saskin): Şşş... — Taş daha da parladı.
+  - **EGE** (komik): Eğer bu bir ayıysa, — ben poğaça değilim!
   - **EDIZ** (saskin): Bak! — Yerde yanık izleri var.
 
 ## Sahne 6 — Közi! (07:45–09:45)
@@ -86,7 +102,12 @@
   - **EDIZ** (saskin): Şşş... — Korkma. — Sana zarar vermeyeceğim.
   - **EGE** (panik): Ediz, — kuyruğu yanıyor! — Su getireyim mi?
   - **EDIZ** (komik): Yanmıyor ki, — bu onun kuyruğu. — Köz gibi parlıyor.
+  - **EGE** (panik): Kaçtı! — Ediz, kaçıyor!
+  - **EDIZ** (heyecan): Dur küçük! — Sana bir şey yapmayacağım!
+  - **EGE** (komik): Ediz, tilki senden hızlı. — Ben ikinizden de yavaşım.
+  - **EDIZ** (sefkat): Bak. — Taşım sana ışık veriyor. — Korkma.
   - **EDIZ** (sefkat): Adın ne senin? — Bilmiyorum ama... — sana Közi diyeceğim.
+  - **EDIZ** (mutlu): Geldi! — Ege, kendisi geldi!
   - **EGE** (saskin): Ediz! — Taşın parlıyor, — ona doğru!
 
 ## Sahne 7 — İlk Gün Dostluğu (09:45–11:15)
@@ -98,8 +119,12 @@
 
   - **EGE** (mutlu): Bak, — poğaçayı kokladı! — O artık bizden.
   - **EDIZ** (sefkat): Yavaş yavaş, Közi. — Kıvılcımı içinden çıkar, — dışarı değil.
+  - **EGE** (saskin): Kutlu Hoca, — Türkemon dostunu seçerse gelir demişti.
+  - **EDIZ** (sefkat): O zaman Közi beni seçti. — Ben de onu.
+  - **EGE** (mutlu): Ben de ikinizi seçtim. — Bu da üçlü dostluk.
   - **EDIZ** (mutlu): Yaptın! — Küçücük bir kıvılcım! — Aferin bana, ay yani sana!
   - **EDIZ** (heyecan): Bir isim lazım, bir çağrı! — Közlük! — Evet, Közlük!
+  - **EDIZ** (saskin): Ama bu yanık izleri... — Közi bu kayalarda neden yalnızdı?
 
 ## Sahne 8 — Sis Çöküyor (11:15–12:30)
 - **Yer:** Bozkır, akşam
@@ -110,7 +135,11 @@
 
   - **EGE** (korku): Ediz, — sis çöküyor. — Etraf kapanıyor.
   - **TUG** (ciddi): Geri çekilin. — Bu gölgeler köylü değil.
+  - **EGE** (fisilti): Ediz, — orada iki kişi var. — Sisin içinde.
+  - **TUG** (ciddi): Gölge Kurultayı. — Hocam onlardan bahsetmişti.
+  - **EDIZ** (endise): Közi titriyor. — Onu arıyorlar.
   - **EDIZ** (kararli): Közi, — arkamdayım. — Seni bırakmam.
+  - **TUG** (iddiali): Ediz, kaçmak yok. — Birlikte duracağız.
 
 ## Sahne 9 — Gerçek Saldırı — Hook Ödülü (12:30–14:15)
 - **Yer:** Uçurum kenarı (soğuk açılışla aynı yer)
@@ -120,8 +149,11 @@
 - **Özet:** Soğuk açılıştaki an tekrarlanır ama bu kez geniş planda: Közi'nin alev topu Ediz'e değil, Ediz'in arkasından atlayan gölgeye gidiyor. Közi onu korumuş. Tuğ'un Bozkul'u buzla destek verir; gölge geri çekilir. Ediz: 'Sana güvenmiştim.'
 
   - **EDIZ** (kararli): Közi, — Kıvılcım Dansı! — Bütün kalbinle!
+  - **EGE** (panik): Ediz, — arkanda! — Gölge arkanda!
+  - **EDIZ** (kararli): Közi, şimdi! — Közlük!
   - **TUG** (ciddi): Bozkul, — Kırağı Ulumu.
   - **EGE** (heyecan): Başardılar! — Ediz, — başardık!
+  - **TUG** (ciddi): Gölge kaçıyor. — Ama geri dönecek.
   - **EDIZ** (sefkat): Sana güvenmiştim, Közi. — Hiç şüphem yoktu.
   - **TUG** (iddiali): Fena değildi. — Bir dahaki sefere — yalnız kalmayacaksın.
 
@@ -133,7 +165,10 @@
 - **Özet:** Kutlu Hoca taşın bir Yıldız Tuzu parçası olduğunu sezdirir; taş fısıldar: bir isim. Gökte ikinci kristal çatlar. Ediz izleyiciye bakıp soru sorar.
 
   - **KUTLU** (endise): Ediz'in taşı... — Yıldız Tuzlarından biriydi. — Bunu kimse bilmemeliydi.
+  - **EDIZ** (endise): Hocam, — gökyüzündeki tuzlar neden çatlıyor?
+  - **KUTLU** (ciddi): Çünkü biri onları çağırıyor. — Ve senin taşın, — bu çağrıya cevap verdi.
   - **EDIZ** (kararli): Közi'yle birlikte — hepsini öğreneceğim.
   - **NINE** (sakin): Önce uyu, — yarın yeni bir gün.
+  - **NINE** (sakin): Deden de aynı soruyu sormuştu. — Cevabı Pınarova'da bulmuştu.
   - **EDIZ** (saskin): Bu bölümde sarı gözleri kaç kez gördün? — Yorumlara yaz, — Közi'ye de söyleriz!
   - **KUTLU** (ciddi): Bir sonraki bölümde — Pınarova'nın ilk ahdi — bizi bekliyor.
