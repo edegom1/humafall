@@ -120,6 +120,7 @@ function kidPose(sc, a, t, tq, speakingL, lastSpeaker, A) {
   } else if (tgt) { P.head.lx = 0.2; }
   // sahneye özel tepkiler
   if (sc.no === 0 || sc.no === 9) { if (who === 'ediz') { P.head.emo = speakingL && speakingL.who === 'ediz' ? P.head.emo : 'surprised'; P.arm = P.arm || []; if (!speakingL || speakingL.who !== 'ediz') P.arm = [{ a: -0.4, e: 0.5 }, { a: 0.8, e: 0.6 }]; } }
+  if (sc.no === 9 && who === 'ediz') { const f = sc.ev.find((e) => e.id === 'saldiri_firlatma' && t >= e.t - 0.2 && t < e.t + 1.8); if (f) { P.bob = 46; P.arm = [{ a: 2.7, e: 1.3 }, { a: 2.6, e: 1.4 }]; P.head.emo = 'surprised'; P.lean = 0.12; } }
   return { P, face };
 }
 const trot = (ph, a = 0.5) => { const s = Math.sin(ph * TAU), c = Math.cos(ph * TAU); return { fa: s * a, fb: -Math.max(0, c) * 0.45 * a, ha: -s * a, hb: Math.max(0, -c) * 0.7 + 0.2, fa2: -s * a, fb2: -Math.max(0, -c) * 0.9 * a, ha2: s * a, hb2: Math.max(0, c) * 0.7 + 0.2 }; };
@@ -174,7 +175,6 @@ function drawTitle(ctx, sc, t, tq) {
   ctx.save(); ctx.translate(W / 2, 760); ctx.scale(0.9, 0.9); drawKozi(ctx, { face: 1, t: tq, flame: 1.2 + Math.sin(tq * 5) * 0.3, mouth: t > 1 && t < 2.6 ? 0.6 : 0, gait: trot(0, 0.05), tail: Math.sin(tq * 6) * 0.6 }); ctx.restore();
   const u = sat((t - 0.8) / 1.2); for (let i = 0; i < 14; i++) { const a = i / 14 * TAU + t; const r = 420 * (1 - u) + 30; drawFlame(ctx, W / 2 + Math.cos(a) * r, 380 + Math.sin(a) * r * 0.3, 40 * (1 - u * 0.6), 12, tq, i); }
   titleText(ctx, 'TÜRKEMON', 420, 190, u); titleText(ctx, 'BÖLÜM 1: İLK TÜRKEMONUM!', 520, 54, sat((t - 2.4) / 0.8), true);
-  ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = 'rgba(255,150,80,.25)'; ctx.fillRect(0, 0, W, H); ctx.restore();
 }
 function sceneFX(ctx, sc, t, tq, cam, A) {
   const c = sc.cfg; const wp = (x, y) => toS(x, y, cam); const K = A.kozi;
