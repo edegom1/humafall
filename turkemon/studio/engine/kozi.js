@@ -4,6 +4,8 @@ import { tube, joint } from './alp.js';
 export const KP = { fur: '#ff8d2e', furSh: '#d9531a', furHi: '#ffb867', cream: '#fff0cf', creamSh: '#f0cfa0', sock: '#6e3320', sockSh: '#4a2014', ear: '#7a3018', iris: '#e8402a', irisDk: '#7a1e12', irisLt: '#ffb040', flame: '#ffd23a', flameO: '#ff7a1c', flameR: '#e8341a' };
 let S = KP; const sd = [-1, -1.1];
 export const BOZKUL_P = { fur: '#9aaec8', furSh: '#6a7e9e', furHi: '#d6e4f4', cream: '#f4f8ff', creamSh: '#c8d4e8', sock: '#3e4c66', sockSh: '#28334a', ear: '#3e4c66', iris: '#3ad0ff', irisDk: '#1a5a8a', irisLt: '#c8f4ff', flame: '#c8f4ff', flameO: '#7ad8ff', flameR: '#3a8ad0' };
+// Damlu (Bölüm 2): su kedisi — aynı dört bacaklı gövde, kısa kulak (earK), su rengi 'alevler' = su yüzgeçleri/damlalar
+export const DAMLU_P = { fur: '#5ab4e8', furSh: '#2f7fc0', furHi: '#a8e2ff', cream: '#e8f8ff', creamSh: '#b4dcf0', sock: '#2a6aa8', sockSh: '#1a4a80', ear: '#1e5a96', iris: '#1aa0e0', irisDk: '#0a4a7a', irisLt: '#9ff0ff', flame: '#e8fbff', flameO: '#8adcff', flameR: '#3aa0e8', earK: 0.62 };
 export const KOZI_KIZGIN = { ...KP, iris: '#ff2a2a', irisDk: '#5a0000', irisLt: '#ff9a7a' };
 function flame(ctx, x, y, h, w, t, ph = 0, layers = 3) { // sert kenarlı alev dilimi (anime)
   const cols = [S.flameR, S.flameO, S.flame, '#fff6c8'];
@@ -45,7 +47,7 @@ export function drawKozi(ctx, P = {}) {
   ctx.save(); ctx.translate(104 + (P.hx ?? 0), -154 + crouch * 10 + (P.hy ?? 0)); ctx.rotate(P.headTilt ?? 0); ctx.scale(1.12, 1.12);
   // uzak kulak
   const ea = P.ear ?? 0; const ear = (dx, sc, col, inner) => { ctx.save(); ctx.translate(dx, -38); ctx.rotate(-0.25 + ea); part(ctx, [[-18, 6], [-30, -62 * sc], [-6, -92 * sc], [16, -48 * sc], [18, 4]], { fill: col, shade: S.furSh, hi: col === S.fur ? S.furHi : null, sd, sw: 7, hiw: 4, lw: 3.2 }); if (inner) part(ctx, [[-12, 0], [-18, -50 * sc], [-4, -68 * sc], [8, -38 * sc], [10, 0]], { fill: S.cream, shade: S.creamSh, sd, sw: 4, lw: 0 }); part(ctx, [[-30, -62 * sc], [-6, -92 * sc], [-2, -76 * sc], [-24, -56 * sc]], { fill: S.ear, lw: 0 }); ctx.restore(); };
-  ear(-22, 0.88, S.furSh, false);
+  ear(-22, 0.88 * (S.earK || 1), S.furSh, false);
   // yanak tüyleri (arkada)
   part(ctx, [[-30, 14], [-62, 24], [-44, 30], [-66, 42], [-36, 40], [-20, 34]], { fill: S.cream, shade: S.creamSh, sd, sw: 5, lw: 2.8 });
   // kafatası + ağız çıkıntısı
@@ -64,7 +66,7 @@ export function drawKozi(ctx, P = {}) {
   // alın alev tacı
   flame(ctx, 8, -52, 28 + fl * 22, 9, t, 1); flame(ctx, 22, -48, 22 + fl * 16, 7, t, 3); flame(ctx, -6, -48, 20 + fl * 14, 7, t, 5);
   // yakın kulak (önde)
-  ear(4, 1, S.fur, true);
+  ear(4, S.earK || 1, S.fur, true);
   // yakın yanak tüyleri
   part(ctx, [[-6, 20], [-34, 36], [-14, 38], [-30, 54], [4, 40]], { fill: S.cream, shade: S.creamSh, sd, sw: 4, lw: 2.8 });
   ctx.restore(); ctx.restore();

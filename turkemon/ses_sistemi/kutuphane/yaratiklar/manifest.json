@@ -35,5 +35,22 @@
   "saldiri_oncesi": {
    "sure": 1.1
   }
+ },
+ "damlu": {
+  "isim": {
+   "sure": 0.5
+  },
+  "cagri": {
+   "sure": 0.34
+  },
+  "mutlu": {
+   "sure": 0.89
+  },
+  "korku": {
+   "sure": 0.6
+  },
+  "guc": {
+   "sure": 1.3
+  }
  }
 }

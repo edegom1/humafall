@@ -1,0 +1,31 @@
+// ---------------- SAHNE TANIMLARI (Bölüm 2) ----------------
+// x: dünya konumu; kf: [[zaman, x]]; sk: [[zaman, batma_px]] (suya batma, su çizgisinde kırpılır); face: +1 sağa bakar. Pınar havuzu x≈1530–2470.
+const BEASTS = new Set(['kozi', 'bozkul', 'damlu']);
+const CFG = {
+  0: { set: 'pinar_gece', cast: { ediz: { x: 1440, face: 1 }, ege: { kf: [[0, 1560], [1.0, 1560], [1.5, 1700]], sk: [[0, 0], [1.3, 0], [1.8, 70], ['L:b2s00_ediz2', 100], ['L:b2s00_ediz3', 150], ['L:b2s00_ediz3+0.9', 460]], face: -1 } }, kozi: { x: 1290, face: 1 },
+       underGlow: [1760, 1.5, 'E'], silhouettes: { xs: [2640, 2800], from: 'L:b2s00_pusat1-0.6' }, crystals: [0.4], wideZ: 0.9, ending24: 'Bundan bir gün önce...', eyes: [2560, 330, 0.5, 'L:b2s00_ege1'] },
+  1: { title: true },
+  2: { set: 'cinar_sabah', cast: { ege: { x: 850, face: 1 }, ediz: { x: 1040, face: 1 }, nine: { x: 1330, face: -1 }, kutlu: { x: 1640, face: -1 } }, kozi: { x: 1180, face: 1 },
+       stone: { who: 'ege', from: 'L:b2s02_ege1-0.3', to: 'L:b2s02_ege2+1.0', flicker: true }, eyes: [1500, 560, 'L:b2s02_kutlu1', 'L:b2s02_kutlu2+1'] },
+  3: { set: 'yol_deniz', cast: { ege: { kf: [[0, 100], ['L:b2s03_ediz2', 1700], ['E', 1760]], face: 1 }, ediz: { kf: [[0, 320], ['L:b2s03_ediz2', 1920], ['E', 1980]], face: 1 }, tug: { kf: [[0, 560], ['L:b2s03_ediz2', 2160], ['E', 2200]], face: 1 } },
+       kozi: { kf: [[0, 440], ['L:b2s03_ediz2', 2040], ['E', 2080]], face: 1 }, bozkul: { kf: [[0, 700], ['L:b2s03_ediz2', 2300], ['E', 2330]], face: 1 }, walkUntil: 'L:b2s03_ediz2', eyes: [1500, 430, 'L:b2s03_ege1', 'L:b2s03_tug3'] },
+  4: { set: 'cesme', cast: { ege: { x: 720, face: 1 }, ediz: { x: 900, face: 1 }, tug: { x: 1100, face: 1 }, ayla: { x: 1420, face: -1 } }, kozi: { x: 560, face: 1 }, bozkul: { x: 1230, face: 1 },
+       stone: { who: 'ege', from: 'L:b2s04_ege1-0.4', beam: 1700 }, eyes: [1700, 175, 'L:b2s04_ayla2', 'L:b2s04_ayla3'] },
+  5: { set: 'sahil', cast: { pusat: { x: 1440, face: -1 }, calkan: { x: 1770, face: -1 },
+         ege: { kf: [[0, 780], ['L:b2s05_ege1-1.2', 780], ['L:b2s05_ege1', 1250], ['L:b2s05_pusat2+1.0', 1250], ['L:b2s05_calkan2-0.2', 300]], face: 1 },
+         ediz: { kf: [[0, 960], ['L:b2s05_pusat2+1.0', 960], ['L:b2s05_calkan2-0.2', 120]], face: 1 }, tug: { kf: [[0, 620], ['L:b2s05_pusat2+1.0', 620], ['L:b2s05_calkan2-0.2', -160]], face: 1 } },
+       kozi: { kf: [[0, 1080], ['L:b2s05_pusat2+1.0', 1080], ['L:b2s05_calkan2-0.2', 200]], face: 1 }, bozkul: { kf: [[0, 500], ['L:b2s05_pusat2+1.0', 500], ['L:b2s05_calkan2-0.2', -300]], face: 1 }, eyes: [1600, 70, 'L:b2s05_calkan1', 'L:b2s05_tug1'] },
+  6: { set: 'zeytinlik', cast: { ege: { x: 1000, face: 1 }, ediz: { x: 1240, face: -1 }, tug: { kf: [[0, 2400], ['L:b2s06_tug1-2.2', 2400], ['L:b2s06_tug1', 1620]], face: -1 } },
+       kozi: { kf: [[0, 1480], ['L:b2s06_ege3-1.6', 1480], ['L:b2s06_ege3-0.3', 1110]], face: -1 }, bozkul: { kf: [[0, 2560], ['L:b2s06_tug1-2.2', 2560], ['L:b2s06_tug1', 1790]], face: -1 }, eyes: [760, 560, 'L:b2s06_ediz1', 'L:b2s06_ediz2+1'] },
+  7: { set: 'pinar_gece', cast: { ege: { kf: [[0, 940], ['L:b2s07_calkan2-0.4', 940], ['L:b2s07_calkan2+1.4', 1640]], sk: [[0, 0], ['L:b2s07_ege1', 0], ['L:b2s07_ege1+1.2', 70]], face: 1 }, ediz: { x: 1100, face: 1 }, tug: { x: 1260, face: 1 },
+         calkan: { x: 2180, face: 1 }, pusat: { x: 2380, face: -1 } }, kozi: { x: 1180, face: 1 }, bozkul: { x: 1360, face: 1 }, pump: 2440, net: { from: 'calkan', to: 1640 }, crystals: [0.5], eyes: [2620, 300, 'L:b2s07_pusat1', 'L:b2s07_tug1+1'] },
+  8: { set: 'pinar_gece', cast: { ege: { kf: [[0, 1640], ['L:b2s08_ediz1-0.6', 1640], ['L:b2s08_ediz1-0.5', 1420]], sk: [[0, 70], [0.7, 460], ['L:b2s08_ediz1-0.55', 460], ['L:b2s08_ediz1-0.5', 0]], face: 1 },
+         ediz: { x: 1280, face: 1 }, tug: { x: 1060, face: 1 },
+         calkan: { kf: [[0, 2180], ['L:b2s08_pusat1+0.4', 2180], ['L:b2s08_calkan1+1.8', 3400]], face: -1 }, pusat: { kf: [[0, 2340], ['L:b2s08_pusat1+0.6', 2340], ['L:b2s08_pusat1+2.6', 3500]], face: -1 } },
+       kozi: { x: 1170, face: 1 }, bozkul: { x: 950, face: 1 }, damlu: { kf: [[0, 1700], ['L:b2s08_ediz1-0.5', 1540]], sk: [[0, 999], ['L:b2s08_ediz1-0.55', 999], ['L:b2s08_ediz1-0.5', 0]], face: -1 },
+       pump: 2440, net: { from: 2180, to: 1640 }, fireTo: 2440, waterTo: 2440, under: ['L:b2s08_ege1-1.8', 'L:b2s08_ediz1-0.5'], crystals: [0.5], eyes: [1700, 40, 'L:b2s08_tug1', 'L:b2s08_ege4'] },
+  9: { set: 'pinar_safak', cast: { ege: { x: 1180, face: 1 }, ediz: { x: 1360, face: 1 }, tug: { x: 1540, face: 1 }, ayla: { x: 1820, face: -1 } }, kozi: { x: 1020, face: 1 }, damlu: { x: 880, face: 1 }, bozkul: { x: 1660, face: 1 },
+       stone: { who: 'ediz', from: 'L:b2s09_ayla2-0.6', to: 'L:b2s09_ediz1+1.5' }, poolGlow: true, eyes: [2420, 560, 'L:b2s09_ayla3', 'L:b2s09_tug1+1'] },
+  10: { set: 'pinar_gece', cast: { ege: { x: 1140, face: 1 }, ediz: { x: 1310, face: 1 }, tug: { x: 1560, face: -1 } }, kozi: { x: 1430, face: -1 }, damlu: { x: 990, face: 1 }, bozkul: { x: 1700, face: -1 },
+       crystals: [0, 'crack'], endCard: true, eyes: [2480, 360, 'L:b2s10_ege2', 'E'] },
+};

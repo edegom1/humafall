@@ -79,11 +79,51 @@ def sasirma_cin(r=RNG(21)): t = np.arange(int(0.5 * SR)) / SR; return np.sin(2 *
 def komik_boink(r=RNG(22)): t = np.arange(int(0.4 * SR)) / SR; return np.sin(2 * np.pi * np.cumsum(300 + 500 * np.exp(-t * 14) * np.sin(2 * np.pi * 9 * t)) / SR) * np.exp(-t * 8) * 0.7
 def gizem_yankisi(r=RNG(23)):
     t = np.arange(int(3.5 * SR)) / SR; y = sum(np.sin(2 * np.pi * f * t + i) * (0.5 + 0.5 * np.sin(2 * np.pi * (0.2 + 0.07 * i) * t)) for i, f in enumerate((196, 293.7, 311.1))) * np.sin(np.pi * t / t[-1]) ** 1.5 * 0.25; return reverb(y, 2.5, 0.7)
-EFEKTLER = {"ayak_toprak": ayak_toprak, "ayak_cim": ayak_cim, "kosu": kosu, "hisirdama": hisirdama, "yaprak_hisirti": yaprak_hisirti, "ruzgar": ruzgar, "su_akinti": su_akinti, "magara_ortam": magara,
+
+# ---- Bölüm 2 (Pınarova) ----
+def dalga(sure=8.0, r=RNG(31)):  # kıyıya vuran dalgalar (döngü)
+    n = int((sure + 0.5) * SR); t = np.arange(n) / SR; x = r.standard_normal(n); sw = (0.5 + 0.5 * np.sin(2 * np.pi * t / 4.25 - 1.5)) ** 2.2
+    out = lp(x, 900, 2) * (0.25 + 0.75 * sw) + bp(x, 2500, 9000, 2) * sw ** 2 * 0.35; return seamless(out, 0.5)[:int(sure * SR)] / (np.max(np.abs(out)) + 1e-9) * 0.6
+def cekirge(sure=6.0, r=RNG(32)):  # gece cırcır böcekleri (döngü)
+    n = int((sure + 0.5) * SR); y = np.zeros(n); t0 = 0.0
+    while t0 < sure:
+        f = r.choice([4300, 4700, 5100]); L = int(0.018 * SR); tt = np.arange(L) / SR; c = np.sin(2 * np.pi * f * tt) * np.sin(np.pi * tt / tt[-1])
+        for k in range(3): i = int((t0 + k * 0.03) * SR); y[i:i + L] += c * r.uniform(0.2, 0.5) if i + L < n else 0
+        t0 += r.uniform(0.25, 0.6)
+    y += lp(r.standard_normal(n), 300, 2) * 0.05; return seamless(y, 0.5)[:int(sure * SR)] / (np.max(np.abs(y)) + 1e-9) * 0.5
+def su_sicrama(r=RNG(33)):  # suya düşme
+    n = int(1.4 * SR); t = np.arange(n) / SR; body = bp(r.standard_normal(n), 300, 6000) * np.exp(-t * 5) ; thump = lp(r.standard_normal(n), 200, 3) * np.exp(-t * 12) * 1.5
+    dr = np.zeros(n)
+    for _ in range(30):
+        i = r.integers(int(0.1 * SR), n - 2000); f = r.uniform(700, 2200); L = int(0.04 * SR); tt = np.arange(L) / SR; dr[i:i + L] += np.sin(2 * np.pi * np.cumsum(f * (1 + 2 * tt / 0.04)) / SR) * np.exp(-tt * 70) * r.uniform(0.1, 0.4)
+    return body + thump + dr
+def kabarcik(sure=2.5, r=RNG(34)):  # su altı: boğuk uğultu + kabarcıklar
+    n = int(sure * SR); y = lp(r.standard_normal(n), 250, 2) * 0.6
+    for _ in range(int(sure * 14)):
+        i = r.integers(0, n - 2000); f = r.uniform(300, 900); L = int(0.05 * SR); tt = np.arange(L) / SR; y[i:i + L] += np.sin(2 * np.pi * np.cumsum(f * (1 + 3 * tt / 0.05)) / SR) * np.exp(-tt * 50) * r.uniform(0.2, 0.6)
+    return y * np.sin(np.pi * np.linspace(0, 1, n)) ** 0.4
+def ag_firlatma(r=RNG(35)):  # ağ fırlatma: aşağı süzülen vınlama + ip hışırtısı
+    return sweep_noise(0.8, 3000, 500, 0.8, 1.5, r) + bp(r.standard_normal(int(0.8 * SR)), 4000, 9000) * np.sin(np.pi * np.linspace(0, 1, int(0.8 * SR))) * 0.2
+def pompa(sure=4.0, r=RNG(36)):  # mekanik pompa (döngü): pat-pat + gıcırtı
+    n = int((sure + 0.5) * SR); y = np.zeros(n); k = 0
+    for i in range(0, n - 4000, int(SR / 2.6)):
+        L = 3000; tt = np.arange(L) / SR; y[i:i + L] += lp(r.standard_normal(L), 160, 3) * np.exp(-tt * 30) * 1.4
+        if k % 2: L2 = 2400; t2 = np.arange(L2) / SR; y[i + 1500:i + 1500 + L2] += np.sin(2 * np.pi * (900 + 300 * np.sin(2 * np.pi * 6 * t2)) * t2) * np.exp(-t2 * 20) * 0.12
+        k += 1
+    return seamless(y, 0.3)[:int(sure * SR)] / (np.max(np.abs(y)) + 1e-9) * 0.7
+def buz_donma(r=RNG(37)):  # donma: kristal çınlamalar + çatırtı
+    n = int(1.6 * SR); t = np.arange(n) / SR; y = np.zeros(n)
+    for k in range(14):
+        i = int(k * 0.07 * SR); f = r.uniform(2500, 6000); L = int(0.5 * SR); tt = np.arange(L) / SR
+        if i + L < n: y[i:i + L] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 9) * 0.25
+    y += crackle(1.6, 70, 0.6, r) * np.exp(-t * 1.5); return y
+EFEKTLER = {"dalga": dalga, "cekirge": cekirge, "su_sicrama": su_sicrama, "kabarcik": kabarcik, "ag_firlatma": ag_firlatma, "pompa": pompa, "buz_donma": buz_donma, "ayak_toprak": ayak_toprak, "ayak_cim": ayak_cim, "kosu": kosu, "hisirdama": hisirdama, "yaprak_hisirti": yaprak_hisirti, "ruzgar": ruzgar, "su_akinti": su_akinti, "magara_ortam": magara,
  "kanat_cirpma": kanat, "nefes": nefes, "homurtu": homurtu, "ates_citirti": ates_citirti, "elektrik": elektrik, "guc_biriktirme": guc_biriktirme, "saldiri_firlatma": saldiri_firlatma,
  "darbe": darbe, "carpisma_tas": carpisma_tas, "patlama": patlama, "ates_puskurme": ates_puskurme, "zafer_zili": zafer_zili, "sasirma_cin": sasirma_cin, "komik_boink": komik_boink, "gizem_yankisi": gizem_yankisi}
 if __name__ == "__main__":
-    man = {}
+    sec = sys.argv[1:]  # yalnızca adı verilen efektler (mevcut dosyaların üzerine yazmamak için)
+    mf = f"{D}/kutuphane/sfx/manifest.json"; man = json.load(open(mf)) if os.path.exists(mf) else {}
     for ad, fn in EFEKTLER.items():
+        if sec and ad not in sec: continue
         y = np.asarray(fn(), float); kaydet(y, f"{D}/kutuphane/sfx/{ad}.wav", 0.85); man[ad] = round(len(y) / SR, 2); print(ad, man[ad])
     json.dump(man, open(f"{D}/kutuphane/sfx/manifest.json", "w"), indent=1)

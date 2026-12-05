@@ -9,6 +9,7 @@ const PAL = {
   sabah: { sky: ['#7ec8f0', '#8ed0f2', '#a0d8f4', '#b4e0f4', '#c8e8f2', '#dcefee', '#eef4e4'], far: '#9ab4d8', farSh: '#86a0c8', mid: '#88b878', midSh: '#6e9e62', grass: '#7ab85a', grassSh: '#5e9a48', path: '#e0c08a', pathSh: '#c8a470', tuft: '#3e7a34', sun: [1500, 240, '#fff8d8'], tint: 'rgba(255,240,200,.08)' },
   gunduz: { sky: ['#4aa8e8', '#5cb2ec', '#70bcee', '#86c8f0', '#9cd2f0', '#b4ddf0', '#cce6ee'], far: '#8aa6cc', farSh: '#7690ba', mid: '#c8a070', midSh: '#a8805a', grass: '#a8b860', grassSh: '#8a9a4a', path: '#e6c890', pathSh: '#c8a670', tuft: '#5a7a34', sun: [380, 180, '#fffbe0'], tint: 'rgba(255,230,180,.06)' },
   gunbatimi: { sky: ['#3b3f8f', '#6a4aa0', '#b0509a', '#ee6f88', '#ff9a66', '#ffc77a', '#ffe3a0'], far: '#6e4a8e', farSh: '#533a78', mid: '#8a5a8a', midSh: '#6a4474', grass: '#6aa04a', grassSh: '#4e8040', path: '#d2a870', pathSh: '#b88a58', tuft: '#2f5a30', sun: [1280, 610, '#fff6d8'], tint: 'rgba(255,170,90,.16)' },
+  safak: { sky: ['#2a3470', '#3e4a8a', '#5e5c9e', '#8a6ea8', '#c084a8', '#eea0a0', '#ffc8a0'], far: '#5a5a8e', farSh: '#46467a', mid: '#5e6a7e', midSh: '#4a566a', grass: '#4e7a5a', grassSh: '#3a6048', path: '#a8907e', pathSh: '#8a7466', tuft: '#2a4a36', stars: 30, tint: 'rgba(200,140,180,.12)' },
   aksam: { sky: ['#2a2450', '#3a2c5e', '#4c3468', '#5e3c6c', '#704a70', '#7e5a74', '#8a6a78'], far: '#4a3a60', farSh: '#3a2c50', mid: '#5a4466', midSh: '#463454', grass: '#4a6a4a', grassSh: '#38563c', path: '#8a7068', pathSh: '#6e5856', tuft: '#24402a', stars: 40, tint: 'rgba(90,70,140,.2)' },
 };
 // gökyüzü
@@ -49,13 +50,15 @@ export function drawTree(c, x, y0, s, leaf = '#4e8a3e', leafSh = '#36683a', leaf
 export function makeSet(name) {
   const cfg = SETS[name]; if (cfg.interior) return interior(cfg); const p = PAL[cfg.pal]; const r = rng(cfg.seed || 7);
   const sky = skyCanvas(p);
-  const far = mk((WORLD + XOFF) * 0.2 + W, H, (c, w) => { const pts = [[0, 780]]; for (let x = 0; x <= w; x += 140) pts.push([x, (cfg.farY || 520) + Math.sin(x * 0.004) * 90 - r() * 80]); pts.push([w, 780]); part(c, pts, { fill: p.far, shade: p.farSh, sd: [-1, -0.4], sw: 22, lw: 0 }); });
-  const mid = mk((WORLD + XOFF) * 0.45 + W, H, (c, w) => { const pts = [[0, 820]]; for (let x = 0; x <= w; x += 120) pts.push([x, 650 + Math.sin(x * 0.0055 + 1) * 60 - r() * 40]); pts.push([w, 820]); part(c, pts, { fill: p.mid, shade: p.midSh, sd: [-1, -0.5], sw: 20, lw: 0 }); });
+  const far = mk((WORLD + XOFF) * 0.2 + W, H, (c, w) => { if (cfg.sea) return seaLayer(c, w, p, r); const pts = [[0, 780]]; for (let x = 0; x <= w; x += 140) pts.push([x, (cfg.farY || 520) + Math.sin(x * 0.004) * 90 - r() * 80]); pts.push([w, 780]); part(c, pts, { fill: p.far, shade: p.farSh, sd: [-1, -0.4], sw: 22, lw: 0 }); });
+  const mid = mk((WORLD + XOFF) * 0.45 + W, H, (c, w) => { if (cfg.sea === 'open') return; const pts = [[0, 820]]; for (let x = 0; x <= w; x += 120) pts.push([x, 650 + Math.sin(x * 0.0055 + 1) * 60 - r() * 40]); pts.push([w, 820]); part(c, pts, { fill: p.mid, shade: p.midSh, sd: [-1, -0.5], sw: 20, lw: 0 }); });
   const deco = mk((WORLD + XOFF) * 0.7 + W, H, (c, w) => {
     const rr = rng(21);
     if (cfg.deco === 'fairy') for (let i = 0; i < 22; i++) fairy(c, 160 + i * 300 + rr() * 120, 820, 150 + rr() * 200, 36 + rr() * 26);
     if (cfg.deco === 'village') for (let i = 0; i < 18; i++) house(c, 140 + i * 320 + rr() * 60, 830, 150 + rr() * 60, 110 + rr() * 50, rr() < 0.5 ? '#d8502e' : '#c84a3a', '#f4e2c4', rr);
     if (cfg.deco === 'rocks' || cfg.deco === 'cliff') for (let i = 0; i < 24; i++) { const x = rr() * w, s = 60 + rr() * 110; part(c, [[x - s, 830], [x - s * 0.7, 830 - s * 0.7], [x - s * 0.1, 830 - s], [x + s * 0.6, 830 - s * 0.8], [x + s, 830]], { fill: p.mid, shade: p.midSh, hi: p.far, sd: [-1, -0.6], sw: s * 0.3, hiw: 8, lw: 3.2 }); }
+    if (cfg.deco === 'olive') for (let i = 0; i < 14; i++) drawTree(c, 160 + i * 430 + rr() * 140, 840, 0.3 + rr() * 0.1, cfg.pal === 'gece' ? '#3a5048' : '#8a9a5a', cfg.pal === 'gece' ? '#26382f' : '#66763e', cfg.pal === 'gece' ? '#4e6a5a' : '#b0c07a', '#6a5a4a');
+    if (cfg.deco === 'whitevillage') for (let i = 0; i < 18; i++) { const x = 140 + i * 330 + rr() * 60; house(c, x, 830, 150 + rr() * 60, 120 + rr() * 50, '#c8603a', '#fbfaf2', rr); part(c, [[x - 14, 830], [x - 14, 784], [x + 14, 784], [x + 14, 830]], { fill: '#2a7ac8', lw: 2.6 }); }
     if (cfg.deco === 'forest') for (let i = 0; i < 26; i++) drawTree(c, 100 + i * 230 + rr() * 80, 840, 0.45 + rr() * 0.2, p.grassSh, p.tuft, p.grass);
     if (cfg.tree) drawTree(c, (cfg.tree + XOFF) * 0.7, 840, 1.25, cfg.pal === 'gece' ? '#2e5a4a' : '#4e8a3e', cfg.pal === 'gece' ? '#1e3e36' : '#36683a', cfg.pal === 'gece' ? '#3e7060' : '#78b058', cfg.pal === 'gece' ? '#4a3428' : '#7a4f30');
     if (cfg.cave) { const x = (cfg.cave + XOFF) * 0.7; part(c, [[x - 420, 840], [x - 360, 520], [x - 140, 380], [x + 120, 400], [x + 360, 540], [x + 440, 840]], { fill: '#8a7a8a', shade: '#665a6a', hi: '#a89aa6', sd: [-1, -0.6], sw: 40, hiw: 10, lw: 3.6 }); part(c, [[x - 160, 840], [x - 150, 640], [x - 60, 560], [x + 60, 560], [x + 150, 640], [x + 160, 840]], { fill: '#1a1424', lw: 3.4 }); }
@@ -66,13 +69,17 @@ export function makeSet(name) {
     if (cfg.water) { c.fillStyle = '#4a8ac8'; c.fillRect(0, 960, w, 140); c.fillStyle = '#7ab8e8'; for (let i = 0; i < 120; i++) { c.fillRect(rr() * w, 975 + rr() * 110, 40 + rr() * 80, 4); } c.fillStyle = '#2a5a9a'; c.fillRect(0, 960, w, 8); }
     c.fillStyle = p.path; c.beginPath(); c.moveTo(0, 880); for (let x = 0; x <= w; x += 120) c.lineTo(x, 860 + Math.sin(x * 0.005) * 8); c.lineTo(w, cfg.water ? 950 : 1900); c.lineTo(0, cfg.water ? 950 : 1900); c.closePath(); c.fill();
     if (cfg.square) { c.fillStyle = '#d8c8a8'; c.fillRect(0, 875, w, 160); c.strokeStyle = '#b0a080'; c.lineWidth = 3; for (let x = 0; x < w; x += 70) { c.beginPath(); c.moveTo(x, 875); c.lineTo(x - 30, 1035); c.stroke(); } for (let y = 905; y < 1035; y += 32) { c.beginPath(); c.moveTo(0, y); c.lineTo(w, y); c.stroke(); } }
-    for (let i = 0; i < 520; i++) { const x = rr() * w, y = 770 + rr() * 90; for (let k = -1; k <= 1; k++) taper(c, [[x + k * 5, y], [x + k * 9, y - 22 - rr() * 14]], 3.2, p.tuft); }
+    if (cfg.sand) { c.fillStyle = '#ecd6a4'; c.fillRect(0, 880, w, 1020); c.fillStyle = '#d8bc84'; for (let i = 0; i < 300; i++) c.fillRect(rr() * w, 890 + rr() * 140, 6, 3); }
+    for (let i = 0; i < (cfg.sand ? 120 : 520); i++) { const x = rr() * w, y = 770 + rr() * 90; for (let k = -1; k <= 1; k++) taper(c, [[x + k * 5, y], [x + k * 9, y - 22 - rr() * 14]], 3.2, p.tuft); }
     for (let i = 0; i < 40; i++) { const x = rr() * w, y = 880 + rr() * 150, s = 8 + rr() * 16; part(c, [[x - s, y], [x - s * 0.4, y - s * 0.8], [x + s, y - s * 0.4], [x + s * 0.8, y + s * 0.4], [x - s * 0.3, y + s * 0.5]], { fill: '#b69a82', shade: '#8a7260', sd: [-1, -1], sw: s * 0.4, lw: 2.4 }); }
+    if (cfg.pool) poolBack(c, cfg.pool + XOFF, p, cfg);
+    if (cfg.fountain) fountain(c, cfg.fountain + XOFF);
+    if (cfg.stall) stall(c, cfg.stall + XOFF);
     if (cfg.deco === 'cliff') { const E = cfg.edge + XOFF; c.fillStyle = '#0c0a1e'; c.beginPath(); c.moveTo(E, 760); c.lineTo(E + 60, 1900); c.lineTo(w, 1900); c.lineTo(w, 760); c.closePath(); c.fill(); part(c, [[E - 20, 762], [E + 20, 800], [E + 50, 1100], [E + 10, 1900], [E - 80, 1900]], { fill: '#4a3e5a', shade: '#2e2640', sd: [1, -0.3], sw: 30, lw: 3.4 }); }
   });
   const fore = mk((WORLD + XOFF) * 1.6 + W, H, (c, w) => { const rr = rng(77); for (let i = 0; i < 130; i++) { const x = rr() * w, y = 1040 + rr() * 40; for (let k = -2; k <= 2; k++) taper(c, [[x + k * 7, y], [x + k * 14, y - 70 - rr() * 60]], 6, p.tuft); } });
   return {
-    tint: p.tint, fog: cfg.fog, crystals: cfg.crystals, night: cfg.pal === 'gece',
+    tint: p.tint, fog: cfg.fog, pool: cfg.pool, sea: cfg.sea, crystals: cfg.crystals, night: cfg.pal === 'gece',
     draw(ctx, camX, camY, zoom, t) {
       const cx = W / 2; ctx.drawImage(sky, 0, 0);
       const z = (f) => (zoom - 1) * f + 1;
@@ -103,6 +110,34 @@ function interior(cfg) {
     drawFore() {},
   };
 }
+
+// ---- Bölüm 2: Pınarova öğeleri ----
+function seaLayer(c, w, p, r) {
+  const night = p.moon || p.stars > 100; const cols = night ? ['#1a2a5a', '#14204a', '#0e183a'] : p === PAL.gunbatimi ? ['#7a5aa0', '#a0608a', '#5a4a8a'] : p === PAL.safak ? ['#7a7aaa', '#9a86b0', '#5a5e90'] : ['#3a8ad8', '#2a76c4', '#1e62aa'];
+  c.fillStyle = cols[0]; c.fillRect(0, 610, w, 40); c.fillStyle = cols[1]; c.fillRect(0, 650, w, 60); c.fillStyle = cols[2]; c.fillRect(0, 710, w, 120);
+  c.fillStyle = night ? 'rgba(255,240,200,.5)' : 'rgba(255,255,255,.55)'; for (let i = 0; i < 260; i++) c.fillRect(r() * w, 620 + r() * 190, 18 + r() * 50, 3);
+  c.fillStyle = night ? '#24305a' : '#bcd8ee'; c.fillRect(0, 606, w, 5); // ufuk
+}
+function poolBack(c, x, p, cfg) { // pınar: arkada kaya duvarı + şelale, zeminde havuz
+  const night = cfg.pal === 'gece';
+  part(c, [[x - 560, 800], [x - 500, 520], [x - 300, 380], [x - 60, 330], [x + 200, 360], [x + 420, 470], [x + 560, 800]], { fill: night ? '#4a4a66' : '#9a8e8a', shade: night ? '#34344e' : '#766a68', hi: night ? '#5e5e7e' : '#b8aca6', sd: [-1, -0.6], sw: 46, hiw: 12, lw: 3.6 });
+  for (const [dx, dy, s] of [[-380, 600, 60], [260, 560, 70], [-160, 470, 50], [420, 680, 55]]) part(c, [[x + dx - s, 800], [x + dx - s * 0.6, x ? 800 - s * 0.9 : 0], [x + dx + s * 0.5, 800 - s], [x + dx + s, 800]].map(([a, b]) => [a, b - (800 - dy) * 0.0]), { fill: night ? '#3c3c58' : '#857a76', lw: 2.6 });
+  part(c, [[x - 70, 350], [x + 40, 350], [x + 60, 860], [x - 90, 860]], { fill: night ? '#5a7ab8' : '#9ad8f4', lw: 3 }); c.fillStyle = night ? 'rgba(200,220,255,.5)' : 'rgba(255,255,255,.8)'; for (let i = 0; i < 9; i++) c.fillRect(x - 60 + i * 12, 360 + (i % 3) * 30, 4, 480);
+  for (let i = 0; i < 8; i++) { ell(c, x - 600 + i * 170, 790, 30, 18); c.fillStyle = night ? '#2e4a40' : '#4e8a3e'; c.fill(); }
+  // havuz (zeminde, oyuncuların arkasında kalan kısım)
+  ell(c, x, 968, 470, 80); c.fillStyle = night ? '#1e2e5a' : '#3a8ad0'; c.fill(); c.lineWidth = 6; c.strokeStyle = night ? '#3a3a52' : '#8a7e70'; c.stroke();
+}
+function fountain(c, x) { // kurumuş taş çeşme
+  part(c, [[x - 150, 880], [x - 150, 600], [x - 120, 560], [x + 120, 560], [x + 150, 600], [x + 150, 880]], { fill: '#e8dcc4', shade: '#c4b496', hi: '#fff6e0', sd: [-1, -0.4], sw: 20, hiw: 6, lw: 3.4 });
+  part(c, [[x - 90, 760], [x - 90, 640], [x - 60, 600], [x + 60, 600], [x + 90, 640], [x + 90, 760]], { fill: '#b8a888', lw: 3 }); part(c, [[x - 10, 700], [x + 30, 700], [x + 30, 716], [x - 10, 716]], { fill: '#8a7a5a', lw: 2.4 });
+  part(c, [[x - 190, 880], [x - 190, 820], [x + 190, 820], [x + 190, 880]], { fill: '#d8ccb0', shade: '#b0a284', sd: [0, -1], sw: 10, lw: 3 }); part(c, [[x - 140, 830], [x + 140, 830], [x + 130, 850], [x - 130, 850]], { fill: '#6a5a4a', lw: 2 });
+}
+function stall(c, x) { // pazar tezgâhı: tente + şişeler
+  for (const dx of [-170, 170]) part(c, [[x + dx - 8, 880], [x + dx - 8, 560], [x + dx + 8, 560], [x + dx + 8, 880]], { fill: '#8a5a30', lw: 2.6 });
+  for (let i = 0; i < 6; i++) part(c, [[x - 200 + i * 66, 560], [x - 134 + i * 66, 560], [x - 140 + i * 66, 620], [x - 194 + i * 66, 620]], { fill: i % 2 ? '#fff6e0' : '#d8402e', lw: 2.6 });
+  c.fillStyle = '#a8703e'; c.fillRect(x - 200, 760, 400, 120); c.fillStyle = '#7a4f2a'; c.fillRect(x - 200, 760, 400, 14); c.lineWidth = 3; c.strokeStyle = '#241a38'; c.strokeRect(x - 200, 760, 400, 120);
+  for (let i = 0; i < 7; i++) { const bx = x - 160 + i * 52; part(c, [[bx - 12, 760], [bx - 12, 712], [bx - 5, 700], [bx - 5, 688], [bx + 5, 688], [bx + 5, 700], [bx + 12, 712], [bx + 12, 760]], { fill: 'rgba(120,200,255,.85)', lw: 2.4 }); }
+}
 export const SETS = {
   ucurum: { pal: 'gece', deco: 'cliff', edge: 2300, crystals: true, fog: 0.35, seed: 3 },
   ev: { interior: true },
@@ -113,4 +148,12 @@ export const SETS = {
   magara: { pal: 'gunduz', deco: 'rocks', cave: 1900, seed: 17 },
   dere: { pal: 'gunbatimi', deco: 'forest', water: true, seed: 19 },
   sis: { pal: 'aksam', deco: 'fairy', fog: 0.55, seed: 23 },
+  // Bölüm 2
+  cinar_sabah: { pal: 'sabah', deco: 'village', tree: 1500, square: true, seed: 9, noFore: true },
+  yol_deniz: { pal: 'gunduz', deco: 'olive', sea: true, seed: 41 },
+  cesme: { pal: 'sabah', deco: 'whitevillage', sea: true, square: true, fountain: 1700, seed: 43, noFore: true },
+  sahil: { pal: 'gunduz', deco: 'olive', sea: 'open', sand: true, stall: 1600, seed: 47, noFore: true },
+  zeytinlik: { pal: 'gunbatimi', deco: 'olive', sea: true, seed: 53 },
+  pinar_gece: { pal: 'gece', deco: 'olive', pool: 2000, crystals: true, seed: 59, noFore: true },
+  pinar_safak: { pal: 'safak', deco: 'olive', pool: 2000, seed: 59, noFore: true },
 };

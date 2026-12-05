@@ -204,6 +204,16 @@ export const KUTLU = { pal: { ...B, skin: '#f2c9a2', skinSh: '#d39c76', hair: '#
   beard: '#f4f6fa', beardSh: '#c4c8d4', robe: true, longPants: true, longSleeve: true, staff: true, wrinkles: true, brow: '#c4c8d4', head: 0.92 };
 export const NINE = { pal: { ...B, skin: '#f4cfa8', skinSh: '#d8a27a', hair: '#c8324a', hairSh: '#8a1e32', hairHi: '#ff6a7a', iris: '#5a3a24', irisDk: '#2a180c', irisLt: '#a07a52', shirt: '#7a5aa0', shirtSh: '#56407a', pants: '#3a5a8a', pantsSh: '#26406a', pantsHi: '#5a7ab0', shoe: '#4a3a30', shoeSh: '#2a1e18' },
   locks: [L(-0.3, -60, -40, 0.2, 47, 0.1), L(0.3, -60, -40, 0.2, 47, -0.1)], headscarf: true, dot: '#fff2c0', robe: true, longPants: true, longSleeve: true, wrinkles: true, brow: '#9a8a80', head: 0.95 };
-export const CAST = { ediz: EDIZ, ege: EGE, tug: TUG, kutlu: KUTLU, nine: NINE };
+
 // boy ölçeği (Ediz=1)
-export const HEIGHT = { ediz: 1, ege: 0.94, tug: 1.07, kutlu: 1.24, nine: 1.1 };
+
+// ---- Bölüm 2 kadrosu ----
+export const AYLA = { pal: { ...B, skin: '#f0c49a', skinSh: '#d09a70', hair: '#1e9ab8', hairSh: '#126a84', hairHi: '#5ad0e8', iris: '#2a7aa0', irisDk: '#0e3a54', irisLt: '#7ad0f0', shirt: '#2a8ac0', shirtSh: '#1a6290', pants: '#1e5a8a', pantsSh: '#123e64', pantsHi: '#3a80b8', shoe: '#e8e0d0', shoeSh: '#b0a690', stone: '#4ad8ff' },
+  locks: [L(-1.42, -34, 40, 0.26, 44.5, 0.04), L(1.42, -34, 40, 0.26, 44.5, -0.04), L(-1.0, -50, 30, 0.24, 46, 0.05), L(1.0, -50, 30, 0.24, 46, -0.05), L(-0.4, -64, -36, 0.3, 47.5, 0.25), L(0.3, -64, -38, 0.3, 47.5, 0.25)], headscarf: true, dot: '#e8fbff', robe: true, longPants: true, longSleeve: true, brow: '#2a1e2a' };
+export const CALKAN = { pal: { ...B, skin: '#e8b890', skinSh: '#c08a64', hair: '#1a1620', hairSh: '#0c0a10', hairHi: '#3a3442', iris: '#3a2a1a', irisDk: '#1a1008', irisLt: '#7a5a3a', shirt: '#4a4058', shirtSh: '#2e283a', vest: '#7a5a38', vestSh: '#56402a', vestHi: '#9a7a50', pants: '#2a2632', pantsSh: '#16141c', shoe: '#3a2a20', shoeSh: '#20160e', stone: '#5a3a7a' },
+  locks: [L(-1.42, -34, -4, 0.22, 44.5, 0.05), L(1.42, -34, -4, 0.22, 44.5, -0.05), L(-0.5, -64, -46, 0.4, 47, -0.1), L(0.4, -64, -46, 0.4, 47, -0.1)], beard: '#1a1620', beardSh: '#0c0a10', vest: true, longPants: true, longSleeve: true, wide: 1.32, brow: '#0c0a10', head: 1.02 };
+export const PUSAT = { pal: { ...B, skin: '#ffd8b8', skinSh: '#eaa888', hair: '#e86a2a', hairSh: '#b04414', hairHi: '#ffa060', iris: '#3a6a2a', irisDk: '#1a3a10', irisLt: '#8ac06a', shirt: '#5a4a6e', shirtSh: '#3c3050', pants: '#3a3448', pantsSh: '#22202c', shoe: '#5a3a2a', shoeSh: '#38221a', stone: '#5a3a7a' },
+  locks: [L(-1.42, -34, -10, 0.2, 44.5, 0.05), L(1.42, -34, -10, 0.2, 44.5, -0.05), L(-0.6, -66, -52, 0.3, 47, -0.4), L(0.0, -68, -56, 0.3, 48, 0.4), L(0.6, -66, -52, 0.3, 47, -0.4)], ahoge: true, freckles: true, longPants: true, longSleeve: true, wide: 0.86, brow: '#b04414' };
+export const CAST = { ediz: EDIZ, ege: EGE, tug: TUG, kutlu: KUTLU, nine: NINE, ayla: AYLA, calkan: CALKAN, pusat: PUSAT };
+export const HEIGHT = { ediz: 1, ege: 0.94, tug: 1.07, kutlu: 1.24, nine: 1.1, ayla: 1.2, calkan: 1.3, pusat: 1.18 };
+

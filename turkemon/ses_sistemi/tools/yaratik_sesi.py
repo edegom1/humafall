@@ -102,12 +102,36 @@ def bacali(durum, seed=11):
     if durum == "saldiri_oncesi":
         return cat(syl(0.9, [(0, 70), (1, 95)], "o", grit=0.7, breath=0.3, att=0.3, rel=0.06, harm=30, amp=0.9, rng=r), noise_burst(0.2, 100, 900, 0.7, "decay", r))
     raise KeyError(durum)
-YARATIKLAR = {"kozi": (kozi, ["isim", "cagri", "heyecan", "korku", "yorgun", "saldiri_oncesi", "guc", "mutlu"]), "bacali": (bacali, ["isim", "korku", "saldiri_oncesi"])}
+
+# ======================= DAMLU (su kedisi, su) — Bölüm 2 =======================
+def damla(f=900, L=0.06, amp=0.7):  # "pıt": hızla yükselen kısa sinüs (su damlası)
+    n = int(L * SR); t = np.arange(n) / SR; return np.sin(2 * np.pi * np.cumsum(f * (1 + 2.2 * (t / L) ** 1.5)) / SR) * np.exp(-t * 55) * amp
+def damlu(durum, seed=13):
+    r = np.random.default_rng(seed)
+    if durum == "isim":   # "mıv-pıt!" yumuşak miyav + su damlası
+        m = syl(0.32, [(0, 620), (0.4, 880), (1, 700)], "ı", vow2="i", vib=(6, 0.02), breath=0.08, att=0.03, rel=0.08, amp=0.85, rng=r)
+        return cat(m, gap(40), damla(1100, 0.07, 0.8), gap(20), damla(1500, 0.05, 0.5))
+    if durum == "cagri":  # kısa "mrrıv?" soru tonu
+        return cat(syl(0.12, [(0, 300), (1, 340)], "u", grit=0.3, breath=0.15, amp=0.5, rng=r), syl(0.22, [(0, 650), (0.7, 1000), (1, 1080)], "ı", vow2="i", breath=0.06, rel=0.06, rng=r))
+    if durum == "mutlu":  # mırlama + iki damla + tatlı miyav
+        pr = syl(0.8, [(0, 120), (1, 110)], "u", grit=0.4, breath=0.25, att=0.1, rel=0.2, amp=0.4, harm=18, rng=r)
+        mv = syl(0.3, [(0, 800), (0.5, 1050), (1, 900)], "i", vib=(7, 0.02), breath=0.05, rel=0.1, rng=r)
+        return at(at(pr, mv, 350), cat(damla(1200), gap(60), damla(1600, 0.05, 0.5)), 720)
+    if durum == "korku":  # titrek inen miyav
+        return syl(0.6, [(0, 1000), (0.3, 1150), (1, 600)], "i", vow2="u", vib=(9, 0.06), breath=0.25, att=0.04, rel=0.2, amp=0.7, rng=r)
+    if durum == "guc":    # Damla Şakır: kararlı "mıyaa!" + köpüren su hücumu
+        L = 1.3; fl = sweep_noise(L, 300, 2500, 0.5, 1.6, r); bub = sum(at(np.zeros(int(L * SR)), damla(r.uniform(500, 1600), 0.05, r.uniform(0.2, 0.5)), r.uniform(0, L * 1000 - 80)) for _ in range(26))
+        cry = syl(0.4, [(0, 700), (0.3, 1200), (1, 950)], "a", vow2="i", vib=(8, 0.03), breath=0.1, amp=0.9, rng=r)
+        return at(mix(fl, bub * 0.8), cry, 300)
+    raise KeyError(durum)
+YARATIKLAR = {"damlu": (damlu, ["isim", "cagri", "mutlu", "korku", "guc"]), "kozi": (kozi, ["isim", "cagri", "heyecan", "korku", "yorgun", "saldiri_oncesi", "guc", "mutlu"]), "bacali": (bacali, ["isim", "korku", "saldiri_oncesi"])}
 def kaydet(y, yol, g=0.9):
     import soundfile as sf; y = y / (np.max(np.abs(y)) + 1e-9) * g; sf.write(yol, y.astype(np.float32), SR)
 if __name__ == "__main__":
-    man = {}
+    sec = sys.argv[1:]  # yalnızca adı verilen yaratıklar (mevcut dosyaların üzerine yazmamak için)
+    mf = f"{D}/kutuphane/yaratiklar/manifest.json"; man = json.load(open(mf)) if os.path.exists(mf) else {}
     for ad, (fn, durumlar) in YARATIKLAR.items():
+        if sec and ad not in sec: continue
         os.makedirs(f"{D}/kutuphane/yaratiklar/{ad}", exist_ok=True); man[ad] = {}
         for d in durumlar:
             y = fn(d); kaydet(y, f"{D}/kutuphane/yaratiklar/{ad}/{d}.wav"); man[ad][d] = {"sure": round(len(y) / SR, 2)}

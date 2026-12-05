@@ -11,7 +11,7 @@ def yukle(yol, loop_to=None):
     return y
 def dosya(ev):
     k = ev["k"]; 
-    return {"d": lambda: f"{K}diyalog/{ev['who']}/{ev['id']}.wav", "D": lambda: f"{K}diyalog_duzenli/{ev['who']}/{ev['id']}.wav", "V": lambda: f"{K}diyalog_v3_duzenli/{ev['who']}/{ev['id']}.wav", "B": lambda: f"{K}bolum1_duzenli/{ev['who']}/{ev['id']}.wav", "y": lambda: f"{K}yaratiklar/{ev['who']}/{ev['id']}.wav", "s": lambda: f"{K}sfx/{ev['id']}.wav", "m": lambda: f"{K}muzik/{ev['id']}.wav", "o": lambda: f"{K}sfx/{ev['id']}.wav"}[k]()
+    return {"d": lambda: f"{K}diyalog/{ev['who']}/{ev['id']}.wav", "D": lambda: f"{K}diyalog_duzenli/{ev['who']}/{ev['id']}.wav", "V": lambda: f"{K}diyalog_v3_duzenli/{ev['who']}/{ev['id']}.wav", "B": lambda: f"{K}{ev.get('dir', 'bolum1_duzenli')}/{ev['who']}/{ev['id']}.wav", "y": lambda: f"{K}yaratiklar/{ev['who']}/{ev['id']}.wav", "s": lambda: f"{K}sfx/{ev['id']}.wav", "m": lambda: f"{K}muzik/{ev['id']}.wav", "o": lambda: f"{K}sfx/{ev['id']}.wav"}[k]()
 def yankı(y, rt=1.6, wet=0.4):
     r = np.random.default_rng(5); n = int(rt * SR); ir = r.standard_normal(n) * np.exp(-6.9 * np.arange(n) / n); b, a = signal.butter(2, 3000 / (SR / 2)); ir = signal.lfilter(b, a, ir); ir[0] = 0; w = signal.fftconvolve(y, ir)[:len(y) + n] * 0.05
     z = np.zeros(len(w)); z[:len(y)] = y; return z * (1 - wet * 0.4) + w * wet * 3

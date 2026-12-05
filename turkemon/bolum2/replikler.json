@@ -1,0 +1,473 @@
+{
+ "lines": [
+  {
+   "id": "b2s00_ediz1",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Ege! | Tut elimi!",
+   "sahne": 0
+  },
+  {
+   "id": "b2s00_ege1",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Ediz! | Bir şey beni | aşağı çekiyor!",
+   "sahne": 0
+  },
+  {
+   "id": "b2s00_ediz2",
+   "who": "ediz",
+   "emo": "panik",
+   "text": "Közi, | suya giremezsin! | Geri dur!",
+   "sahne": 0
+  },
+  {
+   "id": "b2s00_pusat1",
+   "who": "pusat",
+   "emo": "komik",
+   "text": "Ha ha! | Pınarın sırrı | artık bizim!",
+   "sahne": 0
+  },
+  {
+   "id": "b2s00_ediz3",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Egeee!",
+   "sahne": 0
+  },
+  {
+   "id": "b2s02_nine1",
+   "who": "nine",
+   "emo": "sakin",
+   "text": "Çantana kurabiye koydum. | Bir de yedek çorap.",
+   "sahne": 2
+  },
+  {
+   "id": "b2s02_ediz1",
+   "who": "ediz",
+   "emo": "utanc",
+   "text": "Nine, | herkesin önünde | çorap deme!",
+   "sahne": 2
+  },
+  {
+   "id": "b2s02_kutlu1",
+   "who": "kutlu",
+   "emo": "ciddi",
+   "text": "Pınarova'nın pınarı | günden güne sönüyor. | Ayla Usta yardım bekliyor.",
+   "sahne": 2
+  },
+  {
+   "id": "b2s02_kutlu2",
+   "who": "kutlu",
+   "emo": "sakin",
+   "text": "İlk Ahit de orada. | Ama önce pınar, | sonra düello.",
+   "sahne": 2
+  },
+  {
+   "id": "b2s02_ediz2",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "İlk Ahit! | Közi, duydun mu? | Yola çıkıyoruz!",
+   "sahne": 2
+  },
+  {
+   "id": "b2s02_ege1",
+   "who": "ege",
+   "emo": "endise",
+   "text": "Benim taşım hâlâ | mavi yanıp sönüyor. | Ama Türkemonum yok.",
+   "sahne": 2
+  },
+  {
+   "id": "b2s02_nine2",
+   "who": "nine",
+   "emo": "sefkat",
+   "text": "Taş acele etmez, Ege. | Doğru dostu bekler.",
+   "sahne": 2
+  },
+  {
+   "id": "b2s02_ege2",
+   "who": "ege",
+   "emo": "komik",
+   "text": "O zaman ben de beklerken | bir kurabiye yerim.",
+   "sahne": 2
+  },
+  {
+   "id": "b2s03_tug1",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Pınarova'ya mı? | Ben de oraya gidiyorum.",
+   "sahne": 3
+  },
+  {
+   "id": "b2s03_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "İlk Ahit'i | ben alacağım, Tuğ.",
+   "sahne": 3
+  },
+  {
+   "id": "b2s03_tug2",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Sırada önce ben varım. | Bozkul acele etmez.",
+   "sahne": 3
+  },
+  {
+   "id": "b2s03_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Bozkul acele etmez, | ama ben acıktım.",
+   "sahne": 3
+  },
+  {
+   "id": "b2s03_tug3",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Sizinle mi yürüyeceğim? | Peki. | Ama yavaş kalmayın.",
+   "sahne": 3
+  },
+  {
+   "id": "b2s03_ediz2",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Bak! | Deniz! | İlk kez deniz görüyorum!",
+   "sahne": 3
+  },
+  {
+   "id": "b2s03_ege2",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Ay ay ay! | Ne kadar mavi! | Taşım gibi!",
+   "sahne": 3
+  },
+  {
+   "id": "b2s04_ayla1",
+   "who": "ayla",
+   "emo": "endise",
+   "text": "Hoş geldiniz, çocuklar. | Ama kötü bir zamanda geldiniz.",
+   "sahne": 4
+  },
+  {
+   "id": "b2s04_ayla2",
+   "who": "ayla",
+   "emo": "ciddi",
+   "text": "Pınarımız kararıyor. | Su her gün | biraz daha azalıyor.",
+   "sahne": 4
+  },
+  {
+   "id": "b2s04_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Kutlu Hoca bizi gönderdi. | Yardım etmeye geldik.",
+   "sahne": 4
+  },
+  {
+   "id": "b2s04_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Peki ya Ahit? | Ben düello için geldim.",
+   "sahne": 4
+  },
+  {
+   "id": "b2s04_ayla3",
+   "who": "ayla",
+   "emo": "sakin",
+   "text": "Pınar iyileşmeden | Ahit olmaz, Tuğ.",
+   "sahne": 4
+  },
+  {
+   "id": "b2s04_ege1",
+   "who": "ege",
+   "emo": "saskin",
+   "text": "Ediz! | Taşım pınara doğru | titriyor!",
+   "sahne": 4
+  },
+  {
+   "id": "b2s04_ayla4",
+   "who": "ayla",
+   "emo": "saskin",
+   "text": "İlginç. | Pınar seni | çağırıyor olabilir.",
+   "sahne": 4
+  },
+  {
+   "id": "b2s05_pusat1",
+   "who": "pusat",
+   "emo": "komik",
+   "text": "Pınar suyu! | Taze pınar suyu! | Şişesi bir altın!",
+   "sahne": 5
+  },
+  {
+   "id": "b2s05_calkan1",
+   "who": "calkan",
+   "emo": "komik",
+   "text": "Pusat, bağırma. | Kılık değiştirdik, | unuttun mu?",
+   "sahne": 5
+  },
+  {
+   "id": "b2s05_ege1",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Pınar suyu mu? | Bir tane alayım!",
+   "sahne": 5
+  },
+  {
+   "id": "b2s05_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Pınar kurumuşken | bu su nereden geldi?",
+   "sahne": 5
+  },
+  {
+   "id": "b2s05_pusat2",
+   "who": "pusat",
+   "emo": "panik",
+   "text": "Şey... | yağmurdan! | Yani, buluttan!",
+   "sahne": 5
+  },
+  {
+   "id": "b2s05_calkan2",
+   "who": "calkan",
+   "emo": "fisilti",
+   "text": "Bu gece pınarın dibindeki | Yıldız Tuzu parçasını alıyoruz.",
+   "sahne": 5
+  },
+  {
+   "id": "b2s05_pusat3",
+   "who": "pusat",
+   "emo": "fisilti",
+   "text": "Kurultay bize | kocaman bir ödül verecek.",
+   "sahne": 5
+  },
+  {
+   "id": "b2s05_calkan3",
+   "who": "calkan",
+   "emo": "komik",
+   "text": "Ama önce | bu çocuklardan kurtulmalıyız.",
+   "sahne": 5
+  },
+  {
+   "id": "b2s06_ege1",
+   "who": "ege",
+   "emo": "utanc",
+   "text": "Herkesin bir dostu var. | Senin Közi'n, | Tuğ'un Bozkul'u.",
+   "sahne": 6
+  },
+  {
+   "id": "b2s06_ege2",
+   "who": "ege",
+   "emo": "endise",
+   "text": "Belki benim taşım | yanlış parlıyordur.",
+   "sahne": 6
+  },
+  {
+   "id": "b2s06_ediz1",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Ege, | sen benim ilk dostumsun. | Közi'den bile önce.",
+   "sahne": 6
+  },
+  {
+   "id": "b2s06_ediz2",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Hem taşın hâlâ parlıyor. | Demek ki biri | seni bekliyor.",
+   "sahne": 6
+  },
+  {
+   "id": "b2s06_ege3",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Közi bana sokuldu! | Sıcacık, | tıpkı poğaça gibi!",
+   "sahne": 6
+  },
+  {
+   "id": "b2s06_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Duygusal an bittiyse... | Pınarın orada | ışıklar var.",
+   "sahne": 6
+  },
+  {
+   "id": "b2s07_ediz1",
+   "who": "ediz",
+   "emo": "fisilti",
+   "text": "Şşş... | İki kişi var. | Sabahki satıcılar!",
+   "sahne": 7
+  },
+  {
+   "id": "b2s07_calkan1",
+   "who": "calkan",
+   "emo": "iddiali",
+   "text": "Pompa hazır, Pusat. | Pınarı boşalt!",
+   "sahne": 7
+  },
+  {
+   "id": "b2s07_pusat1",
+   "who": "pusat",
+   "emo": "komik",
+   "text": "Boşaltıyorum, | boşaltıyorum! | Ay, ıslandım!",
+   "sahne": 7
+  },
+  {
+   "id": "b2s07_tug1",
+   "who": "tug",
+   "emo": "kararli",
+   "text": "Durun! | O pınar köyün!",
+   "sahne": 7
+  },
+  {
+   "id": "b2s07_calkan2",
+   "who": "calkan",
+   "emo": "iddiali",
+   "text": "Gölge Kurultayı adına! | Ağı at, Pusat!",
+   "sahne": 7
+  },
+  {
+   "id": "b2s07_ege1",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Ediz! | Ayağım kaydı!",
+   "sahne": 7
+  },
+  {
+   "id": "b2s08_ege1",
+   "who": "ege",
+   "emo": "saskin",
+   "text": "Sen... | beni ağdan mı kurtardın?",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_ege2",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Taşım parlıyor! | Sen benim dostumsun!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_ediz1",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Ege! | Yanında bir kedi var! | Sudan bir kedi!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_ege3",
+   "who": "ege",
+   "emo": "heyecan",
+   "text": "Adı Damlu! | Damlu, | Damla Şakır!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_ediz2",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi, | şimdi biz! | Kıvılcım Dansı!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_tug1",
+   "who": "tug",
+   "emo": "kararli",
+   "text": "Bozkul, | Kırağı Ulumu! | Pompayı dondur!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_pusat1",
+   "who": "pusat",
+   "emo": "panik",
+   "text": "Pompa dondu! | Çalkan, | kaçalım!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_calkan1",
+   "who": "calkan",
+   "emo": "iddiali",
+   "text": "Bunu Kurultay'a anlatacağım! | Bu daha bitmedi!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_ege4",
+   "who": "ege",
+   "emo": "heyecan",
+   "text": "Başardık! | Damlu, | başardık!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s09_ayla1",
+   "who": "ayla",
+   "emo": "mutlu",
+   "text": "Pınar yeniden akıyor! | Yıldız Tuzu yerinde.",
+   "sahne": 9
+  },
+  {
+   "id": "b2s09_ayla2",
+   "who": "ayla",
+   "emo": "saskin",
+   "text": "Ediz, | senin taşın da parladı. | Tuzu tanıdı sanki.",
+   "sahne": 9
+  },
+  {
+   "id": "b2s09_ediz1",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Benim taşım mı? | Kutlu Hoca da | aynı şeyi demişti.",
+   "sahne": 9
+  },
+  {
+   "id": "b2s09_ayla3",
+   "who": "ayla",
+   "emo": "ciddi",
+   "text": "Yarın, gün doğarken | ilk Ahit başlıyor. | Hazır olun.",
+   "sahne": 9
+  },
+  {
+   "id": "b2s09_tug1",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Sonunda. | Yarın ilk ben çıkacağım.",
+   "sahne": 9
+  },
+  {
+   "id": "b2s09_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Damlu, | yarın düello var. | Önce kahvaltı.",
+   "sahne": 9
+  },
+  {
+   "id": "b2s10_ediz1",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Közi ateş, | Damlu su. | Biz artık tam bir takımız!",
+   "sahne": 10
+  },
+  {
+   "id": "b2s10_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Ama Damlu Közi'yi ıslatırsa | kızmak yok!",
+   "sahne": 10
+  },
+  {
+   "id": "b2s10_ediz2",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Sen olsan Ayla Usta'ya karşı | kimi seçerdin? | Közi mi, Damlu mu? | Yorumlara yaz!",
+   "sahne": 10
+  },
+  {
+   "id": "b2s10_ege2",
+   "who": "ege",
+   "emo": "fisilti",
+   "text": "Bu bölümde de | sarı gözler saklandı. | Kaç kez gördün?",
+   "sahne": 10
+  },
+  {
+   "id": "b2s10_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Bir sonraki bölümde | ilk Ahit. | Kaçırmayın.",
+   "sahne": 10
+  }
+ ]
+}

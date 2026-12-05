@@ -41,6 +41,27 @@
    "hiz": 0.93,
    "eq": "highpass=f=100,equalizer=f=2500:t=q:w=1.2:g=2,equalizer=f=5000:t=q:w=1.5:g=-3",
    "not": "Nine Sabiha: sıcak, yaşlı kadın"
+  },
+  "calkan": {
+   "pitch": 0.86,
+   "formant": 0.9,
+   "hiz": 0.97,
+   "eq": "highpass=f=70,equalizer=f=160:t=q:w=1.0:g=2,equalizer=f=1800:t=q:w=1.2:g=2",
+   "not": "Çalkan: Gölge Kurultayı hırsızı, tok, kendini önemseyen komik kötü"
+  },
+  "pusat": {
+   "pitch": 1.22,
+   "formant": 1.06,
+   "hiz": 1.05,
+   "eq": "highpass=f=110,equalizer=f=1400:t=q:w=1.0:g=4,equalizer=f=5000:t=q:w=1.5:g=-2",
+   "not": "Pusat: Çalkan'ın telaşlı, burunsal yardımcısı"
+  },
+  "ayla": {
+   "pitch": 1.3,
+   "formant": 1.12,
+   "hiz": 0.95,
+   "eq": "highpass=f=110,equalizer=f=2800:t=q:w=1.2:g=2,equalizer=f=6000:t=q:w=1.5:g=-2",
+   "not": "Ayla Usta: Pınarova su ustası, sakin, berrak yetişkin kadın"
   }
  },
  "duygu": {
