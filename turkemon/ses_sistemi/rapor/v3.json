@@ -1,10 +1,10 @@
 {
  "ediz_heyecan": {
-  "wer": 1.0,
+  "wer": 0.5,
   "kelime_ici_uzun": 0,
   "uzun_ara": 1,
-  "unlu_sn": 3.4,
-  "hareket": 5.3
+  "unlu_sn": 3.1,
+  "hareket": 3.0
  },
  "ege_panik": {
   "wer": 1.0,
