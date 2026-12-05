@@ -66,20 +66,22 @@ def breath_down(y, sr, db=-5):
 def main():
     gi, go, js = sys.argv[1], sys.argv[2], json.load(open(sys.argv[3], encoding="utf-8"))["lines"]; emo = {l["id"]: l for l in js}
     asr = WhisperModel("small", device="cpu", compute_type="int8"); rep = {}
+    ONLY = set(os.environ.get('ONLY', '').split(',')) - {''}; OFF = set(os.environ.get('OFF', '').split(',')); 
     for f in sorted(glob.glob(gi + "/*/v2_*.wav")):
+        if ONLY and os.path.basename(f)[3:-4] not in ONLY: continue
         who = f.split("/")[-2]; lid = os.path.basename(f)[3:-4]; ln = emo[lid]; whisper = ln["emo"] == "fisilti"
         y, sr = sf.read(f); y = (y if y.ndim == 1 else y.mean(1)).astype(np.float64)
         segs, _ = asr.transcribe(load16(f), language="tr", beam_size=5, word_timestamps=True, condition_on_previous_text=False); W = [(w.start, w.end) for s in segs for w in s.words]
-        z, log = isle(y, sr, W, whisper, None, ln["emo"]); z, nb = breath_down(z, sr) if not whisper else (z, 0)
-        r = np.random.default_rng(sum(map(ord, lid))); z = z + pembe(len(z), r) * 10 ** (-62 / 20) * 0.5
+        z, log = isle(y, sr, W, whisper, None, ln["emo"]); z, nb = breath_down(z, sr) if not whisper and 'breath' not in OFF else (z, 0)
+        r = np.random.default_rng(sum(map(ord, lid))); z = z + (0 if 'noise' in OFF else pembe(len(z), r) * 10 ** (-62 / 20) * 0.5)
         fi = int(0.01 * sr); z[:fi] *= np.linspace(0, 1, fi); fo = int(0.06 * sr); z[-fo:] *= np.linspace(1, 0, fo)
         txt = re.sub(r"\{[^}]*\}|[|—]", " ", ln["text"]); vow = sum(ch in V for ch in txt.lower()); rate = vow / (len(z) / sr)
         hedef_hiz = 4.2 if ln["emo"] in ("ciddi", "sakin", "endise", "utanc", "iddiali") else 4.8
         tmp = f"{D}/rapor/_t/ad.wav"; sf.write(tmp, z, sr); tempo = 1.0
-        if not whisper and rate < hedef_hiz: tempo = float(np.clip(hedef_hiz / rate, 1.0, 1.06))
+        if not whisper and 'tempo' not in OFF and rate < hedef_hiz: tempo = float(np.clip(hedef_hiz / rate, 1.0, 1.06))
         os.makedirs(f"{go}/{who}", exist_ok=True); dst = f"{go}/{who}/v2_{lid}.wav"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", tmp, "-af", f"atempo={tempo:.3f}" if tempo > 1.001 else "anull", "-ar", "24000", "-ac", "1", dst], check=True)
         yy, s2 = sf.read(dst); rep[lid] = dict(once=round(len(y) / sr, 2), sonra=round(len(yy) / s2, 2), kelime_ici_birlesti=log["kelime_ici"], aralik_sikistirilan=log["kelime_arasi"], kisalan_sn=round(log["kisalan"], 2), nefes_kisildi=nb, tempo=round(tempo, 3), unlu_sn=round(rate, 1))
         print(f"{lid:20s} {rep[lid]['once']:4.1f}s -> {rep[lid]['sonra']:4.1f}s  hece-birleşen={log['kelime_ici']} aralık={log['kelime_arasi']} nefes↓={nb} tempo x{tempo:.3f}", flush=True)
-    json.dump(rep, open(D + "/rapor/akis_duzelt.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(rep, open(D + "/rapor/akis_duzelt" + ("_" + os.environ["TAG"] if os.environ.get("TAG") else "") + ".json", "w"), ensure_ascii=False, indent=1)
 if __name__ == "__main__": main()

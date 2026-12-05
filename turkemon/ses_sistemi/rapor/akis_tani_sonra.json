@@ -1,57 +1,57 @@
 {
  "ediz_endise": {
-  "sure": 4.34,
-  "kelime_ici": 0,
-  "kelime_arasi": 4,
-  "dijital0": 0.01,
+  "sure": 4.49,
+  "kelime_ici": 1,
+  "kelime_arasi": 5,
+  "dijital0": 0.02,
   "artikulasyon": 4.7,
-  "konusma_orani": 0.9,
+  "konusma_orani": 0.86,
   "metin": "Bir dakika, orada bir şey mi var? Kızı, sen de gördün mü?"
  },
  "ediz_heyecan": {
-  "sure": 4.32,
-  "kelime_ici": 0,
+  "sure": 4.45,
+  "kelime_ici": 2,
   "kelime_arasi": 2,
   "dijital0": 0.01,
   "artikulasyon": 2.3,
-  "konusma_orani": 0.89,
-  "metin": "Başardık. Közü. Başardık ya!"
+  "konusma_orani": 0.87,
+  "metin": "Başardık! Köz 'i! Başardık ya!"
  },
  "ediz_kararli": {
-  "sure": 3.04,
-  "kelime_ici": 1,
+  "sure": 3.13,
+  "kelime_ici": 3,
   "kelime_arasi": 2,
   "dijital0": 0.01,
-  "artikulasyon": 4.7,
-  "konusma_orani": 0.86,
-  "metin": "Pes yok. Hadi közeyi göster kendini."
+  "artikulasyon": 4.2,
+  "konusma_orani": 0.84,
+  "metin": "Pes yok. Hadi közey göster kendini."
  },
  "ediz_saskin": {
-  "sure": 1.82,
-  "kelime_ici": 0,
+  "sure": 1.87,
+  "kelime_ici": 2,
   "kelime_arasi": 0,
-  "dijital0": 0.0,
-  "artikulasyon": 5.2,
-  "konusma_orani": 0.98,
-  "metin": "Vay be, bunu nasıl yapsın sen?"
+  "dijital0": 0.01,
+  "artikulasyon": 5.4,
+  "konusma_orani": 0.92,
+  "metin": "Vay be bunu nasıl yaptın sen?"
  },
  "ediz_sefkat": {
-  "sure": 4.21,
-  "kelime_ici": 1,
-  "kelime_arasi": 5,
+  "sure": 4.29,
+  "kelime_ici": 2,
+  "kelime_arasi": 4,
   "dijital0": 0.01,
   "artikulasyon": 3.5,
   "konusma_orani": 0.75,
-  "metin": "Tamam tamam, korkma ben Bora'dayım."
+  "metin": "Tamam tamam, korkma ben bora daim."
  },
  "s02": {
-  "sure": 2.34,
-  "kelime_ici": 0,
-  "kelime_arasi": 2,
+  "sure": 2.42,
+  "kelime_ici": 2,
+  "kelime_arasi": 1,
   "dijital0": 0.01,
   "artikulasyon": 6.3,
-  "konusma_orani": 0.9,
-  "metin": "Yine mi ege, daha yeni yol açıdık."
+  "konusma_orani": 0.87,
+  "metin": "Yine mi ege daha yeni yola çıktık?"
  },
  "s03": {
   "sure": 5.27,
@@ -63,31 +63,31 @@
   "metin": ""
  },
  "s05": {
-  "sure": 1.84,
-  "kelime_ici": 0,
+  "sure": 1.88,
+  "kelime_ici": 1,
   "kelime_arasi": 1,
   "dijital0": 0.01,
   "artikulasyon": 1.9,
-  "konusma_orani": 0.91,
+  "konusma_orani": 0.88,
   "metin": "Altyazı M .K."
  },
  "s07": {
-  "sure": 3.35,
-  "kelime_ici": 0,
+  "sure": 3.49,
+  "kelime_ici": 2,
   "kelime_arasi": 4,
   "dijital0": 0.01,
   "artikulasyon": 3.3,
-  "konusma_orani": 0.82,
-  "metin": "Çözü şimdi kıvılcım dansı."
+  "konusma_orani": 0.78,
+  "metin": "Çöz -i şimdi kıvılcım dansı."
  },
  "ege_komik": {
-  "sure": 5.89,
-  "kelime_ici": 1,
-  "kelime_arasi": 5,
+  "sure": 6.08,
+  "kelime_ici": 2,
+  "kelime_arasi": 6,
   "dijital0": 0.01,
-  "artikulasyon": 4.8,
-  "konusma_orani": 0.89,
-  "metin": "Ben mi korkuyorum? Haa haa haa Yok yaa Dizlerim sadece dans ediyor"
+  "artikulasyon": 4.0,
+  "konusma_orani": 0.87,
+  "metin": "Ben mi korkuyorum? Ha ha ha! Yok ya! Dizlerim sadece dans ediyor."
  },
  "ege_panik": {
   "sure": 3.32,
@@ -99,40 +99,40 @@
   "metin": "Aaa! Edis! Alkana bak! Alkana bak!"
  },
  "ege_saskin": {
-  "sure": 5.47,
+  "sure": 5.53,
   "kelime_ici": 1,
-  "kelime_arasi": 3,
-  "dijital0": 0.01,
-  "artikulasyon": 3.3,
-  "konusma_orani": 0.91,
-  "metin": "Dur, dur, dur. Bu ağaç, az önce yürüme de. Değil mi?"
- },
- "ege_sevinc": {
-  "sure": 3.86,
-  "kelime_ici": 0,
   "kelime_arasi": 5,
   "dijital0": 0.01,
-  "artikulasyon": 4.4,
+  "artikulasyon": 3.3,
   "konusma_orani": 0.89,
+  "metin": "Dur, dur, dur. Bu ağaç, az önce yürümedi. Değil mi?"
+ },
+ "ege_sevinc": {
+  "sure": 4.01,
+  "kelime_ici": 6,
+  "kelime_arasi": 1,
+  "dijital0": 0.01,
+  "artikulasyon": 4.5,
+  "konusma_orani": 0.84,
   "metin": "Yaşasın, bu çok havalıydı. Bir daha yapsana."
  },
  "ege_utanc": {
-  "sure": 5.15,
-  "kelime_ici": 0,
+  "sure": 5.29,
+  "kelime_ici": 1,
   "kelime_arasi": 3,
-  "dijital0": 0.01,
+  "dijital0": 0.02,
   "artikulasyon": 2.9,
-  "konusma_orani": 0.88,
+  "konusma_orani": 0.86,
   "metin": "Şey, ben düşürmedim. Yer çekimi düşürdü."
  },
  "s01": {
-  "sure": 4.41,
-  "kelime_ici": 3,
+  "sure": 4.49,
+  "kelime_ici": 4,
   "kelime_arasi": 2,
   "dijital0": 0.02,
   "artikulasyon": 3.7,
-  "konusma_orani": 0.86,
-  "metin": "Ediz edil bekne sandviçlerimi de şurdum."
+  "konusma_orani": 0.84,
+  "metin": "Ediz edil beklet sandviçlere mektu şurdum."
  },
  "s04": {
   "sure": 2.49,
@@ -153,48 +153,48 @@
   "metin": ""
  },
  "tug_ciddi": {
-  "sure": 2.63,
-  "kelime_ici": 0,
-  "kelime_arasi": 1,
-  "dijital0": 0.01,
-  "artikulasyon": 6.1,
-  "konusma_orani": 0.91,
-  "metin": "güçlü olmak şans işi değil, çalışmak lazım."
- },
- "tug_isteksiz_kabul": {
-  "sure": 2.74,
-  "kelime_ici": 0,
-  "kelime_arasi": 3,
-  "dijital0": 0.01,
-  "artikulasyon": 4.7,
-  "konusma_orani": 0.79,
-  "metin": "Hımm fena değilmiş. Tamam, kabul."
- },
- "tug_kendinden_emin": {
-  "sure": 2.08,
-  "kelime_ici": 0,
+  "sure": 2.68,
+  "kelime_ici": 2,
   "kelime_arasi": 0,
   "dijital0": 0.0,
+  "artikulasyon": 6.0,
+  "konusma_orani": 0.89,
+  "metin": "güçlü olmak şans işi değil çalışmak lazım."
+ },
+ "tug_isteksiz_kabul": {
+  "sure": 3.03,
+  "kelime_ici": 4,
+  "kelime_arasi": 4,
+  "dijital0": 0.02,
+  "artikulasyon": 4.7,
+  "konusma_orani": 0.72,
+  "metin": "Hımm fena değilmiş. Tamam kabul."
+ },
+ "tug_kendinden_emin": {
+  "sure": 2.22,
+  "kelime_ici": 1,
+  "kelime_arasi": 1,
+  "dijital0": 0.0,
   "artikulasyon": 7.3,
-  "konusma_orani": 0.96,
+  "konusma_orani": 0.89,
   "metin": "yakalamak o kadar kolay mı sanıyorsun?"
  },
  "tug_meydan": {
-  "sure": 4.28,
-  "kelime_ici": 0,
-  "kelime_arasi": 3,
+  "sure": 4.34,
+  "kelime_ici": 2,
+  "kelime_arasi": 2,
   "dijital0": 0.01,
-  "artikulasyon": 3.7,
-  "konusma_orani": 0.82,
-  "metin": "Hazırsan başlayalım. Seni bekliyorum."
+  "artikulasyon": 4.6,
+  "konusma_orani": 0.8,
+  "metin": "Hazırsan başlayalım. Seni bekliyorum. Hımm. Ayrı..."
  },
  "tug_rekabet": {
-  "sure": 3.56,
-  "kelime_ici": 0,
+  "sure": 3.73,
+  "kelime_ici": 3,
   "kelime_arasi": 1,
   "dijital0": 0.0,
-  "artikulasyon": 5.4,
-  "konusma_orani": 0.91,
-  "metin": "Bir daha ki sefere, kazanan ben olacağım Ediz."
+  "artikulasyon": 6.3,
+  "konusma_orani": 0.87,
+  "metin": "Bir daha ki sefere, aaa kazanan ben olacağım Ediz."
  }
 }
