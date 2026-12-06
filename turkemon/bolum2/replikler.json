@@ -358,10 +358,24 @@
    "sahne": 8
   },
   {
-   "id": "b2s08_ediz2",
+   "id": "b2s08_ediz3",
    "who": "ediz",
    "emo": "kararli",
-   "text": "Közi, | şimdi biz! | Kıvılcım Dansı!",
+   "text": "Közi, | ateş gücü!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_ediz4",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Közi büyüdü! | Alev Kasırgası!",
+   "sahne": 8
+  },
+  {
+   "id": "b2s08_tug2",
+   "who": "tug",
+   "emo": "saskin",
+   "text": "Bu nasıl bir güç? | Közi hepimizden güçlü!",
    "sahne": 8
   },
   {

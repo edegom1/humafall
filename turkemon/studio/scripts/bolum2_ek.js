@@ -4,7 +4,7 @@ const evAt = (sc, id, t, d, who) => sc.ev.find((e) => e.id === id && (!who || e.
 function drop(ctx, x, y, r, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = '#bfe9ff'; ctx.beginPath(); ctx.moveTo(x, y - r * 1.6); ctx.quadraticCurveTo(x + r, y - r * 0.2, x, y + r); ctx.quadraticCurveTo(x - r, y - r * 0.2, x, y - r * 1.6); ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = 'rgba(40,90,160,.7)'; ctx.stroke(); ctx.restore(); }
 function splash(ctx, x, y, u, s) { for (let i = 0; i < 22; i++) { const a = -Math.PI / 2 + (i - 10.5) * 0.11, v = (260 + (i * 53) % 200) * s; const px = x + Math.cos(a) * v * u, py = y + Math.sin(a) * v * u + 900 * s * u * u; drop(ctx, px, py, (9 + (i % 4) * 3) * s, 1 - u); } ring(ctx, x, y, (40 + 260 * u) * s, 8 * s * (1 - u), '#e8f8ff', 1 - u); }
 function fx2(ctx, sc, t, tq, cam, A, wp) {
-  const c = sc.cfg;
+  const c = sc.cfg; powerFX(ctx, sc, t, tq, cam, A, wp);
   // suya düşme sıçraması
   for (const e of sc.ev) if (e.id === 'su_sicrama' && t >= e.t && t < e.t + 1.1) { const who = A.ege && A.ege.sink > 0 ? A.ege : null; const [x, y] = wp(who ? who.x : POOL.x - 300, FEET + 10); splash(ctx, x, y, (t - e.t) / 1.1, cam.z); }
   // Damla Şakır: su hücumu
@@ -76,4 +76,56 @@ function endCard(ctx, sc, t) {
   ctx.save(); ctx.globalAlpha = k; ctx.translate(W / 2 - 200, 990); ctx.scale(0.55, 0.55); drawKozi(ctx, { face: 1, t: tq, flame: 1.1, mouth: 0.4 + 0.3 * Math.sin(t * 8), gait: trot(0, 0.05), tail: Math.sin(t * 8) * 0.6 }); ctx.restore();
   ctx.save(); ctx.globalAlpha = k; ctx.translate(W / 2 + 200, 990); ctx.scale(0.5, 0.5); drawKozi(ctx, { face: -1, t: tq, pal: DAMLU_P, flame: 0.7, mouth: 0.3 + 0.3 * Math.sin(t * 7 + 1), gait: trot(0, 0.05), tail: Math.sin(t * 7) * 0.6 }); ctx.restore();
   drawEyes(ctx, 1720, 900, 1.2, sat((t - t0 - 3.5) / 1.0), t);
+}
+
+// ---------------- ALEV KÖZİ: "Közi, ateş gücü!" → dönüşüm (büyüme + alev yelesi + altın gözler) ----------------
+const DON = 3.1; // dönüşüm süresi (ses: donusum)
+function koziForm(sc, t) {
+  if (sc.cfg.koziForm === 'alev') return { k: 1, on: true, white: 0, u: 9 };
+  const e = sc.ev.find((x) => x.id === 'donusum'); if (!e || t < e.t) return { k: 0, on: false, white: 0, u: -1 };
+  const u = (t - e.t) / DON; const k = sat((u - 0.3) / 0.6); const white = u > 0.18 && u < 1.0 ? Math.min(1, (u - 0.18) / 0.15, (1.0 - u) / 0.1) : 0;
+  return { k: ease.io(k), on: u > 0.62, white, u };
+}
+const kozPal = (sc, t) => { const f = koziForm(sc, t); return f.white > 0.5 ? KOZI_AK : f.on ? KOZI_ALEV : (sc.cfg.kozi.pal || KP); };
+const kozScale = (sc, t) => 0.82 + koziForm(sc, t).k * 0.72;
+function kozExtra(ctx, sc, t, P, sx, sy, s) {
+  const f = koziForm(sc, t); if (f.k <= 0 && f.white <= 0) return;
+  P.mane = f.k; P.flame = 0.7 + f.k * 0.8; if (f.on) { P.brow = 4; P.angry = 0.6; }
+  // arkadaki aura (eklemeli ışık) + yükselen korlar
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; const cy = sy - 120 * s, R = (240 + 60 * Math.sin(t * 6)) * s * (0.4 + f.k);
+  const g = ctx.createRadialGradient(sx, cy, 0, sx, cy, R); g.addColorStop(0, `rgba(255,190,60,${0.5 * Math.max(f.k, f.white)})`); g.addColorStop(0.5, `rgba(255,90,20,${0.22 * Math.max(f.k, f.white)})`); g.addColorStop(1, 'rgba(255,60,0,0)'); ctx.fillStyle = g; ctx.fillRect(sx - R, cy - R, 2 * R, 2 * R);
+  for (let i = 0; i < 16; i++) { const q = fract(t * 0.7 + i * 0.137); const x = sx + Math.sin(i * 7.3 + t) * 170 * s, y = sy - q * 420 * s; ctx.fillStyle = `rgba(255,${180 + (i % 3) * 25},80,${(1 - q) * 0.9 * f.k})`; ell(ctx, x, y, (2.2 + (i % 3)) * s, (2.2 + (i % 3)) * s); ctx.fill(); }
+  ctx.restore();
+}
+function powerFX(ctx, sc, t, tq, cam, A, wp) {
+  const K = A.kozi; const e = sc.ev.find((x) => x.id === 'donusum');
+  if (K && e && t >= e.t && t < e.t + DON + 0.6) {
+    const u = (t - e.t) / DON; const s = SC * cam.z * kozScale(sc, t); const [x, y] = wp(K.x, FEET);
+    ctx.save(); ctx.globalCompositeOperation = 'lighter';
+    // ışık sütunu
+    const a = Math.min(sat(u / 0.2), sat((1.1 - u) / 0.3)); const bw = (90 + 140 * sat(u)) * cam.z; const gr = ctx.createLinearGradient(x - bw, 0, x + bw, 0); gr.addColorStop(0, 'rgba(255,120,30,0)'); gr.addColorStop(0.5, `rgba(255,230,150,${0.55 * a})`); gr.addColorStop(1, 'rgba(255,120,30,0)'); ctx.fillStyle = gr; ctx.fillRect(x - bw, -200, 2 * bw, y + 200);
+    // dönen alev şeritleri (sarmal)
+    for (let i = 0; i < 3; i++) for (let j = 0; j < 22; j++) { const q = j / 22, ang = t * 7 + q * 10 + i * TAU / 3; const r = (220 - q * 90) * s * 1.2, px = x + Math.cos(ang) * r, py = y - q * 520 * s * 1.4 + Math.sin(ang) * r * 0.25; if (Math.sin(ang) < -0.2 && j % 2) continue; ctx.globalAlpha = a * (1 - q * 0.5); drawFlame(ctx, px, py, (44 - q * 18) * s, (13 - q * 5) * s, tq, i * 7 + j, KOZI_ALEV); ctx.globalAlpha = 1; }
+    // zemin halkası
+    ring(ctx, x, y + 6 * cam.z, (120 + 260 * sat(u)) * s * 1.6, 10 * cam.z * a, '#ffd27a', 0.8 * a);
+    ctx.restore();
+    // dönüşüm sonu: beyaz parlama + hız çizgileri
+    const fu = (t - e.t - DON * 0.95) / 0.35; if (fu > 0 && fu < 1) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(255,248,225,${(1 - fu) * 0.95})`; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+    if (u > 0.95 && u < 1.25) radialLines(ctx, x, y - 150 * s, W, H, t, `rgba(255,220,150,${0.6 * (1.25 - u) / 0.3})`, 40);
+  }
+  // ALEV KASIRGASI: Közi'nin ağzından ateş → hedefte dönen alev sütunu
+  const k2 = sc.ev.find((x) => x.id === 'alev_kasirgasi' && t >= x.t && t < x.t + 2.6);
+  if (K && k2) {
+    const u = (t - k2.t) / 2.4, tx = sc.cfg.fireTo || K.x + K.face * 700; const s = SC * cam.z * kozScale(sc, t);
+    const [mx, my] = wp(K.x + K.face * 170 * kozScale(sc, t) * SC * 1.12, FEET - 175 * kozScale(sc, t) * SC); const [bx, by] = wp(tx, FEET);
+    if (u < 0.55) { const p = sat(u / 0.35); for (let i = 0; i < 14; i++) { const q = sat(p - i * 0.04); const px = lerp(mx, bx, q), py = lerp(my, by - 120 * cam.z, q) + Math.sin(i * 1.9 + t * 20) * 14 * cam.z; drawFlame(ctx, px, py + 40 * cam.z, (120 - i * 3) * cam.z, (44 - i * 1.2) * cam.z, tq, i, KOZI_ALEV); } ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.strokeStyle = 'rgba(255,230,140,.55)'; ctx.lineCap = 'round'; ctx.lineWidth = 34 * cam.z; ctx.beginPath(); ctx.moveTo(mx, my); ctx.lineTo(lerp(mx, bx, p), lerp(my, by - 120 * cam.z, p)); ctx.stroke(); ctx.lineWidth = 12 * cam.z; ctx.strokeStyle = 'rgba(255,255,230,.9)'; ctx.stroke(); ctx.restore(); }
+    if (u > 0.2) { const p = sat((u - 0.2) / 0.3), fade = sat((1.08 - u) / 0.25), Hh = 620 * cam.z * p;
+      ctx.save(); ctx.globalCompositeOperation = 'lighter'; const gl = ctx.createRadialGradient(bx, by - Hh * 0.4, 0, bx, by - Hh * 0.4, Hh * 0.8 + 1); gl.addColorStop(0, `rgba(255,170,60,${0.45 * fade})`); gl.addColorStop(1, 'rgba(255,80,0,0)'); ctx.fillStyle = gl; ctx.fillRect(bx - Hh, by - Hh * 1.3, 2 * Hh, 2 * Hh); ctx.restore();
+      for (let j = 0; j < 30; j++) { const q = j / 30, w = (110 + q * 320) * cam.z * p, ang = t * 13 + q * 9; const px = bx + Math.cos(ang) * w * 0.6, py = by - q * Hh; ctx.save(); ctx.globalAlpha = fade; drawFlame(ctx, px, py + 50 * cam.z, (120 + q * 70) * cam.z, (46 + q * 30) * cam.z, tq, j, KOZI_ALEV); const px2 = bx - Math.cos(ang) * w * 0.6; drawFlame(ctx, px2, py + 50 * cam.z, (100 + q * 60) * cam.z, (38 + q * 26) * cam.z, tq, j + 31, KOZI_ALEV); ctx.restore(); }
+      sparks(ctx, bx, by - Hh * 0.5, 30, fract(u * 2), 6, 380 * cam.z); }
+  }
+}
+function extraShots(sc, shots) {
+  const e = sc.ev.find((x) => x.id === 'donusum'); if (e) { shots.push({ t0: e.t - 0.05, type: 'power', dur: DON + 0.15 }); shots.push({ t0: e.t + DON + 0.1, type: 'reveal', dur: 1.6 }); }
+  const k = sc.ev.find((x) => x.id === 'alev_kasirgasi'); if (k) shots.push({ t0: k.t - 0.05, type: 'action', dur: 2.5 });
 }

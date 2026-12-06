@@ -24,8 +24,8 @@ const CFG = {
          calkan: { kf: [[0, 2180], ['L:b2s08_pusat1+0.4', 2180], ['L:b2s08_calkan1+1.8', 3400]], face: -1 }, pusat: { kf: [[0, 2340], ['L:b2s08_pusat1+0.6', 2340], ['L:b2s08_pusat1+2.6', 3500]], face: -1 } },
        kozi: { x: 1170, face: 1 }, bozkul: { x: 950, face: 1 }, damlu: { kf: [[0, 1700], ['L:b2s08_ediz1-0.5', 1540]], sk: [[0, 999], ['L:b2s08_ediz1-0.55', 999], ['L:b2s08_ediz1-0.5', 0]], face: -1 },
        pump: 2440, net: { from: 2180, to: 1640 }, fireTo: 2440, waterTo: 2440, under: ['L:b2s08_ege1-1.8', 'L:b2s08_ediz1-0.5'], crystals: [0.5], eyes: [1700, 40, 'L:b2s08_tug1', 'L:b2s08_ege4'] },
-  9: { set: 'pinar_safak', cast: { ege: { x: 1180, face: 1 }, ediz: { x: 1360, face: 1 }, tug: { x: 1540, face: 1 }, ayla: { x: 1820, face: -1 } }, kozi: { x: 1020, face: 1 }, damlu: { x: 880, face: 1 }, bozkul: { x: 1660, face: 1 },
+  9: { set: 'pinar_safak', cast: { ege: { x: 1180, face: 1 }, ediz: { x: 1360, face: 1 }, tug: { x: 1540, face: 1 }, ayla: { x: 1820, face: -1 } }, kozi: { x: 860, face: 1 }, damlu: { x: 1050, face: 1 }, bozkul: { x: 1680, face: 1 }, koziForm: 'alev',
        stone: { who: 'ediz', from: 'L:b2s09_ayla2-0.6', to: 'L:b2s09_ediz1+1.5' }, poolGlow: true, eyes: [2420, 560, 'L:b2s09_ayla3', 'L:b2s09_tug1+1'] },
-  10: { set: 'pinar_gece', cast: { ege: { x: 1140, face: 1 }, ediz: { x: 1310, face: 1 }, tug: { x: 1560, face: -1 } }, kozi: { x: 1430, face: -1 }, damlu: { x: 990, face: 1 }, bozkul: { x: 1700, face: -1 },
+  10: { set: 'pinar_gece', cast: { ege: { x: 1140, face: 1 }, ediz: { x: 1310, face: 1 }, tug: { x: 1560, face: -1 } }, kozi: { x: 1440, face: -1 }, damlu: { x: 990, face: 1 }, bozkul: { x: 1760, face: -1 }, koziForm: 'alev',
        crystals: [0, 'crack'], endCard: true, eyes: [2480, 360, 'L:b2s10_ege2', 'E'] },
 };

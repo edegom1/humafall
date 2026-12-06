@@ -9,7 +9,7 @@ def R(a, b):
     assert a in s, ("YOK", a[:90])
     s = s.replace(a, b, 1)
 R("// TÜRKEMON — BÖLÜM 1: İLK TÜRKEMONUM!  Otomatik yönetmen.", "// TÜRKEMON — BÖLÜM 2: PINAROVA'NIN SIRRI  Otomatik yönetmen (scripts/bolum2_yonetmen_uret.py ile bolum1.js'ten üretilir; elle düzenleme yapmayın).")
-R("import { drawKozi, drawFlame, BOZKUL_P, KOZI_KIZGIN, KP } from '/engine/kozi.js';", "import { drawKozi, drawFlame, BOZKUL_P, KOZI_KIZGIN, KP, DAMLU_P } from '/engine/kozi.js';")
+R("import { drawKozi, drawFlame, BOZKUL_P, KOZI_KIZGIN, KP } from '/engine/kozi.js';", "import { drawKozi, drawFlame, BOZKUL_P, KOZI_KIZGIN, KP, DAMLU_P, KOZI_ALEV, KOZI_AK } from '/engine/kozi.js';")
 # ---------------- CFG ----------------
 a = s.index("const CFG = {"); b = s.index("let D = null;")
 s = s[:a] + open(os.path.dirname(os.path.abspath(__file__)) + "/bolum2_cfg.js").read() + "\n" + s[b:]
@@ -62,7 +62,7 @@ R("const sw = (a.who === 'kozi' || a.who === 'bozkul' ? 120 : 80) * cam.z; ell(c
 R("    if (a.who === 'ediz' && sc.cfg.stone && t >= sc.cfg.stone.t0) drawStoneGlow(ctx, sc, a, t, cam, face, A);",
   "    const st = sc.cfg.stone; if (st && a.who === (st.who || 'ediz') && t >= st.t0 && t < st.t1 && !(st.flicker && Math.sin(t * 9) < -0.2)) drawStoneGlow(ctx, sc, a, t, cam, face, A);")
 R("    const isK = a.who === 'kozi'; const { P, y } = beastPose(sc, a, t, tq, isK ? (sc.cfg.kozi.pal || KP) : BOZKUL_P);\n    ctx.save(); ctx.translate(sx, sy + y * cam.z); const s = SC * cam.z * (isK ? 0.82 : 1.0); ctx.scale(s, s); drawKozi(ctx, P); ctx.restore();\n  }",
-  "    const isK = a.who === 'kozi', isD = a.who === 'damlu'; const { P, y } = beastPose(sc, a, t, tq, isK ? (sc.cfg.kozi.pal || KP) : isD ? DAMLU_P : BOZKUL_P);\n    ctx.save(); ctx.translate(sx, sy + y * cam.z); const s = SC * cam.z * (isK ? 0.82 : isD ? 0.66 : 1.0); ctx.scale(s, s); drawKozi(ctx, P); ctx.restore();\n  }\n  ctx.restore();\n  if (sink > 0 && sink < 400) { const k = 0.5 + 0.5 * Math.sin(t * 7); ring(ctx, sx, sy + 4 * cam.z, (70 + 20 * k) * cam.z, 5 * cam.z, 'rgba(200,235,255,.85)', 0.8); ring(ctx, sx, sy + 4 * cam.z, (120 + 30 * k) * cam.z, 3 * cam.z, 'rgba(200,235,255,.5)', 0.5); }")
+  "    const isK = a.who === 'kozi', isD = a.who === 'damlu'; const { P, y } = beastPose(sc, a, t, tq, isK ? kozPal(sc, t) : isD ? DAMLU_P : BOZKUL_P);\n    ctx.save(); ctx.translate(sx, sy + y * cam.z); const s = SC * cam.z * (isK ? kozScale(sc, t) : isD ? 0.66 : 1.0); if (isK) kozExtra(ctx, sc, t, P, sx, sy + y * cam.z, s); ctx.scale(s, s); drawKozi(ctx, P); ctx.restore();\n  }\n  ctx.restore();\n  if (sink > 0 && sink < 400) { const k = 0.5 + 0.5 * Math.sin(t * 7); ring(ctx, sx, sy + 4 * cam.z, (70 + 20 * k) * cam.z, 5 * cam.z, 'rgba(200,235,255,.85)', 0.8); ring(ctx, sx, sy + 4 * cam.z, (120 + 30 * k) * cam.z, 3 * cam.z, 'rgba(200,235,255,.5)', 0.5); }")
 R("  const hy = toS(a.x, FEET - 336 * SC + 134 * SC, cam)[1];", "  const hy = toS(a.x, FEET - (336 - 134) * SC * (HEIGHT[a.who] || 1), cam)[1];")
 R("glowBands(ctx, x, hy, 40 * cam.z * (0.8 + 0.4 * k), '80,240,220', 0.9, 4);", "glowBands(ctx, x, hy, 40 * cam.z * (0.8 + 0.4 * k), a.who === 'ege' ? '90,180,255' : '80,240,220', 0.9, 4);")
 R("if (sc.cfg.stone.beam) { let tx = a.x + 900; if (sc.cfg.stone.beam === 'kozi' && A.kozi) tx = A.kozi.x;", "if (sc.cfg.stone.beam) { let tx = typeof sc.cfg.stone.beam === 'number' ? sc.cfg.stone.beam : a.x + 900; if (sc.cfg.stone.beam === 'kozi' && A.kozi) tx = A.kozi.x;")
@@ -88,4 +88,6 @@ R("const fl = sc.ev.find((e) => e.id === 'patlama' && t >= e.t && t < e.t + 0.25
 # kapanış kartı
 a = s.index("function endCard(ctx, sc, t) {"); b = s.index("function fades(")
 s = s[:a] + open(os.path.dirname(os.path.abspath(__file__)) + "/bolum2_ek.js").read() + "\n" + s[b:]
+R("  if (c.under) shots.push({ t0: c.underT[0], type: 'under', dur: c.underT[1] - c.underT[0] });", "  if (c.under) shots.push({ t0: c.underT[0], type: 'under', dur: c.underT[1] - c.underT[0] });\n  extraShots(sc, shots);")
+R("const order = Object.values(A).sort((a, b) => (BEASTS.has(a.who) ? 1 : 0) - (BEASTS.has(b.who) ? 1 : 0));", "const bigK = koziForm(sc, t).k > 0.5; const order = Object.values(A).sort((a, b) => { const r = (q) => q.who === 'kozi' && bigK ? -1 : BEASTS.has(q.who) ? 1 : 0; return r(a) - r(b); });")
 open(D + "bolum2.js", "w").write(s); print("bolum2.js", len(s))

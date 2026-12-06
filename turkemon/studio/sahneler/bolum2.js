@@ -4,7 +4,7 @@
 import { makeSet, drawCrystals, XOFF } from '/engine/sets.js';
 import { drawKid, CAST, HEIGHT, HAND } from '/engine/kid.js';
 import { bg as bgDOF, post as postFX, gemGlow } from '/engine/gorsel2.js';
-import { drawKozi, drawFlame, BOZKUL_P, KOZI_KIZGIN, KP, DAMLU_P } from '/engine/kozi.js';
+import { drawKozi, drawFlame, BOZKUL_P, KOZI_KIZGIN, KP, DAMLU_P, KOZI_ALEV, KOZI_AK } from '/engine/kozi.js';
 import { fireBlast, ring, sparks, speedLines, radialLines } from '/engine/fx.js';
 import { lerp, clamp, ell, part, taper, TAU, glowBands, INK, setInk } from '/engine/anime.js';
 export const W = 1920, H = 1080, FPS = 24; const FEET = 880, SC = 0.62;
@@ -39,9 +39,9 @@ const CFG = {
          calkan: { kf: [[0, 2180], ['L:b2s08_pusat1+0.4', 2180], ['L:b2s08_calkan1+1.8', 3400]], face: -1 }, pusat: { kf: [[0, 2340], ['L:b2s08_pusat1+0.6', 2340], ['L:b2s08_pusat1+2.6', 3500]], face: -1 } },
        kozi: { x: 1170, face: 1 }, bozkul: { x: 950, face: 1 }, damlu: { kf: [[0, 1700], ['L:b2s08_ediz1-0.5', 1540]], sk: [[0, 999], ['L:b2s08_ediz1-0.55', 999], ['L:b2s08_ediz1-0.5', 0]], face: -1 },
        pump: 2440, net: { from: 2180, to: 1640 }, fireTo: 2440, waterTo: 2440, under: ['L:b2s08_ege1-1.8', 'L:b2s08_ediz1-0.5'], crystals: [0.5], eyes: [1700, 40, 'L:b2s08_tug1', 'L:b2s08_ege4'] },
-  9: { set: 'pinar_safak', cast: { ege: { x: 1180, face: 1 }, ediz: { x: 1360, face: 1 }, tug: { x: 1540, face: 1 }, ayla: { x: 1820, face: -1 } }, kozi: { x: 1020, face: 1 }, damlu: { x: 880, face: 1 }, bozkul: { x: 1660, face: 1 },
+  9: { set: 'pinar_safak', cast: { ege: { x: 1180, face: 1 }, ediz: { x: 1360, face: 1 }, tug: { x: 1540, face: 1 }, ayla: { x: 1820, face: -1 } }, kozi: { x: 860, face: 1 }, damlu: { x: 1050, face: 1 }, bozkul: { x: 1680, face: 1 }, koziForm: 'alev',
        stone: { who: 'ediz', from: 'L:b2s09_ayla2-0.6', to: 'L:b2s09_ediz1+1.5' }, poolGlow: true, eyes: [2420, 560, 'L:b2s09_ayla3', 'L:b2s09_tug1+1'] },
-  10: { set: 'pinar_gece', cast: { ege: { x: 1140, face: 1 }, ediz: { x: 1310, face: 1 }, tug: { x: 1560, face: -1 } }, kozi: { x: 1430, face: -1 }, damlu: { x: 990, face: 1 }, bozkul: { x: 1700, face: -1 },
+  10: { set: 'pinar_gece', cast: { ege: { x: 1140, face: 1 }, ediz: { x: 1310, face: 1 }, tug: { x: 1560, face: -1 } }, kozi: { x: 1440, face: -1 }, damlu: { x: 990, face: 1 }, bozkul: { x: 1760, face: -1 }, koziForm: 'alev',
        crystals: [0, 'crack'], endCard: true, eyes: [2480, 360, 'L:b2s10_ege2', 'E'] },
 };
 
@@ -83,6 +83,7 @@ function planShots(sc) {
   // efekt anlarında kısa kesmeler (aksiyon)
   for (const e of sc.ev) { if (['saldiri_firlatma', 'guc_biriktirme', 'buz_donma'].includes(e.id) && c.kozi) shots.push({ t0: e.t - 0.05, type: e.id === 'guc_biriktirme' ? 'kozi' : 'action', dur: 1.1 }); if (e.k === 'y' && e.who === 'damlu' && e.id === 'guc') shots.push({ t0: e.t - 0.05, type: 'action', dur: 1.3 }); if (e.id === 'ag_firlatma') shots.push({ t0: e.t - 0.05, type: 'wide', dur: 1.4 }); }
   if (c.under) shots.push({ t0: c.underT[0], type: 'under', dur: c.underT[1] - c.underT[0] });
+  extraShots(sc, shots);
   if (c.stone && c.stone.t0 !== undefined && c.stone.t0 < sc.dur) shots.push({ t0: c.stone.t0 + 0.25, type: 'stone', dur: 2.0, who: c.stone.who || 'ediz' });
   shots.sort((a, b) => a.t0 - b.t0); return shots;
 }
@@ -109,6 +110,8 @@ function camAt(sc, t, A) {
     case 'ms': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 70; z = 4.0 * (1 + 0.05 * u); cy = CHESTY(cur.who) - 38 * (HEIGHT[cur.who] || 1); break; }
     case 'ots': { const o = cur.other || nearest(A, cur.who); const a = S(cur.who), b = o ? S(o) : a - 200; cx = lerp(b, a, 0.72); z = 3.2 * (1 + 0.04 * u); cy = CHESTY(cur.who) - 40; break; }
     case 'cu': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 30; z = 6.2 * (1 + 0.06 * u); cy = HEADY(cur.who) + 12; rot = 0.012 * Math.sin(t * 0.7); break; }
+    case 'power': { const K = A.kozi || Object.values(A)[0]; cx = K.x; z = 2.3 * (1 + 0.14 * u); cy = FEET - 170; rot = 0.02 * Math.sin(t * 1.5); break; }
+    case 'reveal': { const K = A.kozi || Object.values(A)[0]; cx = K.x - 80; z = 1.45 * (1 + 0.05 * u); cy = FEET - 230; rot = -0.035; break; }
     case 'audience': cx = S('ediz'); z = 5.0 * (1 + 0.08 * u); cy = HEADY('ediz'); break;
     case 'kozi': cx = (A.kozi || A.damlu).x; z = 3.4 * (1 + 0.1 * u); cy = FEET - 85; rot = -0.04; break;
     case 'stone': { const st = c.stone, h = HEIGHT[cur.who] || 1, f = A[cur.who] ? A[cur.who].face : 1; cx = S(cur.who) + f * 40 * h; z = 4.6 * (1 + 0.08 * u); cy = FEET - 262 * h; break; }
@@ -194,8 +197,8 @@ function drawActor(ctx, sc, a, t, tq, cam, speakingL, lastSpeaker, A) {
     ctx.save(); ctx.translate(sx, sy + bounce * cam.z); const s = SC * cam.z * HEIGHT[a.who]; ctx.scale(s, s); HAND.ok = false; drawKid(ctx, P, CAST[a.who]); ctx.restore(); if (HAND.ok && P.arm[1] && P.arm[1].gem) { const fl = sc.cfg.stone.flicker ? (Math.sin(t * 9) < -0.2 ? 0.15 : 1) : 1; gemGlow(ctx, HAND.x, HAND.y, 15 * HAND.s, P.arm[1].gem === 'ege' ? '90,170,255' : '70,240,215', t, fl); }
     const st = sc.cfg.stone; if (st && a.who === (st.who || 'ediz') && t >= st.t0 && t < st.t1 && !(st.flicker && Math.sin(t * 9) < -0.2)) drawStoneGlow(ctx, sc, a, t, cam, face, A);
   } else {
-    const isK = a.who === 'kozi', isD = a.who === 'damlu'; const { P, y } = beastPose(sc, a, t, tq, isK ? (sc.cfg.kozi.pal || KP) : isD ? DAMLU_P : BOZKUL_P);
-    ctx.save(); ctx.translate(sx, sy + y * cam.z); const s = SC * cam.z * (isK ? 0.82 : isD ? 0.66 : 1.0); ctx.scale(s, s); drawKozi(ctx, P); ctx.restore();
+    const isK = a.who === 'kozi', isD = a.who === 'damlu'; const { P, y } = beastPose(sc, a, t, tq, isK ? kozPal(sc, t) : isD ? DAMLU_P : BOZKUL_P);
+    ctx.save(); ctx.translate(sx, sy + y * cam.z); const s = SC * cam.z * (isK ? kozScale(sc, t) : isD ? 0.66 : 1.0); if (isK) kozExtra(ctx, sc, t, P, sx, sy + y * cam.z, s); ctx.scale(s, s); drawKozi(ctx, P); ctx.restore();
   }
   ctx.restore();
   if (sink > 0 && sink < 400) { const k = 0.5 + 0.5 * Math.sin(t * 7); ring(ctx, sx, sy + 4 * cam.z, (70 + 20 * k) * cam.z, 5 * cam.z, 'rgba(200,235,255,.85)', 0.8); ring(ctx, sx, sy + 4 * cam.z, (120 + 30 * k) * cam.z, 3 * cam.z, 'rgba(200,235,255,.5)', 0.5); }
@@ -261,7 +264,7 @@ export function drawFrame(ctx, T) {
   if (c.karakonc) { const h = sc.ev.find((e) => e.id === 'homurtu'); const pt = sc.ev.find((e) => e.id === 'patlama'); if (h && t > h.t - 0.3) { let a = sat((t - h.t + 0.3) / 0.8); if (pt && t > pt.t) a *= 1 - sat((t - pt.t - 0.6) / 1.2); const [sx, sy] = toS(c.karakonc, FEET, cam); drawShadowBeast(ctx, sx, sy, cam.z * 0.8, a, t); } }
   // oyuncular
   const spk = sc.lines.find((l) => t >= l.t && t <= l.t + l.dur); const prev = sc.lines.filter((l) => l.t + l.dur < t).pop(); const lastSpeaker = prev ? prev.who : null;
-  const order = Object.values(A).sort((a, b) => (BEASTS.has(a.who) ? 1 : 0) - (BEASTS.has(b.who) ? 1 : 0));
+  const bigK = koziForm(sc, t).k > 0.5; const order = Object.values(A).sort((a, b) => { const r = (q) => q.who === 'kozi' && bigK ? -1 : BEASTS.has(q.who) ? 1 : 0; return r(a) - r(b); });
   for (const a of order) { if (a.who === 'kozi' && c.bush) continue; drawActor(ctx, sc, a, t, tq, cam, spk, lastSpeaker, A); }
   netDraw(ctx, sc, t, cam, A);
   if (c.bush && A.kozi) { drawActor(ctx, sc, A.kozi, t, tq, cam, spk, lastSpeaker, A); drawBush(ctx, sc, t, cam); }
@@ -283,7 +286,7 @@ const evAt = (sc, id, t, d, who) => sc.ev.find((e) => e.id === id && (!who || e.
 function drop(ctx, x, y, r, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = '#bfe9ff'; ctx.beginPath(); ctx.moveTo(x, y - r * 1.6); ctx.quadraticCurveTo(x + r, y - r * 0.2, x, y + r); ctx.quadraticCurveTo(x - r, y - r * 0.2, x, y - r * 1.6); ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = 'rgba(40,90,160,.7)'; ctx.stroke(); ctx.restore(); }
 function splash(ctx, x, y, u, s) { for (let i = 0; i < 22; i++) { const a = -Math.PI / 2 + (i - 10.5) * 0.11, v = (260 + (i * 53) % 200) * s; const px = x + Math.cos(a) * v * u, py = y + Math.sin(a) * v * u + 900 * s * u * u; drop(ctx, px, py, (9 + (i % 4) * 3) * s, 1 - u); } ring(ctx, x, y, (40 + 260 * u) * s, 8 * s * (1 - u), '#e8f8ff', 1 - u); }
 function fx2(ctx, sc, t, tq, cam, A, wp) {
-  const c = sc.cfg;
+  const c = sc.cfg; powerFX(ctx, sc, t, tq, cam, A, wp);
   // suya düşme sıçraması
   for (const e of sc.ev) if (e.id === 'su_sicrama' && t >= e.t && t < e.t + 1.1) { const who = A.ege && A.ege.sink > 0 ? A.ege : null; const [x, y] = wp(who ? who.x : POOL.x - 300, FEET + 10); splash(ctx, x, y, (t - e.t) / 1.1, cam.z); }
   // Damla Şakır: su hücumu
@@ -355,6 +358,58 @@ function endCard(ctx, sc, t) {
   ctx.save(); ctx.globalAlpha = k; ctx.translate(W / 2 - 200, 990); ctx.scale(0.55, 0.55); drawKozi(ctx, { face: 1, t: tq, flame: 1.1, mouth: 0.4 + 0.3 * Math.sin(t * 8), gait: trot(0, 0.05), tail: Math.sin(t * 8) * 0.6 }); ctx.restore();
   ctx.save(); ctx.globalAlpha = k; ctx.translate(W / 2 + 200, 990); ctx.scale(0.5, 0.5); drawKozi(ctx, { face: -1, t: tq, pal: DAMLU_P, flame: 0.7, mouth: 0.3 + 0.3 * Math.sin(t * 7 + 1), gait: trot(0, 0.05), tail: Math.sin(t * 7) * 0.6 }); ctx.restore();
   drawEyes(ctx, 1720, 900, 1.2, sat((t - t0 - 3.5) / 1.0), t);
+}
+
+// ---------------- ALEV KÖZİ: "Közi, ateş gücü!" → dönüşüm (büyüme + alev yelesi + altın gözler) ----------------
+const DON = 3.1; // dönüşüm süresi (ses: donusum)
+function koziForm(sc, t) {
+  if (sc.cfg.koziForm === 'alev') return { k: 1, on: true, white: 0, u: 9 };
+  const e = sc.ev.find((x) => x.id === 'donusum'); if (!e || t < e.t) return { k: 0, on: false, white: 0, u: -1 };
+  const u = (t - e.t) / DON; const k = sat((u - 0.3) / 0.6); const white = u > 0.18 && u < 1.0 ? Math.min(1, (u - 0.18) / 0.15, (1.0 - u) / 0.1) : 0;
+  return { k: ease.io(k), on: u > 0.62, white, u };
+}
+const kozPal = (sc, t) => { const f = koziForm(sc, t); return f.white > 0.5 ? KOZI_AK : f.on ? KOZI_ALEV : (sc.cfg.kozi.pal || KP); };
+const kozScale = (sc, t) => 0.82 + koziForm(sc, t).k * 0.72;
+function kozExtra(ctx, sc, t, P, sx, sy, s) {
+  const f = koziForm(sc, t); if (f.k <= 0 && f.white <= 0) return;
+  P.mane = f.k; P.flame = 0.7 + f.k * 0.8; if (f.on) { P.brow = 4; P.angry = 0.6; }
+  // arkadaki aura (eklemeli ışık) + yükselen korlar
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; const cy = sy - 120 * s, R = (240 + 60 * Math.sin(t * 6)) * s * (0.4 + f.k);
+  const g = ctx.createRadialGradient(sx, cy, 0, sx, cy, R); g.addColorStop(0, `rgba(255,190,60,${0.5 * Math.max(f.k, f.white)})`); g.addColorStop(0.5, `rgba(255,90,20,${0.22 * Math.max(f.k, f.white)})`); g.addColorStop(1, 'rgba(255,60,0,0)'); ctx.fillStyle = g; ctx.fillRect(sx - R, cy - R, 2 * R, 2 * R);
+  for (let i = 0; i < 16; i++) { const q = fract(t * 0.7 + i * 0.137); const x = sx + Math.sin(i * 7.3 + t) * 170 * s, y = sy - q * 420 * s; ctx.fillStyle = `rgba(255,${180 + (i % 3) * 25},80,${(1 - q) * 0.9 * f.k})`; ell(ctx, x, y, (2.2 + (i % 3)) * s, (2.2 + (i % 3)) * s); ctx.fill(); }
+  ctx.restore();
+}
+function powerFX(ctx, sc, t, tq, cam, A, wp) {
+  const K = A.kozi; const e = sc.ev.find((x) => x.id === 'donusum');
+  if (K && e && t >= e.t && t < e.t + DON + 0.6) {
+    const u = (t - e.t) / DON; const s = SC * cam.z * kozScale(sc, t); const [x, y] = wp(K.x, FEET);
+    ctx.save(); ctx.globalCompositeOperation = 'lighter';
+    // ışık sütunu
+    const a = Math.min(sat(u / 0.2), sat((1.1 - u) / 0.3)); const bw = (90 + 140 * sat(u)) * cam.z; const gr = ctx.createLinearGradient(x - bw, 0, x + bw, 0); gr.addColorStop(0, 'rgba(255,120,30,0)'); gr.addColorStop(0.5, `rgba(255,230,150,${0.55 * a})`); gr.addColorStop(1, 'rgba(255,120,30,0)'); ctx.fillStyle = gr; ctx.fillRect(x - bw, -200, 2 * bw, y + 200);
+    // dönen alev şeritleri (sarmal)
+    for (let i = 0; i < 3; i++) for (let j = 0; j < 22; j++) { const q = j / 22, ang = t * 7 + q * 10 + i * TAU / 3; const r = (220 - q * 90) * s * 1.2, px = x + Math.cos(ang) * r, py = y - q * 520 * s * 1.4 + Math.sin(ang) * r * 0.25; if (Math.sin(ang) < -0.2 && j % 2) continue; ctx.globalAlpha = a * (1 - q * 0.5); drawFlame(ctx, px, py, (44 - q * 18) * s, (13 - q * 5) * s, tq, i * 7 + j, KOZI_ALEV); ctx.globalAlpha = 1; }
+    // zemin halkası
+    ring(ctx, x, y + 6 * cam.z, (120 + 260 * sat(u)) * s * 1.6, 10 * cam.z * a, '#ffd27a', 0.8 * a);
+    ctx.restore();
+    // dönüşüm sonu: beyaz parlama + hız çizgileri
+    const fu = (t - e.t - DON * 0.95) / 0.35; if (fu > 0 && fu < 1) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(255,248,225,${(1 - fu) * 0.95})`; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+    if (u > 0.95 && u < 1.25) radialLines(ctx, x, y - 150 * s, W, H, t, `rgba(255,220,150,${0.6 * (1.25 - u) / 0.3})`, 40);
+  }
+  // ALEV KASIRGASI: Közi'nin ağzından ateş → hedefte dönen alev sütunu
+  const k2 = sc.ev.find((x) => x.id === 'alev_kasirgasi' && t >= x.t && t < x.t + 2.6);
+  if (K && k2) {
+    const u = (t - k2.t) / 2.4, tx = sc.cfg.fireTo || K.x + K.face * 700; const s = SC * cam.z * kozScale(sc, t);
+    const [mx, my] = wp(K.x + K.face * 170 * kozScale(sc, t) * SC * 1.12, FEET - 175 * kozScale(sc, t) * SC); const [bx, by] = wp(tx, FEET);
+    if (u < 0.55) { const p = sat(u / 0.35); for (let i = 0; i < 14; i++) { const q = sat(p - i * 0.04); const px = lerp(mx, bx, q), py = lerp(my, by - 120 * cam.z, q) + Math.sin(i * 1.9 + t * 20) * 14 * cam.z; drawFlame(ctx, px, py + 40 * cam.z, (120 - i * 3) * cam.z, (44 - i * 1.2) * cam.z, tq, i, KOZI_ALEV); } ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.strokeStyle = 'rgba(255,230,140,.55)'; ctx.lineCap = 'round'; ctx.lineWidth = 34 * cam.z; ctx.beginPath(); ctx.moveTo(mx, my); ctx.lineTo(lerp(mx, bx, p), lerp(my, by - 120 * cam.z, p)); ctx.stroke(); ctx.lineWidth = 12 * cam.z; ctx.strokeStyle = 'rgba(255,255,230,.9)'; ctx.stroke(); ctx.restore(); }
+    if (u > 0.2) { const p = sat((u - 0.2) / 0.3), fade = sat((1.08 - u) / 0.25), Hh = 620 * cam.z * p;
+      ctx.save(); ctx.globalCompositeOperation = 'lighter'; const gl = ctx.createRadialGradient(bx, by - Hh * 0.4, 0, bx, by - Hh * 0.4, Hh * 0.8 + 1); gl.addColorStop(0, `rgba(255,170,60,${0.45 * fade})`); gl.addColorStop(1, 'rgba(255,80,0,0)'); ctx.fillStyle = gl; ctx.fillRect(bx - Hh, by - Hh * 1.3, 2 * Hh, 2 * Hh); ctx.restore();
+      for (let j = 0; j < 30; j++) { const q = j / 30, w = (110 + q * 320) * cam.z * p, ang = t * 13 + q * 9; const px = bx + Math.cos(ang) * w * 0.6, py = by - q * Hh; ctx.save(); ctx.globalAlpha = fade; drawFlame(ctx, px, py + 50 * cam.z, (120 + q * 70) * cam.z, (46 + q * 30) * cam.z, tq, j, KOZI_ALEV); const px2 = bx - Math.cos(ang) * w * 0.6; drawFlame(ctx, px2, py + 50 * cam.z, (100 + q * 60) * cam.z, (38 + q * 26) * cam.z, tq, j + 31, KOZI_ALEV); ctx.restore(); }
+      sparks(ctx, bx, by - Hh * 0.5, 30, fract(u * 2), 6, 380 * cam.z); }
+  }
+}
+function extraShots(sc, shots) {
+  const e = sc.ev.find((x) => x.id === 'donusum'); if (e) { shots.push({ t0: e.t - 0.05, type: 'power', dur: DON + 0.15 }); shots.push({ t0: e.t + DON + 0.1, type: 'reveal', dur: 1.6 }); }
+  const k = sc.ev.find((x) => x.id === 'alev_kasirgasi'); if (k) shots.push({ t0: k.t - 0.05, type: 'action', dur: 2.5 });
 }
 
 function fades(ctx, sc, t) { let a = 0; if (sc.no !== 1 && sc.no !== 0) a = Math.max(a, 1 - t / 0.35); if (sc.no !== 0) a = Math.max(a, (t - (sc.dur - 0.3)) / 0.3); if (sc.no === 0) a = Math.max(a, 1 - t / 0.6); if (a > 0) { ctx.fillStyle = `rgba(0,0,0,${clamp(a, 0, 1)})`; ctx.fillRect(0, 0, W, H); } }

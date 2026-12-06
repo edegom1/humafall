@@ -117,7 +117,18 @@ def buz_donma(r=RNG(37)):  # donma: kristal çınlamalar + çatırtı
         i = int(k * 0.07 * SR); f = r.uniform(2500, 6000); L = int(0.5 * SR); tt = np.arange(L) / SR
         if i + L < n: y[i:i + L] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 9) * 0.25
     y += crackle(1.6, 70, 0.6, r) * np.exp(-t * 1.5); return y
-EFEKTLER = {"dalga": dalga, "cekirge": cekirge, "su_sicrama": su_sicrama, "kabarcik": kabarcik, "ag_firlatma": ag_firlatma, "pompa": pompa, "buz_donma": buz_donma, "ayak_toprak": ayak_toprak, "ayak_cim": ayak_cim, "kosu": kosu, "hisirdama": hisirdama, "yaprak_hisirti": yaprak_hisirti, "ruzgar": ruzgar, "su_akinti": su_akinti, "magara_ortam": magara,
+def donusum(sure=3.2, r=RNG(41)):  # güç uyanışı: yükselen ışıltılı uğultu + alev girdabı + son patlama
+    n = int(sure * SR); t = np.arange(n) / SR; u = np.linspace(0, 1, n)
+    f = np.geomspace(90, 900, n); ph = 2 * np.pi * np.cumsum(f) / SR; ton = (np.sin(ph) + 0.6 * np.sin(1.5 * ph) + 0.3 * np.sin(2.02 * ph)) * u ** 1.4 * 0.32
+    sw = sweep_noise(sure, 300, 4200, 0.6, 1.6, r) * 0.7; cr = crackle(sure, 120, 0.35, r) * u
+    ch = np.zeros(n)
+    for k in range(14): i = int((0.15 + 0.8 * k / 14) * n); L = int(0.25 * SR); tt = np.arange(min(L, n - i)) / SR; ch[i:i + len(tt)] += np.sin(2 * np.pi * (900 + k * 120) * tt) * np.exp(-tt * 9) * 0.18
+    y = ton + sw * u + cr + ch; b = patlama(r)[:int(1.2 * SR)]; out = np.zeros(n + len(b) - int(0.2 * SR)); out[:n] += y; out[n - int(0.2 * SR):] += b * 1.1; return out
+def alev_kasirgasi(sure=2.4, r=RNG(42)):  # dönen alev sütunu: kükreme + girdap (genlik modülasyonu)
+    n = int(sure * SR); t = np.arange(n) / SR; env = np.sin(np.pi * np.linspace(0, 1, n)) ** 0.6
+    roar = lp(r.standard_normal(n), 1400, 2) * (0.7 + 0.3 * np.sin(2 * np.pi * np.geomspace(3, 9, n) * t)); hiss = sweep_noise(sure, 1200, 3000, 0.5, 1.0, r) * 0.4
+    return (roar * 0.9 + hiss + crackle(sure, 140, 0.4, r)) * env
+EFEKTLER = {"donusum": donusum, "alev_kasirgasi": alev_kasirgasi, "dalga": dalga, "cekirge": cekirge, "su_sicrama": su_sicrama, "kabarcik": kabarcik, "ag_firlatma": ag_firlatma, "pompa": pompa, "buz_donma": buz_donma, "ayak_toprak": ayak_toprak, "ayak_cim": ayak_cim, "kosu": kosu, "hisirdama": hisirdama, "yaprak_hisirti": yaprak_hisirti, "ruzgar": ruzgar, "su_akinti": su_akinti, "magara_ortam": magara,
  "kanat_cirpma": kanat, "nefes": nefes, "homurtu": homurtu, "ates_citirti": ates_citirti, "elektrik": elektrik, "guc_biriktirme": guc_biriktirme, "saldiri_firlatma": saldiri_firlatma,
  "darbe": darbe, "carpisma_tas": carpisma_tas, "patlama": patlama, "ates_puskurme": ates_puskurme, "zafer_zili": zafer_zili, "sasirma_cin": sasirma_cin, "komik_boink": komik_boink, "gizem_yankisi": gizem_yankisi}
 if __name__ == "__main__":

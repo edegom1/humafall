@@ -6,6 +6,9 @@ let S = KP; const sd = [-1, -1.1];
 export const BOZKUL_P = { fur: '#9aaec8', furSh: '#6a7e9e', furHi: '#d6e4f4', cream: '#f4f8ff', creamSh: '#c8d4e8', sock: '#3e4c66', sockSh: '#28334a', ear: '#3e4c66', iris: '#3ad0ff', irisDk: '#1a5a8a', irisLt: '#c8f4ff', flame: '#c8f4ff', flameO: '#7ad8ff', flameR: '#3a8ad0' };
 // Damlu (Bölüm 2): su kedisi — aynı dört bacaklı gövde, kısa kulak (earK), su rengi 'alevler' = su yüzgeçleri/damlalar
 export const DAMLU_P = { fur: '#5ab4e8', furSh: '#2f7fc0', furHi: '#a8e2ff', cream: '#e8f8ff', creamSh: '#b4dcf0', sock: '#2a6aa8', sockSh: '#1a4a80', ear: '#1e5a96', iris: '#1aa0e0', irisDk: '#0a4a7a', irisLt: '#9ff0ff', flame: '#e8fbff', flameO: '#8adcff', flameR: '#3aa0e8', earK: 0.62, whisk: true };
+// ALEV KÖZİ (Bölüm 2 dönüşümü): koyu kor kızılı kürk, altın gözler, beyaz-sarı alevler; P.mane ile sırtta alev yelesi
+export const KOZI_ALEV = { ...KP, fur: '#ff5a1a', furSh: '#c0280e', furHi: '#ffb24a', cream: '#fff3c4', creamSh: '#f2c88a', sock: '#3a1010', sockSh: '#220808', ear: '#5a1408', iris: '#ffc21a', irisDk: '#a03a00', irisLt: '#fff6a0', flame: '#fff27a', flameO: '#ff9a1c', flameR: '#ff3a1a' };
+export const KOZI_AK = { ...KP, fur: '#fff6e0', furSh: '#ffd9a0', furHi: '#ffffff', cream: '#ffffff', creamSh: '#fff0d0', sock: '#ffe8c0', sockSh: '#ffd090', ear: '#ffd090', iris: '#ffffff', irisDk: '#ffd080', irisLt: '#ffffff', flame: '#ffffff', flameO: '#fff2b0', flameR: '#ffd060' };
 export const KOZI_KIZGIN = { ...KP, iris: '#ff2a2a', irisDk: '#5a0000', irisLt: '#ff9a7a' };
 function flame(ctx, x, y, h, w, t, ph = 0, layers = 3) { // sert kenarlı alev dilimi (anime)
   const cols = [S.flameR, S.flameO, S.flame, '#fff6c8'];
@@ -29,6 +32,8 @@ export function drawKozi(ctx, P = {}) {
   part(ctx, [[-96, -40], [-150, -64], [-176, -50], [-150, -28], [-104, -8], [-82, -24]], { fill: S.cream, shade: S.creamSh, sd, sw: 6, lw: 0 }); // krem uç
   flame(ctx, -176, -50, 56 + fl * 40, 22, t, 0); flame(ctx, -160, -62, 42 + fl * 30, 15, t, 2); flame(ctx, -152, -36, 36 + fl * 24, 14, t, 4);
   ctx.restore();
+  // alev yelesi (sırt boyunca, gövdenin arkasında)
+  if (P.mane > 0) { const m = P.mane; [[-70, 0], [-42, 1.3], [-14, 2.6], [14, 3.9], [44, 5.2], [70, 6.5]].forEach(([x, ph], i) => flame(ctx, x, -132 + Math.abs(x) * 0.06, (46 + 30 * Math.sin(i * 1.7) ** 2) * m * (0.8 + fl * 0.4), 17 * m, t, ph)); }
   const hipR = [-62, -92 + crouch * 14], shR = [56, -96 + crouch * 14];
   // uzak bacaklar
   leg(ctx, [hipR[0] + 12, hipR[1]], g.ha2, g.hb2, 0, 52, 52, true); leg(ctx, [shR[0] - 14, shR[1]], g.fa2, g.fb2, 0, 46, 46, false);

@@ -128,7 +128,9 @@
   - **EGE** (mutlu): Taşım parlıyor! — Sen benim dostumsun!
   - **EDIZ** (saskin): Ege! — Yanında bir kedi var! — Sudan bir kedi!
   - **EGE** (heyecan): Adı Damlu! — Damlu, — Damla Şakır!
-  - **EDIZ** (kararli): Közi, — şimdi biz! — Kıvılcım Dansı!
+  - **EDIZ** (kararli): Közi, — ateş gücü!
+  - **EDIZ** (heyecan): Közi büyüdü! — Alev Kasırgası!
+  - **TUG** (saskin): Bu nasıl bir güç? — Közi hepimizden güçlü!
   - **TUG** (kararli): Bozkul, — Kırağı Ulumu! — Pompayı dondur!
   - **PUSAT** (panik): Pompa dondu! — Çalkan, — kaçalım!
   - **CALKAN** (iddiali): Bunu Kurultay'a anlatacağım! — Bu daha bitmedi!

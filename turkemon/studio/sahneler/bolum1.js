@@ -86,6 +86,8 @@ function camAt(sc, t, A) {
     case 'ms': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 70; z = 4.0 * (1 + 0.05 * u); cy = CHESTY(cur.who) - 38 * (HEIGHT[cur.who] || 1); break; }
     case 'ots': { const o = cur.other || nearest(A, cur.who); const a = S(cur.who), b = o ? S(o) : a - 200; cx = lerp(b, a, 0.72); z = 3.2 * (1 + 0.04 * u); cy = CHESTY(cur.who) - 40; break; }
     case 'cu': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 30; z = 6.2 * (1 + 0.06 * u); cy = HEADY(cur.who) + 12; rot = 0.012 * Math.sin(t * 0.7); break; }
+    case 'power': { const K = A.kozi || Object.values(A)[0]; cx = K.x; z = 2.3 * (1 + 0.14 * u); cy = FEET - 170; rot = 0.02 * Math.sin(t * 1.5); break; }
+    case 'reveal': { const K = A.kozi || Object.values(A)[0]; cx = K.x - 80; z = 1.45 * (1 + 0.05 * u); cy = FEET - 230; rot = -0.035; break; }
     case 'audience': cx = S('ediz'); z = 5.0 * (1 + 0.08 * u); cy = HEADY('ediz'); break;
     case 'kozi': cx = A.kozi.x; z = 3.4 * (1 + 0.1 * u); cy = FEET - 85; rot = -0.04; break;
     case 'stone': { const st = c.stone, h = HEIGHT[cur.who] || 1, f = A[cur.who] ? A[cur.who].face : 1; cx = S(cur.who) + f * 40 * h; z = 4.6 * (1 + 0.08 * u); cy = FEET - 262 * h; break; }

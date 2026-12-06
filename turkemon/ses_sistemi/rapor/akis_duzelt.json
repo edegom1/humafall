@@ -668,5 +668,35 @@
   "nefes_kisildi": 2,
   "tempo": 1.0,
   "unlu_sn": 4.6
+ },
+ "b2s08_ediz3": {
+  "once": 1.89,
+  "sonra": 1.49,
+  "kelime_ici_birlesti": 1,
+  "aralik_sikistirilan": 0,
+  "kisalan_sn": 0.3,
+  "nefes_kisildi": 0,
+  "tempo": 1.06,
+  "unlu_sn": 3.8
+ },
+ "b2s08_ediz4": {
+  "once": 2.6,
+  "sonra": 2.36,
+  "kelime_ici_birlesti": 1,
+  "aralik_sikistirilan": 0,
+  "kisalan_sn": 0.09,
+  "nefes_kisildi": 1,
+  "tempo": 1.06,
+  "unlu_sn": 4.4
+ },
+ "b2s08_tug2": {
+  "once": 3.55,
+  "sonra": 3.04,
+  "kelime_ici_birlesti": 0,
+  "aralik_sikistirilan": 1,
+  "kisalan_sn": 0.32,
+  "nefes_kisildi": 1,
+  "tempo": 1.06,
+  "unlu_sn": 4.0
  }
 }

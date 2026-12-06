@@ -1,5 +1,5 @@
 {
- "sure": 38.18,
+ "sure": 46.85,
  "olaylar": [
   {
    "k": "s",
@@ -96,37 +96,60 @@
    "k": "B",
    "dir": "bolum2_duzenli",
    "who": "ediz",
-   "id": "v2_b2s08_ediz2",
+   "id": "v2_b2s08_ediz3",
    "t": 17.29,
    "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "donusum",
+   "t": 18.98,
+   "db": -4,
+   "pan": 0.0
   },
   {
    "k": "y",
    "who": "kozi",
    "id": "guc",
-   "t": 20.7,
-   "db": -3,
+   "t": 22.08,
+   "db": -2,
    "pan": -0.4
   },
   {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "ediz",
+   "id": "v2_b2s08_ediz4",
+   "t": 23.03,
+   "pan": -0.3
+  },
+  {
    "k": "s",
-   "id": "saldiri_firlatma",
-   "t": 21.45,
-   "db": -6,
+   "id": "alev_kasirgasi",
+   "t": 25.49,
+   "db": -3,
    "pan": 0.0
   },
   {
    "k": "B",
    "dir": "bolum2_duzenli",
    "who": "tug",
+   "id": "v2_b2s08_tug2",
+   "t": 27.79,
+   "pan": 0.15
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "tug",
    "id": "v2_b2s08_tug1",
-   "t": 22.45,
+   "t": 31.12,
    "pan": 0.15
   },
   {
    "k": "s",
    "id": "buz_donma",
-   "t": 25.36,
+   "t": 34.03,
    "db": -6,
    "pan": 0.0
   },
@@ -135,7 +158,7 @@
    "dir": "bolum2_duzenli",
    "who": "pusat",
    "id": "v2_b2s08_pusat1",
-   "t": 26.76,
+   "t": 35.43,
    "pan": 0.35
   },
   {
@@ -143,13 +166,13 @@
    "dir": "bolum2_duzenli",
    "who": "calkan",
    "id": "v2_b2s08_calkan1",
-   "t": 28.92,
+   "t": 37.59,
    "pan": 0.3
   },
   {
    "k": "s",
    "id": "zafer_zili",
-   "t": 32.24,
+   "t": 40.91,
    "db": -12,
    "pan": 0.0
   },
@@ -157,7 +180,7 @@
    "k": "y",
    "who": "damlu",
    "id": "mutlu",
-   "t": 32.24,
+   "t": 40.91,
    "db": -4,
    "pan": -0.4
   },
@@ -166,7 +189,7 @@
    "dir": "bolum2_duzenli",
    "who": "ege",
    "id": "v2_b2s08_ege4",
-   "t": 32.39,
+   "t": 41.06,
    "pan": 0.4
   },
   {
@@ -174,7 +197,7 @@
    "id": "mucadele",
    "t": 0.0,
    "db": -17,
-   "sure": 32.24,
+   "sure": 40.91,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -182,7 +205,7 @@
   {
    "k": "m",
    "id": "zafer",
-   "t": 32.24,
+   "t": 40.91,
    "db": -17,
    "sure": 5.94,
    "dongu": true,
@@ -194,7 +217,7 @@
    "id": "su_akinti",
    "t": 0,
    "db": -24,
-   "sure": 38.18,
+   "sure": 46.85,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
