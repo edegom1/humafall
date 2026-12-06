@@ -16,7 +16,9 @@ const PAL = {
 function skyCanvas(p, crystals) {
   const r = rng(11);
   return mk(W, H, (c) => {
-    const hs = [0, 150, 290, 410, 510, 590, 650]; p.sky.forEach((col, i) => { c.fillStyle = col; c.fillRect(0, hs[i], W, (hs[i + 1] || 1080) - hs[i] + 2); });
+    const hs = [0, 150, 290, 410, 510, 590, 650]; const gr = c.createLinearGradient(0, 0, 0, 760); p.sky.forEach((col, i) => gr.addColorStop(Math.min(1, hs[i] / 700), col)); c.fillStyle = gr; c.fillRect(0, 0, W, H);
+    // suluboya bulutlar (gündüz paletleri): yumuşak kümeler, alt kenarı hafif gölgeli
+    if (!p.moon && !p.stars) { const cr = rng(5); for (let k = 0; k < 7; k++) { const bx = cr() * W, by = 90 + cr() * 330, bs = 70 + cr() * 90; for (let j = 0; j < 9; j++) { const x = bx + (j - 4) * bs * 0.55 + cr() * 30, y = by - Math.sin(j / 8 * Math.PI) * bs * 0.55 + cr() * 20, r0 = bs * (0.45 + 0.35 * Math.sin(j / 8 * Math.PI)); const g = c.createRadialGradient(x, y - r0 * 0.25, 0, x, y, r0); g.addColorStop(0, 'rgba(255,255,255,.95)'); g.addColorStop(0.6, 'rgba(250,252,255,.75)'); g.addColorStop(1, 'rgba(255,255,255,0)'); c.fillStyle = g; c.beginPath(); c.arc(x, y, r0, 0, TAU); c.fill(); } c.fillStyle = 'rgba(150,170,210,.18)'; c.beginPath(); c.ellipse(bx, by + bs * 0.25, bs * 2.3, bs * 0.22, 0, 0, TAU); c.fill(); } }
     if (p.stars) for (let i = 0; i < p.stars; i++) { c.fillStyle = `rgba(255,255,255,${0.4 + r() * 0.6})`; const s = r() < 0.1 ? 4 : 2; c.fillRect(r() * W, r() * 560, s, s); }
     if (p.sun) { const [x, y, col] = p.sun; c.fillStyle = col; c.beginPath(); c.arc(x, y, 90, 0, TAU); c.fill(); for (let i = 0; i < 4; i++) { c.strokeStyle = 'rgba(255,250,220,.3)'; c.lineWidth = 5; c.beginPath(); c.arc(x, y, 120 + i * 34, 0, TAU); c.stroke(); } }
     if (p.moon) { c.fillStyle = '#fff4d0'; c.beginPath(); c.arc(1540, 200, 70, 0, TAU); c.fill(); c.fillStyle = p.sky[1]; c.beginPath(); c.arc(1566, 184, 62, 0, TAU); c.fill(); }
@@ -79,7 +81,7 @@ export function makeSet(name) {
   });
   const fore = mk((WORLD + XOFF) * 1.6 + W, H, (c, w) => { const rr = rng(77); for (let i = 0; i < 130; i++) { const x = rr() * w, y = 1040 + rr() * 40; for (let k = -2; k <= 2; k++) taper(c, [[x + k * 7, y], [x + k * 14, y - 70 - rr() * 60]], 6, p.tuft); } });
   return {
-    tint: p.tint, fog: cfg.fog, pool: cfg.pool, sea: cfg.sea, crystals: cfg.crystals, night: cfg.pal === 'gece',
+    pal: cfg.pal, tint: p.tint, fog: cfg.fog, pool: cfg.pool, sea: cfg.sea, crystals: cfg.crystals, night: cfg.pal === 'gece',
     draw(ctx, camX, camY, zoom, t) {
       const cx = W / 2; ctx.drawImage(sky, 0, 0);
       const z = (f) => (zoom - 1) * f + 1;
@@ -87,7 +89,7 @@ export function makeSet(name) {
       layer(far, 0.12, -30); layer(mid, 0.25, -10); layer(deco, 0.7, 0);
       ctx.save(); ctx.translate(cx, 780); ctx.scale(zoom, zoom); ctx.translate(-cx, -780); ctx.drawImage(ground, -camX, -camY); ctx.restore();
     },
-    drawFore(ctx, camX, camY, zoom) { if (cfg.noFore) return; ctx.save(); ctx.translate(960, 780); ctx.scale(zoom * 1.1, zoom * 1.1); ctx.translate(-960, -780); ctx.drawImage(fore, -camX * 1.5, 60 - camY * 1.5); ctx.restore(); },
+    drawFore(ctx, camX, camY, zoom) { if (cfg.noFore || zoom > 1.9) return; ctx.save(); ctx.translate(960, 780); ctx.scale(zoom * 1.1, zoom * 1.1); ctx.translate(-960, -780); ctx.drawImage(fore, -camX * 1.5, 60 - camY * 1.5); ctx.restore(); },
   };
 }
 function interior(cfg) {

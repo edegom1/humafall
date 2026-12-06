@@ -2,10 +2,11 @@
 // Ses kurgusu (veri.json) zaman çizelgesidir: replik başlangıçları → kamera kesmeleri + konuşan karakter + dudak senkronu;
 // efekt sesleri → görsel efektler; Közi sesleri → Közi animasyonları. Sahne başına yalnızca set, oyuncu yerleşimi ve özel anlar elle tanımlıdır.
 import { makeSet, drawCrystals, XOFF } from '/engine/sets.js';
-import { drawKid, CAST, HEIGHT } from '/engine/kid.js';
+import { drawKid, CAST, HEIGHT, HAND } from '/engine/kid.js';
+import { bg as bgDOF, post as postFX, gemGlow } from '/engine/gorsel2.js';
 import { drawKozi, drawFlame, BOZKUL_P, KOZI_KIZGIN, KP } from '/engine/kozi.js';
 import { fireBlast, ring, sparks, speedLines, radialLines } from '/engine/fx.js';
-import { lerp, clamp, ell, part, taper, TAU, glowBands, INK } from '/engine/anime.js';
+import { lerp, clamp, ell, part, taper, TAU, glowBands, INK, setInk } from '/engine/anime.js';
 export const W = 1920, H = 1080, FPS = 24; const FEET = 880, SC = 0.62;
 const sat = (u) => clamp(u, 0, 1), fract = (x) => x - Math.floor(x);
 const ease = { lin: (u) => u, io: (u) => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2, out: (u) => 1 - Math.pow(1 - u, 3) };
@@ -61,6 +62,7 @@ function planShots(sc) {
   const last = ls.length ? ls[ls.length - 1] : null; if (last && sc.dur - (last.t + last.dur) > 2.5) shots.push({ t0: last.t + last.dur + 0.4, type: 'wide' });
   // efekt anlarında kısa kesmeler (aksiyon)
   for (const e of sc.ev) { if (['patlama', 'saldiri_firlatma', 'guc_biriktirme'].includes(e.id) && c.kozi) shots.push({ t0: e.t - 0.05, type: e.id === 'guc_biriktirme' ? 'kozi' : 'action', dur: e.id === 'patlama' ? 1.4 : 1.1 }); }
+  if (c.stone && c.stone.t0 !== undefined && c.stone.t0 < sc.dur) shots.push({ t0: c.stone.t0 + 0.25, type: 'stone', dur: 2.0, who: c.stone.who || 'ediz' });
   shots.sort((a, b) => a.t0 - b.t0); return shots;
 }
 function actorsAt(sc, t) {
@@ -78,14 +80,15 @@ function camAt(sc, t, A) {
   const xs = Object.values(A).map((a) => a.x); const mn = Math.min(...xs), mx = Math.max(...xs); const S = (who) => A[who] ? A[who].x : (mn + mx) / 2;
   let cx, cy, z, rot = 0;
   switch (cur.type) {
-    case 'wide': cx = (mn + mx) / 2; z = clamp(1500 / (mx - mn + 700), 0.62, c.wideZ || 1.0) * (1 + 0.05 * u); cy = FEET - 190; break;
-    case 'track': { const ed = A.ediz || Object.values(A)[0]; cx = ed.x - 120; z = 1.05; cy = FEET - 200; break; }
-    case 'two': { const o = cur.other || nearest(A, cur.who); const a = S(cur.who), b = o ? S(o) : a + 200; cx = (a + b) / 2; z = clamp(1250 / (Math.abs(a - b) + 520), 0.95, 1.6) * (1 + 0.04 * u); cy = FEET - 215; break; }
-    case 'ms': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 150; z = 1.75 * (1 + 0.05 * u); cy = CHESTY(cur.who); break; }
-    case 'ots': { const o = cur.other || nearest(A, cur.who); const a = S(cur.who), b = o ? S(o) : a - 200; cx = lerp(b, a, 0.7); z = 1.55 * (1 + 0.04 * u); cy = CHESTY(cur.who) - 10; break; }
-    case 'cu': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 45; z = 2.55 * (1 + 0.06 * u); cy = HEADY(cur.who); rot = 0.012 * Math.sin(t * 0.7); break; }
-    case 'audience': cx = S('ediz'); z = 2.4 * (1 + 0.08 * u); cy = HEADY('ediz'); break;
-    case 'kozi': cx = A.kozi.x; z = 2.1 * (1 + 0.1 * u); cy = FEET - 90; rot = -0.04; break;
+    case 'wide': cx = (mn + mx) / 2; z = clamp(1500 / (mx - mn + 700), 0.62, c.wideZ || 1.0) * 1.15 * (1 + 0.05 * u); cy = FEET - 200; break;
+    case 'track': { const ed = A.ediz || Object.values(A)[0]; cx = ed.x - 60; z = 2.0; cy = FEET - 230; break; }
+    case 'two': { const o = cur.other || nearest(A, cur.who); const a = S(cur.who), b = o ? S(o) : a + 200; cx = (a + b) / 2; z = clamp(1650 / (Math.abs(a - b) + 330), 2.1, 3.4) * (1 + 0.04 * u); cy = FEET - 250; break; }
+    case 'ms': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 70; z = 4.0 * (1 + 0.05 * u); cy = CHESTY(cur.who) - 38 * (HEIGHT[cur.who] || 1); break; }
+    case 'ots': { const o = cur.other || nearest(A, cur.who); const a = S(cur.who), b = o ? S(o) : a - 200; cx = lerp(b, a, 0.72); z = 3.2 * (1 + 0.04 * u); cy = CHESTY(cur.who) - 40; break; }
+    case 'cu': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 30; z = 6.2 * (1 + 0.06 * u); cy = HEADY(cur.who) + 12; rot = 0.012 * Math.sin(t * 0.7); break; }
+    case 'audience': cx = S('ediz'); z = 5.0 * (1 + 0.08 * u); cy = HEADY('ediz'); break;
+    case 'kozi': cx = A.kozi.x; z = 3.4 * (1 + 0.1 * u); cy = FEET - 85; rot = -0.04; break;
+    case 'stone': { const st = c.stone, h = HEIGHT[cur.who] || 1, f = A[cur.who] ? A[cur.who].face : 1; cx = S(cur.who) + f * 40 * h; z = 4.6 * (1 + 0.08 * u); cy = FEET - 262 * h; break; }
     case 'action': { cx = c.fireTo ? (A.kozi.x + c.fireTo) / 2 : A.kozi.x + 200; z = 0.95; cy = FEET - 180; rot = 0.03; break; }
   }
   return { cx, cy, z, rot, type: cur.type, who: cur.who };
@@ -121,6 +124,7 @@ function kidPose(sc, a, t, tq, speakingL, lastSpeaker, A) {
   // sahneye özel tepkiler
   if (sc.no === 0 || sc.no === 9) { if (who === 'ediz') { P.head.emo = speakingL && speakingL.who === 'ediz' ? P.head.emo : 'surprised'; P.arm = P.arm || []; if (!speakingL || speakingL.who !== 'ediz') P.arm = [{ a: -0.4, e: 0.5 }, { a: 0.8, e: 0.6 }]; } }
   if (sc.no === 9 && who === 'ediz') { const f = sc.ev.find((e) => e.id === 'saldiri_firlatma' && t >= e.t - 0.2 && t < e.t + 1.8); if (f) { P.bob = 46; P.arm = [{ a: 2.7, e: 1.3 }, { a: 2.6, e: 1.4 }]; P.head.emo = 'surprised'; P.lean = 0.12; } }
+  const stn = sc.cfg.stone; if (stn && who === (stn.who || 'ediz') && t >= stn.t0 && t < (stn.t1 ?? 1e9) && !moving && !(a.sink > 12)) { P.arm[1] = { a: 1.9, e: 0.9, gem: who === 'ege' ? 'ege' : 'ediz' }; P.head.ly = 0.5; }
   return { P, face };
 }
 const trot = (ph, a = 0.5) => { const s = Math.sin(ph * TAU), c = Math.cos(ph * TAU); return { fa: s * a, fb: -Math.max(0, c) * 0.45 * a, ha: -s * a, hb: Math.max(0, -c) * 0.7 + 0.2, fa2: -s * a, fb2: -Math.max(0, -c) * 0.9 * a, ha2: s * a, hb2: Math.max(0, c) * 0.7 + 0.2 }; };
@@ -152,7 +156,7 @@ function drawActor(ctx, sc, a, t, tq, cam, speakingL, lastSpeaker, A) {
   if (CAST[a.who]) {
     const { P, face } = kidPose(sc, a, t, tq, speakingL, lastSpeaker, A); P.face = face;
     let bounce = 0; const bo = sc.ev.find((e) => e.id === 'komik_boink' && t >= e.t && t < e.t + 0.6); if (bo && a.who === 'ege') bounce = -Math.sin((t - bo.t) / 0.6 * Math.PI) * 50;
-    ctx.save(); ctx.translate(sx, sy + bounce * cam.z); const s = SC * cam.z * HEIGHT[a.who]; ctx.scale(s, s); drawKid(ctx, P, CAST[a.who]); ctx.restore();
+    ctx.save(); ctx.translate(sx, sy + bounce * cam.z); const s = SC * cam.z * HEIGHT[a.who]; ctx.scale(s, s); HAND.ok = false; drawKid(ctx, P, CAST[a.who]); ctx.restore(); if (HAND.ok && P.arm[1] && P.arm[1].gem) { const fl = sc.cfg.stone.flicker ? (Math.sin(t * 9) < -0.2 ? 0.15 : 1) : 1; gemGlow(ctx, HAND.x, HAND.y, 15 * HAND.s, P.arm[1].gem === 'ege' ? '90,170,255' : '70,240,215', t, fl); }
     if (a.who === 'ediz' && sc.cfg.stone && t >= sc.cfg.stone.t0) drawStoneGlow(ctx, sc, a, t, cam, face, A);
   } else {
     const isK = a.who === 'kozi'; const { P, y } = beastPose(sc, a, t, tq, isK ? (sc.cfg.kozi.pal || KP) : BOZKUL_P);
@@ -162,7 +166,7 @@ function drawActor(ctx, sc, a, t, tq, cam, speakingL, lastSpeaker, A) {
 function drawStoneGlow(ctx, sc, a, t, cam, face, A) {
   const [x, y] = toS(a.x + face * 8, FEET - 255 * SC / 0.62 * 0.62 * 1.0 - 0, cam); const k = 0.6 + 0.4 * Math.sin(t * 6); const sy = y + 0 * cam.z;
   const hy = toS(a.x, FEET - 336 * SC + 134 * SC, cam)[1];
-  glowBands(ctx, x, hy, 40 * cam.z * (0.8 + 0.4 * k), '80,240,220', 0.9, 4);
+  if (!HAND.ok) glowBands(ctx, x, hy, 40 * cam.z * (0.8 + 0.4 * k), '80,240,220', 0.9, 4);
   if (sc.cfg.stone.beam) { let tx = a.x + 900; if (sc.cfg.stone.beam === 'kozi' && A.kozi) tx = A.kozi.x; const [bx, by] = toS(tx, FEET - 120, cam); const u = sat((t - sc.cfg.stone.t0) / 0.8);
     ctx.save(); ctx.globalAlpha = 0.35 * u; ctx.fillStyle = '#9ffff0'; ctx.beginPath(); ctx.moveTo(x, hy - 6 * cam.z); ctx.lineTo(lerp(x, bx, u), lerp(hy, by, u) - 30 * cam.z); ctx.lineTo(lerp(x, bx, u), lerp(hy, by, u) + 30 * cam.z); ctx.lineTo(x, hy + 6 * cam.z); ctx.closePath(); ctx.fill(); ctx.restore(); }
 }
@@ -206,7 +210,7 @@ export function drawFrame(ctx, T) {
   ctx.translate(W / 2, H / 2); ctx.rotate(cam.rot); const ov = 1 + Math.abs(cam.rot) * 3; ctx.scale(ov, ov); ctx.translate(-W / 2, -H / 2);
   // sarsıntı
   const shk = sc.ev.find((e) => (e.id === 'patlama' || e.id === 'darbe' || e.id === 'carpisma_tas') && t >= e.t && t < e.t + 0.5); if (shk) { const k = 1 - (t - shk.t) / 0.5; ctx.translate(Math.sin(t * 97) * 14 * k, Math.cos(t * 83) * 10 * k); }
-  const camX = cam.cx - 960, camY = cam.cy - 780 + 240 / cam.z; S.draw(ctx, camX + (c.set === 'ev' ? 0 : XOFF), camY, cam.z, t);
+  const camX = cam.cx - 960, camY = cam.cy - 780 + 240 / cam.z; setInk(clamp(2.4 / cam.z, 0.42, 1)); bgDOF(ctx, (g) => S.draw(g, camX + (c.set === 'ev' ? 0 : XOFF), camY, cam.z, t), cam.z);
   if (c.crystals) { const cr = sc.ev.find((e) => e.id === 'carpisma_tas'); const pt = sc.ev.find((e) => e.id === 'patlama'); drawCrystals(ctx, t, c.crystals[0] === 0 ? 1.2 : (pt ? sat((t - pt.t) / 1.2) * 1.4 : c.crystals[0]), cr ? Math.max(-1, (t - cr.t) / 0.9) : -1); }
   // gizli sarı gözler (izleyici oyunu)
   if (c.eyes && t >= c.eyesT[0] && t < c.eyesT[1]) { const [x, y] = toS(c.eyes[0], FEET - c.eyes[1], cam); drawEyes(ctx, x, y, 0.55 * cam.z, 0.9, t); }
@@ -224,6 +228,7 @@ export function drawFrame(ctx, T) {
   S.drawFore(ctx, camX + XOFF, camY, cam.z);
   if (S.fog) drawFog(ctx, t, S.fog, c.fogMove);
   if (S.tint) { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = S.tint; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+  postFX(ctx, { night: /gece|aksam|safak/.test(S.pal || c.set) }); setInk(1);
   // darbe beyazlığı
   const fl = sc.ev.find((e) => e.id === 'patlama' && t >= e.t && t < e.t + 0.25); if (fl) { ctx.fillStyle = `rgba(255,255,255,${1 - (t - fl.t) / 0.25})`; ctx.fillRect(0, 0, W, H); }
   if (c.ending24) { const g = sc.ev.find((e) => e.id === 'gizem_yankisi'); if (g && t > g.t - 0.8) { const a = sat((t - g.t + 0.8) / 0.6); ctx.fillStyle = `rgba(255,255,255,${a})`; ctx.fillRect(0, 0, W, H); if (t > g.t) { ctx.fillStyle = `rgba(0,0,0,${sat((t - g.t) / 0.5)})`; ctx.fillRect(0, 0, W, H); titleText(ctx, 'Bundan 24 saat önce...', 560, 72, sat((t - g.t - 0.3) / 0.6), true); } } }

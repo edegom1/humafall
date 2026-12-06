@@ -39,6 +39,7 @@ s = s[:a] + """  // sahneye özel tepkiler (Bölüm 2)
   if (sc.no === 0 && who === 'ediz') { P.arm = [{ a: 0.4, e: 0.4 }, { a: 1.55, e: 0.15 }]; P.lean = 0.1; if (!speakingL || speakingL.who !== 'ediz') P.head.emo = 'surprised'; }
   if (a.sink > 12) { const k = Math.sin(tq * 11); P.arm = [{ a: 2.7 + k * 0.3, e: 0.6 }, { a: 2.5 - k * 0.3, e: 0.7 }]; P.head.emo = 'surprised'; if (!speakingL || speakingL.who !== who) P.head.mouth = 'O'; P.hip = [{ a: 0.3 * k, k: 0.4 }, { a: -0.3 * k, k: 0.4 }]; P.bob = 0; }
   if ((who === 'calkan' || who === 'pusat') && Math.abs(a.v) > 330) P.head.emo = 'surprised';
+  const stn = sc.cfg.stone; if (stn && who === (stn.who || 'ediz') && t >= stn.t0 && t < (stn.t1 ?? 1e9) && !moving && !(a.sink > 12)) { P.arm[1] = { a: 1.9, e: 0.9, gem: who === 'ege' ? 'ege' : 'ediz' }; P.head.ly = 0.5; }
 """ + s[b:]
 R("    if (sc.no === 10 && l.id === 's10_ediz2') { P.head.yaw = 0.05; P.byaw = 0.95; P.arm[1] = { a: 2.0 + w, e: 0.4 }; }\n", "")
 R("if (m === 'saldiri_oncesi' || (sc.no === 0 && t > 3 && t < 12))", "if (m === 'saldiri_oncesi')")

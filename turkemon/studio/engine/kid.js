@@ -40,7 +40,7 @@ function drawEye(ctx, cx, cy, s, side, st, th) {
   const lx = (st.lx ?? 0) * w * 0.35, ly = (st.ly ?? 0) * h * 0.3, ir = Math.min(w * 0.82, h * 0.82) + 3, ix = cx + lx + Math.sin(th) * -2 * 0, iy = cy + ly + 1;
   ell(ctx, ix, iy, ir * 0.92 * Math.max(0.78, s), ir * 1.12); ctx.fillStyle = S.iris; ctx.fill();
   ctx.save(); ell(ctx, ix, iy, ir * 0.92 * Math.max(0.78, s), ir * 1.12); ctx.clip(); ell(ctx, ix, iy + ir * 0.55, ir * 0.95, ir * 0.62); ctx.fillStyle = S.irisLt; ctx.fill(); ell(ctx, ix, iy - ir * 0.55, ir * 1.1, ir * 0.62); ctx.fillStyle = S.irisDk; ctx.fill(); ctx.restore();
-  ell(ctx, ix, iy + 1, ir * 0.36 * Math.max(0.8, s), ir * 0.48); ctx.fillStyle = '#150a1e'; ctx.fill();
+  ell(ctx, ix, iy, ir * 0.92 * Math.max(0.78, s), ir * 1.12); ctx.lineWidth = 1.6; ctx.strokeStyle = S.irisDk; ctx.stroke(); ell(ctx, ix, iy + 1, ir * 0.36 * Math.max(0.8, s), ir * 0.48); ctx.fillStyle = '#150a1e'; ctx.fill(); { const g = ctx.createRadialGradient(ix, iy + ir * 0.5, 0, ix, iy + ir * 0.5, ir); g.addColorStop(0, 'rgba(255,255,255,.35)'); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ell(ctx, ix, iy + ir * 0.45, ir * 0.7, ir * 0.5); ctx.fill(); }
   ell(ctx, ix - ir * 0.28, iy - ir * 0.34, ir * 0.27, ir * 0.3); ctx.fillStyle = '#fff'; ctx.fill(); ell(ctx, ix + ir * 0.3, iy + ir * 0.4, ir * 0.12, ir * 0.12); ctx.fill(); ell(ctx, ix + ir * 0.12, iy + ir * 0.62, ir * 0.07, ir * 0.07); ctx.fill();
   // üst göz kapağı gölgesi (sert bant)
   ctx.beginPath(); ctx.rect(cx - w - 2, top - 2, w * 2 + 4, h * 0.34); ctx.fillStyle = 'rgba(70,35,50,.28)'; ctx.fill();
@@ -142,9 +142,24 @@ function armDraw(ctx, shP, A, tone) {
   if (C.longSleeve) tube(ctx, el, wr, 11.5, 9.5, S.shirt, S.shirtSh, 1.02, { sw: 4 }); else tube(ctx, el, wr, 10.5, 8, S.skin, S.skinSh, 1.02, { sw: 4 });
   if (C.stripes) for (const u of [0.3, 0.65]) { const p = [el[0] + (wr[0] - el[0]) * u, el[1] + (wr[1] - el[1]) * u], dx = wr[0] - el[0], dy = wr[1] - el[1], d = Math.hypot(dx, dy) || 1; taper(ctx, [[p[0] - dy / d * 11, p[1] + dx / d * 11], [p[0] + dy / d * 11, p[1] - dx / d * 11]], 4.5, C.stripes); }
   // el
-  ctx.save(); ctx.translate(wr[0], wr[1]); ctx.rotate(-(a + e) + Math.PI); part(ctx, [[-8, -2], [-9, 10], [-4, 18], [5, 18], [9, 10], [8, -2]], { fill: S.hand || S.skin, shade: S.handSh || S.skinSh, sd, sw: 4, lw: 2.8 }); part(ctx, [[8, 3], [15, 9], [13, 14], [7, 10]], { fill: S.hand || S.skin, lw: 2.4 }); if (A.staff) { ctx.rotate((a + e) - Math.PI); taper(ctx, [[0, -150], [0, 40], [0, 230]], 9, '#7a4f2a'); ell(ctx, 0, -158, 12, 12); ctx.fillStyle = '#9ad8ff'; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); } ctx.restore();
+  ctx.save(); ctx.translate(wr[0], wr[1]); ctx.rotate(-(a + e) + Math.PI); part(ctx, [[-8, -2], [-9, 10], [-4, 18], [5, 18], [9, 10], [8, -2]], { fill: S.hand || S.skin, shade: S.handSh || S.skinSh, sd, sw: 4, lw: 2.8 }); part(ctx, [[8, 3], [15, 9], [13, 14], [7, 10]], { fill: S.hand || S.skin, lw: 2.4 }); if (A.gem) drawGem(ctx, A.gem); if (A.staff) { ctx.rotate((a + e) - Math.PI); taper(ctx, [[0, -150], [0, 40], [0, 230]], 9, '#7a4f2a'); ell(ctx, 0, -158, 12, 12); ctx.fillStyle = '#9ad8ff'; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); } ctx.restore();
   tube(ctx, shP, el, 14, 11.5, S.shirt, S.shirtSh, 1.08, { sw: 5 }); // tişört kolu
   joint(ctx, el, 9, C.longSleeve ? S.shirt : S.skin); return wr;
+}
+// elde tutulan taş: yönlü kesimli kristal + iç ışık; ekran konumu HAND'e yazılır (yönetmen ışığı oraya basar)
+export const HAND = { x: 0, y: 0, s: 1, ok: false };
+const GEM = { ege: ['#bfe6ff', '#4a9cf0', '#1e4fa8'], ediz: ['#c8fff4', '#31dccb', '#127a78'] };
+export function drawGem(ctx, g) {
+  const [lt, md, dk] = GEM[g] || GEM.ediz; ctx.save(); ctx.translate(0, 22); ctx.rotate(Math.PI);
+  const r = 15, O = [[0, -r * 1.55], [r * 0.85, -r * 0.45], [r * 0.7, r * 0.75], [0, r * 1.25], [-r * 0.7, r * 0.75], [-r * 0.85, -r * 0.45]];
+  part(ctx, O, { fill: md, lw: 2.6, line: '#0e2240' });
+  const F = (pts, c) => { ctx.beginPath(); pts.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath(); ctx.fillStyle = c; ctx.fill(); };
+  F([O[0], O[1], [0, -r * 0.1]], lt); F([O[0], O[5], [0, -r * 0.1]], '#ffffff'); F([O[2], O[3], [0, r * 0.35]], dk); F([O[1], O[2], [0, r * 0.35], [0, -r * 0.1]], md); F([O[4], O[5], [0, -r * 0.1], [0, r * 0.35]], lt);
+  ctx.strokeStyle = 'rgba(255,255,255,.7)'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(O[0][0], O[0][1]); ctx.lineTo(0, -r * 0.1); ctx.lineTo(0, r * 0.35); ctx.lineTo(O[3][0], O[3][1]); ctx.stroke();
+  const m = ctx.getTransform(); HAND.x = m.e; HAND.y = m.f; HAND.s = Math.hypot(m.a, m.b); HAND.ok = true;
+  ctx.restore();
+  // başparmak taşın önünde
+  part(ctx, [[7, 8], [13, 16], [9, 22], [4, 14]], { fill: S.hand || S.skin, shade: S.handSh || S.skinSh, sd, sw: 2, lw: 2.2 });
 }
 export function drawAlp(ctx, P = {}) { return drawKid(ctx, P, EDIZ); }
 export function drawKid(ctx, P = {}, cfg = EDIZ) {
