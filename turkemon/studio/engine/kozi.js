@@ -5,7 +5,7 @@ export const KP = { fur: '#ff8d2e', furSh: '#d9531a', furHi: '#ffb867', cream: '
 let S = KP; const sd = [-1, -1.1];
 export const BOZKUL_P = { fur: '#9aaec8', furSh: '#6a7e9e', furHi: '#d6e4f4', cream: '#f4f8ff', creamSh: '#c8d4e8', sock: '#3e4c66', sockSh: '#28334a', ear: '#3e4c66', iris: '#3ad0ff', irisDk: '#1a5a8a', irisLt: '#c8f4ff', flame: '#c8f4ff', flameO: '#7ad8ff', flameR: '#3a8ad0' };
 // Damlu (Bölüm 2): su kedisi — aynı dört bacaklı gövde, kısa kulak (earK), su rengi 'alevler' = su yüzgeçleri/damlalar
-export const DAMLU_P = { fur: '#5ab4e8', furSh: '#2f7fc0', furHi: '#a8e2ff', cream: '#e8f8ff', creamSh: '#b4dcf0', sock: '#2a6aa8', sockSh: '#1a4a80', ear: '#1e5a96', iris: '#1aa0e0', irisDk: '#0a4a7a', irisLt: '#9ff0ff', flame: '#e8fbff', flameO: '#8adcff', flameR: '#3aa0e8', earK: 0.62 };
+export const DAMLU_P = { fur: '#5ab4e8', furSh: '#2f7fc0', furHi: '#a8e2ff', cream: '#e8f8ff', creamSh: '#b4dcf0', sock: '#2a6aa8', sockSh: '#1a4a80', ear: '#1e5a96', iris: '#1aa0e0', irisDk: '#0a4a7a', irisLt: '#9ff0ff', flame: '#e8fbff', flameO: '#8adcff', flameR: '#3aa0e8', earK: 0.62, whisk: true };
 export const KOZI_KIZGIN = { ...KP, iris: '#ff2a2a', irisDk: '#5a0000', irisLt: '#ff9a7a' };
 function flame(ctx, x, y, h, w, t, ph = 0, layers = 3) { // sert kenarlı alev dilimi (anime)
   const cols = [S.flameR, S.flameO, S.flame, '#fff6c8'];
@@ -59,6 +59,7 @@ export function drawKozi(ctx, P = {}) {
   // burun
   part(ctx, [[74, -4], [84, -2], [86, 6], [78, 8], [72, 4]], { fill: '#2a1822', lw: 2.4 }); ell(ctx, 78, -1, 2.4, 1.6); ctx.fillStyle = '#fff'; ctx.fill();
   taper(ctx, [[74, 9], [66, 19], [52, 20 + open * 4]], 2.4); // ağız çizgisi
+  if (S.whisk) for (const [dy, dx] of [[-2, 34], [6, 38], [14, 32]]) taper(ctx, [[70, 6 + dy * 0.3], [70 + dx * 0.6, 2 + dy], [70 + dx, dy * 1.4]], 1.6, '#123a66');
   // GÖZ (iri anime gözü, 3/4)
   const bl = P.blink ?? 0, eh = 21 * (1 - bl * 0.94), ex = 28, ey = -8;
   if (eh > 3) { const E = [[ex - 15, ey], [ex - 9, ey - eh * 0.8], [ex + 4, ey - eh], [ex + 14, ey - eh * 0.7], [ex + 17, ey], [ex + 12, ey + eh * 0.85], [ex + 2, ey + eh], [ex - 10, ey + eh * 0.8]]; ctx.save(); pathOf(ctx, E, true); ctx.fillStyle = '#fff'; ctx.fill(); ctx.clip(); const lx = (P.lx ?? 0.25) * 4, ly = (P.ly ?? 0) * 3; ell(ctx, ex + 3 + lx, ey + 1 + ly, 12, eh * 1.02); ctx.fillStyle = S.iris; ctx.fill(); ctx.save(); ell(ctx, ex + 3 + lx, ey + 1 + ly, 12, eh * 1.02); ctx.clip(); ell(ctx, ex + 3 + lx, ey + eh * 0.55 + ly, 13, eh * 0.55); ctx.fillStyle = S.irisLt; ctx.fill(); ell(ctx, ex + 3 + lx, ey - eh * 0.55 + ly, 14, eh * 0.55); ctx.fillStyle = S.irisDk; ctx.fill(); ctx.restore(); ell(ctx, ex + 4 + lx, ey + 1 + ly, 5.2, eh * 0.5); ctx.fillStyle = '#1a0a10'; ctx.fill(); ell(ctx, ex - 1 + lx, ey - eh * 0.36 + ly, 4.6, eh * 0.3); ctx.fillStyle = '#fff'; ctx.fill(); ell(ctx, ex + 8 + lx, ey + eh * 0.42 + ly, 2.2, 2.2); ctx.fill(); ctx.restore(); taper(ctx, [[ex - 17, ey + 2], [ex - 6, ey - eh * 0.95], [ex + 8, ey - eh * 1.05], [ex + 18, ey - eh * 0.55], [ex + 24, ey - eh * 0.2]], 6.2); taper(ctx, [[ex - 8, ey + eh * 0.9], [ex + 4, ey + eh * 1.03], [ex + 14, ey + eh * 0.7]], 1.8); } else taper(ctx, [[ex - 14, ey + 2], [ex + 2, ey + 5], [ex + 18, ey]], 5);
