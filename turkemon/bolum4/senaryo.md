@@ -2,9 +2,10 @@
 
 16:9, 1920x1080, 24 fps, Türkçe dublaj (ses kimlikleri v4). Süre hikâyenin ihtiyacı kadar; dolgu yok.
 
-**KANCA (0-5 sn):** Gece pınarında sarı gözlü gölge kristali almış: 'Dur! O kristali bırak!' — 10. sahnede aynen yaşanır.
+**KANCA (0-5 sn):** Gece pınarında sarı gözlü gölge kristali almış: 'Dur! O kristali bırak!' — 18. sahnede aynen yaşanır.
 
-**Zaman kartları seslendirilir (yeni kural):** 'BU SABAH...' (sahne 0) ve 'O GECE...' (sahne 9) kartlarını Ediz anlatıcı olarak okur.
+**Zaman kartları seslendirilir (yeni kural):** 'BU SABAH...' (sahne 0) ve 'O GECE...' (sahne 17) kartlarını Ediz, anı kartlarını ('ÜÇ YIL ÖNCE...', 'İKİ YIL ÖNCE...', 'İLK AHİT'TEN ÖNCE...') hikâyeyi anlatan Deha/Karan okur.
+**Anılar (sahne 9-16):** Deha'nın Nazarcık'ı (camcı tezgâhı), Karan'ın Kangalaş'ı (yayla fırtınası; Deha ile tanışma), takımla çarşıda tanışma (Bölüm 3 kayıtları yeniden).
 
 **Bölüm 3'ten devam:** gömülen Yıldız Tuzu kristali, Tuğ'un gizemi, 'sarı gözlerin peşindeyiz' vaadi. Tuğ'un nedeni yalnızca kısmen açılır ('Benden çok değerli bir şey aldılar').
 
@@ -162,7 +163,105 @@
   - **EGE** (komik): Karan, — geçen gece — ayakta uyudun.
   - **KARAN** (utanc): O... — gözlerimi dinlendiriyordum.
 
-## Sahne 9 — Kart — O Gece
+## Sahne 9 — Nöbet Başında
+- **Yer:** Pınar başı, akşam; sandık kapalı
+- **Müzik:** duygusal • **Ortam:** su
+- **Kamera:** Gün batımı kızıllığı yüzlerde; herkes Deha'ya döner
+- **Gizli ayrıntı:** 
+- **Özet:** Ayla gidince nöbet başlar. Ege, Deha ile Karan'a nasıl tanıştıklarını sorar; Karan önce Deha'nın anlatmasını ister.
+
+  - **EGE** (merak): Deha, — Karan... — Siz nasıl tanıştınız ki?
+  - **ALYA** (merak): Ben de merak ediyordum. — Hep birliktesiniz — ama hiç anlatmadınız.
+  - **KARAN** (komik): Önce Deha anlatsın. — O her şeyi — sırayla anlatır.
+  - **DEHA** (sefkat): Peki. — Benim hikâyem — dedemin cam atölyesinde başladı.
+
+## Sahne 10 — Kart — Üç Yıl Önce
+- **Yer:** Siyah kart
+- **Müzik:** duygusal • **Ortam:** -
+- **Kamera:** Siyah zemin, yazı
+- **Gizli ayrıntı:** 
+- **Özet:** Zaman geçiş kartı 'ÜÇ YIL ÖNCE...' — Deha'nın sesiyle (kural: kart seslendirilir).
+
+  - **DEHA** (ciddi): Üç yıl önce... — dedem — bin tane nazar boncuğu yapmıştı.
+
+## Sahne 11 — Anı — Camcı Tezgâhı
+- **Yer:** Pınarova çarşısı, camcı tezgâhı (anı: sıcak, solgun renkler)
+- **Müzik:** duygusal • **Ortam:** kalabalik
+- **Kamera:** Anı filtresi (solgun, sıcak, yumuşak kenar); Nazarcık zikzak uçuş; göz kırpma yakın plan; avuca konuş
+- **Gizli ayrıntı:** 
+- **Özet:** ANI: Fırından çıkan boncuklardan biri kanat açar: Nazarcık. Çarşı onu yakalamaya koşar, Nazarcık korkup kaçar. Deha bağırmaz, sayar: her korktuğunda üç kez göz kırpıyor. Sakin sesle konuşur; Nazarcık avucuna konar.
+
+  - **DEHA** (merak): Boncuklardan biri — fırından çıkınca — kanat açtı.
+  - **DEHA** (endise): Bütün çarşı — onu yakalamaya koştu. — O da korkup — oradan oraya kaçtı.
+  - **DEHA** (ciddi): Herkes bağırıyordu. — Ben bağırmadım. — Sadece... saydım.
+  - **DEHA** (merak): Her korktuğunda — tam üç kez — göz kırpıyordu.
+  - **DEHA** (fisilti): Şşş... — Kimse sana — zarar vermeyecek.
+  - **DEHA** (mutlu): Sonra — avucuma kondu. — O günden beri — hiç ayrılmadık.
+
+## Sahne 12 — Kart — İki Yıl Önce
+- **Yer:** Siyah kart
+- **Müzik:** duygusal • **Ortam:** -
+- **Kamera:** Siyah zemin, yazı
+- **Gizli ayrıntı:** 
+- **Özet:** Zaman geçiş kartı 'İKİ YIL ÖNCE...' — Karan'ın sesiyle (kural).
+
+  - **KARAN** (ciddi): İki yıl önce... — yaylada — korkunç bir fırtına vardı.
+
+## Sahne 13 — Anı — Yayladaki Fırtına
+- **Yer:** Kayalık yayla, akşam, yağmur (anı)
+- **Müzik:** tehlike • **Ortam:** ruzgar
+- **Kamera:** Yağmur; Nazarcık ışığı taşları aydınlatır; taşlar tek tek kalkar; yavru yakın plan; yuvarlanan kaya, yerden yükselen ilk siper
+- **Gizli ayrıntı:** 
+- **Özet:** ANI: Karan taş yığınının altından inilti duyar; korkar ama kaçmaz. Deha ve Nazarcık gelir: Nazarcık ışık tutar, Deha taşların sırasını hesaplar, Karan ağlayarak kaldırır ('gözüme yağmur kaçtı' — sonradan 'toz kaçtı' şakası buradan doğar). Minik Kangalaş yavrusu çıkar. Yamaçtan kaya yuvarlanır; yavru Karan'ın önüne geçip ilk Toprak Siper'ini kurar. Kangalaş Karan'ı seçer; Deha ile Karan o gün arkadaş olur.
+
+  - **KARAN** (endise): Eve dönerken — taşların altından — bir inilti duydum.
+  - **KARAN** (korku): Kim var orada? — Ben... — ben çok korkuyorum ama...
+  - **DEHA** (ciddi): Dur! — Rastgele çekersen — hepsi üstüne kayar!
+  - **KARAN** (merak): Ben Karan. — Sen de kimsin?
+  - **DEHA** (kararli): Ben Deha. — Nazarcık ışık tutsun, — ben sırayı söyleyeyim. — Önce soldaki taş.
+  - **KARAN** (utanc): Ağlamıyorum. — Sadece... — gözüme yağmur kaçtı.
+  - **DEHA** (kararli): Şimdi üstteki! — Yavaşça!
+  - **KARAN** (heyecan): Minicik bir yavru! — Korkma, — seni çıkardım!
+  - **DEHA** (korku): Karan! — Yukarıdan — kaya geliyor!
+  - **KARAN** (sefkat): O minicik haliyle — önüme geçti — ve beni korudu.
+  - **KARAN** (mutlu): İşte o gün — Kangalaş benim oldu. — Deha da — en yakın arkadaşım.
+
+## Sahne 14 — Kart — İlk Ahit'ten Önce
+- **Yer:** Siyah kart
+- **Müzik:** duygusal • **Ortam:** -
+- **Kamera:** Siyah zemin, yazı
+- **Gizli ayrıntı:** 
+- **Özet:** Zaman geçiş kartı 'İLK AHİT'TEN ÖNCE...' — Deha'nın sesiyle (kural).
+
+  - **DEHA** (ciddi): Ve İlk Ahit'ten önce... — çarşıda — sizi gördük.
+
+## Sahne 15 — Anı — Çarşıda Tanışma
+- **Yer:** Pınarova çarşısı, ilan panosu (anı)
+- **Müzik:** komik • **Ortam:** kalabalik
+- **Kamera:** Tezgâh arkasından gizlice bakış; panonun önünde üç çocuk; Bölüm 3 sahnesinin yeni açıdan tekrarı
+- **Gizli ayrıntı:** 
+- **Özet:** ANI: Ediz, Ege ve Tuğ panonun önünde takım arıyor. Deha ile Karan tezgâhın arkasından izler: takım beş kişi, bize tam iki yer var. Karan çekinir; Deha 'O kısım senin işin: cesaret' der. Ardından Bölüm 3'teki tanışma aynen (Bölüm 3 ses kayıtları yeniden kullanılır: b3s03_deha1, b3s03_karan1, b3s03_karan2).
+
+  - **DEHA** (fisilti): Üç kişiydiler. — Takım beş kişi olmalı. — Bize tam iki yer vardı.
+  - **KARAN** (endise): Ya bizi — istemezlerse?
+  - **DEHA** (sefkat): O kısmı — hesaplayamam. — O kısım senin işin: — cesaret.
+
+## Sahne 16 — Bugüne Dönüş
+- **Yer:** Pınar başı, akşam karanlığı
+- **Müzik:** duygusal • **Ortam:** su
+- **Kamera:** Akşam karanlığı; Kangalaş Karan'a sokulur, Nazarcık Deha'nın omzunda
+- **Gizli ayrıntı:** 
+- **Özet:** Bugüne dönülür. Ediz: 'Demek bizi çoktan hesaplamıştın.' Deha: yüzde doksan; kalan yüzde on Karan'ın cesaretiydi. Karan'ın gözüne yine bir şey kaçar.
+
+  - **EDIZ** (mutlu): Demek o gün — bizi çoktan — hesaplamıştın!
+  - **DEHA** (komik): Yüzde doksan — emindim.
+  - **EGE** (merak): Peki — kalan yüzde on?
+  - **DEHA** (sefkat): Kalan yüzde on — Karan'ın cesaretiydi.
+  - **KARAN** (utanc): Yine — gözüme — bir şey kaçtı.
+  - **ALYA** (komik): Karan, — bu akşam gözüne — epey şey kaçtı!
+  - **EDIZ** (sefkat): İyi ki — tanışmışız.
+
+## Sahne 17 — Kart — O Gece
 - **Yer:** Siyah kart, ay
 - **Müzik:** gizem • **Ortam:** cekirge
 - **Kamera:** Siyah zemin, ay, yazı
@@ -171,7 +270,7 @@
 
   - **EDIZ** (ciddi): Ve o gece... — pınar hiç olmadığı kadar — sessizdi.
 
-## Sahne 10 — Gece Pınarı — Sarı Göz
+## Sahne 18 — Gece Pınarı — Sarı Göz
 - **Yer:** Pınar başı, gece
 - **Müzik:** tehlike • **Ortam:** cekirge
 - **Kamera:** Ay ışığı; sandıktan yükselen kristal; kancadaki açılar aynen; ışık patlaması; buz duvarı; dumanda kayboluş; Közi'nin sıçrayışı yavaşlatılmış
@@ -196,7 +295,7 @@
   - **EGE** (heyecan): Yakaladı! — Közi yakaladı!
   - **ALYA** (mutlu): Çakır ıskaladı, — ama Közi'nin sıçrayışı — tam isabet!
 
-## Sahne 11 — Tuğ
+## Sahne 19 — Tuğ
 - **Yer:** Pınar başı, gece
 - **Müzik:** duygusal • **Ortam:** cekirge
 - **Kamera:** Ediz-Tuğ ters açılar; Tuğ'un yere bakışı; Bozkul'la karanlığa yürüyüş; Közi'nin gururlu pozu
@@ -218,7 +317,7 @@
   - **EDIZ** (mutlu): Kristal güvende, — Ayla Usta. — Közi sayesinde!
   - **AYLA** (sefkat): Közi, — sen gerçek bir — pınar bekçisisin.
 
-## Sahne 12 — Uçurumda
+## Sahne 20 — Uçurumda
 - **Yer:** Pınarova'ya bakan uçurum, gece; gökte kristaller
 - **Müzik:** gizem • **Ortam:** ruzgar
 - **Kamera:** Uçurum kenarında üç silüet, aşağıda köyün ışıkları; sarı gözler yakın; Pusat'ın mavi elleri
@@ -233,7 +332,7 @@
   - **PUSAT** (panik): Yine mi o çocuklar? — Onların köpeği — çok havlıyor ama!
   - **CALKAN** (komik): O köpek değil, Pusat. — O bir Kangalaş.
 
-## Sahne 13 — Kapanış — Şafak
+## Sahne 21 — Kapanış — Şafak
 - **Yer:** Pınar başı, şafak
 - **Müzik:** macera • **Ortam:** cekirge
 - **Kamera:** Şafak ışığı; taşın mavi parıltısı yakın; izleyiciye bakan CTA; 'Sonraki bölüm' kartı + 'Her Cumartesi & Pazar 11:00'

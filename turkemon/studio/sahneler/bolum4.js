@@ -73,8 +73,39 @@ const CFG = {
        bz: { kozi: { kf: [[0, 1290], ['L:b4s08_ediz1+0.4', 1290], ['L:b4s08_ediz1+1.4', 1350], ['S:kristal#1+0.9', 1350], ['S:kristal#1+1.9', 1290]], face: 1, lock: true }, damlu: { x: 480, face: 1 }, nazarcik: { x: 700, face: 1, alt: [[0, 200]] } },
        kristal: [{ mode: 'kese', from: 0, to: 'S:kristal#1-0.4' }, { mode: 'path', kf: [['S:kristal#1-0.4', 1395, 805], ['S:kristal#1-0.05', 1425, 760], ['S:kristal#1+0.3', 1450, 840]], from: 'S:kristal#1-0.4', to: 'S:kristal#1+0.3' }, { mode: 'sandik', from: 'S:kristal#1+0.3', to: 'E' }],
        shots: [['S:carpisma_tas-0.1', 'sandik', 2.6], ['S:kristal#1-0.7', 'sandik', 2.6], ['S:carpisma_tas#1-0.3', 'sandik', 1.6]] },
-  9: { card: 'O GECE...' },
-  10: { set: 'pinar_gece', ayaz: true, sandik: { x: 1450, open: [[0, 0], ['S:carpisma_tas', 0], ['S:carpisma_tas+0.6', 1]] },
+  // ---- ANILAR (9-16): nöbet başı → Deha/Nazarcık (camcı) → Karan/Kangalaş (yayla fırtınası, Deha ile tanışma) → çarşıda tanışma (B3 kayıtları) → bugün. flash: anı filtresi
+  9: { set: 'pinar_aksam', sandik: { x: 1450, open: [[0, 0]] },
+       cast: { deha: { x: 620, face: 1 }, ege: { x: 780, face: -1 }, karan: { x: 930, face: -1 }, alya: { x: 1070, face: -1 }, ediz: { x: 1210, face: -1 } },
+       bz: { kozi: { x: 1330, face: -1 }, damlu: { x: 470, face: 1 }, kangalas: { x: 330, face: 1 }, nazarcik: { x: 700, face: 1, alt: [[0, 200]] }, cakir: { x: 1000, face: -1, alt: [[0, 330]] } },
+       kristal: [{ mode: 'sandik', from: 0, to: 'E' }] },
+  10: { card: 'ÜÇ YIL ÖNCE...', ani: true },
+  11: { set: 'carsi', flash: true, sign: { x: 1100, text: 'CAMCI' },
+        cast: { deha: { kf: [[0, 640], ['L:b4a3_deha5-0.6', 640], ['L:b4a3_deha5+0.4', 700]], face: 1 } },
+        bz: { nazarcik: { kf: [[0, 1110], ['L:b4a3_deha1+0.8', 1110], ['L:b4a3_deha1+2.0', 1380], ['L:b4a3_deha2', 1520], ['L:b4a3_deha2+1.0', 940], ['L:b4a3_deha2+2.0', 1420], ['L:b4a3_deha2+3.0', 1000],
+            ['L:b4a3_deha3+1.0', 1260], ['L:b4a3_deha4', 1150], ['L:b4a3_deha5+0.8', 1150], ['L:b4a3_deha5+2.6', 820]], face: -1,
+            alt: [[0, 150], ['L:b4a3_deha1+0.8', 170], ['L:b4a3_deha1+2.0', 400], ['L:b4a3_deha2+1.0', 250], ['L:b4a3_deha2+2.0', 430], ['L:b4a3_deha2+3.0', 290], ['L:b4a3_deha3+1.0', 350], ['L:b4a3_deha5+0.8', 330], ['L:b4a3_deha5+2.6', 250]] } },
+        shots: [[0, 'at', 2.6, { x: 1100, z: 1.25, y: 600 }], ['L:b4a3_deha1+0.6', 'at', 2.8, { x: 1250, z: 1.1, y: 560 }], ['L:b4a3_deha2+0.2', 'at', 3.4, { x: 1200, z: 0.85, y: 560 }], ['L:b4a3_deha4+0.1', 'beast', 2.8, 'nazarcik'], ['L:b4a3_deha6-0.3', 'at', 3.2, { x: 760, z: 1.7, y: 620 }]] },
+  12: { card: 'İKİ YIL ÖNCE...', ani: true },
+  13: { set: 'yayla_aksam', flash: true, rain: true, wall: { x: 1460, sc: 0.7 },
+        cast: { karan: { kf: [[0, 380], ['L:b4a5_karan1+1.2', 380], ['L:b4a5_karan2-0.3', 1080]], face: 1 }, deha: { kf: [[0, -700], ['L:b4a5_deha1-1.6', -700], ['L:b4a5_deha1+0.2', 840]], face: 1 } },
+        bz: { nazarcik: { kf: [[0, -640], ['L:b4a5_deha1-1.6', -640], ['L:b4a5_deha1+0.3', 920], ['L:b4a5_deha2+1.2', 1300]], face: 1, alt: [[0, 260], ['L:b4a5_deha2+1.2', 330]] },
+          kangalas: { kf: [[0, 1360], ['Y:kangalas:mutlu+0.3', 1360], ['Y:kangalas:mutlu+1.3', 1190], ['S:kayma+0.2', 1190], ['S:kayma+0.9', 1320]], face: -1, fk: [[0, -1], ['S:kayma+0.2', 1], ['L:b4a5_karan6', -1]], s: 0.55, lock: true } },
+        pile: { x: 1360, out: ['S:carpisma_tas', 'S:carpisma_tas#1'] }, boulder: { kf: [['S:kayma', 3050], ['S:darbe', 1560]], r: 70 }, lamp: { who: 'nazarcik', from: 'L:b4a5_deha2', to: 'L:b4a5_karan6' },
+        shots: [['L:b4a5_karan1+0.2', 'at', 2.6, { x: 1300, z: 1.45, y: 700 }], ['S:carpisma_tas-0.2', 'at', 1.8, { x: 1340, z: 1.7, y: 730 }], ['S:carpisma_tas#1-0.2', 'at', 2.0, { x: 1340, z: 1.7, y: 730 }],
+          ['Y:kangalas:mutlu-0.2', 'at', 2.4, { x: 1300, z: 2.0, y: 760 }], ['S:kayma+0.05', 'at', 1.5, { x: 2300, z: 0.95, y: 640 }], ['S:toprak_siper-0.2', 'at', 2.6, { x: 1360, z: 1.35, y: 690 }], ['L:b4a5_karan6+0.2', 'at', 3.0, { x: 1180, z: 1.6, y: 700 }]] },
+  14: { card: "İLK AHİT'TEN ÖNCE...", ani: true },
+  15: { set: 'carsi', flash: true, board: { x: 1780, kind: 'ilan' },
+        cast: { ege: { x: 1380, face: 1, fk: [[0, 1], ['L:b3s03_deha1-0.2', -1]] }, ediz: { x: 1520, face: 1, fk: [[0, 1], ['L:b3s03_deha1-0.1', -1]] }, tug: { x: 1650, face: 1, fk: [[0, 1], ['L:b3s03_deha1+0.1', -1]] },
+          deha: { kf: [[0, 520], ['L:b3s03_deha1-1.6', 520], ['L:b3s03_deha1-0.1', 1170]], face: 1 }, karan: { kf: [[0, 380], ['L:b3s03_karan1-1.5', 380], ['L:b3s03_karan1-0.1', 960]], face: 1 } },
+        bz: { kozi: { x: 1600, face: 1, fk: [[0, 1], ['L:b3s03_deha1', -1]] }, damlu: { x: 1270, face: 1, fk: [[0, 1], ['L:b3s03_deha1', -1]] }, bozkul: { x: 1860, face: -1 },
+          nazarcik: { kf: [[0, 600], ['L:b3s03_deha1-1.6', 600], ['L:b3s03_deha1-0.1', 1255]], face: 1, alt: [[0, 210], ['L:b3s03_deha1', 300]] }, kangalas: { kf: [[0, 250], ['L:b3s03_karan1-1.5', 250], ['L:b3s03_karan1-0.1', 820]], face: 1 } },
+        shots: [[0, 'at', 2.4, { x: 1500, z: 1.0, y: 600 }], ['L:b4a7_deha1-0.2', 'at', 3.2, { x: 460, z: 1.35, y: 620 }]] },
+  16: { set: 'pinar_aksam', dark: true, sandik: { x: 1450, open: [[0, 0]] },
+        cast: { deha: { x: 620, face: 1 }, ege: { x: 780, face: -1 }, karan: { x: 930, face: -1 }, alya: { x: 1070, face: -1 }, ediz: { x: 1210, face: -1 } },
+        bz: { kozi: { x: 1330, face: -1 }, damlu: { x: 470, face: 1 }, kangalas: { kf: [[0, 330], ['Y:kangalas:mutlu-0.6', 330], ['Y:kangalas:mutlu+0.4', 840]], face: 1 }, nazarcik: { x: 640, face: 1, alt: [[0, 330]] }, cakir: { x: 1000, face: -1, alt: [[0, 330]] } },
+        kristal: [{ mode: 'sandik', from: 0, to: 'E' }] },
+  17: { card: 'O GECE...' },
+  18: { set: 'pinar_gece', ayaz: true, sandik: { x: 1450, open: [[0, 0], ['S:carpisma_tas', 0], ['S:carpisma_tas+0.6', 1]] },
         golge: { kf: [[0, 2420], ['Y:cakir:guc+0.3', 2420], ['Y:cakir:guc+0.6', 2560]], h: 170, from: 'S:gizem_yankisi-0.2', to: 'S:patlama+0.25', face: -1, rock: true },
         cast: { deha: { x: 560, face: 1 }, alya: { x: 700, face: 1 }, karan: { x: 840, face: 1 }, ege: { x: 990, face: 1 }, ediz: { x: 1150, face: 1 },
           tug: { kf: [[0, 3500], ['L:b4s10_tug1-1.6', 3500], ['L:b4s10_tug1-0.1', 2950]], face: -1 } },
@@ -90,15 +121,15 @@ const CFG = {
         flameTo: 'golge', nazar: 'golge', ice: { from: 'bozkul', tx: 2380, noFreeze: true }, tg: { kozi: 2420, nazarcik: 2420, cakir: 2420, bozkul: 2500 }, smoke: [{ x: 2560, at: 'S:patlama', y: 300 }],
         shots: [['S:carpisma_tas-0.1', 'sandik', 1.7], ['S:kristal+0.4', 'kcam', 3.2], ['L:b4s00_ediz1-0.12', 'golge', 1.25], ['L:b4s10_tug1-1.6', 'enter', 1.5, 'tug'],
           ['S:patlama-0.1', 'at', 1.0, { x: 2450, z: 1.5, y: 560 }], ['S:patlama+0.9', 'kcam', 1.1], ['Y:kozi:heyecan-0.1', 'beast', 1.6, 'kozi']] },
-  11: { set: 'pinar_gece', ayaz: true, tugShy: true, sandik: { x: 1450, open: [[0, 1]] },
+  19: { set: 'pinar_gece', ayaz: true, tugShy: true, sandik: { x: 1450, open: [[0, 1]] },
         cast: { karan: { x: 600, face: 1 }, alya: { x: 740, face: 1 }, deha: { x: 880, face: 1 }, ege: { x: 1020, face: 1 }, ediz: { x: 1180, face: 1 },
           tug: { kf: [[0, 1640], ['L:b4s11_tug4+0.7', 1640], ['L:b4s11_tug4+4.2', 3400]], face: -1 }, ayla: { kf: [[0, -700], ['L:b4s11_ayla1-2.2', -700], ['L:b4s11_ayla1-0.1', 450]], face: 1 } },
         bz: { kozi: { x: 1320, face: 1 }, bozkul: { kf: [[0, 1800], ['L:b4s11_tug4+0.8', 1800], ['L:b4s11_tug4+4.4', 3550]], face: -1 }, damlu: { x: 470, face: 1 }, kangalas: { x: 330, face: 1 },
           nazarcik: { x: 880, face: 1, alt: [[0, 200]] }, cakir: { x: 760, face: 1, alt: [[0, 320]] } },
         kristal: [{ mode: 'kozi', from: 0, to: 'E' }] },
-  12: { set: 'ucurum', cast: { pusat: { x: 1640, face: 1 }, calkan: { x: 1810, face: 1 } }, golge: { x: 2120, h: 0, from: -2, face: -1 }, blue: { pusat: [0, 'E'], calkan: [0, 'E'] },
+  20: { set: 'ucurum', cast: { pusat: { x: 1640, face: 1 }, calkan: { x: 1810, face: 1 } }, golge: { x: 2120, h: 0, from: -2, face: -1 }, blue: { pusat: [0, 'E'], calkan: [0, 'E'] },
         shots: [[0, 'at', 1.4, { x: 1900, z: 1.05, y: 620 }]] },
-  13: { set: 'pinar_safak', cast: { karan: { x: 700, face: 1 }, alya: { x: 850, face: 1 }, deha: { x: 1000, face: 1 }, ege: { x: 1150, face: 1 }, ediz: { x: 1310, face: 1 } },
+  21: { set: 'pinar_safak', cast: { karan: { x: 700, face: 1 }, alya: { x: 850, face: 1 }, deha: { x: 1000, face: 1 }, ege: { x: 1150, face: 1 }, ediz: { x: 1310, face: 1 } },
         bz: { kozi: { x: 1460, face: -1 }, damlu: { x: 560, face: 1 }, kangalas: { x: 420, face: 1 }, nazarcik: { x: 1060, face: 1, alt: [[0, 210]] }, cakir: { x: 880, face: 1, alt: [[0, 330]] } },
         holds: [{ who: 'ediz', g: 'ediz', from: 0, to: 'L:b4s13_deha1+1.0' }], toCam: ['b4s13_ege1', 'b4s13_deha2', 'b4s13_alya1', 'b4s13_ediz2'],
         shots: [['L:b4s13_ediz1+0.2', 'hand', 2.8, 'ediz']], eyes: [2900, 560, 'L:b4s13_ediz2', 'E'], end: true },
@@ -117,7 +148,7 @@ export function init(data) {
       console.log('zaman?', v); return 0;
     };
     sc.T = T; const prep = (o) => { if (!o) return; if (o.kf) o.k = o.kf.map(([a, b]) => [T(a), b]); if (o.alt) o.ak = o.alt.map(([a, b]) => [T(a), b]); if (o.from !== undefined) o.t0 = T(o.from); o.t1 = o.to !== undefined ? T(o.to) : 1e9; };
-    for (const k in (c.cast || {})) prep(c.cast[k]); for (const k in (c.bz || {})) { prep(c.bz[k]); if (c.bz[k].fk) c.bz[k].fkT = c.bz[k].fk.map(([a, b]) => [T(a), b]); } prep(c.golge);
+    for (const k in (c.cast || {})) { prep(c.cast[k]); if (c.cast[k].fk) c.cast[k].fkT = c.cast[k].fk.map(([a, b]) => [T(a), b]); } for (const k in (c.bz || {})) { prep(c.bz[k]); if (c.bz[k].fk) c.bz[k].fkT = c.bz[k].fk.map(([a, b]) => [T(a), b]); } prep(c.golge);
     c.holds = c.holds || (c.hold ? [c.hold] : []); c.holds.forEach(prep); (c.kristal || []).forEach((k) => { prep(k); if (k.cover) k.tc = T(k.cover); }); prep(c.vision); prep(c.topac); prep(c.reach);
     for (const key of ['dizzy', 'dim', 'shy']) if (c[key]) c[key + 'T'] = [T(c[key][0]), T(c[key][1])]; if (c.sleep) c.sleepT = T(c.sleep[0]);
     if (c.eyes) c.eyesT = [T(c.eyes[2]), T(c.eyes[3])];
@@ -129,6 +160,7 @@ export function init(data) {
     prep(c.noteCard); if (c.fall) c.fallT = c.fall.map(([w, a, d]) => [w, T(a), d]); if (c.dozing) c.dozT = c.dozing.map(([w, a, b]) => [w, T(a), T(b)]);
     if (c.blue) { c.blueT = {}; for (const w in c.blue) c.blueT[w] = [T(c.blue[w][0]), T(c.blue[w][1])]; } (c.smoke || []).forEach((q) => { q.t = T(q.at); });
     if (c.board && c.board.dots) { c.board.d0 = T(c.board.dots[0]); c.board.d1 = T(c.board.dots[1]); c.board.hlT = T(c.board.hl); } c.toCamS = new Set(c.toCam || []);
+    if (c.pile) c.pile.ot = c.pile.out.map(T); if (c.boulder) c.boulder.k = c.boulder.kf.map(([a, b]) => [T(a), b]); if (c.lamp) { c.lamp.t0 = T(c.lamp.from); c.lamp.t1 = T(c.lamp.to); }
     sc.shots = planShots(sc);
   }
 }
@@ -168,8 +200,8 @@ function planShots(sc) {
 }
 function actorsAt(sc, t) {
   const c = sc.cfg, A = {};
-  for (const who in (c.cast || {})) A[who] = { who, x: posAt(c.cast[who], t), v: velAt(c.cast[who], t), face: c.cast[who].face, alt: 0 };
-  for (const who in (c.bz || {})) { const o = c.bz[who]; let f = o.face; if (o.fkT) for (const [a, b] of o.fkT) if (t >= a) f = b; A[who] = { who, x: posAt(o, t), v: velAt(o, t), face: f, alt: altAt(o, t), lock: o.lock }; }
+  for (const who in (c.cast || {})) { const o = c.cast[who]; let f = o.face; if (o.fkT) for (const [a, b] of o.fkT) if (t >= a) f = b; A[who] = { who, x: posAt(o, t), v: velAt(o, t), face: f, alt: 0 }; }
+  for (const who in (c.bz || {})) { const o = c.bz[who]; let f = o.face; if (o.fkT) for (const [a, b] of o.fkT) if (t >= a) f = b; A[who] = { who, x: posAt(o, t), v: velAt(o, t), face: f, alt: altAt(o, t), lock: o.lock, s: o.s || 1 }; }
   for (const k in A) if (A[k].x < -700 || A[k].x > 3150) delete A[k];
   return A;
 }
@@ -301,7 +333,7 @@ function drawActor(ctx, sc, a, t, tq, cam, speakingL, lastSpeaker, A) {
     if (HAND.ok && P.arm[1] && P.arm[1].gem === 'kristal') { ctx.save(); ctx.globalCompositeOperation = 'lighter'; glowBands(ctx, HAND.x, HAND.y, 40 * HAND.s, '120,200,255', 0.6 + 0.25 * Math.sin(t * 4), 4); ctx.restore(); sparkle(ctx, HAND.x, HAND.y, 46 * HAND.s, t); }
     return;
   }
-  const { P, y, kind, rot } = beastPose(sc, a, t, tq); const s = SC * cam.z * (BSC[kind] || 1);
+  const { P, y, kind, rot } = beastPose(sc, a, t, tq); const s = SC * cam.z * (BSC[kind] || 1) * (a.s || 1);
   ctx.save(); ctx.translate(sx, sy + y * cam.z); if (P.tilt && kind !== 'kozi') ctx.rotate(P.tilt * P.face); if (rot) ctx.rotate(rot); ctx.scale(s, s);
   if (kind === 'kozi') drawKozi(ctx, P); else if (kind === 'bacali') drawBacali(ctx, { face: P.face, t: tq, bob: P.bob || 0, hit: P.hurt, angry: P.atk > 0.2 ? 1 : 0, squash: P.crouch * 0.6 }); else drawYaratik(ctx, kind, P);
   ctx.restore();
@@ -343,7 +375,7 @@ function drawLava(ctx, sc, t, cam, A) { // Kıvrım: Lav Tüküren → zeminde i
 }
 function drawWall(ctx, sc, t, cam) { // Kangalaş: Toprak Siper → yerden yükselen taş duvar; hücumla parçalanır
   const c = sc.cfg; if (!c.wall || t < c.wall.t0) return; const up = ease.out(sat((t - c.wall.t0) / 0.6)); const br = sat((t - c.wall.t1) / 0.5); if (br >= 1) { rocks(ctx, ...toS(c.wall.x, FEET - 60, cam), sat((t - c.wall.t1) / 1.2), 3); return; }
-  const [sx, sy] = toS(c.wall.x, FEET + 6, cam); const s = cam.z, h = 250 * up;
+  const [sx, sy] = toS(c.wall.x, FEET + 6, cam); const s = cam.z * (c.wall.sc || 1), h = 250 * up;
   ctx.save(); if (br > 0) { ctx.globalAlpha = 1 - br; ctx.translate(Math.sin(t * 90) * 6 * s, 0); }
   const RK = [[-62, 0, 52, 44], [0, 0, 56, 48], [62, 0, 50, 42], [-34, 1, 50, 42], [30, 1, 54, 44], [-4, 2, 48, 40], [-48, 2, 36, 30], [44, 2, 34, 28]]; // [x, sıra, yarıçapX, yarıçapY]
   RK.forEach(([dx, row, rx, ry], i) => { const yb = sy - (row * 78 + ry) * s; const lift = sat(up * 3 - row * 0.9) ; if (lift <= 0) return; const yy = yb + (1 - lift) * 160 * s; const pts = []; for (let k = 0; k < 8; k++) { const a = k / 8 * TAU, j = 1 + 0.12 * Math.sin(i * 3.1 + k * 2.3); pts.push([sx + dx * s + Math.cos(a) * rx * j * s, yy + Math.sin(a) * ry * j * s]); }
@@ -541,8 +573,32 @@ function drawNoteCard(ctx, sc, t) { const n = sc.cfg.noteCard; if (!n || t < n.t
   ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = 'rgba(10,6,20,.45)'; ctx.fillRect(0, 0, W, H); ctx.translate(W / 2, H / 2); ctx.rotate(-0.03); ctx.fillStyle = '#9a5ad8'; ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); ctx.roundRect(-430, -250, 860, 500, 18); ctx.fill(); ctx.stroke();
   ctx.fillStyle = '#efe4fb'; ctx.beginPath(); ctx.roundRect(-400, -220, 800, 440, 10); ctx.fill(); ctx.textAlign = 'center'; ctx.fillStyle = '#3a1a5a';
   n.text.forEach((s, i) => { ctx.font = `${i === n.text.length - 1 ? 'italic 700 56' : '800 70'}px system-ui,sans-serif`; ctx.fillText(s, 0, -80 + i * 110); }); ctx.fillStyle = '#7a2ab8'; ell(ctx, 330, 170, 36, 36); ctx.fill(); ctx.restore(); }
+// ---- ANI sahneleri: taş yığını (altında yavru), yuvarlanan kaya, Nazarcık ışığı, yağmur, anı filtresi
+const PILE = [[-62, 0, 48, 40, 0], [0, 0, 54, 44, 1], [62, 0, 46, 40, 1], [-32, 1, 44, 36, 0], [32, 1, 46, 38, 1], [0, 2, 40, 34, 1]];
+function drawPile(ctx, sc, t, cam) { const p = sc.cfg.pile; if (!p) return; const [sx, sy] = toS(p.x, FEET + 6, cam); const s = cam.z;
+  PILE.forEach(([dx, row, rx, ry, g], i) => { const u = sat((t - p.ot[g]) / 0.55); if (u >= 1) return; const dir = g === 0 ? -1 : 1;
+    const ox = dx * s + dir * 260 * u * s, oy = -(row * 66 + ry) * s - 220 * Math.sin(u * Math.PI * 0.8) * s + 120 * u * u * s;
+    ctx.save(); ctx.globalAlpha = 1 - u * u; const pts = []; for (let k = 0; k < 8; k++) { const a = k / 8 * TAU + u * 3 * dir, j = 1 + 0.12 * Math.sin(i * 3.1 + k * 2.3); pts.push([sx + ox + Math.cos(a) * rx * j * s, sy + oy + Math.sin(a) * ry * j * s]); }
+    part(ctx, pts, { fill: i % 2 ? '#8e7a66' : '#7e6a58', shade: '#544436', hi: '#b6a088', sd: [-1, -0.7], sw: 14 * s, hiw: 5 * s, lw: 3 }); ctx.restore(); }); }
+function drawBoulder(ctx, sc, t, cam) { const b = sc.cfg.boulder; if (!b) return; const t0 = b.k[0][0], t1 = b.k[b.k.length - 1][0]; if (t < t0) return; const s = cam.z;
+  if (t >= t1) { const u = (t - t1) / 1.2; if (u < 1) rocks(ctx, ...toS(b.k[b.k.length - 1][1], FEET - 60, cam), u, 7); return; }
+  const x = kfAt(b.k, t, ease.lin); const [sx, sy] = toS(x, FEET - b.r, cam); const rot = -(x - b.k[0][1]) / b.r; const r = b.r * s;
+  ctx.save(); ctx.translate(sx, sy + Math.abs(Math.sin(rot * 1.3)) * -8 * s); ctx.rotate(rot); const pts = []; for (let k = 0; k < 9; k++) { const a = k / 9 * TAU, j = 1 + 0.1 * Math.sin(k * 2.7); pts.push([Math.cos(a) * r * j, Math.sin(a) * r * j]); }
+  part(ctx, pts, { fill: '#857060', shade: '#4e3e32', hi: '#b09a84', sd: [-1, -0.7], sw: 22 * s, hiw: 7 * s, lw: 3.4 }); ctx.restore();
+  for (let i = 0; i < 4; i++) { ctx.fillStyle = 'rgba(120,100,80,.35)'; ell(ctx, sx + (40 + i * 34) * s, FEET * 0 + toS(0, FEET - 8, cam)[1] - i * 6 * s, (18 - i * 3) * s, (10 - i * 2) * s); ctx.fill(); } }
+function drawLamp(ctx, sc, t, cam, A) { const l = sc.cfg.lamp; if (!l || t < l.t0 || t > l.t1 || !A[l.who]) return; const a = sat((t - l.t0) / 0.6) * sat((l.t1 - t) / 0.6); const n = A[l.who];
+  const [x, y] = toS(n.x, FEET - n.alt - 40, cam); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = a; glowBands(ctx, x, y, 300 * cam.z, '190,225,255', 0.32 + 0.06 * Math.sin(t * 5), 5);
+  const g = ctx.createLinearGradient(x, y, x, y + 420 * cam.z); g.addColorStop(0, 'rgba(190,225,255,.22)'); g.addColorStop(1, 'rgba(190,225,255,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x - 30 * cam.z, y); ctx.lineTo(x + 30 * cam.z, y); ctx.lineTo(x + 230 * cam.z, y + 420 * cam.z); ctx.lineTo(x - 230 * cam.z, y + 420 * cam.z); ctx.closePath(); ctx.fill(); ctx.restore(); }
+function drawRain(ctx, sc, t) { if (!sc.cfg.rain) return; ctx.save(); ctx.strokeStyle = 'rgba(210,220,255,.38)'; ctx.lineWidth = 2.2; ctx.beginPath();
+  for (let i = 0; i < 170; i++) { const x0 = (i * 173.3) % (W + 300) - 150, sp = 1500 + (i % 5) * 160, y = fract(i * 0.137 + t * sp / H) * (H + 80) - 40, x = x0 + (y - 0) * -0.22; ctx.moveTo(x, y); ctx.lineTo(x - 10, y + 40); } ctx.stroke(); ctx.restore(); }
+function flashFX(ctx) { // anı filtresi: solgun + sıcak + yumuşak açık kenar
+  ctx.save(); ctx.globalCompositeOperation = 'saturation'; ctx.fillStyle = 'rgba(128,128,128,.5)'; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = 'rgba(255,196,120,.6)'; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = 'source-over';
+  const vg = ctx.createRadialGradient(W / 2, H / 2, 420, W / 2, H / 2, 1150); vg.addColorStop(0, 'rgba(255,240,215,0)'); vg.addColorStop(0.7, 'rgba(255,236,205,.18)'); vg.addColorStop(1, 'rgba(255,232,196,.62)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H); ctx.restore(); }
 function drawCard(ctx, sc, t) { // zaman kartı (seslendirilir): gece göğü, hilal, yazı
-  ctx.fillStyle = '#05040c'; ctx.fillRect(0, 0, W, H); const k = sat((t - 0.2) / 0.8);
+  const k = sat((t - 0.2) / 0.8); if (sc.cfg.ani) { const g = ctx.createRadialGradient(W / 2, H / 2, 80, W / 2, H / 2, 1100); g.addColorStop(0, '#3a2a1a'); g.addColorStop(1, '#0c0805'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    for (let i = 0; i < 30; i++) { const x = (i * 397) % W, y = fract(i * 0.31 - t * 0.04) * H; ctx.fillStyle = `rgba(255,220,170,${(0.12 + 0.1 * Math.sin(t * 1.5 + i)) * k})`; ell(ctx, x, y, 4 + (i % 3), 4 + (i % 3)); ctx.fill(); }
+    titleText(ctx, sc.cfg.card, H / 2 + 30, 96, sat((t - 0.3) / 0.6), true); return; }
+  ctx.fillStyle = '#05040c'; ctx.fillRect(0, 0, W, H);
   for (let i = 0; i < 46; i++) { const x = (i * 397) % W, y = (i * 211) % (H * 0.62); ctx.fillStyle = `rgba(255,255,255,${(0.3 + 0.3 * Math.sin(t * 2 + i)) * k})`; ctx.fillRect(x, y, 3, 3); }
   ctx.save(); ctx.globalAlpha = k; ctx.globalCompositeOperation = 'lighter'; glowBands(ctx, W / 2 + 420, 290, 170, '200,210,255', 0.35, 4); ctx.restore();
   ctx.save(); ctx.globalAlpha = k; ctx.fillStyle = '#e8ecff'; ell(ctx, W / 2 + 420, 290, 70, 70); ctx.fill(); ctx.fillStyle = '#05040c'; ell(ctx, W / 2 + 452, 274, 64, 64); ctx.fill(); ctx.restore();
@@ -564,11 +620,12 @@ export function drawFrame(ctx, T) {
   const spk = sc.lines.find((l) => t >= l.t && t <= l.t + l.dur); const prev = sc.lines.filter((l) => l.t + l.dur < t).pop(); const lastSpeaker = prev ? prev.who : null;
   const order = Object.values(A).sort((a, b) => (BEASTS.has(a.who) ? 1 : 0) + (a.alt > 0 ? 1 : 0) - (BEASTS.has(b.who) ? 1 : 0) - (b.alt > 0 ? 1 : 0));
   for (const a of order) drawActor(ctx, sc, a, t, tq, cam, spk, lastSpeaker, A);
-  drawWall(ctx, sc, t, cam); drawWater(ctx, sc, t, cam, A); drawBark(ctx, sc, t, cam, A); drawWind(ctx, sc, t, cam, A); drawLightning(ctx, sc, t, cam, A); drawSparkDance(ctx, sc, t, cam, A); drawSteam(ctx, sc, t, cam); drawSpinFX(ctx, sc, t, cam, A); drawDig(ctx, sc, t, cam, A); drawDizzy(ctx, sc, t, cam, A); drawOcakLight(ctx, sc, t, cam); drawVision(ctx, sc, t, cam); drawNazar(ctx, sc, t, cam, A); drawKristalPath(ctx, sc, t, cam); drawSmoke(ctx, sc, t, cam);
+  drawPile(ctx, sc, t, cam); drawBoulder(ctx, sc, t, cam); drawWall(ctx, sc, t, cam); drawLamp(ctx, sc, t, cam, A); drawWater(ctx, sc, t, cam, A); drawBark(ctx, sc, t, cam, A); drawWind(ctx, sc, t, cam, A); drawLightning(ctx, sc, t, cam, A); drawSparkDance(ctx, sc, t, cam, A); drawSteam(ctx, sc, t, cam); drawSpinFX(ctx, sc, t, cam, A); drawDig(ctx, sc, t, cam, A); drawDizzy(ctx, sc, t, cam, A); drawOcakLight(ctx, sc, t, cam); drawVision(ctx, sc, t, cam); drawNazar(ctx, sc, t, cam, A); drawKristalPath(ctx, sc, t, cam); drawSmoke(ctx, sc, t, cam);
   ctx.restore();
   S.drawFore(ctx, camX + XOFF, camY, cam.z);
   if (S.tint) { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = S.tint; ctx.fillRect(0, 0, W, H); ctx.restore(); }
-  postFX(ctx, { night: /aksam|gece/.test(c.set) }); setInk(1);
+  drawRain(ctx, sc, t); if (c.dark) { ctx.save(); ctx.fillStyle = 'rgba(20,14,50,.32)'; ctx.globalCompositeOperation = 'multiply'; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+  postFX(ctx, { night: /aksam|gece/.test(c.set) }); setInk(1); if (c.flash) flashFX(ctx);
   drawConfetti(ctx, sc, t);
   // donma karesi + "Bir gün önce..."
   if (c.freeze && tr >= c.freezeT) { const u = tr - c.freezeT; ctx.save(); ctx.globalCompositeOperation = 'saturation'; ctx.fillStyle = `rgba(128,128,128,${sat(u / 0.15) * 0.85})`; ctx.fillRect(0, 0, W, H); ctx.restore(); if (u < 0.18) { ctx.fillStyle = `rgba(255,255,255,${0.8 * (1 - u / 0.18)})`; ctx.fillRect(0, 0, W, H); }

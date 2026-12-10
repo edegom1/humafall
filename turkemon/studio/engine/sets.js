@@ -181,5 +181,6 @@ export const SETS = {
   carsi_aksam: { pal: 'gunbatimi', deco: 'whitevillage', square: true, stalls: [1100, 2150], seed: 73, noFore: true }, // Bölüm 3: topaç antrenmanı
   bahce_gece: { pal: 'gece', deco: 'village', tree: 2500, seed: 79, noFore: true }, // Bölüm 3: konuk evi bahçesi, ocak başı
   bahce: { pal: 'sabah', deco: 'village', tree: 2500, seed: 79, noFore: true }, // Bölüm 4: konuk evi bahçesi, sabah
+  yayla_aksam: { pal: 'aksam', deco: 'rocks', fog: 0.25, seed: 83 }, // Bölüm 4 anı: yayladaki fırtına
   pinar_aksam: { pal: 'gunbatimi', deco: 'olive', pool: 2000, seed: 59, noFore: true }, // Bölüm 4: Pınar Sandığı
 };

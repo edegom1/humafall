@@ -38,6 +38,11 @@ Takımlar tam 5 kişi. Yaratık tasarımları `studio/engine/yaratik.js` (her bi
 | Karan (erkek) | cesur, güçlü, komik, duygusal | kızıl-kahve dikenli saç, beyaz alın bandı, turuncu çizgili tişört, iri gövde | `karan` perde 1.14 | Kangalaş (iri çoban köpeği, toprak) |
 | Alya (kız) | akıllı, cesur, kendinden emin, kararlı | koyu at kuyruğu, sarı saç bandı, ahududu tişört | `alya` perde 1.5 | Çakır (şimşek şahini) |
 
+**Deha ve Karan'ın geçmişi (Bölüm 4 anıları — kanon):**
+- *Deha & Nazarcık (üç yıl önce):* Deha'nın dedesi camcıdır. Fırından çıkan bin nazar boncuğundan biri kanat açar. Çarşı onu yakalamaya koşar; Deha bağırmaz, sayar: Nazarcık her korktuğunda üç kez göz kırpar. Sakin sesle konuşunca Nazarcık avucuna konar.
+- *Karan & Kangalaş (iki yıl önce):* Yayla fırtınasında Karan taş yığınının altında bir yavru duyar. Korkar ama kaçmaz. Deha (Nazarcık ışık tutar) taşların sırasını hesaplar, Karan ağlaya ağlaya kaldırır ("gözüme yağmur kaçtı" → sonraki "toz kaçtı" şakasının kaynağı). Yamaçtan kaya yuvarlanınca minik Kangalaş ilk Toprak Siper'ini kurup Karan'ı korur. Deha ile Karan o gün arkadaş olur.
+- *Takımla tanışma (İlk Ahit'ten önce):* Ediz, Ege ve Tuğ panonun önündeyken Deha hesaplar: "Takım beş kişi, bize tam iki yer var." Karan çekinir; Deha: "O kısım senin işin: cesaret." (Bölüm 3, Takım Kuruluyor sahnesi.) Deha'nın sözü: yüzde doksan hesap, yüzde on Karan'ın cesareti.
+
 **Ayaz Takımı** (tüm üyelerde açık mavi `AYAZ_BAND`)
 | Kim | Görünüş | Ses | Türkemon |
 |---|---|---|---|

@@ -6,6 +6,8 @@ N = sys.argv[1] if len(sys.argv) > 1 else "1"
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))  # turkemon/
 B = R + f"/bolum{N}"; KK = R + "/ses_sistemi/kutuphane/"
 L = {l["id"]: l for l in json.load(open(B + "/replikler.json", encoding="utf-8"))["lines"]}
+for _f in glob.glob(R + "/bolum*/replikler.json"):  # anı sahneleri önceki bölümlerin kayıtlarını aynen kullanabilir (ör. b3s03_deha1)
+    for _l in json.load(open(_f, encoding="utf-8"))["lines"]: L.setdefault(_l["id"], _l)
 V = {'a': 'A', 'â': 'A', 'e': 'E', 'ı': 'U', 'i': 'I', 'o': 'O', 'ö': 'O', 'u': 'U', 'ü': 'U'}
 def visemes(wav, text):
     y, sr = sf.read(wav); y = y if y.ndim == 1 else y.mean(1); hop = int(sr * 0.01); n = len(y) // hop

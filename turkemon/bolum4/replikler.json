@@ -534,88 +534,326 @@
    "sahne": 8
   },
   {
+   "id": "b4a1_ege1",
+   "who": "ege",
+   "emo": "merak",
+   "text": "Deha, | Karan... | Siz nasıl tanıştınız ki?",
+   "sahne": 9
+  },
+  {
+   "id": "b4a1_alya1",
+   "who": "alya",
+   "emo": "merak",
+   "text": "Ben de merak ediyordum. | Hep birliktesiniz | ama hiç anlatmadınız.",
+   "sahne": 9
+  },
+  {
+   "id": "b4a1_karan1",
+   "who": "karan",
+   "emo": "komik",
+   "text": "Önce Deha anlatsın. | O her şeyi | sırayla anlatır.",
+   "sahne": 9
+  },
+  {
+   "id": "b4a1_deha1",
+   "who": "deha",
+   "emo": "sefkat",
+   "text": "Peki. | Benim hikâyem | dedemin cam atölyesinde başladı.",
+   "sahne": 9
+  },
+  {
+   "id": "b4a2_deha1",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Üç yıl önce... | dedem | bin tane nazar boncuğu yapmıştı.",
+   "sahne": 10
+  },
+  {
+   "id": "b4a3_deha1",
+   "who": "deha",
+   "emo": "merak",
+   "text": "Boncuklardan biri | fırından çıkınca | kanat açtı.",
+   "sahne": 11
+  },
+  {
+   "id": "b4a3_deha2",
+   "who": "deha",
+   "emo": "endise",
+   "text": "Bütün çarşı | onu yakalamaya koştu. | O da korkup | oradan oraya kaçtı.",
+   "sahne": 11
+  },
+  {
+   "id": "b4a3_deha3",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Herkes bağırıyordu. | Ben bağırmadım. | Sadece... saydım.",
+   "sahne": 11
+  },
+  {
+   "id": "b4a3_deha4",
+   "who": "deha",
+   "emo": "merak",
+   "text": "Her korktuğunda | tam üç kez | göz kırpıyordu.",
+   "sahne": 11
+  },
+  {
+   "id": "b4a3_deha5",
+   "who": "deha",
+   "emo": "fisilti",
+   "text": "Şşş... | Kimse sana | zarar vermeyecek.",
+   "sahne": 11
+  },
+  {
+   "id": "b4a3_deha6",
+   "who": "deha",
+   "emo": "mutlu",
+   "text": "Sonra | avucuma kondu. | O günden beri | hiç ayrılmadık.",
+   "sahne": 11
+  },
+  {
+   "id": "b4a4_karan1",
+   "who": "karan",
+   "emo": "ciddi",
+   "text": "İki yıl önce... | yaylada | korkunç bir fırtına vardı.",
+   "sahne": 12
+  },
+  {
+   "id": "b4a5_karan1",
+   "who": "karan",
+   "emo": "endise",
+   "text": "Eve dönerken | taşların altından | bir inilti duydum.",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_karan2",
+   "who": "karan",
+   "emo": "korku",
+   "text": "Kim var orada? | Ben... | ben çok korkuyorum ama...",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_deha1",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Dur! | Rastgele çekersen | hepsi üstüne kayar!",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_karan3",
+   "who": "karan",
+   "emo": "merak",
+   "text": "Ben Karan. | Sen de kimsin?",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_deha2",
+   "who": "deha",
+   "emo": "kararli",
+   "text": "Ben Deha. | Nazarcık ışık tutsun, | ben sırayı söyleyeyim. | Önce soldaki taş.",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_karan4",
+   "who": "karan",
+   "emo": "utanc",
+   "text": "Ağlamıyorum. | Sadece... | gözüme yağmur kaçtı.",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_deha3",
+   "who": "deha",
+   "emo": "kararli",
+   "text": "Şimdi üstteki! | Yavaşça!",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_karan5",
+   "who": "karan",
+   "emo": "heyecan",
+   "text": "Minicik bir yavru! | Korkma, | seni çıkardım!",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_deha4",
+   "who": "deha",
+   "emo": "korku",
+   "text": "Karan! | Yukarıdan | kaya geliyor!",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_karan6",
+   "who": "karan",
+   "emo": "sefkat",
+   "text": "O minicik haliyle | önüme geçti | ve beni korudu.",
+   "sahne": 13
+  },
+  {
+   "id": "b4a5_karan7",
+   "who": "karan",
+   "emo": "mutlu",
+   "text": "İşte o gün | Kangalaş benim oldu. | Deha da | en yakın arkadaşım.",
+   "sahne": 13
+  },
+  {
+   "id": "b4a6_deha1",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Ve İlk Ahit'ten önce... | çarşıda | sizi gördük.",
+   "sahne": 14
+  },
+  {
+   "id": "b4a7_deha1",
+   "who": "deha",
+   "emo": "fisilti",
+   "text": "Üç kişiydiler. | Takım beş kişi olmalı. | Bize tam iki yer vardı.",
+   "sahne": 15
+  },
+  {
+   "id": "b4a7_karan1",
+   "who": "karan",
+   "emo": "endise",
+   "text": "Ya bizi | istemezlerse?",
+   "sahne": 15
+  },
+  {
+   "id": "b4a7_deha2",
+   "who": "deha",
+   "emo": "sefkat",
+   "text": "O kısmı | hesaplayamam. | O kısım senin işin: | cesaret.",
+   "sahne": 15
+  },
+  {
+   "id": "b4a8_ediz1",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Demek o gün | bizi çoktan | hesaplamıştın!",
+   "sahne": 16
+  },
+  {
+   "id": "b4a8_deha1",
+   "who": "deha",
+   "emo": "komik",
+   "text": "Yüzde doksan | emindim.",
+   "sahne": 16
+  },
+  {
+   "id": "b4a8_ege1",
+   "who": "ege",
+   "emo": "merak",
+   "text": "Peki | kalan yüzde on?",
+   "sahne": 16
+  },
+  {
+   "id": "b4a8_deha2",
+   "who": "deha",
+   "emo": "sefkat",
+   "text": "Kalan yüzde on | Karan'ın cesaretiydi.",
+   "sahne": 16
+  },
+  {
+   "id": "b4a8_karan1",
+   "who": "karan",
+   "emo": "utanc",
+   "text": "Yine | gözüme | bir şey kaçtı.",
+   "sahne": 16
+  },
+  {
+   "id": "b4a8_alya1",
+   "who": "alya",
+   "emo": "komik",
+   "text": "Karan, | bu akşam gözüne | epey şey kaçtı!",
+   "sahne": 16
+  },
+  {
+   "id": "b4a8_ediz2",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "İyi ki | tanışmışız.",
+   "sahne": 16
+  },
+  {
    "id": "b4s09_ediz1",
    "who": "ediz",
    "emo": "ciddi",
    "text": "Ve o gece... | pınar hiç olmadığı kadar | sessizdi.",
-   "sahne": 9
+   "sahne": 17
   },
   {
    "id": "b4s10_karan1",
    "who": "karan",
    "emo": "komik",
    "text": "Hiç... | uyumam... | ben...",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_ediz1",
    "who": "ediz",
    "emo": "fisilti",
    "text": "Közi, | sen de duydun mu?",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_ediz2",
    "who": "ediz",
    "emo": "korku",
    "text": "Sandık açılıyor! | Ege, uyan!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_ediz3",
    "who": "ediz",
    "emo": "savas",
    "text": "Közi, | Alev Kuyruk!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_golge1",
    "who": "golge",
    "emo": "iddiali",
    "text": "Küçük bir kıvılcım | gölgeyi yakamaz.",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_deha1",
    "who": "deha",
    "emo": "heyecan",
    "text": "Gölgeler ışıktan kaçar! | Nazarcık, | Nazar Işığı!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_golge2",
    "who": "golge",
    "emo": "korku",
    "text": "Bu ışık...!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_alya1",
    "who": "alya",
    "emo": "savas",
    "text": "Çakır, | şimdi! | Çakım Dalışı!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_ege2",
    "who": "ege",
    "emo": "korku",
    "text": "Kristal hâlâ onda! | Kaçacak!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_tug1",
    "who": "tug",
    "emo": "kararli",
    "text": "Bozkul, | yolunu dondur!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_ediz4",
    "who": "ediz",
    "emo": "saskin",
    "text": "Tuğ?!",
-   "sahne": 10,
+   "sahne": 18,
    "okunus": "Tuğ?"
   },
   {
@@ -623,210 +861,210 @@
    "who": "golge",
    "emo": "ciddi",
    "text": "Tuğ. | Demek tarafını seçtin.",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_tug2",
    "who": "tug",
    "emo": "kararli",
    "text": "Kristali bırak. | Hemen.",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_golge4",
    "who": "golge",
    "emo": "fisilti",
    "text": "Bu daha başlangıç. | Kurultay | hiçbir şeyi unutmaz.",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_ediz5",
    "who": "ediz",
    "emo": "heyecan",
    "text": "Közi, | yakala!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_ege3",
    "who": "ege",
    "emo": "heyecan",
    "text": "Yakaladı! | Közi yakaladı!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s10_alya2",
    "who": "alya",
    "emo": "mutlu",
    "text": "Çakır ıskaladı, | ama Közi'nin sıçrayışı | tam isabet!",
-   "sahne": 10
+   "sahne": 18
   },
   {
    "id": "b4s11_ediz1",
    "who": "ediz",
    "emo": "sefkat",
    "text": "Tuğ, | geri döndün.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_tug1",
    "who": "tug",
    "emo": "ciddi",
    "text": "Dönmedim. | Sadece... | kristali onlara bırakamazdım.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_ege1",
    "who": "ege",
    "emo": "merak",
    "text": "Notu sen bıraktın. | Bizi uyardın.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_deha1",
    "who": "deha",
    "emo": "ciddi",
    "text": "Sarı Göz kim, Tuğ? | Neden hep | senin peşinde?",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_tug2",
    "who": "tug",
    "emo": "utanc",
    "text": "Benden çok değerli | bir şey aldılar. | Onu geri almadan | sizinle olamam.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_ediz2",
    "who": "ediz",
    "emo": "kararli",
    "text": "O zaman | birlikte geri alırız!",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_tug3",
    "who": "tug",
    "emo": "sefkat",
    "text": "Bu benim yüküm, Ediz. | Ama... | teşekkür ederim.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_alya1",
    "who": "alya",
    "emo": "ciddi",
    "text": "Tek başına taşımak | cesaret değil, Tuğ. | İnatlık.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_tug4",
    "who": "tug",
    "emo": "fisilti",
    "text": "Biliyorum. | Belki bir gün.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_karan1",
    "who": "karan",
    "emo": "endise",
    "text": "Gitti... | Yine gitti.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_ege2",
    "who": "ege",
    "emo": "sefkat",
    "text": "Gitti ama | bu sefer kendi isteğiyle | yardıma geldi.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_ayla1",
    "who": "ayla",
    "emo": "endise",
    "text": "Çocuklar! | İyi misiniz? | Sandık açık!",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_ediz3",
    "who": "ediz",
    "emo": "mutlu",
    "text": "Kristal güvende, | Ayla Usta. | Közi sayesinde!",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s11_ayla2",
    "who": "ayla",
    "emo": "sefkat",
    "text": "Közi, | sen gerçek bir | pınar bekçisisin.",
-   "sahne": 11
+   "sahne": 19
   },
   {
    "id": "b4s12_calkan1",
    "who": "calkan",
    "emo": "utanc",
    "text": "Efendim, | kristali | yine kaçırdık.",
-   "sahne": 12
+   "sahne": 20
   },
   {
    "id": "b4s12_pusat1",
    "who": "pusat",
    "emo": "komik",
    "text": "Ama bakın, | ellerim masmavi oldu!",
-   "sahne": 12
+   "sahne": 20
   },
   {
    "id": "b4s12_golge1",
    "who": "golge",
    "emo": "ciddi",
    "text": "Kristal önemli değil. | O çocuğun taşını | gördünüz mü?",
-   "sahne": 12
+   "sahne": 20
   },
   {
    "id": "b4s12_calkan2",
    "who": "calkan",
    "emo": "merak",
    "text": "Mavi parlayan | o küçük taş mı?",
-   "sahne": 12
+   "sahne": 20
   },
   {
    "id": "b4s12_golge2",
    "who": "golge",
    "emo": "fisilti",
    "text": "O taş, | bütün kristallerden | daha değerli.",
-   "sahne": 12
+   "sahne": 20
   },
   {
    "id": "b4s12_pusat2",
    "who": "pusat",
    "emo": "panik",
    "text": "Yine mi o çocuklar? | Onların köpeği | çok havlıyor ama!",
-   "sahne": 12
+   "sahne": 20
   },
   {
    "id": "b4s12_calkan3",
    "who": "calkan",
    "emo": "komik",
    "text": "O köpek değil, Pusat. | O bir Kangalaş.",
-   "sahne": 12
+   "sahne": 20
   },
   {
    "id": "b4s13_ediz1",
    "who": "ediz",
    "emo": "merak",
    "text": "Taşım... | yine parlıyor. | Sanki bir şey anlatmak istiyor.",
-   "sahne": 13
+   "sahne": 21
   },
   {
    "id": "b4s13_deha1",
    "who": "deha",
    "emo": "ciddi",
    "text": "Belki de anlatıyordur. | Bunu da öğreneceğiz.",
-   "sahne": 13
+   "sahne": 21
   },
   {
    "id": "b4s13_ege1",
    "who": "ege",
    "emo": "mutlu",
    "text": "Sence Tuğ'dan | ne aldılar? | Tahminini yorumlara yaz! | Bir sonraki ipucunu kaçırmamak için | abone olmayı unutma!",
-   "sahne": 13,
+   "sahne": 21,
    "okunus": "Sence Tuğ'dan ne aldılar? Tahminini yorumlara yaz! Bir sonraki ipucunu kaçırmamak için, abone olmayı unutma!"
   },
   {
@@ -834,14 +1072,14 @@
    "who": "deha",
    "emo": "ciddi",
    "text": "Sonraki bölümde: | Tuğ'un sırrına | bir adım daha yaklaşıyoruz.",
-   "sahne": 13
+   "sahne": 21
   },
   {
    "id": "b4s13_alya1",
    "who": "alya",
    "emo": "iddiali",
    "text": "Yeni bölümler | her cumartesi ve pazar | saat on birde! | Geç kalan | Çakır'a yetişemez!",
-   "sahne": 13,
+   "sahne": 21,
    "okunus": "Yeni bölümler, her cumartesi ve pazar, saat on bir de! Geç kalan, Çakır'a yetişemez!"
   },
   {
@@ -849,7 +1087,7 @@
    "who": "ediz",
    "emo": "kararli",
    "text": "Közi, | hazır mısın? | Macera devam ediyor!",
-   "sahne": 13
+   "sahne": 21
   }
  ]
 }

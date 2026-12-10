@@ -1,17 +1,17 @@
 # Graph Report - humafall  (2026-12-10)
 
 ## Corpus Check
-- 251 files · ~304,621 words
+- 263 files · ~338,030 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 8 file(s) not represented in the graph (top: (none) 8)
 
 ## Summary
-- 1770 nodes · 3740 edges · 117 communities (86 shown, 31 thin omitted)
+- 1884 nodes · 4056 edges · 118 communities (86 shown, 32 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 193 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a3098956`
+- Built from commit: `212947f2`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -36,7 +36,7 @@
 - taper
 - akis_duzelt.py
 - bolum3.js
-- dublaj2.py
+- bolum4_oncesi_ani.js
 - Akış düzeltme raporu (v2 → v2 düzenli)
 - kid_v2.js
 - HumaFall site paketi
@@ -126,21 +126,22 @@
 - ultracave/README.md
 - verify-and-stop/SKILL.md
 - bolum_v4.sh
-- os
+- bolum2/ses_kurgu.py
 - TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo
 - ses_kurgu_b3_oncesi_uzun.py
+- ses_kurgu_b4_oncesi_ani.py
 
 ## God Nodes (most connected - your core abstractions)
 1. `part()` - 60 edges
 2. `taper()` - 45 edges
-3. `ell()` - 40 edges
-4. `drawFrame()` - 38 edges
-5. `sweep_noise()` - 36 edges
-6. `sat()` - 35 edges
-7. `drawFrame()` - 31 edges
-8. `toS()` - 30 edges
-9. `crackle()` - 29 edges
-10. `sat()` - 26 edges
+3. `drawFrame()` - 43 edges
+4. `ell()` - 40 edges
+5. `drawFrame()` - 38 edges
+6. `sat()` - 37 edges
+7. `sweep_noise()` - 36 edges
+8. `sat()` - 35 edges
+9. `toS()` - 33 edges
+10. `drawFrame()` - 31 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `ring()` --calls--> `ell()`  [EXTRACTED]
@@ -157,7 +158,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (117 total, 31 thin omitted)
+## Communities (118 total, 32 thin omitted)
 
 ### Community 0 - "sfx_kutuphane.py"
 Cohesion: 0.08
@@ -192,8 +193,8 @@ Cohesion: 0.13
 Nodes (30): ALP_X(), alpState(), BAC_X(), bacState(), bg, blinkAt(), camAt(), drawFrame() (+22 more)
 
 ### Community 8 - "soundfile"
-Cohesion: 0.11
-Nodes (9): dur(), kur(), dur(), kur(), dur(), line(), sd(), visemes() (+1 more)
+Cohesion: 0.12
+Nodes (10): dosya(), miks(), yankı(), yukle(), dur(), line(), sd(), visemes() (+2 more)
 
 ### Community 9 - "anime.js"
 Cohesion: 0.17
@@ -208,8 +209,8 @@ Cohesion: 0.16
 Nodes (22): part(), FC, fireBlast(), ring(), rocks(), sparks(), drawCrystals(), drawTree() (+14 more)
 
 ### Community 12 - "dublaj3.py"
-Cohesion: 0.15
-Nodes (10): olc(), hareket(), main(), uzun_bosluk(), hareket(), main(), uzun_bosluk(), hareket() (+2 more)
+Cohesion: 0.10
+Nodes (17): frames(), tani(), olc(), skor(), fisilti(), main(), nefes_ornek(), ses_hareketi() (+9 more)
 
 ### Community 13 - "bolum2_ek.js"
 Cohesion: 0.20
@@ -228,16 +229,16 @@ Cohesion: 0.19
 Nodes (27): ell(), glowBands(), taper(), drawEye(), BOZKUL, bozkul(), CAKIR, cakir() (+19 more)
 
 ### Community 18 - "akis_duzelt.py"
-Cohesion: 0.29
+Cohesion: 0.33
 Nodes (6): breath_down(), hedef(), isle(), main(), pembe(), xfade()
 
 ### Community 19 - "bolum3.js"
 Cohesion: 0.08
 Nodes (68): actorsAt(), altAt(), banner(), beastPose(), BEASTS, blinkAt(), BSC, camAt() (+60 more)
 
-### Community 20 - "dublaj2.py"
-Cohesion: 0.19
-Nodes (6): frames(), tani(), fisilti(), main(), nefes_ornek(), ses_hareketi()
+### Community 20 - "bolum4_oncesi_ani.js"
+Cohesion: 0.07
+Nodes (84): actorsAt(), altAt(), banner(), beastPose(), BEASTS, blinkAt(), BSC, camAt() (+76 more)
 
 ### Community 21 - "Akış düzeltme raporu (v2 → v2 düzenli)"
 Cohesion: 0.25
@@ -276,8 +277,8 @@ Cohesion: 0.40
 Nodes (4): Bu projedeki yeri, Render, .sif yapısı (XML), Synfig (komut satırı)
 
 ### Community 31 - "numpy"
-Cohesion: 0.12
-Nodes (34): ag_firlatma(), alev_kasirgasi(), ates_citirti(), ayak_cim(), ayak_toprak(), bp(), carpisma_tas(), cekirge() (+26 more)
+Cohesion: 0.14
+Nodes (38): ag_firlatma(), alev_kasirgasi(), ates_citirti(), ates_puskurme(), ayak_cim(), ayak_toprak(), bp(), buz_donma() (+30 more)
 
 ### Community 32 - "bolum3_oncesi_uzun.js"
 Cohesion: 0.09
@@ -328,16 +329,16 @@ Cohesion: 0.29
 Nodes (6): Açıklama, Başlık, Etiketler (virgülle — 500 karakter sınırının altında), Kapak (küçük resim) metni, Not, TÜRKEMON — Bölüm 3: İlk Ahit — YouTube paketi
 
 ### Community 59 - "bolum4.js"
-Cohesion: 0.07
-Nodes (84): actorsAt(), altAt(), banner(), beastPose(), BEASTS, blinkAt(), BSC, camAt() (+76 more)
+Cohesion: 0.06
+Nodes (90): actorsAt(), altAt(), banner(), beastPose(), BEASTS, blinkAt(), BSC, camAt() (+82 more)
 
 ### Community 60 - "kid_oncesi_b3uzun.js"
 Cohesion: 0.06
 Nodes (51): ALP_LOCKS, ALP_PAL, ALYA, armDraw(), AYLA, B, BARAN, C (+43 more)
 
 ### Community 61 - "sfx_kutuphane_oncesi_b3uzun.py"
-Cohesion: 0.11
-Nodes (49): skor(), ag_firlatma(), alev_kasirgasi(), ates_citirti(), ayak_cim(), ayak_toprak(), bp(), buhar() (+41 more)
+Cohesion: 0.09
+Nodes (45): ag_firlatma(), alev_kasirgasi(), ates_citirti(), ayak_cim(), ayak_toprak(), bp(), buhar(), buz_catlama() (+37 more)
 
 ### Community 62 - "validate.py"
 Cohesion: 0.08
@@ -377,7 +378,7 @@ Nodes (13): cavecrew, Example chaining, How to invoke, Model overrides, See also
 
 ### Community 71 - "sweep_noise"
 Cohesion: 0.20
-Nodes (11): ates_puskurme(), buz_donma(), guc_biriktirme(), saldiri_firlatma(), crackle(), sweep_noise(), ates_puskurme(), buz_donma() (+3 more)
+Nodes (10): ates_puskurme(), buz_donma(), guc_biriktirme(), saldiri_firlatma(), crackle(), sweep_noise(), ates_puskurme(), buz_donma() (+2 more)
 
 ### Community 72 - "Caveman Help"
 Cohesion: 0.14
@@ -495,24 +496,26 @@ Nodes (4): interface, default_prompt, display_name, short_description
 Cohesion: 0.40
 Nodes (4): interface, default_prompt, display_name, short_description
 
-### Community 114 - "os"
-Cohesion: 0.15
-Nodes (6): isle(), main(), dosya(), miks(), yankı(), yukle()
+### Community 101 - "sys"
+Cohesion: 0.14
+Nodes (6): dur(), kur(), dur(), kur(), isle(), main()
 
 ### Community 115 - "TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo"
-Cohesion: 0.12
-Nodes (15): Sahne 0 — Soğuk Açılış — Gece Pınarı, Sahne 10 — Gece Pınarı — Sarı Göz, Sahne 11 — Tuğ, Sahne 12 — Uçurumda, Sahne 13 — Kapanış — Şafak, Sahne 1 — Başlık, Sahne 2 — Nişan Sabahı, Sahne 3 — Deha'nın Haritası (+7 more)
+Cohesion: 0.08
+Nodes (23): Sahne 0 — Soğuk Açılış — Gece Pınarı, Sahne 10 — Kart — Üç Yıl Önce, Sahne 11 — Anı — Camcı Tezgâhı, Sahne 12 — Kart — İki Yıl Önce, Sahne 13 — Anı — Yayladaki Fırtına, Sahne 14 — Kart — İlk Ahit'ten Önce, Sahne 15 — Anı — Çarşıda Tanışma, Sahne 16 — Bugüne Dönüş (+15 more)
 
 ## Knowledge Gaps
-- **31 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **32 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `write_bytes_atomic()` connect `write_bytes_atomic` to `compress.py`, `os`, `cli.py`, `_compress_file_locked`?**
+- **Why does `file_lock()` connect `file_lock` to `compress.py`, `cli.py`, `dublaj3.py`, `os`?**
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `sfx_kutuphane.py` be split into smaller, more focused modules?**
   _Cohesion score 0.08272859216255443 - nodes in this community are weakly interconnected._
+- **Why does `call_codex_cli()` connect `compress.py` to `sys`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `bolum2.js` be split into smaller, more focused modules?**
   _Cohesion score 0.08771929824561403 - nodes in this community are weakly interconnected._
 - **Should `bolum1_render.mjs` be split into smaller, more focused modules?**
@@ -521,5 +524,3 @@ _Questions this graph is uniquely positioned to answer:_
   _Cohesion score 0.13140096618357489 - nodes in this community are weakly interconnected._
 - **Should `bolum1.js` be split into smaller, more focused modules?**
   _Cohesion score 0.1073170731707317 - nodes in this community are weakly interconnected._
-- **Should `manifest.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.06477732793522267 - nodes in this community are weakly interconnected._

@@ -1,188 +1,138 @@
 {
- "sure": 65.2,
+ "sure": 34.83,
  "olaylar": [
   {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "ediz",
-   "id": "v2_b4s11_ediz1",
-   "t": 1.6,
-   "pan": -0.3,
-   "d": 1.8
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "tug",
-   "id": "v2_b4s11_tug1",
-   "t": 4.0,
-   "pan": 0.15,
-   "d": 4.27
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "ege",
-   "id": "v2_b4s11_ege1",
-   "t": 8.88,
-   "pan": 0.4,
-   "d": 2.93
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "deha",
-   "id": "v2_b4s11_deha1",
-   "t": 12.3,
-   "pan": -0.2,
-   "d": 3.83
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "tug",
-   "id": "v2_b4s11_tug2",
-   "t": 16.62,
-   "pan": 0.15,
-   "d": 5.78
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "ediz",
-   "id": "v2_b4s11_ediz2",
-   "t": 23.2,
-   "pan": -0.3,
-   "d": 2.7
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "tug",
-   "id": "v2_b4s11_tug3",
-   "t": 26.4,
-   "pan": 0.15,
-   "d": 3.98
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "alya",
-   "id": "v2_b4s11_alya1",
-   "t": 30.97,
-   "pan": 0.25,
-   "d": 4.12
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "tug",
-   "id": "v2_b4s11_tug4",
-   "t": 35.7,
-   "pan": 0.15,
-   "d": 2.4
-  },
-  {
    "k": "s",
-   "id": "ayak_toprak",
-   "t": 38.5,
-   "db": -15,
-   "pan": 0.0
-  },
-  {
-   "k": "y",
-   "who": "bozkul",
-   "id": "isim",
-   "t": 38.5,
-   "db": -10,
-   "pan": -0.4
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "karan",
-   "id": "v2_b4s11_karan1",
-   "t": 41.65,
-   "pan": -0.35,
-   "d": 2.02
-  },
-  {
-   "k": "B",
-   "dir": "bolum4_v4_duzenli",
-   "who": "ege",
-   "id": "v2_b4s11_ege2",
-   "t": 44.17,
-   "pan": 0.4,
-   "d": 4.27
-  },
-  {
-   "k": "s",
-   "id": "kosu",
-   "t": 49.25,
+   "id": "kristal",
+   "t": 1.2,
    "db": -14,
    "pan": 0.0
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
-   "who": "ayla",
-   "id": "v2_b4s11_ayla1",
-   "t": 49.85,
-   "pan": 0.1,
-   "d": 3.23
+   "who": "deha",
+   "id": "v2_b4a3_deha1",
+   "t": 1.2,
+   "pan": -0.2,
+   "d": 4.05
+  },
+  {
+   "k": "y",
+   "who": "nazarcik",
+   "id": "cagri",
+   "t": 5.45,
+   "db": -9,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "kanat_cirpma",
+   "t": 5.6,
+   "db": -13,
+   "pan": 0.0
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
-   "who": "ediz",
-   "id": "v2_b4s11_ediz3",
-   "t": 53.47,
-   "pan": -0.3,
-   "d": 3.83
+   "who": "deha",
+   "id": "v2_b4a3_deha2",
+   "t": 6.2,
+   "pan": -0.2,
+   "d": 5.55
+  },
+  {
+   "k": "s",
+   "id": "kanat_cirpma",
+   "t": 11.95,
+   "db": -14,
+   "pan": 0.0
   },
   {
    "k": "y",
-   "who": "kozi",
-   "id": "mutlu",
-   "t": 57.5,
-   "db": -6,
+   "who": "nazarcik",
+   "id": "cagri",
+   "t": 11.95,
+   "db": -10,
    "pan": -0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
-   "who": "ayla",
-   "id": "v2_b4s11_ayla2",
-   "t": 58.25,
-   "pan": 0.1,
-   "d": 3.45
+   "who": "deha",
+   "id": "v2_b4a3_deha3",
+   "t": 12.9,
+   "pan": -0.2,
+   "d": 4.58
+  },
+  {
+   "k": "B",
+   "dir": "bolum4_v4_duzenli",
+   "who": "deha",
+   "id": "v2_b4a3_deha4",
+   "t": 17.98,
+   "pan": -0.2,
+   "d": 3.75
+  },
+  {
+   "k": "B",
+   "dir": "bolum4_v4_duzenli",
+   "who": "deha",
+   "id": "v2_b4a3_deha5",
+   "t": 22.33,
+   "pan": -0.2,
+   "d": 3.23
+  },
+  {
+   "k": "y",
+   "who": "nazarcik",
+   "id": "cagri",
+   "t": 26.05,
+   "db": -14,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "kristal",
+   "t": 26.2,
+   "db": -18,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum4_v4_duzenli",
+   "who": "deha",
+   "id": "v2_b4a3_deha6",
+   "t": 27.4,
+   "pan": -0.2,
+   "d": 4.42
   },
   {
    "k": "m",
-   "id": "duygusal",
+   "id": "macera",
    "t": 0.0,
-   "db": -19,
-   "sure": 49.85,
+   "db": -21,
+   "sure": 22.33,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
   },
   {
    "k": "m",
-   "id": "macera",
-   "t": 49.85,
-   "db": -20,
-   "sure": 15.35,
+   "id": "duygusal",
+   "t": 22.33,
+   "db": -21,
+   "sure": 12.5,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
   },
   {
    "k": "o",
-   "id": "cekirge",
+   "id": "kalabalik",
    "t": 0,
-   "db": -29,
-   "sure": 65.2,
+   "db": -30,
+   "sure": 34.83,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

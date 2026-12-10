@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """TÜRKEMON Bölüm 4 'Sarı Gözlerin Peşinde' — senaryo. Çıktı: senaryo.md, replikler.json. Çalıştır: python3 senaryo.py
-Seri standardı (STANDART.md): (1) ilk 3-5 sn KANCA bölümün gerçek olayından (gece pınarında sarı gözlü gölge kristali alıyor; 10. sahnede aynen yaşanır),
-(2) zaman geçiş kartları SESLENDİRİLİR (Bölüm 4'ten itibaren kural): 'Bu sabah...' (sahne 0) ve 'O gece...' (sahne 9) kartlarını Ediz anlatıcı olarak okur,
+Seri standardı (STANDART.md): (1) ilk 3-5 sn KANCA bölümün gerçek olayından (gece pınarında sarı gözlü gölge kristali alıyor; 18. sahnede aynen yaşanır),
+(2) zaman geçiş kartları SESLENDİRİLİR (Bölüm 4'ten itibaren kural): 'Bu sabah...' (sahne 0) ve 'O gece...' (sahne 17) kartlarını Ediz anlatıcı olarak okur,
 (3) final + cliffhanger + karaktere özgü CTA + yorum sorusu + sonraki bölüm tanıtımı + 'her cumartesi ve pazar 11:00'.
 Bölüm 3'ün vaadi: 'Sonraki bölümde: sarı gözlerin peşindeyiz.' + 'Tuğ'u yalnız bırakmayacağız!' Bölüm 3'te gömülen Yıldız Tuzu kristali bu bölümün merkezidir.
 Tuğ'un nedeni YALNIZCA KISMEN açılır: 'Benden çok değerli bir şey aldılar.' Ne olduğu söylenmez (Bölüm 5+). Sarı Göz: Gölge Kurultayı'nın gözcüsü; yüzü görünmez.
@@ -111,6 +111,65 @@ sahne("Pınar Sandığı", "Pınar başı, akşam", "gizem", "su",
   ("b4s08_ege1", "ege", "komik", "Karan, | geçen gece | ayakta uyudun."),
   ("b4s08_karan2", "karan", "utanc", "O... | gözlerimi dinlendiriyordum.")],
  "Sandık kapağı ağır açılır; mavi ışık yüzlerde; kapanınca ışık söner", "")
+# ---- ANILAR (kullanıcı isteği): Deha ile Karan'ın geçmişi, Türkemonlarını nasıl kazandıkları ve takımla tanışma. Zaman kartları seslendirilir (STANDART 1.5); kartı hikâyeyi anlatan okur.
+sahne("Nöbet Başında", "Pınar başı, akşam; sandık kapalı", "duygusal", "su",
+ "Ayla gidince nöbet başlar. Ege, Deha ile Karan'a nasıl tanıştıklarını sorar; Karan önce Deha'nın anlatmasını ister.",
+ [("b4a1_ege1", "ege", "merak", "Deha, | Karan... | Siz nasıl tanıştınız ki?"),
+  ("b4a1_alya1", "alya", "merak", "Ben de merak ediyordum. | Hep birliktesiniz | ama hiç anlatmadınız."),
+  ("b4a1_karan1", "karan", "komik", "Önce Deha anlatsın. | O her şeyi | sırayla anlatır."),
+  ("b4a1_deha1", "deha", "sefkat", "Peki. | Benim hikâyem | dedemin cam atölyesinde başladı.")],
+ "Gün batımı kızıllığı yüzlerde; herkes Deha'ya döner", "")
+sahne("Kart — Üç Yıl Önce", "Siyah kart", "duygusal", "-",
+ "Zaman geçiş kartı 'ÜÇ YIL ÖNCE...' — Deha'nın sesiyle (kural: kart seslendirilir).",
+ [("b4a2_deha1", "deha", "ciddi", "Üç yıl önce... | dedem | bin tane nazar boncuğu yapmıştı.")],
+ "Siyah zemin, yazı", "")
+sahne("Anı — Camcı Tezgâhı", "Pınarova çarşısı, camcı tezgâhı (anı: sıcak, solgun renkler)", "duygusal", "kalabalik",
+ "ANI: Fırından çıkan boncuklardan biri kanat açar: Nazarcık. Çarşı onu yakalamaya koşar, Nazarcık korkup kaçar. Deha bağırmaz, sayar: her korktuğunda üç kez göz kırpıyor. Sakin sesle konuşur; Nazarcık avucuna konar.",
+ [("b4a3_deha1", "deha", "merak", "Boncuklardan biri | fırından çıkınca | kanat açtı."),
+  ("b4a3_deha2", "deha", "endise", "Bütün çarşı | onu yakalamaya koştu. | O da korkup | oradan oraya kaçtı."),
+  ("b4a3_deha3", "deha", "ciddi", "Herkes bağırıyordu. | Ben bağırmadım. | Sadece... saydım."),
+  ("b4a3_deha4", "deha", "merak", "Her korktuğunda | tam üç kez | göz kırpıyordu."),
+  ("b4a3_deha5", "deha", "fisilti", "Şşş... | Kimse sana | zarar vermeyecek."),
+  ("b4a3_deha6", "deha", "mutlu", "Sonra | avucuma kondu. | O günden beri | hiç ayrılmadık.")],
+ "Anı filtresi (solgun, sıcak, yumuşak kenar); Nazarcık zikzak uçuş; göz kırpma yakın plan; avuca konuş", "")
+sahne("Kart — İki Yıl Önce", "Siyah kart", "duygusal", "-",
+ "Zaman geçiş kartı 'İKİ YIL ÖNCE...' — Karan'ın sesiyle (kural).",
+ [("b4a4_karan1", "karan", "ciddi", "İki yıl önce... | yaylada | korkunç bir fırtına vardı.")],
+ "Siyah zemin, yazı", "")
+sahne("Anı — Yayladaki Fırtına", "Kayalık yayla, akşam, yağmur (anı)", "tehlike", "ruzgar",
+ "ANI: Karan taş yığınının altından inilti duyar; korkar ama kaçmaz. Deha ve Nazarcık gelir: Nazarcık ışık tutar, Deha taşların sırasını hesaplar, Karan ağlayarak kaldırır ('gözüme yağmur kaçtı' — sonradan 'toz kaçtı' şakası buradan doğar). Minik Kangalaş yavrusu çıkar. Yamaçtan kaya yuvarlanır; yavru Karan'ın önüne geçip ilk Toprak Siper'ini kurar. Kangalaş Karan'ı seçer; Deha ile Karan o gün arkadaş olur.",
+ [("b4a5_karan1", "karan", "endise", "Eve dönerken | taşların altından | bir inilti duydum."),
+  ("b4a5_karan2", "karan", "korku", "Kim var orada? | Ben... | ben çok korkuyorum ama..."),
+  ("b4a5_deha1", "deha", "ciddi", "Dur! | Rastgele çekersen | hepsi üstüne kayar!"),
+  ("b4a5_karan3", "karan", "merak", "Ben Karan. | Sen de kimsin?"),
+  ("b4a5_deha2", "deha", "kararli", "Ben Deha. | Nazarcık ışık tutsun, | ben sırayı söyleyeyim. | Önce soldaki taş."),
+  ("b4a5_karan4", "karan", "utanc", "Ağlamıyorum. | Sadece... | gözüme yağmur kaçtı."),
+  ("b4a5_deha3", "deha", "kararli", "Şimdi üstteki! | Yavaşça!"),
+  ("b4a5_karan5", "karan", "heyecan", "Minicik bir yavru! | Korkma, | seni çıkardım!"),
+  ("b4a5_deha4", "deha", "korku", "Karan! | Yukarıdan | kaya geliyor!"),
+  ("b4a5_karan6", "karan", "sefkat", "O minicik haliyle | önüme geçti | ve beni korudu."),
+  ("b4a5_karan7", "karan", "mutlu", "İşte o gün | Kangalaş benim oldu. | Deha da | en yakın arkadaşım.")],
+ "Yağmur; Nazarcık ışığı taşları aydınlatır; taşlar tek tek kalkar; yavru yakın plan; yuvarlanan kaya, yerden yükselen ilk siper", "")
+sahne("Kart — İlk Ahit'ten Önce", "Siyah kart", "duygusal", "-",
+ "Zaman geçiş kartı 'İLK AHİT'TEN ÖNCE...' — Deha'nın sesiyle (kural).",
+ [("b4a6_deha1", "deha", "ciddi", "Ve İlk Ahit'ten önce... | çarşıda | sizi gördük.")],
+ "Siyah zemin, yazı", "")
+sahne("Anı — Çarşıda Tanışma", "Pınarova çarşısı, ilan panosu (anı)", "komik", "kalabalik",
+ "ANI: Ediz, Ege ve Tuğ panonun önünde takım arıyor. Deha ile Karan tezgâhın arkasından izler: takım beş kişi, bize tam iki yer var. Karan çekinir; Deha 'O kısım senin işin: cesaret' der. Ardından Bölüm 3'teki tanışma aynen (Bölüm 3 ses kayıtları yeniden kullanılır: b3s03_deha1, b3s03_karan1, b3s03_karan2).",
+ [("b4a7_deha1", "deha", "fisilti", "Üç kişiydiler. | Takım beş kişi olmalı. | Bize tam iki yer vardı."),
+  ("b4a7_karan1", "karan", "endise", "Ya bizi | istemezlerse?"),
+  ("b4a7_deha2", "deha", "sefkat", "O kısmı | hesaplayamam. | O kısım senin işin: | cesaret.")],
+ "Tezgâh arkasından gizlice bakış; panonun önünde üç çocuk; Bölüm 3 sahnesinin yeni açıdan tekrarı", "")
+sahne("Bugüne Dönüş", "Pınar başı, akşam karanlığı", "duygusal", "su",
+ "Bugüne dönülür. Ediz: 'Demek bizi çoktan hesaplamıştın.' Deha: yüzde doksan; kalan yüzde on Karan'ın cesaretiydi. Karan'ın gözüne yine bir şey kaçar.",
+ [("b4a8_ediz1", "ediz", "mutlu", "Demek o gün | bizi çoktan | hesaplamıştın!"),
+  ("b4a8_deha1", "deha", "komik", "Yüzde doksan | emindim."),
+  ("b4a8_ege1", "ege", "merak", "Peki | kalan yüzde on?"),
+  ("b4a8_deha2", "deha", "sefkat", "Kalan yüzde on | Karan'ın cesaretiydi."),
+  ("b4a8_karan1", "karan", "utanc", "Yine | gözüme | bir şey kaçtı."),
+  ("b4a8_alya1", "alya", "komik", "Karan, | bu akşam gözüne | epey şey kaçtı!"),
+  ("b4a8_ediz2", "ediz", "sefkat", "İyi ki | tanışmışız.")],
+ "Akşam karanlığı; Kangalaş Karan'a sokulur, Nazarcık Deha'nın omzunda", "")
 sahne("Kart — O Gece", "Siyah kart, ay", "gizem", "cekirge",
  "Zaman geçiş kartı 'O GECE...' — Ediz'in anlatıcı sesiyle (kural).",
  [("b4s09_ediz1", "ediz", "ciddi", "Ve o gece... | pınar hiç olmadığı kadar | sessizdi.")],
@@ -177,8 +236,9 @@ OKUNUS = {"b4s13_alya1": "Yeni bölümler, her cumartesi ve pazar, saat on bir d
 js = {"lines": [dict(id=i, who=w, emo=e, text=t, sahne=s["no"], **({"okunus": OKUNUS[i]} if i in OKUNUS else {})) for s in S for (i, w, e, t) in s["satirlar"]]}
 json.dump(js, open(D + "/replikler.json", "w"), ensure_ascii=False, indent=1)
 md = ["# TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo\n", "16:9, 1920x1080, 24 fps, Türkçe dublaj (ses kimlikleri v4). Süre hikâyenin ihtiyacı kadar; dolgu yok.\n",
-      "**KANCA (0-5 sn):** Gece pınarında sarı gözlü gölge kristali almış: 'Dur! O kristali bırak!' — 10. sahnede aynen yaşanır.\n",
-      "**Zaman kartları seslendirilir (yeni kural):** 'BU SABAH...' (sahne 0) ve 'O GECE...' (sahne 9) kartlarını Ediz anlatıcı olarak okur.\n",
+      "**KANCA (0-5 sn):** Gece pınarında sarı gözlü gölge kristali almış: 'Dur! O kristali bırak!' — 18. sahnede aynen yaşanır.\n",
+      "**Zaman kartları seslendirilir (yeni kural):** 'BU SABAH...' (sahne 0) ve 'O GECE...' (sahne 17) kartlarını Ediz, anı kartlarını ('ÜÇ YIL ÖNCE...', 'İKİ YIL ÖNCE...', 'İLK AHİT'TEN ÖNCE...') hikâyeyi anlatan Deha/Karan okur.\n"
+      "**Anılar (sahne 9-16):** Deha'nın Nazarcık'ı (camcı tezgâhı), Karan'ın Kangalaş'ı (yayla fırtınası; Deha ile tanışma), takımla çarşıda tanışma (Bölüm 3 kayıtları yeniden).\n",
       "**Bölüm 3'ten devam:** gömülen Yıldız Tuzu kristali, Tuğ'un gizemi, 'sarı gözlerin peşindeyiz' vaadi. Tuğ'un nedeni yalnızca kısmen açılır ('Benden çok değerli bir şey aldılar').\n",
       "**Ödüller/ipuçları:** Deha'nın haritasında 12 sarı göz noktası (önceki bölümlerdeki gizli gözler), Pusat'ın ağzından kaçan 'Sarı Göz' adı, Ediz'in taşının hedef olması (Bölüm 1: taş bir Yıldız Tuzu parçası).\n",
       "**Bölüm sonu yapısı:** final (kristal güvende, Tuğ yalnız gider) → cliffhanger (Sarı Göz: 'O çocuğun taşını gördünüz mü?') → Ege'nin CTA'sı + yorum sorusu → Deha: sonraki bölüm tanıtımı → Alya: her cumartesi ve pazar saat 11:00 → Ediz kapanış.\n",
