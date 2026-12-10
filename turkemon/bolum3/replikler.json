@@ -432,14 +432,16 @@
    "who": "alya",
    "emo": "iddiali",
    "text": "Sence Tuğ neden takım değiştirdi? | Tahminini yorumlara yaz. | Cevabı ilk sen duymak için | Türkemon'a abone ol!",
-   "sahne": 10
+   "sahne": 10,
+   "okunus": "Sence Tuğ neden takım değiştirdi? Tahminini yorumlara yaz. Cevabı ilk sen duymak için, Türkemon'a, abone ol!"
   },
   {
    "id": "b3s10_karan7",
    "who": "karan",
    "emo": "mutlu",
    "text": "Yeni bölümler | her cumartesi ve pazar | saat on birde! | Kaçırmak yok!",
-   "sahne": 10
+   "sahne": 10,
+   "okunus": "Yeni bölümler, her cumartesi ve pazar, saat on bir de! Kaçırmak yok!"
   },
   {
    "id": "b3s10_deha7",
