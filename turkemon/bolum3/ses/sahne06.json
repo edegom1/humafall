@@ -1,5 +1,5 @@
 {
- "sure": 30.16,
+ "sure": 29.87,
  "olaylar": [
   {
    "k": "s",
@@ -10,73 +10,66 @@
   },
   {
    "k": "B",
-   "dir": "bolum3_duzenli",
+   "dir": "bolum3_v4_duzenli",
    "who": "ege",
    "id": "v2_b3s04_ege4",
    "t": 1.8,
-   "pan": 0.4,
-   "d": 2.54
+   "pan": 0.4
   },
   {
    "k": "B",
-   "dir": "bolum3_duzenli",
+   "dir": "bolum3_v4_duzenli",
    "who": "mira",
    "id": "v2_b3s04_mira1",
-   "t": 4.74,
-   "pan": 0.3,
-   "d": 2.55
+   "t": 4.88,
+   "pan": 0.3
   },
   {
    "k": "B",
-   "dir": "bolum3_duzenli",
+   "dir": "bolum3_v4_duzenli",
    "who": "ediz",
    "id": "v2_b3s04_ediz4",
-   "t": 7.78,
-   "pan": -0.3,
-   "d": 2.25
+   "t": 7.51,
+   "pan": -0.3
   },
   {
    "k": "B",
-   "dir": "bolum3_duzenli",
+   "dir": "bolum3_v4_duzenli",
    "who": "tug",
    "id": "v2_b3s04_tug4",
-   "t": 10.54,
-   "pan": 0.15,
-   "d": 3.03
+   "t": 10.55,
+   "pan": 0.15
   },
   {
    "k": "B",
-   "dir": "bolum3_duzenli",
+   "dir": "bolum3_v4_duzenli",
    "who": "ege",
    "id": "v2_b3s04_ege5",
-   "t": 14.26,
-   "pan": 0.4,
-   "d": 3.35
+   "t": 14.84,
+   "pan": 0.4
   },
   {
    "k": "B",
-   "dir": "bolum3_duzenli",
+   "dir": "bolum3_v4_duzenli",
    "who": "mira",
    "id": "v2_b3s04_mira2",
-   "t": 18.21,
-   "pan": 0.3,
-   "d": 5.57
+   "t": 18.98,
+   "pan": 0.3
   },
   {
    "k": "B",
-   "dir": "bolum3_duzenli",
+   "dir": "bolum3_v4_duzenli",
    "who": "karan",
    "id": "v2_b3s04_karan3",
-   "t": 24.39,
-   "pan": -0.35,
-   "d": 2.38
+   "t": 24.38,
+   "pan": -0.35
   },
   {
    "k": "m",
    "id": "gizem",
    "t": 0.0,
    "db": -19,
-   "sure": 14.26,
+   "sure": 14.84,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -84,9 +77,9 @@
   {
    "k": "m",
    "id": "duygusal",
-   "t": 14.26,
+   "t": 14.84,
    "db": -18,
-   "sure": 15.9,
+   "sure": 15.03,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -96,7 +89,7 @@
    "id": "ruzgar",
    "t": 0,
    "db": -30,
-   "sure": 30.16,
+   "sure": 29.87,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

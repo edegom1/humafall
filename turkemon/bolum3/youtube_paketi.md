@@ -15,6 +15,8 @@ Tuğ… rakip takımda! 😮 Ediz ve Ege'nin en yakın yol arkadaşı, İlk Ahit
 
 Ayla Usta duyurdu: Bu yıl İlk Ahit bir takım turnuvası ve her takım tam beş kişi! Ediz, Ege, akıllı Deha ve cesur Karan "Közpınar Takımı"nı kuruyor. Ama ilan panosunda bir sürpriz var… Son anda Alya ve şimşek şahini Çakır yetişiyor! ⚡
 
+Ayla Usta, Közi'yi Közlen'e dönüştürebilecek bir Yıldız Tuzu kristali getiriyor. Ama Közi hazır mı? Güçlenmek mi, strateji mi? Bir topaç, her şeyi değiştirecek! 🌀
+
 🔥 Lav mı, toprak siper mi? 💧 Su lavı soğutabilir mi? 🌪️ Leylek rüzgârı şahini durdurabilir mi? ❄️ Ve son düello: Ediz ile Tuğ karşı karşıya!
 
 💬 Sence Tuğ neden takım değiştirdi? Tahminini yorumlara yaz! 👇
@@ -24,16 +26,21 @@ Ayla Usta duyurdu: Bu yıl İlk Ahit bir takım turnuvası ve her takım tam be�
 
 ⏱️ Bölümler
 0:00 Tuğ rakip takımda?!
-0:13 Jenerik
-0:16 İlk Ahit ilanı
-0:48 Çarşıda takım arayışı
-1:29 Panodaki sürpriz
-1:59 Beşinci kişi: Alya ve Çakır
-2:24 Takımlar dizildi
-2:48 1. düello: Lav ve toprak siper
-3:17 2. düello: Gökyüzü
-3:47 Son düello: Ediz ve Tuğ
-4:18 Tuğ'un seçimi
+0:15 Jenerik
+0:18 İlk Ahit ilanı
+0:50 Deneme maçı: ilk yenilgi
+1:50 Çarşıda takım arayışı
+2:33 Yıldız Tuzu kristali
+3:24 Panodaki sürpriz
+3:54 Beşinci kişi: Alya ve Çakır
+4:19 Topaç antrenmanı
+5:31 Ocak başı: Közi'nin kararı
+6:32 Gece bahçede Tuğ
+6:59 Takımlar dizildi
+7:25 1. düello: Lav ve toprak siper
+8:05 2. düello: Gökyüzü
+8:45 Son düello: Topaç Kaçışı
+9:39 Tuğ'un seçimi
 
 TÜRKEMON, Türk kültüründen ilham alan yaratıklar ve dostluk hikâyeleriyle özgün bir çocuk animasyon dizisidir. Bu bölümde seslendirmeler yapay zekâ ile üretilmiştir.
 
