@@ -28,41 +28,75 @@ const CFG = {
   2: { set: 'meydan_pano', board: { x: 2160, kind: 'ilan' }, cast: { ege: { x: 880, face: 1 }, ediz: { x: 1060, face: 1 }, tug: { x: 1270, face: 1 }, ayla: { x: 1760, face: -1 } },
        bz: { kozi: { x: 700, face: 1 }, damlu: { x: 560, face: 1 }, bozkul: { x: 1420, face: 1 } },
        hold: { who: 'tug', g: 'note', from: 'L:b3s02_tug1-0.4', to: 'L:b3s02_tug2+0.8' }, shots: [['L:b3s02_ege2+0.5', 'hand', 1.8, 'tug']], eyes: [2560, 560, 'L:b3s02_ayla2', 'L:b3s02_ege1+1'] },
-  3: { set: 'carsi', cast: { ege: { x: 860, face: 1 }, ediz: { x: 1040, face: 1 }, tug: { kf: [[0, 1230], ['L:b3s03_tug3+1.0', 1230], ['L:b3s03_tug3+3.4', 2950]], face: -1 },
+  // 3 — (yeni) Deneme maçı: Alev Kuyruk buz zırhında söner, Kırağı Ulumu Közi'yi devirir; köz söner gibi; Tuğ uzaklaşır
+  3: { set: 'meydan_pano', cast: { ege: { x: 560, face: 1 }, ediz: { x: 800, face: 1 }, tug: { kf: [[0, 2020], ['L:b3s2a_tug4+0.9', 2020], ['L:b3s2a_tug4+4.2', 3350]], face: -1 } },
+       bz: { kozi: { kf: [[0, 1060], ['Y:bozkul:guc+0.75', 1060], ['Y:bozkul:guc+1.15', 860]], face: 1, lock: true }, damlu: { x: 420, face: 1 },
+         bozkul: { kf: [[0, 1720], ['L:b3s2a_tug4+1.1', 1720], ['L:b3s2a_tug4+4.4', 3500]], face: -1 } },
+       tg: { kozi: 'bozkul', bozkul: 'kozi' }, kuyruk: true, ice: { from: 'bozkul', fade: 3.5 }, hurt: [['kozi', 'Y:bozkul:guc+0.75', 2.4]], dim: ['Y:bozkul:guc+0.9', 'E'],
+       eyes: [2700, 560, 'L:b3s2a_tug3', 'L:b3s2a_ege3'] },
+  4: { set: 'carsi', cast: { ege: { x: 860, face: 1 }, ediz: { x: 1040, face: 1 }, tug: { kf: [[0, 1230], ['L:b3s03_tug3+1.0', 1230], ['L:b3s03_tug3+3.4', 2950]], face: -1 },
          deha: { kf: [[0, 2800], ['L:b3s03_deha1-2.6', 2800], ['L:b3s03_deha1-0.3', 1480]], face: -1 }, karan: { kf: [[0, -520], ['L:b3s03_karan1-2.4', -520], ['L:b3s03_karan1-0.3', 640]], face: 1 } },
        bz: { kozi: { x: 960, face: 1 }, damlu: { x: 760, face: 1 }, bozkul: { kf: [[0, 1360], ['L:b3s03_tug3+1.1', 1360], ['L:b3s03_tug3+3.5', 3080]], face: -1 },
          nazarcik: { kf: [[0, 2950], ['L:b3s03_deha1-2.6', 2950], ['L:b3s03_deha1-0.2', 1620]], face: -1, alt: [[0, 150]] }, kangalas: { kf: [[0, -720], ['L:b3s03_karan1-2.4', -720], ['L:b3s03_karan1-0.2', 470]], face: 1 } },
        hold: { who: 'tug', g: 'form', from: 'L:b3s03_tug3+0.2', to: 'E' }, eyes: [360, 600, 'L:b3s03_karan2', 'L:b3s03_ediz3+1'] },
-  4: { set: 'meydan_pano', ayaz: true, board: { x: 1560, kind: 'takim' }, cast: { karan: { x: 820, face: 1 }, deha: { x: 960, face: 1 }, ediz: { x: 1110, face: 1 }, ege: { x: 1280, face: 1 },
+  // 5 — (yeni) Yıldız Tuzu: Ayla kristali gösterir, Közlen'in ışık silueti (hayal), Közi Ediz'in arkasına saklanır
+  5: { set: 'carsi', cast: { ege: { x: 700, face: 1 }, ediz: { x: 900, face: 1 }, deha: { x: 1330, face: -1 }, karan: { x: 1500, face: -1 },
+         ayla: { kf: [[0, 2900], ['L:b3s3a_ayla1-2.8', 2900], ['L:b3s3a_ayla1-0.2', 1130]], face: -1 } },
+       bz: { kozi: { kf: [[0, 1020], ['L:b3s3a_karan1', 1020], ['L:b3s3a_karan1+1.2', 800]], face: 1, lock: true }, damlu: { x: 560, face: 1 }, nazarcik: { x: 1420, face: -1, alt: [[0, 170]] }, kangalas: { x: 1660, face: -1 } },
+       holds: [{ who: 'ayla', g: 'kristal', from: 'L:b3s3a_ayla1+1.2', to: 'L:b3s3a_ediz2-0.2' }, { who: 'ediz', g: 'kristal', from: 'L:b3s3a_ediz2-0.2', to: 'L:b3s3a_ediz2+1.6' }],
+       vision: { x: 1020, h: 440, from: 'L:b3s3a_ediz1+0.4', to: 'L:b3s3a_karan1+1.6' }, shy: ['L:b3s3a_karan1+1.0', 'L:b3s3a_ayla3+1.2'],
+       shots: [['L:b3s3a_ayla1+1.3', 'hand', 2.4, 'ayla'], ['L:b3s3a_ediz1+0.5', 'vision', 3.2], ['L:b3s3a_ege1-0.1', 'beast', 2.4, 'kozi']], eyes: [2350, 570, 'L:b3s3a_ayla2', 'L:b3s3a_ege1'] },
+  6: { set: 'meydan_pano', ayaz: true, board: { x: 1560, kind: 'takim' }, cast: { karan: { x: 820, face: 1 }, deha: { x: 960, face: 1 }, ediz: { x: 1110, face: 1 }, ege: { x: 1280, face: 1 },
          mira: { x: 1900, face: -1 }, tug: { x: 2060, face: -1 }, pars: { x: 2230, face: -1 }, liva: { x: 2380, face: -1 } },
        bz: { kozi: { x: 690, face: 1 }, bozkul: { x: 2540, face: -1 } }, shots: [['L:b3s04_ege4-0.1', 'board', 2.8]], eyes: [1000, 610, 'L:b3s04_mira2', 'L:b3s04_karan3+1'] },
-  5: { set: 'arena_kapi', cast: { karan: { x: 860, face: 1 }, deha: { x: 1000, face: 1 }, ediz: { x: 1150, face: 1 }, ege: { x: 1300, face: 1 },
+  7: { set: 'arena_kapi', cast: { karan: { x: 860, face: 1 }, deha: { x: 1000, face: 1 }, ediz: { x: 1150, face: 1 }, ege: { x: 1300, face: 1 },
          alya: { kf: [[0, 2950], ['L:b3s05_alya1-2.4', 2950], ['L:b3s05_alya1+0.2', 1680]], face: -1 }, ayla: { kf: [[0, 3400], ['L:b3s05_ayla3-2.6', 3400], ['L:b3s05_ayla3-0.2', 2060]], face: -1 } },
        bz: { kozi: { x: 730, face: 1 }, kangalas: { x: 560, face: 1 }, cakir: { kf: [[0, 3100], ['L:b3s05_alya1-2.4', 3100], ['L:b3s05_alya1+0.4', 1830]], face: -1, alt: [[0, 380], ['L:b3s05_alya1+0.4', 380], ['L:b3s05_alya2+0.6', 0]] } },
        shots: [['L:b3s05_alya1-1.6', 'enter', 1.6, 'alya']], eyes: [2420, 650, 'L:b3s05_deha3', 'L:b3s05_ayla3'] },
-  6: { set: 'arena', ayaz: true, cast: { alya: { x: 600, face: 1 }, karan: { x: 740, face: 1 }, deha: { x: 880, face: 1 }, ege: { x: 1020, face: 1 }, ediz: { x: 1160, face: 1 }, ayla: { x: 1520, face: 1 },
+  // 8 — (yeni) Topaç antrenmanı: topaç yakın plan, Deha'nın planı; Çakır "Bozkul" olur; 1. deneme baş dönmesi, 2. deneme Topaç Kaçışı
+  8: { set: 'carsi_aksam', cast: { ege: { x: 560, face: 1 }, ediz: { x: 760, face: 1 }, deha: { x: 1000, face: 1 }, karan: { x: 1580, face: -1 }, alya: { x: 2020, face: -1 } },
+       bz: { kozi: { kf: [[0, 1180], ['S:donme#1', 1180], ['S:donme#1+0.55', 1430], ['L:b3s5a_deha4', 1430], ['L:b3s5a_deha4+1.2', 1240]], face: 1, lock: true }, damlu: { x: 420, face: 1 },
+         nazarcik: { x: 1090, face: 1, alt: [[0, 180]] }, kangalas: { x: 1720, face: -1 },
+         cakir: { kf: [[0, 2160], ['Y:cakir:guc-0.6', 2160], ['Y:cakir:guc+0.5', 1200], ['Y:cakir:guc+1.4', 600], ['Y:cakir:guc#1-1.0', 600], ['Y:cakir:guc#1+0.5', 1190], ['Y:cakir:guc#1+1.5', 2160]], face: -1,
+           alt: [[0, 0], ['Y:cakir:guc-0.6', 0], ['Y:cakir:guc-0.1', 320], ['Y:cakir:guc+0.5', 60], ['Y:cakir:guc+1.4', 300], ['Y:cakir:guc#1-1.0', 300], ['Y:cakir:guc#1+0.5', 40], ['Y:cakir:guc#1+1.5', 0]] } },
+       tg: { cakir: 'kozi' }, topac: { x: 1400, from: 0, to: 'L:b3s5a_ediz1' }, dizzy: ['S:bas_donmesi', 'L:b3s5a_ediz3-0.3'],
+       shots: [['L:b3s5a_deha1-0.1', 'topac', 2.6], ['S:donme-0.1', 'beast', 1.3, 'kozi'], ['S:bas_donmesi', 'beast', 2.2, 'kozi'], ['S:donme#1-0.3', 'wide', 2.2]],
+       eyes: [2600, 600, 'L:b3s5a_ege1', 'L:b3s5a_deha3'] },
+  // 9 — (yeni) Ocak başı (gece): Ediz kristali Közi'ye uzatır; Közi kristali ağzına alıp bahçeye gömer; sonunda Közi ile Damlu ateş başında uyur
+  9: { set: 'bahce_gece', ocak: { x: 1500 }, cast: { ediz: { x: 1080, face: 1 }, ege: { kf: [[0, 380], ['L:b3s4a_ege1-2.6', 380], ['L:b3s4a_ege1-0.2', 860]], face: 1 } },
+       bz: { kozi: { kf: [[0, 1320], ['L:b3s4a_ediz3+0.9', 1320], ['L:b3s4a_ediz3+1.5', 1190], ['L:b3s4a_ediz3+2.2', 1190], ['S:kazma-0.3', 1900], ['L:b3s4a_ediz4+0.4', 1900], ['L:b3s4a_ediz5', 1380]], face: -1, fk: [[0, -1], ['S:kazma-0.4', 1], ['L:b3s4a_ediz4+0.4', -1]] },
+         damlu: { kf: [[0, 260], ['L:b3s4a_ege1-2.6', 260], ['L:b3s4a_ege1-0.1', 760], ['L:b3s4a_ediz6', 760], ['L:b3s4a_ediz6+1.6', 1640]], face: 1 } },
+       holds: [{ who: 'ediz', g: 'kristal', from: 'L:b3s4a_ediz2-0.4', to: 'L:b3s4a_ediz3+1.5' }],
+       kristal: [{ mode: 'kozi', from: 'L:b3s4a_ediz3+1.5', to: 'S:kazma+0.9' }, { mode: 'ground', x: 1985, from: 'S:kazma+0.9', to: 'E' }], digger: 'kozi', sleep: ['L:b3s4a_ediz6+1.8', ['kozi', 'damlu']],
+       shots: [['L:b3s4a_ediz2-0.2', 'hand', 2.2, 'ediz'], ['S:kazma-0.2', 'beast', 2.4, 'kozi']] },
+  // 10 — (yeni) Gece bahçede Tuğ: topraktan sızan ışık; Tuğ üstünü örter; Bozkul'a fısıltı; damda sarı gözler
+  10: { set: 'bahce_gece', ayaz: true, ocak: { x: 1500, ember: true }, cast: { tug: { kf: [[0, 3000], ['L:b3s5b_tug1-3.2', 3000], ['L:b3s5b_tug1-0.2', 2200], ['L:b3s5b_tug2-0.4', 2200], ['L:b3s5b_tug2+0.3', 2050], ['L:b3s5b_tug4+0.6', 2050], ['L:b3s5b_tug4+4.0', 3300]], face: -1 } },
+        bz: { kozi: { x: 1380, face: 1 }, damlu: { x: 1640, face: -1 }, bozkul: { kf: [[0, 3150], ['L:b3s5b_tug1-3.0', 3150], ['L:b3s5b_tug1', 2380], ['L:b3s5b_tug4+0.8', 2380], ['L:b3s5b_tug4+4.2', 3450]], face: -1 } },
+        sleep: [0, ['kozi', 'damlu']], kristal: [{ mode: 'ground', x: 1985, from: 0, to: 'E', cover: 'S:kazma' }], reach: { who: 'tug', from: 'S:kazma-0.1', to: 'S:kazma+1.7' },
+        shots: [['L:b3s5b_tug2-0.3', 'kristal', 2.6]], eyes: [2380, 560, 'L:b3s5b_tug3+0.5', 'E'] },
+  11: { set: 'arena', ayaz: true, cast: { alya: { x: 600, face: 1 }, karan: { x: 740, face: 1 }, deha: { x: 880, face: 1 }, ege: { x: 1020, face: 1 }, ediz: { x: 1160, face: 1 }, ayla: { x: 1520, face: 1 },
          tug: { x: 1880, face: -1 }, mira: { x: 2020, face: -1 }, pars: { x: 2160, face: -1 }, baran: { x: 2300, face: -1 }, liva: { x: 2440, face: -1 } },
        bz: { kangalas: { x: 690, face: 1 }, kivrim: { x: 2110, face: -1 }, bacali: { x: 2370, face: -1 }, lalen: { x: 2540, face: -1, alt: [[0, 60]] } }, crowd: true, eyes: [2900, 480, 'L:b3s06_baran1', 'L:b3s06_alya3'] },
-  7: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 380, face: 1 }, ege: { x: 560, face: 1 }, karan: { x: 740, face: 1 }, pars: { x: 2280, face: -1 }, baran: { x: 2440, face: -1 } },
+  12: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 380, face: 1 }, ege: { x: 560, face: 1 }, karan: { x: 740, face: 1 }, pars: { x: 2280, face: -1 }, baran: { x: 2440, face: -1 } },
        bz: { damlu: { x: 900, face: 1 }, kangalas: { kf: [[0, 1110], ['Y:kangalas:guc+0.35', 1110], ['Y:kangalas:guc+1.15', 1800], ['L:b3s07_ayla5-0.6', 1800], ['L:b3s07_ayla5+0.6', 1240]], face: 1, lock: true },
          kivrim: { kf: [[0, 1960], ['Y:kangalas:guc+1.0', 1960], ['Y:kangalas:guc+1.5', 2180]], face: -1, lock: true }, bacali: { kf: [[0, 2120], ['Y:kangalas:guc+1.05', 2120], ['Y:kangalas:guc+1.55', 2330]], face: -1, lock: true } },
        tg: { kivrim: 'wall', damlu: 'lava', kangalas: 'kivrim' }, wall: { x: 1460, end: 'Y:kangalas:guc+0.85' }, hurt: [['kivrim', 'Y:kangalas:guc+0.95', 1.6], ['bacali', 'Y:kangalas:guc+1.0', 1.6]],
        crowd: true, eyes: [2820, 470, 'L:b3s07_baran2', 'L:b3s07_ayla5'] },
-  8: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 440, face: 1 }, alya: { x: 620, face: 1 }, mira: { x: 2300, face: -1 } },
+  13: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 440, face: 1 }, alya: { x: 620, face: 1 }, mira: { x: 2300, face: -1 } },
        bz: { cakir: { kf: [[0, 820], ['Y:leyla:guc+0.2', 820], ['Y:leyla:guc+1.3', 640], ['Y:cakir:guc', 640], ['Y:cakir:guc+0.7', 1840], ['Y:cakir:guc+1.5', 1480], ['Y:leyla:guc#1+0.2', 1480], ['Y:leyla:guc#1+1.3', 840]], face: 1, lock: true,
            alt: [[0, 0], ['Y:leyla:guc-0.7', 0], ['Y:leyla:guc+0.1', 260], ['Y:cakir:guc+0.7', 330], ['Y:leyla:guc#1+0.4', 300], ['Y:leyla:guc#1+1.4', 0]] },
          leyla: { x: 1990, face: -1, lock: true, alt: [[0, 0], ['Y:leyla:guc-0.7', 0], ['Y:leyla:guc+0.1', 340]] } },
        tg: { leyla: 'cakir', cakir: 'leyla' }, hurt: [['leyla', 'Y:cakir:guc+0.7', 1.1], ['cakir', 'Y:leyla:guc#1+0.5', 1.6]], crowd: true, eyes: [2850, 500, 'L:b3s08_deha5', 'L:b3s08_ayla6'] },
-  9: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 420, face: 1 }, ediz: { x: 700, face: 1 }, tug: { x: 2290, face: -1 } },
-       bz: { kozi: { x: 1080, face: 1, lock: true }, bozkul: { kf: [[0, 1880], ['Y:kozi:guc+1.0', 1880], ['Y:kozi:guc+2.0', 2140]], face: -1, lock: true } },
-       tg: { bozkul: 'kozi', kozi: 'bozkul' }, ice: { from: 'bozkul', melt: 'Y:kozi:guc+0.4' }, slip: 'bozkul', hurt: [['bozkul', 'Y:kozi:guc+1.0', 1.8]], crowd: true,
+  // 14 — 3. düello (+ekler): iki Kırağı Ulumu'ndan Topaç Kaçışı ile sıyrılır; üçüncüde zemin donar; Kıvılcım Dansı + dönüş
+  14: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 420, face: 1 }, ediz: { x: 700, face: 1 }, tug: { x: 2290, face: -1 } },
+       bz: { kozi: { kf: [[0, 1080], ['S:donme', 1080], ['S:donme+0.55', 900], ['S:donme#1', 900], ['S:donme#1+0.55', 1080]], face: 1, lock: true }, bozkul: { kf: [[0, 1880], ['Y:kozi:guc+1.0', 1880], ['Y:kozi:guc+2.0', 2140]], face: -1, lock: true } },
+       tg: { bozkul: 'kozi', kozi: 'bozkul' }, ice: { from: 'bozkul', n: 2, melt: 'Y:kozi:guc+0.4' }, slip: 'bozkul', hurt: [['bozkul', 'Y:kozi:guc+1.0', 1.8]], crowd: true,
        eyes: [2780, 460, 'L:b3s09_tug6-0.4', 'L:b3s09_deha6'] },
-  10: { set: 'arena_aksam', ayaz: true, cast: { karan: { x: 640, face: 1 }, alya: { x: 790, face: 1 }, deha: { x: 930, face: 1 }, ege: { x: 1080, face: 1 }, ediz: { x: 1240, face: 1 },
-          tug: { kf: [[0, 1490], ['L:b3s10_tug7+1.0', 1490], ['L:b3s10_golge1+0.5', 2950]], face: -1 } },
-        bz: { kozi: { x: 1370, face: -1 }, bozkul: { kf: [[0, 1640], ['L:b3s10_tug7+1.1', 1640], ['L:b3s10_golge1+0.6', 3100]], face: -1 } },
+  15: { set: 'arena_aksam', ayaz: true, cast: { karan: { x: 640, face: 1 }, alya: { x: 790, face: 1 }, deha: { x: 930, face: 1 }, ege: { x: 1080, face: 1 }, ediz: { x: 1240, face: 1 },
+          tug: { kf: [[0, 1490], ['L:b3s10e_ediz1+0.4', 1490], ['L:b3s10_golge1+0.5', 2950]], face: -1 } },
+        bz: { kozi: { x: 1370, face: -1 }, bozkul: { kf: [[0, 1640], ['L:b3s10e_ediz1+0.5', 1640], ['L:b3s10_golge1+0.6', 3100]], face: -1 } },
         golge: { x: 2380, h: 440, from: 'L:b3s10_golge1-1.4' }, end: true },
 };
-
 let D = null; const SET = {};
 export function init(data) {
   D = data;
@@ -73,14 +107,17 @@ export function init(data) {
       if (typeof v === 'number') return v; if (v === 'E') return sc.dur;
       let m = /^L:(\w+)([+-][\d.]+)?$/.exec(v); if (m) { const L0 = sc.L[m[1]]; if (!L0) { console.log('eksik replik', m[1]); return sc.dur * 0.5; } return L0.t + (m[2] ? +m[2] : 0); }
       m = /^Y:(\w+):(\w+)(?:#(\d))?([+-][\d.]+)?$/.exec(v); if (m) { const es = sc.ev.filter((e) => e.k === 'y' && e.who === m[1] && e.id === m[2]); const e = es[+(m[3] || 0)]; if (!e) { console.log('eksik olay', v); return sc.dur * 0.5; } return e.t + (m[4] ? +m[4] : 0); }
+      m = /^S:(\w+)(?:#(\d))?([+-][\d.]+)?$/.exec(v); if (m) { const es = sc.ev.filter((e) => e.k === 's' && e.id === m[1]); const e = es[+(m[2] || 0)]; if (!e) { console.log('eksik efekt', v); return sc.dur * 0.5; } return e.t + (m[3] ? +m[3] : 0); }
       console.log('zaman?', v); return 0;
     };
     sc.T = T; const prep = (o) => { if (!o) return; if (o.kf) o.k = o.kf.map(([a, b]) => [T(a), b]); if (o.alt) o.ak = o.alt.map(([a, b]) => [T(a), b]); if (o.from !== undefined) o.t0 = T(o.from); o.t1 = o.to !== undefined ? T(o.to) : 1e9; };
-    for (const k in (c.cast || {})) prep(c.cast[k]); for (const k in (c.bz || {})) prep(c.bz[k]); prep(c.hold); prep(c.golge);
+    for (const k in (c.cast || {})) prep(c.cast[k]); for (const k in (c.bz || {})) { prep(c.bz[k]); if (c.bz[k].fk) c.bz[k].fkT = c.bz[k].fk.map(([a, b]) => [T(a), b]); } prep(c.golge);
+    c.holds = c.holds || (c.hold ? [c.hold] : []); c.holds.forEach(prep); (c.kristal || []).forEach((k) => { prep(k); if (k.cover) k.tc = T(k.cover); }); prep(c.vision); prep(c.topac); prep(c.reach);
+    for (const key of ['dizzy', 'dim', 'shy']) if (c[key]) c[key + 'T'] = [T(c[key][0]), T(c[key][1])]; if (c.sleep) c.sleepT = T(c.sleep[0]);
     if (c.eyes) c.eyesT = [T(c.eyes[2]), T(c.eyes[3])];
     if (c.wall) { const e = sc.ev.find((x) => x.id === 'toprak_siper'); c.wall.t0 = e ? e.t : 1e9; c.wall.t1 = T(c.wall.end); }
     if (c.hurt) c.hurtT = c.hurt.map(([w, a, d]) => [w, T(a), d]);
-    if (c.ice) { const e = sc.ev.find((x) => x.k === 'y' && x.who === c.ice.from && x.id === 'guc'); c.ice.t0 = e ? e.t : 1e9; c.ice.tm = c.ice.melt ? T(c.ice.melt) : 1e9; }
+    if (c.ice) { c.ice.es = sc.ev.filter((x) => x.k === 'y' && x.who === c.ice.from && x.id === 'guc'); const e = c.ice.es[c.ice.n || 0]; c.ice.t0 = e ? e.t : 1e9; c.ice.tm = c.ice.melt ? T(c.ice.melt) : 1e9; }
     if (c.freeze) { const g = sc.ev.find((e) => e.id === c.freeze); c.freezeT = g ? g.t - 0.9 : 1e9; c.blackT = g ? g.t : 1e9; }
     sc.shots = planShots(sc);
   }
@@ -122,7 +159,7 @@ function planShots(sc) {
 function actorsAt(sc, t) {
   const c = sc.cfg, A = {};
   for (const who in (c.cast || {})) A[who] = { who, x: posAt(c.cast[who], t), v: velAt(c.cast[who], t), face: c.cast[who].face, alt: 0 };
-  for (const who in (c.bz || {})) { const o = c.bz[who]; A[who] = { who, x: posAt(o, t), v: velAt(o, t), face: o.face, alt: altAt(o, t), lock: o.lock }; }
+  for (const who in (c.bz || {})) { const o = c.bz[who]; let f = o.face; if (o.fkT) for (const [a, b] of o.fkT) if (t >= a) f = b; A[who] = { who, x: posAt(o, t), v: velAt(o, t), face: f, alt: altAt(o, t), lock: o.lock }; }
   for (const k in A) if (A[k].x < -700 || A[k].x > 3150) delete A[k];
   return A;
 }
@@ -144,7 +181,10 @@ function camAt(sc, t, A) {
     case 'hand': case 'enter': { const h = HEIGHT[cur.who] || 1, f = A[cur.who] ? A[cur.who].face : 1; cx = S(cur.who) + (cur.type === 'hand' ? f * 40 * h : 0); z = cur.type === 'hand' ? 3.6 * (1 + 0.08 * u) : 2.2; cy = cur.type === 'hand' ? FEET - 175 * h : FEET - 230; break; }
     case 'board': cx = c.board.x; z = 2.15 * (1 + 0.05 * u); cy = FEET - 285; break;
     case 'duel': { const a = A[cur.a]; if (!a) { cx = (mn + mx) / 2; z = 1; cy = FEET - 200; break; } const bx = TX(cur.b, a.x); const bAlt = A[cur.b] ? A[cur.b].alt : 0; cx = (a.x + bx) / 2; z = clamp(1450 / (Math.abs(a.x - bx) + 620), 0.9, 1.9) * (1 + 0.06 * u); cy = FEET - 210 - (a.alt + bAlt) * 0.5; rot = 0.02 * Math.sin(t * 2); break; }
-    case 'beast': { const a = A[cur.a] || Object.values(A)[0]; cx = a.x; z = 3.0 * (1 + 0.08 * u); cy = FEET - 110 - a.alt; rot = -0.03; break; }
+    case 'vision': cx = c.vision.x; z = 1.45 * (1 + 0.05 * u); cy = FEET - c.vision.h + 30; break;
+    case 'topac': cx = c.topac.x; z = 3.4 * (1 + 0.06 * u); cy = FEET - 80; break;
+    case 'kristal': { const k = (c.kristal || [])[0]; cx = k ? k.x + 40 : 1500; z = 2.6 * (1 + 0.05 * u); cy = FEET - 150; break; }
+    case 'beast': { const a = A[cur.a || cur.who] || Object.values(A)[0]; cx = a.x; z = 3.0 * (1 + 0.08 * u); cy = FEET - 110 - a.alt; rot = -0.03; break; }
     case 'wallcam': cx = c.wall.x - 100; z = 1.6 * (1 + 0.06 * u); cy = FEET - 200; break;
     case 'crowd': if (c.wideBz) { const bz = Object.values(A).filter((o) => c.bz && c.bz[o.who]); const bx = bz.length ? bz.map((o) => o.x) : [mn, mx]; cx = (Math.min(...bx) + Math.max(...bx)) / 2; z = 1.05 * (1 + 0.04 * u); cy = FEET - 300; break; }
       cx = (mn + mx) / 2; z = 0.75; cy = FEET - 420; break;
@@ -181,12 +221,13 @@ function kidPose(sc, a, t, tq, speakingL, lastSpeaker, A) {
     }
   } else if (tgt) { P.head.lx = 0.2; }
   // Tuğ: Ediz konuşurken gözünü kaçırır (iç çatışma ipucu)
-  if (who === 'tug' && sc.no >= 4 && speakingL && speakingL.who === 'ediz') { P.head.ly = 0.4; P.head.emo = 'sad'; face = -Math.sign((A.ediz ? A.ediz.x : 0) - a.x) || face; P.head.yaw = 0.2; }
+  if (who === 'tug' && sc.no >= 6 && speakingL && speakingL.who === 'ediz') { P.head.ly = 0.4; P.head.emo = 'sad'; face = -Math.sign((A.ediz ? A.ediz.x : 0) - a.x) || face; P.head.yaw = 0.2; }
   // turnuva kazanma: kolları havaya
-  const win = sc.ev.find((e) => e.id === 'zafer_zili' && t >= e.t && t < e.t + 2.2); const winners = { 7: ['karan', 'ege', 'deha'], 8: ['mira'], 9: ['ediz', 'deha'] }[sc.no] || [];
+  const win = sc.ev.find((e) => e.id === 'zafer_zili' && t >= e.t && t < e.t + 2.2); const winners = { 12: ['karan', 'ege', 'deha'], 13: ['mira'], 14: ['ediz', 'deha'] }[sc.no] || [];
   if (win && winners.includes(who) && !(speakingL && speakingL.who === who)) { const k = Math.sin(tq * 9) * 0.15; P.arm = [{ a: -2.6 + k, e: 0.2 }, { a: 2.6 - k, e: 0.2 }]; P.head.emo = 'neutral'; P.head.mouth = 'A'; P.bob -= Math.abs(Math.sin(tq * 7)) * 14; }
-  const h = sc.cfg.hold; if (h && who === h.who && t >= h.t0 && t < h.t1 && !moving) { P.arm[1] = { a: 1.05, e: 1.0, gem: h.g }; if (h.g === 'note') P.head.ly = 0.3; }
-  else if (h && who === h.who && t >= h.t0 && t < h.t1 && moving) P.arm[1] = { ...P.arm[1], gem: h.g };
+  const h = sc.cfg.holds.find((q) => who === q.who && t >= q.t0 && t < q.t1); if (h && !moving) { P.arm[1] = { a: 1.05, e: 1.0, gem: h.g }; if (h.g === 'note' || h.g === 'kristal') P.head.ly = 0.3; }
+  else if (h && moving) P.arm[1] = { ...P.arm[1], gem: h.g };
+  const rc = sc.cfg.reach; if (rc && who === rc.who && t >= rc.t0 && t < rc.t1 && !moving) { const k = Math.abs(Math.sin(tq * 7)); P.arm = [{ a: 0.35 + 0.15 * k, e: 0.2 }, { a: 0.5 - 0.2 * k, e: 0.15 }]; P.lean = 0.32; P.head.ly = 0.55; P.hip = [{ a: 0.25, k: 0.9 }, { a: -0.15, k: 0.7 }]; P.bob = 26; }
   return { P, face };
 }
 const trot = (ph, a = 0.5) => { const s = Math.sin(ph * TAU), c = Math.cos(ph * TAU); return { fa: s * a, fb: -Math.max(0, c) * 0.45 * a, ha: -s * a, hb: Math.max(0, -c) * 0.7 + 0.2, fa2: -s * a, fb2: -Math.max(0, -c) * 0.9 * a, ha2: s * a, hb2: Math.max(0, c) * 0.7 + 0.2 }; };
@@ -207,7 +248,15 @@ function beastPose(sc, a, t, tq) {
     if (m === 'heyecan') { y -= Math.abs(Math.sin(u * 5.5)) * 90 * (1 - u / 1.8); P.mouth = 0.7; P.flame = 1.4; }
     if (m === 'isim' || m === 'cagri') { P.mouth = 0.4 + 0.4 * Math.abs(Math.sin(tq * 9)); P.pitch = -0.1; P.tail = Math.sin(tq * 10) * 0.6; }
     if (frozenKozi(sc, t) && m !== 'guc') { P.crouch = 0.5; P.flame = 0.3; P.angry = 0.6; P.gait = trot(0, 0.02); P.tail = Math.sin(tq * 9) * 0.2; }
-    return { P, y, kind: 'kozi' };
+    const c = sc.cfg; let rot = 0;
+    const hk = hurtAt(sc, 'kozi', t); if (hk > 0) { P.crouch = Math.max(P.crouch || 0, 0.85 * hk); P.pitch = -0.22 * hk; P.flame = 0.15; P.lx = -0.6; P.mouth = 0.4 * hk; P.tail = -0.5; }
+    if (c.dimT && t >= c.dimT[0] && t < c.dimT[1]) { P.flame = Math.min(P.flame, 0.12); if (!moving) { P.crouch = Math.max(P.crouch || 0, 0.35); P.lx = -0.3; } }
+    if (c.shyT && t >= c.shyT[0] && t < c.shyT[1] && !moving) { P.crouch = 0.55; P.lx = -0.7; P.tail = -0.4 + Math.sin(tq * 3) * 0.1; P.flame = 0.35; P.hx = -6; }
+    if (c.dizzyT && t >= c.dizzyT[0] && t < c.dizzyT[1]) { P.crouch = 0.75; P.headTilt = Math.sin(tq * 6) * 0.3; P.mouth = 0.35; P.tail = Math.sin(tq * 8) * 0.5; P.blink = fract(tq * 0.8) > 0.5 ? 1 : 0; rot = Math.sin(tq * 5) * 0.14; }
+    const sp = sc.ev.find((e) => e.k === 's' && e.id === 'donme' && t >= e.t - 0.05 && t < e.t + 0.85); if (sp) { const u2 = t - sp.t; P.face = (Math.floor(u2 / 0.07) % 2 ? -1 : 1) * face; y -= Math.sin(sat(u2 / 0.8) * Math.PI) * 46; P.gait = gallop(tq * 3); P.flame = 1.4; P.tail = Math.sin(tq * 24) * 0.9; P.crouch = 0.2; }
+    const dg = c.digger === 'kozi' && sc.ev.find((e) => e.k === 's' && e.id === 'kazma' && t >= e.t && t < e.t + 1.7); if (dg && !moving) { P.crouch = 0.55; P.pitch = 0.22; P.gait = trot(tq * 4.5, 0.9); y += Math.abs(Math.sin(tq * 14)) * 6; P.tail = Math.sin(tq * 12) * 0.8; P.mouth = 0; }
+    if (c.sleep && t >= c.sleepT && c.sleep[1].includes('kozi') && !moving) { P.blink = 1; P.crouch = 0.95; P.flame = 0.28 + 0.06 * Math.sin(tq * 1.5); P.tail = -0.7; P.bob = Math.sin(tq * 1.2) * 2.5; P.mouth = 0; P.lx = 0; P.pitch = 0.08; }
+    return { P, y, kind: 'kozi', rot };
   }
   const P = { face, t: tq, blink: blinkAt(tq, a.who.length * 0.7) ? 1 : 0, mouth: 0, crouch: 0, atk: 0, hurt, fly: a.alt > 20 ? 1 : 0, lx: 0.3 };
   if (moving && a.alt < 20) { P.walk = tq * (Math.abs(a.v) > 300 ? 2.6 : 1.6); y -= Math.abs(Math.sin(P.walk * TAU)) * (Math.abs(a.v) > 300 ? 16 : 4); } else P.bob = Math.sin(tq * 2.4 + a.who.length) * 2;
@@ -217,6 +266,7 @@ function beastPose(sc, a, t, tq) {
   if (m === 'guc') { const ant = sat(u / 0.25), act = sat((u - 0.25) / 0.2), rec = sat((u - 1.2) / 0.4); P.crouch = 0.6 * ant * (1 - act); P.atk = Math.max(ant * 0.4, act) * (1 - rec); P.mouth = 0.9 * act * (1 - rec); }
   if (sc.cfg.slip === a.who) { const k = sc.ev.find((e) => e.id === 'kayma'); if (k && t > k.t - 0.1 && t < k.t + 1.6) { const q = sat((t - k.t + 0.1) / 0.5); P.tilt = -0.5 * Math.sin(q * Math.PI * 0.9); P.hurt = Math.max(P.hurt, 0.6); P.mouth = 0.6; } }
   if (hurt > 0) { P.mouth = Math.max(P.mouth, 0.5); P.crouch = Math.max(P.crouch, 0.3); }
+  if (sc.cfg.sleep && t >= sc.cfg.sleepT && sc.cfg.sleep[1].includes(a.who) && !moving) { P.blink = 1; P.crouch = 0.8; P.mouth = 0; P.bob = Math.sin(tq * 1.2) * 2; }
   return { P, y, kind: a.who };
 }
 // ---------------- ÇİZİM ----------------
@@ -230,12 +280,15 @@ function drawActor(ctx, sc, a, t, tq, cam, speakingL, lastSpeaker, A) {
     const { P, face } = kidPose(sc, a, t, tq, speakingL, lastSpeaker, A); P.face = face;
     ctx.save(); ctx.translate(sx, sy); const s = SC * cam.z * (HEIGHT[a.who] || 1); ctx.scale(s, s); HAND.ok = false; drawKid(ctx, P, look); ctx.restore();
     if (HAND.ok && P.arm[1] && P.arm[1].gem === 'note' && sc.no === 2) glowBands(ctx, HAND.x, HAND.y, 26 * HAND.s, '170,90,240', 0.55 + 0.25 * Math.sin(t * 5), 3);
+    if (HAND.ok && P.arm[1] && P.arm[1].gem === 'kristal') { ctx.save(); ctx.globalCompositeOperation = 'lighter'; glowBands(ctx, HAND.x, HAND.y, 40 * HAND.s, '120,200,255', 0.6 + 0.25 * Math.sin(t * 4), 4); ctx.restore(); sparkle(ctx, HAND.x, HAND.y, 46 * HAND.s, t); }
     return;
   }
-  const { P, y, kind } = beastPose(sc, a, t, tq); const s = SC * cam.z * (BSC[kind] || 1);
-  ctx.save(); ctx.translate(sx, sy + y * cam.z); if (P.tilt && kind !== 'kozi') ctx.rotate(P.tilt * P.face); ctx.scale(s, s);
+  const { P, y, kind, rot } = beastPose(sc, a, t, tq); const s = SC * cam.z * (BSC[kind] || 1);
+  ctx.save(); ctx.translate(sx, sy + y * cam.z); if (P.tilt && kind !== 'kozi') ctx.rotate(P.tilt * P.face); if (rot) ctx.rotate(rot); ctx.scale(s, s);
   if (kind === 'kozi') drawKozi(ctx, P); else if (kind === 'bacali') drawBacali(ctx, { face: P.face, t: tq, bob: P.bob || 0, hit: P.hurt, angry: P.atk > 0.2 ? 1 : 0, squash: P.crouch * 0.6 }); else drawYaratik(ctx, kind, P);
   ctx.restore();
+  // ağzında kristal (Közi)
+  if (kind === 'kozi') { const kr = (sc.cfg.kristal || []).find((k) => k.mode === 'kozi' && t >= k.t0 && t < k.t1); if (kr) { const cr = (P.crouch || 0); drawCrystal(ctx, sx + P.face * 174 * s, sy + y * cam.z + (-138 + cr * 26) * s, 26 * s, t, 1); } }
   // donmuş ayaklar (Közi)
   if (kind === 'kozi' && frozenKozi(sc, t)) { const k = sat((t - sc.cfg.ice.t0 - 0.8) / 0.3); ctx.save(); ctx.globalAlpha = 0.82 * k; part(ctx, [[sx - 120 * s, sy + 6 * cam.z], [sx - 110 * s, sy - 60 * s], [sx - 40 * s, sy - 92 * s], [sx + 50 * s, sy - 80 * s], [sx + 125 * s, sy - 50 * s], [sx + 120 * s, sy + 6 * cam.z]], { fill: '#c8f0ff', shade: '#8ad0f0', hi: '#f4feff', sd: [-1, -1], sw: 14 * s, hiw: 6 * s, lw: 2.6, line: '#5aa8d8' }); ctx.restore(); }
 }
@@ -298,19 +351,22 @@ function drawLightning(ctx, sc, t, cam, A) { // Çakır: Çakım Dalışı → z
   const a = 1 - sat((u - 0.8) / 0.6); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = a; taper(ctx, pts, 16 * cam.z, '#fff27a'); taper(ctx, pts, 6 * cam.z, '#ffffff'); ctx.restore();
   glowBands(ctx, ...toS(C.x, FEET - C.alt - 110, cam), 80 * cam.z, '255,240,120', a, 3);
   const hit = u - 0.7; if (hit > 0 && hit < 0.4 && A.leyla) { const [x, y] = toS(A.leyla.x, FEET - A.leyla.alt - 140, cam); ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = `rgba(255,250,200,${0.8 * (1 - hit / 0.4)})`; ell(ctx, x, y, 160 * cam.z, 160 * cam.z); ctx.fill(); ctx.restore(); radialLines(ctx, x, y, W, H, t, `rgba(255,250,200,${0.6 * (1 - hit / 0.4)})`, 40); } }
-function drawIce(ctx, sc, t, cam, A) { // Bozkul: Kırağı Ulumu → zeminde ilerleyen buz dikenleri + buz pisti; Kıvılcım Dansı ile erir (su)
-  const c = sc.cfg; if (!c.ice || t < c.ice.t0 || !A.bozkul) return; const u = t - c.ice.t0; const B = A.bozkul; const K = A.kozi; const tx = K ? K.x : B.x - 700; const melt = sat((t - c.ice.tm) / 1.2);
+function iceSpikes(ctx, x0, xe, p, u, cam) { for (let i = 0; i < 9; i++) { const q = i / 8; if (q > p) break; const x = lerp(x0, xe, q); const hh = (60 + (i % 3) * 30) * (1 - sat((u - 0.9 - q * 0.3) / 0.5)); if (hh <= 2) continue; const [sx, sy] = toS(x, FEET + 6, cam);
+    part(ctx, [[sx - 22 * cam.z, sy], [sx - 4 * cam.z, sy - hh * cam.z], [sx + 22 * cam.z, sy]], { fill: '#e2f8ff', shade: '#8ad0f0', sd: [-1, 0], sw: 6 * cam.z, lw: 2.2, line: '#4a90c0' }); } }
+function drawIce(ctx, sc, t, cam, A) { // Bozkul: Kırağı Ulumu → zeminde ilerleyen buz dikenleri + buz pisti; Kıvılcım Dansı ile erir (su). Kaçılan ulumalar yalnız diken dalgasıdır.
+  const c = sc.cfg; if (!c.ice || !A.bozkul) return; const B = A.bozkul, K = A.kozi; const o = c.bz && c.bz.kozi;
+  c.ice.es.forEach((e, idx) => { if (idx === (c.ice.n || 0)) return; const u = t - e.t; if (u < 0 || u > 1.6) return; const tx = o ? posAt(o, e.t) : B.x - 700; const p = ease.out(sat((u - 0.15) / 0.7)); const x0 = B.x - 80;
+    iceSpikes(ctx, x0, lerp(x0, tx - 220, p), p, u, cam); if (u < 0.8) { const [hx, hy] = toS(B.x - 120, FEET - 120, cam); for (let i = 0; i < 5; i++) ring(ctx, hx - i * 40 * cam.z, hy, (30 + i * 14) * cam.z, 5 * cam.z, '#c8f4ff', 1 - u / 0.8); } });
+  if (t < c.ice.t0) return; const u = t - c.ice.t0; const tx = K ? K.x : B.x - 700; const melt = sat((t - c.ice.tm) / 1.2); const fa = c.ice.fade ? 1 - sat((u - c.ice.fade) / 1.2) : 1; if (fa <= 0) return;
   const p = ease.out(sat((u - 0.15) / 0.7)); const x0 = B.x - 80, xe = lerp(x0, tx - 140, p);
-  // buz pisti (zemin)
-  const [ax, ay] = toS(Math.min(x0, xe), FEET + 6, cam), [bx] = toS(Math.max(x0, xe), FEET + 6, cam); ctx.save(); ctx.globalAlpha = 0.85; ctx.fillStyle = melt > 0 ? `rgb(${lerp(205, 110, melt) | 0},${lerp(240, 190, melt) | 0},255)` : '#cdf0ff'; ell(ctx, (ax + bx) / 2, ay, (bx - ax) / 2 + 40 * cam.z, 26 * cam.z); ctx.fill();
-  ctx.globalAlpha = 0.9 * (1 - melt * 0.6); ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 3 * cam.z; for (let i = 0; i < 6; i++) { const x = lerp(ax, bx, (i + 0.5) / 6); ctx.beginPath(); ctx.moveTo(x - 40 * cam.z, ay - 6 * cam.z); ctx.lineTo(x + 30 * cam.z, ay + 4 * cam.z); ctx.stroke(); } ctx.restore();
+  const [ax, ay] = toS(Math.min(x0, xe), FEET + 6, cam), [bx] = toS(Math.max(x0, xe), FEET + 6, cam); ctx.save(); ctx.globalAlpha = 0.85 * fa; ctx.fillStyle = melt > 0 ? `rgb(${lerp(205, 110, melt) | 0},${lerp(240, 190, melt) | 0},255)` : '#cdf0ff'; ell(ctx, (ax + bx) / 2, ay, (bx - ax) / 2 + 40 * cam.z, 26 * cam.z); ctx.fill();
+  ctx.globalAlpha = 0.9 * (1 - melt * 0.6) * fa; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 3 * cam.z; for (let i = 0; i < 6; i++) { const x = lerp(ax, bx, (i + 0.5) / 6); ctx.beginPath(); ctx.moveTo(x - 40 * cam.z, ay - 6 * cam.z); ctx.lineTo(x + 30 * cam.z, ay + 4 * cam.z); ctx.stroke(); } ctx.restore();
   if (melt > 0) for (let i = 0; i < 6; i++) { const q = fract(t * 0.6 + i / 6); ring(ctx, lerp(ax, bx, (i + 0.5) / 6), ay, (14 + q * 40) * cam.z, 2 * cam.z, 'rgba(230,250,255,.8)', (1 - q) * melt); }
-  // ilerleyen buz dikenleri dalgası
-  if (u < 1.6) for (let i = 0; i < 9; i++) { const q = i / 8; if (q > p) break; const x = lerp(x0, xe, q); const hh = (60 + (i % 3) * 30) * (1 - sat((u - 0.9 - q * 0.3) / 0.5)); if (hh <= 2) continue; const [sx, sy] = toS(x, FEET + 6, cam);
-    part(ctx, [[sx - 22 * cam.z, sy], [sx - 4 * cam.z, sy - hh * cam.z], [sx + 22 * cam.z, sy]], { fill: '#e2f8ff', shade: '#8ad0f0', sd: [-1, 0], sw: 6 * cam.z, lw: 2.2, line: '#4a90c0' }); }
+  if (u < 1.6) iceSpikes(ctx, x0, xe, p, u, cam);
   if (u < 0.8) { const [hx, hy] = toS(B.x - 120, FEET - 120, cam); for (let i = 0; i < 5; i++) ring(ctx, hx - i * 40 * cam.z, hy, (30 + i * 14) * cam.z, 5 * cam.z, '#c8f4ff', 1 - u / 0.8); }
 }
 function drawSparkDance(ctx, sc, t, cam, A) { // Közi: Kıvılcım Dansı → yere dönen kıvılcım halkası + zıplayan alevler
+  if (sc.cfg.kuyruk) return drawFlameTail(ctx, sc, t, cam, A);
   const e = sc.ev.find((x) => x.k === 'y' && x.who === 'kozi' && x.id === 'guc'); if (!e || !A.kozi) return; const u = t - e.t; if (u < 0 || u > 1.8) return; const K = A.kozi; const a = sat(u / 0.2) * sat((1.8 - u) / 0.5);
   for (let i = 0; i < 14; i++) { const ang = i / 14 * TAU + t * 5, r = (110 + 150 * sat(u / 0.6)) * cam.z; const [cx, cy] = toS(K.x, FEET, cam); const x = cx + Math.cos(ang) * r * 1.6, y = cy + Math.sin(ang) * r * 0.25; ctx.save(); ctx.globalAlpha = a; drawFlame(ctx, x, y, (110 + 30 * Math.sin(i * 1.7 + t * 9)) * cam.z, 34 * cam.z, Math.floor(t * 12) / 12, i, KOZI_ALEV); ctx.restore(); }
   sparks(ctx, ...toS(K.x, FEET - 40, cam), 30, sat(u / 1.2), 9, 380 * cam.z); glowBands(ctx, ...toS(K.x, FEET - 20, cam), 200 * cam.z, '255,150,50', 0.7 * a, 4); }
@@ -335,6 +391,65 @@ function drawGolge(ctx, sc, t, cam) { // tribünde sarı gözlü gölge izleyici
   ctx.save(); ctx.globalAlpha = a * 0.95; ctx.translate(x, y); const s = SC * cam.z * 0.8; ctx.scale(-s, s); drawKid(ctx, { byaw: 0.3, head: { yaw: 0.25, emo: 'angry', mouth: 'closed' }, arm: [{ a: 0.2, e: 1.4 }, { a: 0.1, e: 1.4 }], hip: [{ a: 0, k: 0 }, { a: 0, k: 0 }] }, SIL); ctx.restore();
   const h = SC * cam.z * 0.8; ctx.save(); ctx.globalCompositeOperation = 'lighter'; glowBands(ctx, x + 10 * h, y - 410 * h, 70 * h, '255,210,60', 0.45 * a * (0.8 + 0.2 * Math.sin(t * 3)), 3); ctx.restore();
 }
+// ---------------- BÖLÜM 3 UZUN SÜRÜM ETKİLERİ (kristal, Közlen hayali, topaç, ocak, dönüş, kazma, baş dönmesi, Alev Kuyruk) ----------------
+function sparkle(ctx, x, y, r, t, a = 1) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; for (let i = 0; i < 5; i++) { const q = fract(t * 0.7 + i * 0.21), ang = i * 2.4 + t; const px = x + Math.cos(ang) * r * (0.4 + q), py = y + Math.sin(ang) * r * (0.4 + q) - q * r * 0.5, k = (1 - q) * a, L = r * 0.22 * (1 - q * 0.5);
+  ctx.strokeStyle = `rgba(220,245,255,${k})`; ctx.lineWidth = Math.max(1, r * 0.04); ctx.beginPath(); ctx.moveTo(px - L, py); ctx.lineTo(px + L, py); ctx.moveTo(px, py - L); ctx.lineTo(px, py + L); ctx.stroke(); } ctx.restore(); }
+function drawCrystal(ctx, x, y, r, t, a = 1) { // Yıldız Tuzu: altıgen çift piramit, iç ışık + parıltı
+  ctx.save(); ctx.globalAlpha = a; ctx.globalCompositeOperation = 'lighter'; glowBands(ctx, x, y, r * 2.2, '120,200,255', 0.55 + 0.2 * Math.sin(t * 4), 4); ctx.restore();
+  ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.rotate(0.18 * Math.sin(t * 1.3));
+  const O = [[0, -r * 1.5], [r * 0.75, -r * 0.4], [r * 0.6, r * 0.7], [0, r * 1.15], [-r * 0.6, r * 0.7], [-r * 0.75, -r * 0.4]];
+  part(ctx, O, { fill: '#86d0ff', shade: '#2a5ab8', hi: '#f0fbff', sd: [-1, -0.6], sw: r * 0.5, hiw: r * 0.2, lw: Math.max(1.6, r * 0.09), line: '#123a78' });
+  ctx.strokeStyle = 'rgba(240,252,255,.75)'; ctx.lineWidth = Math.max(1, r * 0.05); ctx.beginPath(); ctx.moveTo(0, -r * 1.5); ctx.lineTo(0, r * 1.15); ctx.moveTo(-r * 0.75, -r * 0.4); ctx.lineTo(r * 0.6, r * 0.7); ctx.stroke(); ctx.restore(); sparkle(ctx, x, y, r * 1.8, t, a); }
+function drawKristalWorld(ctx, sc, t, cam) { // yere gömülü kristal: topraktan sızan ışık; örtülünce söner
+  for (const k of (sc.cfg.kristal || [])) { if (k.mode !== 'ground' || t < k.t0 || t >= k.t1) continue; const sink = sat((t - k.t0) / 0.8); const cov = k.tc ? sat((t - k.tc - 0.3) / 1.3) : 0; const [x, y] = toS(k.x, FEET + 4, cam); const a = (1 - cov * 0.88);
+    ctx.save(); ctx.fillStyle = '#5a4030'; ell(ctx, x, y, 46 * cam.z, 12 * cam.z); ctx.fill(); ctx.restore();
+    if (sink < 1) drawCrystal(ctx, x, y - (1 - sink) * 40 * cam.z, 16 * cam.z, t, 1);
+    ctx.save(); ctx.globalCompositeOperation = 'lighter'; const g = ctx.createLinearGradient(x, y, x, y - 260 * cam.z); g.addColorStop(0, `rgba(130,210,255,${0.55 * a})`); g.addColorStop(1, 'rgba(130,210,255,0)'); ctx.fillStyle = g;
+    ctx.beginPath(); ctx.moveTo(x - 26 * cam.z, y); ctx.lineTo(x - 60 * cam.z, y - 260 * cam.z); ctx.lineTo(x + 60 * cam.z, y - 260 * cam.z); ctx.lineTo(x + 26 * cam.z, y); ctx.fill(); glowBands(ctx, x, y - 6 * cam.z, 60 * cam.z, '120,200,255', 0.7 * a * (0.8 + 0.2 * Math.sin(t * 3)), 3); ctx.restore(); if (a > 0.3) sparkle(ctx, x, y - 40 * cam.z, 50 * cam.z, t, a); } }
+let VIS = null;
+function drawVision(ctx, sc, t, cam) { // Közlen'in ışıktan silueti (hayal): büyük, alev yeleli, iki kuyruklu; beyaz-mavi-turuncu ışık
+  const v = sc.cfg.vision; if (!v || t < v.t0 || t > v.t1) return; const a = sat((t - v.t0) / 0.6) * sat((v.t1 - t) / 0.6); if (a <= 0) return;
+  if (!VIS) { VIS = document.createElement('canvas'); VIS.width = 900; VIS.height = 620; } const g = VIS.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 900, 620); g.globalCompositeOperation = 'source-over';
+  const tq = Math.floor(t * 12) / 12; g.save(); g.translate(470, 560); g.scale(1.45, 1.45); drawKozi(g, { face: 1, t: tq, flame: 2.2, mouth: 0.25, gait: trot(0, 0.05), tail: Math.sin(tq * 3) * 0.4, pitch: -0.05 }); g.restore();
+  g.save(); g.translate(470, 560); g.scale(1.45, 1.45); g.translate(-80, -112); g.rotate(-0.55); drawFlame(g, -150, -40, 120, 34, tq, 3, KOZI_ALEV); g.restore();
+  for (let i = 0; i < 5; i++) drawFlame(g, 330 + i * 46, 300 - Math.sin(i * 0.8) * 30, 110 + 20 * Math.sin(tq * 6 + i), 30, tq, i + 7, KOZI_ALEV);
+  g.globalCompositeOperation = 'source-in'; const gr = g.createLinearGradient(0, 60, 0, 600); gr.addColorStop(0, '#ffffff'); gr.addColorStop(0.45, '#bfe8ff'); gr.addColorStop(1, '#ffb070'); g.fillStyle = gr; g.fillRect(0, 0, 900, 620);
+  const [x, y] = toS(v.x, FEET - v.h, cam); const s = cam.z * 0.62; ctx.save(); ctx.globalCompositeOperation = 'lighter'; glowBands(ctx, x, y, 330 * s, '140,200,255', 0.55 * a, 5); ctx.globalAlpha = 0.85 * a * (0.9 + 0.1 * Math.sin(t * 5)); ctx.drawImage(VIS, x - 470 * s, y - 330 * s, 900 * s, 620 * s); ctx.restore(); sparkle(ctx, x, y, 300 * s, t, a); }
+function drawTopac(ctx, sc, t, cam) { // dönen topaç: üst disk + koni, dönen çizgiler, zeminde iz halkası, hafif yalpalama
+  const tp = sc.cfg.topac; if (!tp || t < tp.t0 || t >= tp.t1) return; const [x, y] = toS(tp.x, FEET + 4, cam); const s = cam.z; const wob = 0.07 * Math.sin(t * 2.6);
+  ctx.save(); ctx.strokeStyle = 'rgba(90,60,40,.35)'; ctx.lineWidth = 2 * s; ell(ctx, x, y + 2 * s, 34 * s, 8 * s); ctx.stroke(); ctx.restore();
+  ctx.save(); ctx.translate(x, y); ctx.rotate(wob); part(ctx, [[-28 * s, -34 * s], [28 * s, -34 * s], [6 * s, -2 * s], [0, 2 * s], [-6 * s, -2 * s]], { fill: '#d85a3a', shade: '#9a3020', hi: '#ff9a6a', sd: [-1, 0], sw: 8 * s, hiw: 3 * s, lw: 2.4 });
+  ctx.save(); ctx.beginPath(); ctx.moveTo(-28 * s, -34 * s); ctx.lineTo(28 * s, -34 * s); ctx.lineTo(0, 0); ctx.closePath(); ctx.clip(); for (let k = 0; k < 4; k++) { const ph = fract(t * 6 + k / 4); const xx = lerp(-34, 34, ph) * s; ctx.fillStyle = k % 2 ? 'rgba(255,220,90,.9)' : 'rgba(60,120,220,.85)'; ctx.fillRect(xx - 4 * s, -36 * s, 8 * s, 40 * s); } ctx.restore();
+  ctx.fillStyle = '#f4d8a8'; ell(ctx, 0, -34 * s, 28 * s, 8 * s); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 2.2; ctx.stroke(); ctx.fillStyle = '#7a4a2a'; ell(ctx, 0, -38 * s, 5 * s, 4 * s); ctx.fill(); ctx.restore();
+  for (let i = 0; i < 3; i++) { ctx.save(); ctx.globalAlpha = 0.45; ctx.strokeStyle = '#fff'; ctx.lineWidth = 2.5 * s; ctx.beginPath(); ctx.ellipse(x, y - 18 * s, (40 + i * 10) * s, (12 + i * 3) * s, 0, t * 9 + i * 2, t * 9 + i * 2 + 1.2); ctx.stroke(); ctx.restore(); } }
+function drawOcak(ctx, sc, t, cam) { // ocak: taş halka + alevler (köz modunda küçük)
+  const o = sc.cfg.ocak; if (!o) return; const [x, y] = toS(o.x, FEET + 10, cam); const s = cam.z; const tq = Math.floor(t * 12) / 12;
+  for (let i = 0; i < 9; i++) { const ang = i / 9 * TAU; const px = x + Math.cos(ang) * 70 * s, py = y + Math.sin(ang) * 16 * s; if (Math.sin(ang) < 0) continue; } 
+  for (let i = 0; i < 9; i++) { const ang = i / 9 * TAU + 0.2; if (Math.sin(ang) > 0) continue; part(ctx, [[x + Math.cos(ang) * 70 * s - 16 * s, y + Math.sin(ang) * 16 * s], [x + Math.cos(ang) * 70 * s, y + Math.sin(ang) * 16 * s - 18 * s], [x + Math.cos(ang) * 70 * s + 16 * s, y + Math.sin(ang) * 16 * s]], { fill: '#8a8290', shade: '#5a5260', sd: [-1, -1], sw: 6 * s, lw: 2.2 }); }
+  ctx.fillStyle = '#2a1a14'; ell(ctx, x, y, 60 * s, 13 * s); ctx.fill(); ctx.fillStyle = '#ff7a2a'; for (let i = 0; i < 6; i++) { ell(ctx, x - 40 * s + i * 16 * s, y - 2 * s, 9 * s, 4 * s); ctx.fill(); }
+  const n = o.ember ? 2 : 4, hh = o.ember ? 40 : 120; for (let i = 0; i < n; i++) drawFlame(ctx, x - 30 * s + i * (60 / Math.max(1, n - 1)) * s, y - 4 * s, (hh + 26 * Math.sin(tq * 7 + i * 2)) * s, (o.ember ? 14 : 26) * s, tq, i, KOZI_ALEV);
+  for (let i = 0; i < 9; i++) { ctx.save(); ctx.translate(...toS(o.x + Math.sin(i * 3.7) * 40, FEET - 10 - fract(t * 0.5 + i / 9) * 260, cam)); ctx.fillStyle = `rgba(255,190,90,${0.9 * (1 - fract(t * 0.5 + i / 9))})`; ell(ctx, 0, 0, 3 * s, 3 * s); ctx.fill(); ctx.restore(); }
+  for (let i = 0; i < 9; i++) { const ang = i / 9 * TAU + 0.2; if (Math.sin(ang) <= 0) continue; part(ctx, [[x + Math.cos(ang) * 70 * s - 16 * s, y + Math.sin(ang) * 16 * s + 4 * s], [x + Math.cos(ang) * 70 * s, y + Math.sin(ang) * 16 * s - 16 * s], [x + Math.cos(ang) * 70 * s + 16 * s, y + Math.sin(ang) * 16 * s + 4 * s]], { fill: '#9a92a0', shade: '#5a5260', sd: [-1, -1], sw: 6 * s, lw: 2.2 }); } }
+function drawOcakLight(ctx, sc, t, cam) { const o = sc.cfg.ocak; if (!o) return; const [x, y] = toS(o.x, FEET - 60, cam); const R = (o.ember ? 380 : 620) * cam.z * (1 + 0.04 * Math.sin(t * 11) + 0.03 * Math.sin(t * 17));
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; const g = ctx.createRadialGradient(x, y, 10, x, y, R); g.addColorStop(0, `rgba(255,150,60,${o.ember ? 0.22 : 0.34})`); g.addColorStop(0.5, `rgba(255,110,40,${o.ember ? 0.08 : 0.13})`); g.addColorStop(1, 'rgba(255,100,40,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+function drawSpinFX(ctx, sc, t, cam, A) { // Topaç Kaçışı: Közi'nin etrafında dönen hava halkaları + toz
+  if (!A.kozi) return; for (const e of sc.ev.filter((x) => x.k === 's' && x.id === 'donme')) { const u = t - e.t; if (u < 0 || u > 1.0) continue; const K = A.kozi; const [x, y] = toS(K.x, FEET - 60, cam); const a = sat(u / 0.1) * sat((1.0 - u) / 0.3);
+    for (let i = 0; i < 4; i++) { ctx.save(); ctx.globalAlpha = 0.75 * a; ctx.strokeStyle = i % 2 ? '#ffe2a8' : '#ffffff'; ctx.lineWidth = (7 - i) * cam.z; ctx.beginPath(); ctx.ellipse(x, y - i * 22 * cam.z, (110 + i * 14) * cam.z, (30 + i * 4) * cam.z, 0, u * 22 + i * 1.5, u * 22 + i * 1.5 + 2.2); ctx.stroke(); ctx.restore(); }
+    for (let i = 0; i < 8; i++) { const q = sat(u / 0.9); const [dx, dy] = toS(K.x + Math.cos(i * 0.8) * (60 + q * 120), FEET - q * 30 * (i % 3), cam); ctx.fillStyle = `rgba(220,200,170,${0.55 * (1 - q)})`; ell(ctx, dx, dy, (16 + q * 26) * cam.z, (10 + q * 12) * cam.z); ctx.fill(); } } }
+function drawDig(ctx, sc, t, cam, A) { // kazma: geriye sıçrayan toprak topakları
+  for (const e of sc.ev.filter((x) => x.k === 's' && x.id === 'kazma')) { const u = t - e.t; if (u < 0 || u > 1.9) continue; let x0, dir;
+    if (sc.cfg.digger === 'kozi' && A.kozi) { x0 = A.kozi.x + A.kozi.face * 60; dir = -A.kozi.face; } else { const k = (sc.cfg.kristal || [])[0]; if (!k) continue; x0 = k.x; dir = 1; }
+    for (let i = 0; i < 14; i++) { const q = fract(u * 1.6 + i / 14); if (u + 0.3 > 1.9 && q > 0.6) continue; const xx = x0 + dir * q * (80 + (i % 4) * 30), yy = FEET - Math.sin(q * Math.PI) * (70 + (i % 3) * 30); const [px, py] = toS(xx, yy, cam);
+      ctx.fillStyle = i % 2 ? '#6a4a30' : '#8a6a48'; ell(ctx, px, py, (7 + (i % 3) * 3) * cam.z, (6 + (i % 2) * 2) * cam.z); ctx.fill(); } } }
+function drawDizzy(ctx, sc, t, cam, A) { const c = sc.cfg; if (!c.dizzyT || t < c.dizzyT[0] || t >= c.dizzyT[1] || !A.kozi) return; const K = A.kozi; const [x, y] = toS(K.x + K.face * 50, FEET - 175, cam); const a = sat((t - c.dizzyT[0]) / 0.2) * sat((c.dizzyT[1] - t) / 0.3);
+  for (let i = 0; i < 4; i++) { const ang = t * 6 + i / 4 * TAU; const px = x + Math.cos(ang) * 70 * cam.z, py = y + Math.sin(ang) * 18 * cam.z; ctx.save(); ctx.globalAlpha = a; ctx.translate(px, py); ctx.rotate(t * 4 + i); ctx.fillStyle = '#ffe24a'; ctx.strokeStyle = INK; ctx.lineWidth = 2;
+    ctx.beginPath(); for (let k = 0; k < 10; k++) { const r = (k % 2 ? 6 : 14) * cam.z, q = k / 10 * TAU - Math.PI / 2; ctx.lineTo(Math.cos(q) * r, Math.sin(q) * r); } ctx.closePath(); ctx.fill(); ctx.stroke(); ctx.restore(); } }
+function drawFlameTail(ctx, sc, t, cam, A) { // Alev Kuyruk: Közi'den Bozkul'a alev akışı; buz zırhında sönüp buhara döner
+  const e = sc.ev.find((x) => x.k === 'y' && x.who === 'kozi' && x.id === 'guc'); if (!e || !A.kozi || !A.bozkul) return; const u = t - e.t; if (u < 0.15 || u > 1.9) return; const K = A.kozi, B = A.bozkul, tq = Math.floor(t * 12) / 12;
+  const p = sat((u - 0.15) / 0.5), fade = 1 - sat((u - 1.0) / 0.5);
+  for (let i = 0; i < 12; i++) { const q = i / 11 * p; const x = lerp(K.x + 90, B.x - 110, q); const [sx, sy] = toS(x, FEET - 90 - Math.sin(q * Math.PI) * 60, cam); ctx.save(); ctx.globalAlpha = fade * (0.5 + 0.5 * q); drawFlame(ctx, sx, sy + 30 * cam.z, (70 + 20 * Math.sin(i + t * 9)) * cam.z, 26 * cam.z, tq, i, KOZI_ALEV); ctx.restore(); }
+  if (u > 0.6) { const k = sat((u - 0.6) / 1.2); for (let i = 0; i < 8; i++) { const [sx, sy] = toS(B.x - 110 + Math.sin(i * 2.1) * 40, FEET - 110 - k * 160 - i * 12, cam); ctx.fillStyle = `rgba(240,248,255,${0.6 * (1 - k)})`; ell(ctx, sx, sy, (40 + k * 60) * cam.z, (28 + k * 30) * cam.z); ctx.fill(); }
+    const [hx, hy] = toS(B.x - 60, FEET - 110, cam); ring(ctx, hx, hy, (60 + k * 80) * cam.z, 6 * cam.z, '#c8f4ff', 1 - k); } }
 // ---------------- KAPANIŞ KARTLARI (karakter CTA → yorum sorusu → tanıtım → yayın günü) ----------------
 function banner(ctx, y, h, a, txt, sub, col = 'rgba(14,10,40,.78)') { if (a <= 0) return; ctx.save(); ctx.globalAlpha = a; ctx.fillStyle = col; ctx.fillRect(0, y, W, h); ctx.fillStyle = '#ffd23a'; ctx.fillRect(0, y, W, 6); ctx.restore(); titleText(ctx, txt, y + h * (sub ? 0.5 : 0.66), 54, a, true); if (sub) titleText(ctx, sub, y + h * 0.84, 38, a, true, '#ffd98a'); }
 function endCard(ctx, sc, t) {
@@ -359,16 +474,16 @@ export function drawFrame(ctx, T) {
   const shk = sc.ev.find((e) => (e.id === 'patlama' || e.id === 'darbe' || e.id === 'toprak_siper' || e.id === 'buz_catlama' || (e.k === 'y' && e.who === 'kangalas' && e.id === 'guc')) && t >= e.t && t < e.t + 0.5); if (shk) { const k = 1 - (t - shk.t) / 0.5; ctx.translate(Math.sin(t * 97) * 12 * k, Math.cos(t * 83) * 8 * k); }
   const camX = cam.cx - 960, camY = cam.cy - 780 + 240 / cam.z; setInk(clamp(2.4 / cam.z, 0.42, 1)); bgDOF(ctx, (g) => S.draw(g, camX + XOFF, camY, cam.z, t), cam.z);
   if (c.eyes && t >= c.eyesT[0] && t < c.eyesT[1]) { const [x, y] = toS(c.eyes[0], FEET - c.eyes[1], cam); drawEyes(ctx, x, y, 0.55 * cam.z, 0.9, t); }
-  drawGolge(ctx, sc, t, cam); drawBoard(ctx, sc, t, cam);
+  drawGolge(ctx, sc, t, cam); drawBoard(ctx, sc, t, cam); drawOcak(ctx, sc, t, cam); drawKristalWorld(ctx, sc, t, cam); drawTopac(ctx, sc, t, cam);
   drawIce(ctx, sc, t, cam, A); drawLava(ctx, sc, t, cam, A);
   const spk = sc.lines.find((l) => t >= l.t && t <= l.t + l.dur); const prev = sc.lines.filter((l) => l.t + l.dur < t).pop(); const lastSpeaker = prev ? prev.who : null;
   const order = Object.values(A).sort((a, b) => (BEASTS.has(a.who) ? 1 : 0) + (a.alt > 0 ? 1 : 0) - (BEASTS.has(b.who) ? 1 : 0) - (b.alt > 0 ? 1 : 0));
   for (const a of order) drawActor(ctx, sc, a, t, tq, cam, spk, lastSpeaker, A);
-  drawWall(ctx, sc, t, cam); drawWater(ctx, sc, t, cam, A); drawBark(ctx, sc, t, cam, A); drawWind(ctx, sc, t, cam, A); drawLightning(ctx, sc, t, cam, A); drawSparkDance(ctx, sc, t, cam, A); drawSteam(ctx, sc, t, cam);
+  drawWall(ctx, sc, t, cam); drawWater(ctx, sc, t, cam, A); drawBark(ctx, sc, t, cam, A); drawWind(ctx, sc, t, cam, A); drawLightning(ctx, sc, t, cam, A); drawSparkDance(ctx, sc, t, cam, A); drawSteam(ctx, sc, t, cam); drawSpinFX(ctx, sc, t, cam, A); drawDig(ctx, sc, t, cam, A); drawDizzy(ctx, sc, t, cam, A); drawOcakLight(ctx, sc, t, cam); drawVision(ctx, sc, t, cam);
   ctx.restore();
   S.drawFore(ctx, camX + XOFF, camY, cam.z);
   if (S.tint) { ctx.save(); ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = S.tint; ctx.fillRect(0, 0, W, H); ctx.restore(); }
-  postFX(ctx, { night: /aksam/.test(c.set) }); setInk(1);
+  postFX(ctx, { night: /aksam|gece/.test(c.set) }); setInk(1);
   drawConfetti(ctx, sc, t);
   // donma karesi + "Bir gün önce..."
   if (c.freeze && tr >= c.freezeT) { const u = tr - c.freezeT; ctx.save(); ctx.globalCompositeOperation = 'saturation'; ctx.fillStyle = `rgba(128,128,128,${sat(u / 0.15) * 0.85})`; ctx.fillRect(0, 0, W, H); ctx.restore(); if (u < 0.18) { ctx.fillStyle = `rgba(255,255,255,${0.8 * (1 - u / 0.18)})`; ctx.fillRect(0, 0, W, H); }

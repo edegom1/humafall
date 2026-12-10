@@ -186,6 +186,32 @@ def kagit(r=RNG(70)):  # kâğıt hışırtısı (mor not / kayıt formu)
     L = 0.5; n = int(L * SR); x = signal.lfilter(*signal.butter(2, [1500 / (SR / 2), 7000 / (SR / 2)], "band"), r.standard_normal(n))
     return x * (0.4 + 0.6 * np.abs(np.sin(2 * np.pi * 9 * np.arange(n) / SR))) * curve_env(n, [(0, 0), (0.1, 1), (0.8, 0.6), (1, 0)])
 EFEKTLER.update({"kalabalik": kalabalik, "tezahurat": tezahurat, "lav": lav, "toprak_siper": toprak_siper, "buhar": buhar, "buz_catlama": buz_catlama, "kayma": kayma, "duduk": duduk, "gong": gong, "kagit": kagit})
+# ======================= BÖLÜM 3 uzun sürüm: topaç / kristal / kazma =======================
+def topac(r=RNG(71)):  # dönen topaç: vınlama (titreşimli uğultu) + zemin sürtünmesi; döngüye uygun
+    L = 4.0; n = int(L * SR); t = np.arange(n) / SR; f = 210 + 6 * np.sin(2 * np.pi * 0.7 * t)
+    hum = np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.55 + 0.45 * np.sin(2 * np.pi * 23 * t) ** 2) + 0.35 * np.sin(2 * np.pi * np.cumsum(2 * f) / SR)
+    scr = signal.lfilter(*signal.butter(2, [1800 / (SR / 2), 5200 / (SR / 2)], "band"), r.standard_normal(n)) * 0.18
+    return _dongu(hum * 0.5 + scr, 0.4)
+def donme(r=RNG(72)):  # Topaç Kaçışı: hızlı dönme 'vuuş-vuuş' (iki tur) + toz
+    L = 0.9; n = int(L * SR); t = np.arange(n) / SR; w = sweep_noise(L, 700, 2400, 0.6, 2.0, r) * (0.45 + 0.55 * np.abs(np.sin(2 * np.pi * 3.2 * t)))
+    return w * curve_env(n, [(0, 0), (0.1, 1), (0.7, 0.8), (1, 0)])
+def kristal(r=RNG(73)):  # Yıldız Tuzu parıltısı: yüksek çan tınıları (arpej) + ışıltı
+    L = 2.2; n = int(L * SR); t = np.arange(n) / SR; y = np.zeros(n)
+    for k, f in enumerate((1568, 1976, 2349, 2637, 3136, 2349)):
+        i = int(k * 0.16 * SR); m = n - i; tt = np.arange(m) / SR; y[i:] += (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * f * 2.76 * tt)) * np.exp(-tt * 3.2) * 0.22
+    sh = signal.lfilter(*signal.butter(2, 6000 / (SR / 2), "high"), r.standard_normal(n)) * (0.5 + 0.5 * np.sin(2 * np.pi * 11 * t)) * 0.05
+    return reverb(y + sh, 1.4, 0.35)
+def kazma(r=RNG(74)):  # pati ile toprak kazma: kısa kum/toprak sürtmeleri + düşen topak
+    L = 1.6; n = int(L * SR); y = np.zeros(n)
+    for k in range(7):
+        i = int((0.05 + k * 0.2 + r.uniform(-0.03, 0.03)) * SR); m = int(0.12 * SR)
+        y[i:i + m] += signal.lfilter(*signal.butter(2, [500 / (SR / 2), 3500 / (SR / 2)], "band"), r.standard_normal(m)) * np.sin(np.pi * np.linspace(0, 1, m)) * r.uniform(0.5, 1.0)
+    return y + lp(r.standard_normal(n), 250) * curve_env(n, [(0, 0), (0.5, 0.3), (1, 0)]) * 0.6
+def bas_donmesi(r=RNG(75)):  # komik baş dönmesi: dönen kuş cıvıltısı (vibratolu ıslık) + 'boing'
+    L = 1.5; n = int(L * SR); t = np.arange(n) / SR; f = 2200 + 500 * np.sin(2 * np.pi * 6 * t) + 300 * np.sin(2 * np.pi * 1.3 * t)
+    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.5 + 0.5 * np.sin(2 * np.pi * 5 * t) ** 2) * curve_env(n, [(0, 0), (0.1, 0.5), (0.8, 0.4), (1, 0)]) * 0.5
+    return at(y, komik_boink(r) * 0.8, 0)
+EFEKTLER.update({"topac": topac, "donme": donme, "kristal": kristal, "kazma": kazma, "bas_donmesi": bas_donmesi})
 if __name__ == "__main__":
     sec = sys.argv[1:]  # yalnızca adı verilen efektler (mevcut dosyaların üzerine yazmamak için)
     mf = f"{D}/kutuphane/sfx/manifest.json"; man = json.load(open(mf)) if os.path.exists(mf) else {}

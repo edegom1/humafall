@@ -178,4 +178,6 @@ export const SETS = {
   meydan_pano: { pal: 'sabah', deco: 'whitevillage', square: true, seed: 71, noFore: true }, // ilan panosu yönetmende dünya koordinatında çizilir (yazılar için)
   carsi: { pal: 'sabah', deco: 'whitevillage', square: true, stalls: [1100, 2150], seed: 73, noFore: true },
   pinar_safak: { pal: 'safak', deco: 'olive', pool: 2000, seed: 59, noFore: true },
+  carsi_aksam: { pal: 'gunbatimi', deco: 'whitevillage', square: true, stalls: [1100, 2150], seed: 73, noFore: true }, // Bölüm 3: topaç antrenmanı
+  bahce_gece: { pal: 'gece', deco: 'village', tree: 2500, seed: 79, noFore: true }, // Bölüm 3: konuk evi bahçesi, ocak başı
 };

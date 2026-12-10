@@ -186,7 +186,7 @@ function armDraw(ctx, shP, A, tone) {
 }
 // elde tutulan taş: yönlü kesimli kristal + iç ışık; ekran konumu HAND'e yazılır (yönetmen ışığı oraya basar)
 export const HAND = { x: 0, y: 0, s: 1, ok: false };
-const GEM = { ege: ['#bfe6ff', '#4a9cf0', '#1e4fa8'], ediz: ['#c8fff4', '#31dccb', '#127a78'] };
+const GEM = { ege: ['#bfe6ff', '#4a9cf0', '#1e4fa8'], ediz: ['#c8fff4', '#31dccb', '#127a78'], kristal: ['#f0fbff', '#86d0ff', '#2a5ab8'] }; // kristal: Yıldız Tuzu
 export function drawGem(ctx, g) {
   if (g === 'note' || g === 'form') { // elde kâğıt: mor not (ipucu) / beyaz kayıt formu
     const [f, sh] = g === 'note' ? ['#9a5ad8', '#6a2ea8'] : ['#fbf8ee', '#d8d0b8']; ctx.save(); ctx.translate(2, 20); ctx.rotate(0.35);
