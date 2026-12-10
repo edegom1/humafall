@@ -20,6 +20,7 @@ Yayın: KurgumTV (YouTube). Mevcut Dino Dizisi dosyalarına dokunulmaz; bu klas�
 - `tasarim/` — karakter tasarım sayfası (onay için), referans kütüphanesi
 - `bolum1/` — "İlk Türkemonum!" sahne sahne senaryo, sahne promptları, replikler, YouTube paketi
 - `bolum2/` — "Pınarova'nın Sırrı" (Damlu, Alev Közi)
+- `bolum4/` — "Sarı Gözlerin Peşinde" (Pınar Sandığı, Deha & Karan'ın anıları, Sarı Göz): `senaryo.py`, `ses_kurgu.py`, `youtube_paketi.md`, `bolumler.txt`
 - `bolum3/` — "İlk Ahit" (5'er kişilik takım turnuvası, Tuğ'un ihaneti): `senaryo.py` → `replikler.json`, `ses_kurgu.py`, `youtube_paketi.md`
 - `studio/` — 2D vektör anime motoru (`engine/kid.js` çocuklar, `yaratik.js` yaratıklar, `sets.js` mekânlar) + bölüm yönetmenleri (`sahneler/bolumN.js`)
 - `ses_sistemi/` — ses kimlikleri (`sesler.json`), dublaj (`tools/dublaj3.py`), yaratık sesleri ve efektler (sentez, telifsiz)
@@ -38,6 +39,13 @@ Yayın: KurgumTV (YouTube). Mevcut Dino Dizisi dosyalarına dokunulmaz; bu klas�
 
 ## Yayın
 Yeni bölümler **her Cumartesi ve Pazar saat 11:00** (değişmez; bkz. STANDART.md).
+
+## Durum ve devam notu (Bölüm 4)
+- Video: `bolum4/video/turkemon_bolum4.mp4` (12:33, 1080p; git'e girmez, `bolum4/.gitignore`). 22 sahne, 155 replik; sahne 9–16 Deha/Karan anıları (sahne 15 Bölüm 3 kayıtlarını aynen kullanır: `b3s03_*`).
+- Zaman kartları artık seslendirilir (STANDART.md md. 5); Bölüm 3 kartları sessiz kaldı.
+- Dublaj v4: ham `bolum4_v4_ham` (155) → zayıf 56 replik 4 adayla `bolum4_v4_ham2` → 7 inatçı replik okunuş düzeltmesiyle 6 adayla `bolum4_v4_ham3`. Seçim `bolum4_v4_sec` (rapor `rapor/bolum4_v4_secim.json`, skor = WER + 0.1×kelime içi uzama), akış düzeltilmiş `bolum4_v4_duzenli`. İsim ipuçlu Whisper WER ort. 0.16 → 0.09; kalan ≥0.3 olanların çoğu ASR'nin özel isim hatası (Közi→"Çözi").
+- Ders: bozuk okunan replikte aday sayısını artırmak yetmedi (ham2 çoğunda aynı hatayı verdi); `OKUNUS` ile virgül/durak eklemek düzeltti.
+- Yeniden üretim aracı: `ses_sistemi/tools/bolum_v4_tekrar.sh <no> <id_listesi> <cikti> [parca] [aday]` (devam edilebilir; eski dosyalara dokunmaz).
 
 ## Durum ve devam notu (Bölüm 3 uzun sürüm)
 - Uzun sürüm: `bolum3/video/turkemon_bolum3_uzun.mp4` (10:34, 1080p, -15.8 LUFS; git'e girmez). 16 sahne, 132 replik (eski 65 replik aynen; 67 yeni). Kısa sürüm (5:03) `turkemon_bolum3.mp4` korunuyor.

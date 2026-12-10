@@ -56,4 +56,4 @@ Takımlar tam 5 kişi. Yaratık tasarımları `studio/engine/yaratik.js` (her bi
 
 
 ## Ses kimlikleri v4 (Bölüm 3 uzun sürümden itibaren)
-Her karakter ayrı bir sentetik taban sesten (kokoro-onnx, Apache-2.0) türetilir; ayrıntı: `ses_sistemi/kutuphane/referans_v4/atama.json`. Ediz: af_aoede +4, Ege: pf_dora +3, Deha: af_nicole +3, Alya: bf_isabella +2, Mira: af_river +3, Liva: af_sarah +5, Ayla: af_kore +1, Tuğ: am_puck +5, Karan: am_liam +6, Pars: em_alex +6, Baran: am_michael +3, Gölge: im_nicola −1 (yarım ton).
+Her karakter ayrı bir sentetik taban sesten (kokoro-onnx, Apache-2.0) türetilir; ayrıntı: `ses_sistemi/kutuphane/referans_v4/atama.json`. Ediz: af_aoede +4, Ege: pf_dora +3, Deha: af_nicole +3, Alya: bf_isabella +2, Mira: af_river +3, Liva: af_sarah +5, Ayla: af_kore +1, Tuğ: am_puck +5, Karan: am_liam +6, Pars: em_alex +6, Baran: am_michael +3, Gölge: im_nicola −1 (yarım ton). Bölüm 4 ile eklenenler: Çalkan: am_onyx +1, Pusat: bm_george +3 (formant korunur; yetişkin, kalın).
