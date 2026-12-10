@@ -1,17 +1,17 @@
 # Graph Report - humafall  (2026-12-10)
 
 ## Corpus Check
-- 264 files · ~339,662 words
+- 270 files · ~347,648 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 8 file(s) not represented in the graph (top: (none) 8)
+- Unclassified: 9 file(s) not represented in the graph (top: (none) 9)
 
 ## Summary
-- 1886 nodes · 4057 edges · 119 communities (86 shown, 33 thin omitted)
+- 1897 nodes · 4068 edges · 118 communities (87 shown, 31 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 193 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5946717b`
+- Built from commit: `4dca8f8f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -40,7 +40,7 @@
 - Akış düzeltme raporu (v2 → v2 düzenli)
 - kid_v2.js
 - HumaFall site paketi
-- bolum3/ses_kurgu.py
+- TÜRKEMON — Bölüm 4: Sarı Gözlerin Peşinde — YouTube paketi
 - TÜRKEMON — Bölüm 2: Pınarova'nın Sırrı — YouTube paketi
 - Evren: ANADİYAR
 - TÜRKEMON — Görsel Stil Rehberi: Klasik 2D Japon Anime (3B YOK)
@@ -116,7 +116,7 @@
 - interface
 - interface
 - interface
-- os
+- subprocess
 - investigate-first/SKILL.md
 - lean-build/SKILL.md
 - megacave/README.md
@@ -126,9 +126,8 @@
 - ultracave/README.md
 - verify-and-stop/SKILL.md
 - bolum_v4.sh
-- bolum2/ses_kurgu.py
+- bolum4/ses_kurgu.py
 - TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo
-- bolum1/ses_kurgu.py
 - ses_kurgu_b4_oncesi_ani.py
 - bolum_v4_tekrar.sh
 
@@ -159,7 +158,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (119 total, 33 thin omitted)
+## Communities (118 total, 31 thin omitted)
 
 ### Community 0 - "sfx_kutuphane.py"
 Cohesion: 0.09
@@ -194,8 +193,8 @@ Cohesion: 0.13
 Nodes (30): ALP_X(), alpState(), BAC_X(), bacState(), bg, blinkAt(), camAt(), drawFrame() (+22 more)
 
 ### Community 8 - "soundfile"
-Cohesion: 0.09
-Nodes (10): dur(), kur(), dur(), line(), sd(), visemes(), visemes(), visemes() (+2 more)
+Cohesion: 0.08
+Nodes (12): dur(), kur(), dur(), kur(), dur(), line(), sd(), visemes() (+4 more)
 
 ### Community 9 - "anime.js"
 Cohesion: 0.17
@@ -253,6 +252,10 @@ Nodes (36): ALP_LOCKS, ALP_PAL, armDraw(), AYLA, B, C, CALKAN, CAST (+28 more)
 Cohesion: 0.29
 Nodes (6): Alan adı, Bilinen sınırlar, Cloudflare Pages, GitHub Pages, HumaFall site paketi, Netlify (sürükle-bırak)
 
+### Community 24 - "TÜRKEMON — Bölüm 4: Sarı Gözlerin Peşinde — YouTube paketi"
+Cohesion: 0.29
+Nodes (6): Açıklama, Başlık, Etiketler (virgülle — 500 karakter sınırının altında), Kapak (küçük resim) metni, Not, TÜRKEMON — Bölüm 4: Sarı Gözlerin Peşinde — YouTube paketi
+
 ### Community 25 - "TÜRKEMON — Bölüm 2: Pınarova'nın Sırrı — YouTube paketi"
 Cohesion: 0.33
 Nodes (5): Açıklama, Başlık, Etiketler (virgülle, YouTube etiket alanına yapıştır — 500 karakter sınırının altında), Not, TÜRKEMON — Bölüm 2: Pınarova'nın Sırrı — YouTube paketi
@@ -286,8 +289,8 @@ Cohesion: 0.09
 Nodes (56): actorsAt(), altAt(), banner(), beastPose(), BEASTS, blinkAt(), BSC, camAt() (+48 more)
 
 ### Community 33 - "TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni"
-Cohesion: 0.22
-Nodes (8): Durum ve devam notu (Bölüm 3), Durum ve devam notu (Bölüm 3 uzun sürüm), Klasörler, Mevcut altyapı incelemesi (özet), Onay sırası (kurallar gereği), TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni, Yayın, Üretim hattı (Bölüm N)
+Cohesion: 0.20
+Nodes (9): Durum ve devam notu (Bölüm 3), Durum ve devam notu (Bölüm 3 uzun sürüm), Durum ve devam notu (Bölüm 4), Klasörler, Mevcut altyapı incelemesi (özet), Onay sırası (kurallar gereği), TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni, Yayın (+1 more)
 
 ### Community 34 - "Ses üretim yöntemi araştırması (TÜRKEMON dublajı)"
 Cohesion: 0.40
@@ -362,16 +365,16 @@ Cohesion: 0.09
 Nodes (20): caveman, Example output, How to invoke, See also, What it does, 1. Answer first, 2. Kill ceremony, 3. Short word (+12 more)
 
 ### Community 67 - "cli.py"
-Cohesion: 0.24
-Nodes (6): backup_dir_for(), compress_file(), is_sensitive_path(), legacy_backup_dir_for(), lock_path_for(), _state_base_dir()
+Cohesion: 0.20
+Nodes (7): main(), backup_dir_for(), compress_file(), is_sensitive_path(), legacy_backup_dir_for(), lock_path_for(), _state_base_dir()
 
 ### Community 68 - "_compress_file_locked"
 Cohesion: 0.12
 Nodes (9): build_compress_prompt(), build_fix_prompt(), _compress_file_locked(), find_credential(), _is_smaller_than_body(), mask_code_blocks(), read_source(), restore_code_blocks() (+1 more)
 
 ### Community 69 - "detect.py"
-Cohesion: 0.22
-Nodes (5): main(), detect_file_type(), _is_code_line(), is_generated(), should_compress()
+Cohesion: 0.18
+Nodes (6): detect_file_type(), _is_code_line(), is_generated(), _is_json_content(), _is_yaml_content(), should_compress()
 
 ### Community 70 - "cavecrew/SKILL.md"
 Cohesion: 0.13
@@ -497,16 +500,16 @@ Nodes (4): interface, default_prompt, display_name, short_description
 Cohesion: 0.40
 Nodes (4): interface, default_prompt, display_name, short_description
 
-### Community 101 - "os"
-Cohesion: 0.17
-Nodes (6): isle(), main(), dosya(), miks(), yankı(), yukle()
+### Community 101 - "subprocess"
+Cohesion: 0.24
+Nodes (6): dur(), kur(), dosya(), miks(), yankı(), yukle()
 
 ### Community 115 - "TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo"
 Cohesion: 0.08
 Nodes (23): Sahne 0 — Soğuk Açılış — Gece Pınarı, Sahne 10 — Kart — Üç Yıl Önce, Sahne 11 — Anı — Camcı Tezgâhı, Sahne 12 — Kart — İki Yıl Önce, Sahne 13 — Anı — Yayladaki Fırtına, Sahne 14 — Kart — İlk Ahit'ten Önce, Sahne 15 — Anı — Çarşıda Tanışma, Sahne 16 — Bugüne Dönüş (+15 more)
 
 ## Knowledge Gaps
-- **33 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **31 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -515,13 +518,13 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `sfx_kutuphane.py` be split into smaller, more focused modules?**
   _Cohesion score 0.0935374149659864 - nodes in this community are weakly interconnected._
-- **Why does `should_compress()` connect `detect.py` to `compress.py`, `_compress_file_locked`, `os`?**
+- **Why does `read_source()` connect `_compress_file_locked` to `compress.py`, `cli.py`?**
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `bolum2.js` be split into smaller, more focused modules?**
   _Cohesion score 0.08771929824561403 - nodes in this community are weakly interconnected._
+- **Why does `_write_target()` connect `write_bytes_atomic` to `compress.py`, `cli.py`, `_compress_file_locked`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `bolum1_render.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.0517120894479385 - nodes in this community are weakly interconnected._
 - **Should `karakterler.js` be split into smaller, more focused modules?**
   _Cohesion score 0.13140096618357489 - nodes in this community are weakly interconnected._
-- **Should `bolum1.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.1073170731707317 - nodes in this community are weakly interconnected._
