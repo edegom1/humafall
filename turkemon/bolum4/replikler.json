@@ -61,7 +61,8 @@
    "who": "alya",
    "emo": "iddiali",
    "text": "İlk nişan. | Ama son değil.",
-   "sahne": 2
+   "sahne": 2,
+   "okunus": "İlk nişan... Ama, son değil."
   },
   {
    "id": "b4s02_deha1",
@@ -391,7 +392,8 @@
    "who": "deha",
    "emo": "mutlu",
    "text": "Plan tıkır tıkır işledi! | Gerçek kristal | hiç yerinden kıpırdamadı.",
-   "sahne": 6
+   "sahne": 6,
+   "okunus": "Plan, tıkır tıkır işledi! Gerçek kristal, hiç yerinden kıpırdamadı."
   },
   {
    "id": "b4s06_pusat3",
@@ -602,7 +604,7 @@
    "emo": "fisilti",
    "text": "Şşş... | Kimse sana | zarar vermeyecek.",
    "sahne": 11,
-   "okunus": "Şşşt... Kimse sana, zarar vermeyecek."
+   "okunus": "Şşt. Kimse, sana zarar vermeyecek."
   },
   {
    "id": "b4a3_deha6",
@@ -637,7 +639,8 @@
    "who": "deha",
    "emo": "ciddi",
    "text": "Dur! | Rastgele çekersen | hepsi üstüne kayar!",
-   "sahne": 13
+   "sahne": 13,
+   "okunus": "Dur! Rastgele çekersen, hepsi üstüne kayar!"
   },
   {
    "id": "b4a5_karan3",
@@ -666,7 +669,7 @@
    "emo": "kararli",
    "text": "Şimdi üstteki! | Yavaşça!",
    "sahne": 13,
-   "okunus": "Şimdi, üstteki taş! Yavaşça!"
+   "okunus": "Şimdi! Üstteki taş... Yavaşça."
   },
   {
    "id": "b4a5_karan5",
@@ -848,7 +851,8 @@
    "who": "tug",
    "emo": "kararli",
    "text": "Bozkul, | yolunu dondur!",
-   "sahne": 18
+   "sahne": 18,
+   "okunus": "Bozkul! Yolunu dondur!"
   },
   {
    "id": "b4s10_ediz4",
@@ -975,7 +979,8 @@
    "who": "ege",
    "emo": "sefkat",
    "text": "Gitti ama | bu sefer kendi isteğiyle | yardıma geldi.",
-   "sahne": 19
+   "sahne": 19,
+   "okunus": "Gitti. Ama bu sefer, kendi isteğiyle, yardıma geldi."
   },
   {
    "id": "b4s11_ayla1",
