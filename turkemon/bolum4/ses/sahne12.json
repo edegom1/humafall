@@ -1,5 +1,5 @@
 {
- "sure": 6.75,
+ "sure": 5.85,
  "olaylar": [
   {
    "k": "s",
@@ -14,15 +14,14 @@
    "who": "karan",
    "id": "v2_b4a4_karan1",
    "t": 1.0,
-   "pan": -0.35,
-   "d": 4.35
+   "pan": -0.35
   },
   {
    "k": "m",
    "id": "duygusal",
    "t": 0.0,
    "db": -23,
-   "sure": 6.75,
+   "sure": 5.85,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

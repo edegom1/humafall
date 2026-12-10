@@ -1,5 +1,5 @@
 {
- "sure": 60.48,
+ "sure": 54.38,
  "olaylar": [
   {
    "k": "s",
@@ -14,21 +14,20 @@
    "who": "alya",
    "id": "v2_b4s06_alya1",
    "t": 2.0,
-   "pan": 0.25,
-   "d": 2.02
+   "pan": 0.25
   },
   {
    "k": "y",
    "who": "cakir",
    "id": "guc",
-   "t": 4.07,
+   "t": 3.46,
    "db": -3,
    "pan": -0.4
   },
   {
    "k": "s",
    "id": "elektrik",
-   "t": 4.22,
+   "t": 3.61,
    "db": -9,
    "pan": 0.0
   },
@@ -37,32 +36,29 @@
    "dir": "bolum4_v4_duzenli",
    "who": "calkan",
    "id": "v2_b4s06_calkan1",
-   "t": 5.62,
-   "pan": 0.3,
-   "d": 1.72
+   "t": 5.01,
+   "pan": 0.3
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "pusat",
    "id": "v2_b4s06_pusat1",
-   "t": 7.45,
-   "pan": 0.4,
-   "d": 3.83
+   "t": 6.17,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "calkan",
    "id": "v2_b4s06_calkan4",
-   "t": 11.48,
-   "pan": 0.3,
-   "d": 3.23
+   "t": 9.79,
+   "pan": 0.3
   },
   {
    "k": "s",
    "id": "komik_boink",
-   "t": 15.0,
+   "t": 12.29,
    "db": -14,
    "pan": 0.0
   },
@@ -71,29 +67,28 @@
    "dir": "bolum4_v4_duzenli",
    "who": "ege",
    "id": "v2_b4s06_ege1",
-   "t": 15.4,
-   "pan": 0.4,
-   "d": 3.0
+   "t": 12.69,
+   "pan": 0.4
   },
   {
    "k": "y",
    "who": "damlu",
    "id": "guc",
-   "t": 18.45,
+   "t": 15.29,
    "db": -3,
    "pan": -0.4
   },
   {
    "k": "s",
    "id": "su_sicrama",
-   "t": 19.1,
+   "t": 15.94,
    "db": -8,
    "pan": 0.0
   },
   {
    "k": "s",
    "id": "kayma",
-   "t": 19.7,
+   "t": 16.54,
    "db": -7,
    "pan": 0.0
   },
@@ -102,29 +97,28 @@
    "dir": "bolum4_v4_duzenli",
    "who": "karan",
    "id": "v2_b4s06_karan1",
-   "t": 21.0,
-   "pan": -0.35,
-   "d": 2.25
+   "t": 17.84,
+   "pan": -0.35
   },
   {
    "k": "y",
    "who": "kangalas",
    "id": "saldiri_oncesi",
-   "t": 23.3,
+   "t": 19.39,
    "db": -6,
    "pan": -0.4
   },
   {
    "k": "s",
    "id": "toprak_siper",
-   "t": 23.45,
+   "t": 19.54,
    "db": -5,
    "pan": 0.0
   },
   {
    "k": "s",
    "id": "darbe",
-   "t": 24.95,
+   "t": 21.04,
    "db": -12,
    "pan": 0.0
   },
@@ -133,66 +127,60 @@
    "dir": "bolum4_v4_duzenli",
    "who": "pusat",
    "id": "v2_b4s06_pusat2",
-   "t": 25.75,
-   "pan": 0.4,
-   "d": 4.88
+   "t": 21.84,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "calkan",
    "id": "v2_b4s06_calkan2",
-   "t": 31.03,
-   "pan": 0.3,
-   "d": 2.93
+   "t": 26.33,
+   "pan": 0.3
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "ege",
    "id": "v2_b4s06_ege2",
-   "t": 34.25,
-   "pan": 0.4,
-   "d": 2.93
+   "t": 29.01,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4s06_deha1",
-   "t": 37.48,
-   "pan": -0.2,
-   "d": 5.47
+   "t": 31.59,
+   "pan": -0.2
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "pusat",
    "id": "v2_b4s06_pusat3",
-   "t": 43.35,
-   "pan": 0.4,
-   "d": 2.48
+   "t": 37.48,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "calkan",
    "id": "v2_b4s06_calkan3",
-   "t": 46.03,
-   "pan": 0.3,
-   "d": 2.48
+   "t": 39.38,
+   "pan": 0.3
   },
   {
    "k": "s",
    "id": "patlama",
-   "t": 48.6,
+   "t": 41.41,
    "db": -15,
    "pan": 0.0
   },
   {
    "k": "s",
    "id": "buhar",
-   "t": 48.6,
+   "t": 41.41,
    "db": -10,
    "pan": 0.0
   },
@@ -201,25 +189,23 @@
    "dir": "bolum4_v4_duzenli",
    "who": "alya",
    "id": "v2_b4s06_alya2",
-   "t": 50.8,
-   "pan": 0.25,
-   "d": 3.6
+   "t": 43.61,
+   "pan": 0.25
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "karan",
    "id": "v2_b4s06_karan2",
-   "t": 54.8,
-   "pan": -0.35,
-   "d": 2.17
+   "t": 47.3,
+   "pan": -0.35
   },
   {
    "k": "m",
    "id": "mucadele",
    "t": 0.0,
    "db": -19,
-   "sure": 25.75,
+   "sure": 21.84,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -227,9 +213,9 @@
   {
    "k": "m",
    "id": "komik",
-   "t": 25.75,
+   "t": 21.84,
    "db": -18,
-   "sure": 34.73,
+   "sure": 32.54,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -239,7 +225,7 @@
    "id": "ruzgar",
    "t": 0,
    "db": -30,
-   "sure": 60.48,
+   "sure": 54.38,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

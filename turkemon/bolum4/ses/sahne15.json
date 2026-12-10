@@ -1,5 +1,5 @@
 {
- "sure": 33.17,
+ "sure": 31.92,
  "olaylar": [
   {
    "k": "B",
@@ -7,31 +7,28 @@
    "who": "deha",
    "id": "v2_b4a7_deha1",
    "t": 1.4,
-   "pan": -0.2,
-   "d": 5.17
+   "pan": -0.2
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "karan",
    "id": "v2_b4a7_karan1",
-   "t": 6.88,
-   "pan": -0.35,
-   "d": 2.1
+   "t": 7.04,
+   "pan": -0.35
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4a7_deha2",
-   "t": 9.28,
-   "pan": -0.2,
-   "d": 4.42
+   "t": 8.69,
+   "pan": -0.2
   },
   {
    "k": "s",
    "id": "ayak_toprak",
-   "t": 14.3,
+   "t": 13.05,
    "db": -15,
    "pan": 0.0
   },
@@ -40,14 +37,13 @@
    "dir": "bolum3_v4_duzenli",
    "who": "deha",
    "id": "v2_b3s03_deha1",
-   "t": 15.1,
-   "pan": -0.2,
-   "d": 4.9
+   "t": 13.85,
+   "pan": -0.2
   },
   {
    "k": "s",
    "id": "kosu",
-   "t": 20.4,
+   "t": 19.15,
    "db": -14,
    "pan": 0.0
   },
@@ -56,25 +52,23 @@
    "dir": "bolum3_v4_duzenli",
    "who": "karan",
    "id": "v2_b3s03_karan1",
-   "t": 20.9,
-   "pan": -0.35,
-   "d": 4.29
+   "t": 19.65,
+   "pan": -0.35
   },
   {
    "k": "B",
    "dir": "bolum3_v4_duzenli",
    "who": "karan",
    "id": "v2_b3s03_karan2",
-   "t": 25.99,
-   "pan": -0.35,
-   "d": 4.18
+   "t": 24.74,
+   "pan": -0.35
   },
   {
    "k": "m",
    "id": "komik",
    "t": 0.0,
    "db": -21,
-   "sure": 33.17,
+   "sure": 31.92,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -84,7 +78,7 @@
    "id": "kalabalik",
    "t": 0,
    "db": -30,
-   "sure": 33.17,
+   "sure": 31.92,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

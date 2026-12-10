@@ -1,5 +1,5 @@
 {
- "sure": 43.65,
+ "sure": 39.2,
  "olaylar": [
   {
    "k": "B",
@@ -7,40 +7,36 @@
    "who": "pusat",
    "id": "v2_b4s05_pusat1",
    "t": 1.8,
-   "pan": 0.4,
-   "d": 4.65
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "calkan",
    "id": "v2_b4s05_calkan1",
-   "t": 6.75,
-   "pan": 0.3,
-   "d": 6.53
+   "t": 6.12,
+   "pan": 0.3
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "ege",
    "id": "v2_b4s05_ege1",
-   "t": 13.68,
-   "pan": 0.4,
-   "d": 3.3
+   "t": 10.56,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4s05_deha1",
-   "t": 17.28,
-   "pan": -0.2,
-   "d": 2.33
+   "t": 13.64,
+   "pan": -0.2
   },
   {
    "k": "s",
    "id": "komik_boink",
-   "t": 20.0,
+   "t": 16.76,
    "db": -15,
    "pan": 0.0
   },
@@ -49,23 +45,21 @@
    "dir": "bolum4_v4_duzenli",
    "who": "ege",
    "id": "v2_b4s05_ege2",
-   "t": 20.3,
-   "pan": 0.4,
-   "d": 4.72
+   "t": 17.06,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "pusat",
    "id": "v2_b4s05_pusat2",
-   "t": 25.43,
-   "pan": 0.4,
-   "d": 3.9
+   "t": 21.81,
+   "pan": 0.4
   },
   {
    "k": "s",
    "id": "sasirma_cin",
-   "t": 29.63,
+   "t": 25.05,
    "db": -14,
    "pan": 0.0
   },
@@ -74,14 +68,13 @@
    "dir": "bolum4_v4_duzenli",
    "who": "calkan",
    "id": "v2_b4s05_calkan2",
-   "t": 29.83,
-   "pan": 0.3,
-   "d": 1.5
+   "t": 25.25,
+   "pan": 0.3
   },
   {
    "k": "s",
    "id": "kosu",
-   "t": 31.43,
+   "t": 28.22,
    "db": -9,
    "pan": 0.0
   },
@@ -90,24 +83,22 @@
    "dir": "bolum4_v4_duzenli",
    "who": "ege",
    "id": "v2_b4s05_ege3",
-   "t": 32.73,
-   "pan": 0.4,
-   "d": 2.62
+   "t": 29.52,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "karan",
    "id": "v2_b4s05_karan1",
-   "t": 35.55,
-   "pan": -0.35,
-   "d": 2.17
+   "t": 31.92,
+   "pan": -0.35
   },
   {
    "k": "y",
    "who": "kangalas",
    "id": "isim",
-   "t": 37.83,
+   "t": 33.85,
    "db": -5,
    "pan": -0.4
   },
@@ -116,16 +107,15 @@
    "dir": "bolum4_v4_duzenli",
    "who": "ediz",
    "id": "v2_b4s05_ediz1",
-   "t": 38.48,
-   "pan": -0.3,
-   "d": 2.17
+   "t": 34.5,
+   "pan": -0.3
   },
   {
    "k": "m",
    "id": "komik",
    "t": 0.0,
    "db": -19,
-   "sure": 32.73,
+   "sure": 29.52,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -133,9 +123,9 @@
   {
    "k": "m",
    "id": "mucadele",
-   "t": 32.73,
+   "t": 29.52,
    "db": -18,
-   "sure": 10.92,
+   "sure": 9.68,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -145,7 +135,7 @@
    "id": "kalabalik",
    "t": 0,
    "db": -30,
-   "sure": 43.65,
+   "sure": 39.2,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

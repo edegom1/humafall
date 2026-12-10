@@ -1,5 +1,5 @@
 {
- "sure": 41.28,
+ "sure": 40.73,
  "olaylar": [
   {
    "k": "B",
@@ -7,28 +7,27 @@
    "who": "ediz",
    "id": "v2_b4s04_ediz1",
    "t": 2.2,
-   "pan": -0.3,
-   "d": 4.5
+   "pan": -0.3
   },
   {
    "k": "y",
    "who": "kozi",
    "id": "isim",
-   "t": 7.1,
+   "t": 7.86,
    "db": -8,
    "pan": -0.4
   },
   {
    "k": "s",
    "id": "kazma",
-   "t": 7.85,
+   "t": 8.61,
    "db": -11,
    "pan": 0.0
   },
   {
    "k": "s",
    "id": "kristal",
-   "t": 9.55,
+   "t": 10.31,
    "db": -11,
    "pan": 0.0
   },
@@ -37,23 +36,21 @@
    "dir": "bolum4_v4_duzenli",
    "who": "karan",
    "id": "v2_b4s04_karan1",
-   "t": 10.05,
-   "pan": -0.35,
-   "d": 3.83
+   "t": 10.81,
+   "pan": -0.35
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "ediz",
    "id": "v2_b4s04_ediz2",
-   "t": 14.28,
-   "pan": -0.3,
-   "d": 5.25
+   "t": 14.31,
+   "pan": -0.3
   },
   {
    "k": "s",
    "id": "kagit",
-   "t": 19.83,
+   "t": 18.98,
    "db": -17,
    "pan": 0.0
   },
@@ -61,7 +58,7 @@
    "k": "y",
    "who": "kozi",
    "id": "mutlu",
-   "t": 21.03,
+   "t": 20.18,
    "db": -7,
    "pan": -0.4
   },
@@ -70,23 +67,21 @@
    "dir": "bolum4_v4_duzenli",
    "who": "ege",
    "id": "v2_b4s04_ege1",
-   "t": 21.78,
-   "pan": 0.4,
-   "d": 4.12
+   "t": 20.93,
+   "pan": 0.4
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "alya",
    "id": "v2_b4s04_alya1",
-   "t": 26.2,
-   "pan": 0.25,
-   "d": 2.93
+   "t": 24.45,
+   "pan": 0.25
   },
   {
    "k": "s",
    "id": "komik_boink",
-   "t": 29.43,
+   "t": 28.9,
    "db": -15,
    "pan": 0.0
   },
@@ -95,25 +90,23 @@
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4s04_deha1",
-   "t": 29.73,
-   "pan": -0.2,
-   "d": 4.95
+   "t": 29.2,
+   "pan": -0.2
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "ege",
    "id": "v2_b4s04_ege3",
-   "t": 35.08,
-   "pan": 0.4,
-   "d": 2.7
+   "t": 34.13,
+   "pan": 0.4
   },
   {
    "k": "m",
    "id": "komik",
    "t": 0.0,
    "db": -20,
-   "sure": 41.28,
+   "sure": 40.73,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -123,7 +116,7 @@
    "id": "cekirge",
    "t": 0,
    "db": -28,
-   "sure": 41.28,
+   "sure": 40.73,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

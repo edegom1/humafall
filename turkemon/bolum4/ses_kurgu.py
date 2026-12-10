@@ -68,7 +68,7 @@ SAHNE = {
         ("s", "carpisma_tas", -14), ("p", 0.8), r("s08_ayla2", 0.5), ("s", "ayak_toprak", -16), ("p", 1.0), r("s08_alya1", 0.3), r("s08_karan1", 0.3), r("s08_ege1", 0.3), ("s", "komik_boink", -15), ("p", 0.2),
         r("s08_karan2", 1.5)], "gizem", "su_akinti", mdb=-20, odb=-30),
  # 9 — Nöbet başında: Ege sorar; Deha başlar
- 9: kur([("p", 0.8), ("s", "su_akinti", -24), r("a1_ege1", 0.4), r("a1_alya1", 0.4), r("a1_karan1", 0.3), ("s", "komik_boink", -18), ("p", 0.3), r("a1_deha1", 0.6), ("p", 0.6)], "duygusal", "su", mdb=-21, odb=-27),
+ 9: kur([("p", 0.8), ("s", "su_akinti", -24), r("a1_ege1", 0.4), r("a1_alya1", 0.4), r("a1_karan1", 0.3), ("s", "komik_boink", -18), ("p", 0.3), r("a1_deha1", 0.6), ("p", 0.6)], "duygusal", "su_akinti", mdb=-21, odb=-27),
  # 10 — KART 'ÜÇ YIL ÖNCE...' (Deha okur)
  10: kur([("s", "gizem_yankisi", -16), ("p", 0.5), r("a2_deha1", 0.0), ("p", 1.0)], "duygusal", None, mdb=-22, giris=0.5, kuyruk=0.4),
  # 11 — ANI: camcı tezgâhı → Nazarcık
@@ -88,7 +88,7 @@ SAHNE = {
          ("r", "b3s03_karan2", 1.0)], "komik", "kalabalik", mdb=-21, odb=-30),
  # 16 — Bugüne dönüş
  16: kur([("p", 0.8), r("a8_ediz1", 0.3), r("a8_deha1", 0.3), r("a8_ege1", 0.3), r("a8_deha2", 0.6), r("a8_karan1", 0.3), ("s", "komik_boink", -17), r("a8_alya1", 0.4), ("y", "kangalas", "mutlu", -12), ("p", 0.3),
-         ("y", "nazarcik", "cagri", -14), ("p", 0.5), r("a8_ediz2", 1.4)], "duygusal", "su", mdb=-21, odb=-27),
+         ("y", "nazarcik", "cagri", -14), ("p", 0.5), r("a8_ediz2", 1.4)], "duygusal", "su_akinti", mdb=-21, odb=-27),
  # 17 — Kart: 'O GECE...' (Ediz anlatır)
  17: kur([("p", 0.9), r("s09_ediz1", 0.0), ("p", 1.3)], "gizem", "cekirge", mdb=-22, odb=-30, giris=0.3, kuyruk=0.4),
  # 18 — Gece pınarı: sandık açılır, kristal gölgeye uçar (KANCA anı, aynı kayıtlar), Alev Kuyruk, Nazar Işığı, Çakım Dalışı, Tuğ'un buzu, duman, Közi yakalar

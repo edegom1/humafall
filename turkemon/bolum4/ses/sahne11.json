@@ -1,5 +1,5 @@
 {
- "sure": 34.83,
+ "sure": 33.29,
  "olaylar": [
   {
    "k": "s",
@@ -14,21 +14,20 @@
    "who": "deha",
    "id": "v2_b4a3_deha1",
    "t": 1.2,
-   "pan": -0.2,
-   "d": 4.05
+   "pan": -0.2
   },
   {
    "k": "y",
    "who": "nazarcik",
    "id": "cagri",
-   "t": 5.45,
+   "t": 4.73,
    "db": -9,
    "pan": -0.4
   },
   {
    "k": "s",
    "id": "kanat_cirpma",
-   "t": 5.6,
+   "t": 4.88,
    "db": -13,
    "pan": 0.0
   },
@@ -37,14 +36,13 @@
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4a3_deha2",
-   "t": 6.2,
-   "pan": -0.2,
-   "d": 5.55
+   "t": 5.48,
+   "pan": -0.2
   },
   {
    "k": "s",
    "id": "kanat_cirpma",
-   "t": 11.95,
+   "t": 11.83,
    "db": -14,
    "pan": 0.0
   },
@@ -52,7 +50,7 @@
    "k": "y",
    "who": "nazarcik",
    "id": "cagri",
-   "t": 11.95,
+   "t": 11.83,
    "db": -10,
    "pan": -0.4
   },
@@ -61,40 +59,37 @@
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4a3_deha3",
-   "t": 12.9,
-   "pan": -0.2,
-   "d": 4.58
+   "t": 12.78,
+   "pan": -0.2
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4a3_deha4",
-   "t": 17.98,
-   "pan": -0.2,
-   "d": 3.75
+   "t": 17.86,
+   "pan": -0.2
   },
   {
    "k": "B",
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4a3_deha5",
-   "t": 22.33,
-   "pan": -0.2,
-   "d": 3.23
+   "t": 21.79,
+   "pan": -0.2
   },
   {
    "k": "y",
    "who": "nazarcik",
    "id": "cagri",
-   "t": 26.05,
+   "t": 25.07,
    "db": -14,
    "pan": -0.4
   },
   {
    "k": "s",
    "id": "kristal",
-   "t": 26.2,
+   "t": 25.22,
    "db": -18,
    "pan": 0.0
   },
@@ -103,16 +98,15 @@
    "dir": "bolum4_v4_duzenli",
    "who": "deha",
    "id": "v2_b4a3_deha6",
-   "t": 27.4,
-   "pan": -0.2,
-   "d": 4.42
+   "t": 26.42,
+   "pan": -0.2
   },
   {
    "k": "m",
    "id": "macera",
    "t": 0.0,
    "db": -21,
-   "sure": 22.33,
+   "sure": 21.79,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -120,9 +114,9 @@
   {
    "k": "m",
    "id": "duygusal",
-   "t": 22.33,
+   "t": 21.79,
    "db": -21,
-   "sure": 12.5,
+   "sure": 11.5,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
@@ -132,7 +126,7 @@
    "id": "kalabalik",
    "t": 0,
    "db": -30,
-   "sure": 34.83,
+   "sure": 33.29,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
