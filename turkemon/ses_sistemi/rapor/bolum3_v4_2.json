@@ -1,0 +1,142 @@
+{
+ "b3s00_ege1": {
+  "wer": 0.25,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 2.0,
+  "hareket": 5.8
+ },
+ "b3s02_ediz1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 3.5,
+  "hareket": 3.9
+ },
+ "b3s02_tug1": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.4,
+  "hareket": 4.7
+ },
+ "b3s02_ege2": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 0,
+  "unlu_sn": 4.5,
+  "hareket": 2.6
+ },
+ "b3s2a_tug1": {
+  "wer": 0.22,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 4.7,
+  "hareket": 3.4
+ },
+ "b3s2a_ediz3": {
+  "wer": 0.67,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.1,
+  "hareket": 2.3
+ },
+ "b3s2a_ediz6": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 3.5,
+  "hareket": 6.4
+ },
+ "b3s04_ege4": {
+  "wer": 0.75,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.6,
+  "hareket": 2.8
+ },
+ "b3s04_ediz4": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 3.6,
+  "hareket": 3.3
+ },
+ "b3s04_mira2": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.1,
+  "hareket": 2.9
+ },
+ "b3s04_karan3": {
+  "wer": 0.2,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.3,
+  "hareket": 4.2
+ },
+ "b3s5a_ege1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.2,
+  "hareket": 3.3
+ },
+ "b3s5a_deha1": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 3.0,
+  "hareket": 1.5
+ },
+ "b3s5a_karan3": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.2,
+  "hareket": 4.0
+ },
+ "b3s5a_ege2": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 3.4,
+  "hareket": 2.8
+ },
+ "b3s4a_ege1": {
+  "wer": 0.4,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.4,
+  "hareket": 2.2
+ },
+ "b3s4a_ege2": {
+  "wer": 0.38,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.1,
+  "hareket": 2.7
+ },
+ "b3s06_pars1": {
+  "wer": 0.6,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 3.8,
+  "hareket": 1.5
+ },
+ "b3s06_liva1": {
+  "wer": 0.5,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.3,
+  "hareket": 3.5
+ },
+ "b3s06_karan4": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.2,
+  "hareket": 2.1
+ }
+}
