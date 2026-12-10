@@ -10,7 +10,7 @@ from faster_whisper import WhisperModel
 from tts import trim_silence
 from tts_refine import norm, wer, load16
 import akis_tani
-P = json.load(open(D + "/sesler.json", encoding="utf-8")); CH = P["karakterler"]; TEMPO = P["tempo_v2"]
+P = json.load(open(D + "/sesler.json", encoding="utf-8")); CH = P[os.environ.get("DUBLAJ_PROFIL", "karakterler")]; TEMPO = P[os.environ.get("DUBLAJ_TEMPO", "tempo_v2")]  # v4: DUBLAJ_PROFIL=karakterler_v4 DUBLAJ_TEMPO=tempo_v4 DUBLAJ_REF=referans_v4
 EM3 = {"korku": (0.80, 0.38), "savas": (0.80, 0.42), "utanc": (0.55, 0.45), "ciddi": (0.50, 0.45), "komik": (0.80, 0.38), "fisilti": (0.45, 0.5), "heyecan": (0.82, 0.36), "mutlu": (0.72, 0.38)}
 V = set("aeıioöuüâ")
 def hareket(y, sr):
@@ -40,7 +40,7 @@ def main():
         ln = lines[lid]; who = ln["who"]; emo = ln["emo"]; ex, cfg = EM3[emo] if emo in EM3 else (0.7, 0.4); text = re.sub(r"\{[^}]*\}", "", ln.get("okunus", ln["text"])).replace("|", "").replace("—", "").strip(); text = re.sub(r"\s+", " ", text); best = None; t1 = time.time(); vow = sum(ch in V for ch in text.lower())
         for si in range(n):
             torch.manual_seed(7000 + int(os.environ.get("DUBLAJ_TOHUM", "0")) + sum(map(ord, lid)) * 7 + si * 977)  # DUBLAJ_TOHUM: yeniden üretimde farklı adaylar
-            w = model.generate(text, language_id="tr", audio_prompt_path=f"{D}/kutuphane/referans/{who}.wav", exaggeration=min(1.0, ex + 0.03 * si), cfg_weight=cfg, temperature=0.85)
+            w = model.generate(text, language_id="tr", audio_prompt_path=f"{D}/kutuphane/{os.environ.get('DUBLAJ_REF', 'referans')}/{who}.wav", exaggeration=min(1.0, ex + 0.03 * si), cfg_weight=cfg, temperature=0.85)
             y = trim_silence(w.squeeze().numpy().astype(np.float32), sr, top_db=36, pad=0.04); c = f"{tmp}/c3.wav"; sf.write(c, y, sr)
             ic, ar, tx, dur = uzun_bosluk(c, asr); e = wer(norm(text), norm(tx)); rate = vow / dur; mv = hareket(y, sr)
             sc = -4 * e - 1.2 * ic - 0.8 * ar - abs(rate - 3.2) * 0.8 + 0.2 * min(mv, 4)

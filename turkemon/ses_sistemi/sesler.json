@@ -246,5 +246,58 @@
   "liva": 1.1,
   "golge": 0.95,
   "ayla": 1.0
+ },
+ "karakterler_v4_not": "v4 (Bölüm 3 uzun sürüm): her karakter AYRI bir sentetik taban sesten (kokoro-onnx, Apache-2.0; ses klonlama yok) Chatterbox ile; çıkışta perde kaydırma/vibrato YOK, yalnız hafif EQ + kompresör + ses seviyesi. Taban ses ve yarım ton: kutuphane/referans_v4/atama.json",
+ "karakterler_v4": {
+  "ediz": {
+   "eq": "highpass=f=85,equalizer=f=3000:t=q:w=1.4:g=1.5"
+  },
+  "ege": {
+   "eq": "highpass=f=100,equalizer=f=4000:t=q:w=1.4:g=1.5"
+  },
+  "deha": {
+   "eq": "highpass=f=95,equalizer=f=2500:t=q:w=1.4:g=1"
+  },
+  "alya": {
+   "eq": "highpass=f=100,equalizer=f=3200:t=q:w=1.4:g=1.5"
+  },
+  "mira": {
+   "eq": "highpass=f=95,equalizer=f=6000:t=q:w=1.5:g=-1.5"
+  },
+  "liva": {
+   "eq": "highpass=f=110,equalizer=f=4500:t=q:w=1.4:g=1.5"
+  },
+  "ayla": {
+   "eq": "highpass=f=80,equalizer=f=2800:t=q:w=1.4:g=1"
+  },
+  "tug": {
+   "eq": "highpass=f=75,equalizer=f=200:t=q:w=1.0:g=1.5"
+  },
+  "karan": {
+   "eq": "highpass=f=75,equalizer=f=1800:t=q:w=1.2:g=1.5"
+  },
+  "pars": {
+   "eq": "highpass=f=85,equalizer=f=1300:t=q:w=1.2:g=1.5"
+  },
+  "baran": {
+   "eq": "highpass=f=65,equalizer=f=160:t=q:w=1.0:g=2,equalizer=f=5000:t=q:w=1.5:g=-2"
+  },
+  "golge": {
+   "eq": "highpass=f=55,equalizer=f=120:t=q:w=1.0:g=2.5,equalizer=f=3500:t=q:w=1.5:g=-2,aecho=0.6:0.5:40:0.2"
+  }
+ },
+ "tempo_v4": {
+  "ediz": 1.0,
+  "ege": 1.0,
+  "deha": 1.0,
+  "alya": 1.0,
+  "mira": 1.0,
+  "liva": 1.0,
+  "ayla": 1.0,
+  "tug": 1.0,
+  "karan": 1.0,
+  "pars": 1.0,
+  "baran": 1.0,
+  "golge": 1.0
  }
 }
