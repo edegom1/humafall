@@ -1,0 +1,197 @@
+{
+ "sure": 37.82,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "duduk",
+   "t": 0.6,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "pars",
+   "id": "v2_b3s07_pars2",
+   "t": 1.6,
+   "pan": 0.35,
+   "d": 2.42
+  },
+  {
+   "k": "y",
+   "who": "kivrim",
+   "id": "guc",
+   "t": 4.12,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "lav",
+   "t": 4.27,
+   "db": -6,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "karan",
+   "id": "v2_b3s07e_karan1",
+   "t": 4.57,
+   "pan": -0.35,
+   "d": 3.6
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "karan",
+   "id": "v2_b3s07_karan5",
+   "t": 8.37,
+   "pan": -0.35,
+   "d": 1.47
+  },
+  {
+   "k": "s",
+   "id": "toprak_siper",
+   "t": 9.94,
+   "db": -5,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "deha",
+   "id": "v2_b3s07_deha4",
+   "t": 10.94,
+   "pan": -0.2,
+   "d": 2.24
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ege",
+   "id": "v2_b3s07_ege6",
+   "t": 13.37,
+   "pan": 0.4,
+   "d": 2.28
+  },
+  {
+   "k": "y",
+   "who": "damlu",
+   "id": "guc",
+   "t": 15.75,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "buhar",
+   "t": 16.6,
+   "db": -6,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "baran",
+   "id": "v2_b3s07_baran2",
+   "t": 17.6,
+   "pan": 0.4,
+   "d": 3.22
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "karan",
+   "id": "v2_b3s07_karan6",
+   "t": 21.12,
+   "pan": -0.35,
+   "d": 2.42
+  },
+  {
+   "k": "y",
+   "who": "kangalas",
+   "id": "guc",
+   "t": 23.64,
+   "db": -2,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "carpisma_tas",
+   "t": 24.49,
+   "db": -7,
+   "pan": 0.0
+  },
+  {
+   "k": "y",
+   "who": "bacali",
+   "id": "korku",
+   "t": 25.49,
+   "db": -7,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "zafer_zili",
+   "t": 26.04,
+   "db": -12,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "tezahurat",
+   "t": 26.04,
+   "db": -13,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ayla",
+   "id": "v2_b3s07_ayla5",
+   "t": 26.44,
+   "pan": 0.1,
+   "d": 2.56
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "deha",
+   "id": "v2_b3s07e_deha1",
+   "t": 29.6,
+   "pan": -0.2,
+   "d": 5.03
+  },
+  {
+   "k": "m",
+   "id": "mucadele",
+   "t": 0.0,
+   "db": -19,
+   "sure": 26.04,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "m",
+   "id": "zafer",
+   "t": 26.04,
+   "db": -17,
+   "sure": 11.78,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "kalabalik",
+   "t": 0,
+   "db": -25,
+   "sure": 37.82,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

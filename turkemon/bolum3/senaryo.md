@@ -64,6 +64,7 @@
   - **TUG** (ciddi): Güçsüz kalan kaybeder, Ediz. — Turnuvada — kimse acımaz.
   - **EDIZ** (saskin): Tuğ... — Bu sen değilsin.
   - **TUG** (fisilti): Özür dilerim. — Ben... — biraz yürüyeceğim.
+  - **EDIZ** (sefkat): Özür dilerim, Közi. — Seni hazırlıksız — soktum.
   - **EGE** (endise): Tuğ son günlerde — çok garip. — Sence de öyle değil mi?
   - **EDIZ** (kararli): Bozkul çok güçlü. — Közi'yi daha güçlü — yapmamız lazım.
 
@@ -94,6 +95,7 @@
   - **AYLA** (ciddi): Bir Türkemon hazırsa, — bu kristal onu — bir sonraki formuna taşır.
   - **EDIZ** (heyecan): Közi Közlen olursa — alevi üç kat büyür! — Bozkul'u kolayca yeneriz!
   - **KARAN** (heyecan): Közlen mi? — Vay be, — çok havalı olur!
+  - **DEHA** (ciddi): Ama unutmayın. — Dönüşen bir Türkemon — bir daha eski hâline dönmez.
   - **EGE** (merak): Ediz... — Közi neden — arkana saklanıyor?
   - **AYLA** (sefkat): Unutma Ediz. — Yıldız Tuzu zorla değil, — hazır olunca parlar.
   - **EDIZ** (ciddi): Tamam. — Şimdilik — cebimde dursun.
@@ -140,11 +142,14 @@
   - **DEHA** (kararli): Közi küçük ve hızlı. — Güçle değil, — dönerek kaçacak!
   - **EDIZ** (heyecan): Topaç Kaçışı! — Bunu yapabiliriz!
   - **ALYA** (iddiali): Çakır, Bozkul olsun. — Ama çok hızlıdır, — sonra uyarmadın deme!
+  - **KARAN** (heyecan): Kangalaş, — süreyi sen tut! — Hazır... başla!
   - **EDIZ** (savas): Közi, — Topaç Kaçışı!
   - **EGE** (komik): Közi'nin başı döndü! — Yıldızları sayıyor!
   - **KARAN** (mutlu): Gözünü tek bir noktaya dik! — Topaççılar — hep böyle yapar.
   - **EDIZ** (kararli): Bir daha, Közi! — Bana bak — ve dön!
   - **ALYA** (mutlu): İşte bu! — Çakır bile — yakalayamadı!
+  - **ALYA** (mutlu): Hızlısın, — ama başın dönmesin, — tamam mı?
+  - **EGE** (komik): Benim başım döndü, — sadece izlerken!
   - **DEHA** (mutlu): Güç farkını — strateji kapatır. — Bu daha başlangıç.
 
 ## Sahne 9 (taslak no: 4A) — Ocak Başı
@@ -157,6 +162,8 @@
   - **EGE** (sefkat): Uyuyamadın, — değil mi? — Ben de.
   - **EDIZ** (endise): Ya yarın plan tutmazsa? — Ya Bozkul yine — Közi'yi devirirse?
   - **EGE** (sefkat): Tuğ'un bir sebebi vardır. — Onu tanıyoruz, Ediz.
+  - **EGE** (sefkat): Hatırlıyor musun? — Pınarı kurtarırken — Tuğ hep önümüzdeydi.
+  - **EDIZ** (ciddi): Hatırlıyorum. — O yüzden — bu kadar acıtıyor.
   - **EDIZ** (ciddi): Belki de en iyisi — kristali kullanmak.
   - **EDIZ** (sefkat): Közi, — Közlen olmak ister misin? — Sen karar ver.
   - **EGE** (komik): Közi kristali — gömüyor! — Kemik gibi!
@@ -206,6 +213,7 @@
   - **BARAN** (saskin): Buhar... — hiçbir şey göremiyorum.
   - **KARAN** (heyecan): Kangalaş, — Bekçi Havlaması! — Hücum!
   - **AYLA** (heyecan): Birinci düello — Közpınar'ın!
+  - **DEHA** (mutlu): Gördünüz mü? — En güçlü olan değil, — doğru anda vuran kazanır.
 
 ## Sahne 13 (taslak no: 8) — İkinci Düello — Gökyüzü
 - **Yer:** Arena üstü gökyüzü
@@ -221,6 +229,7 @@
   - **MIRA** (iddiali): Ben hesapladım. — Leyla, rüzgârı ters çevir!
   - **AYLA** (ciddi): İkinci düello — Ayaz Takımı'nın! — Skor bir bir!
   - **ALYA** (kararli): Bu turu verdik. — Ama son söz — henüz söylenmedi.
+  - **EDIZ** (kararli): Sorun değil, Alya. — Sıradaki benim. — Ve bir planımız var.
 
 ## Sahne 14 (taslak no: 9) — Üçüncü Düello — Ediz ve Tuğ
 - **Yer:** Arena, öğleden sonra ışığı
@@ -255,6 +264,7 @@
   - **TUG** (utanc): Bunu anlamazsın, Ediz. — Henüz değil.
   - **TUG** (fisilti): Kristali gömmekle — iyi yaptınız.
   - **EDIZ** (saskin): Kristal mi? — Sen bunu — nereden biliyorsun?
+  - **EDIZ** (sefkat): Kristal bahçede — güvende, Közi. — Bir gün... sen istersen.
   - **GOLGE** (fisilti): Tuğ başaramadı. — Sıra bizde.
   - **EGE** (saskin): Ediz! — O sarı gözler... — Her yerde gördüğümüz gözler!
   - **ALYA** (iddiali): Sence Tuğ neden takım değiştirdi? — Tahminini yorumlara yaz. — Cevabı ilk sen duymak için — Türkemon'a abone ol!

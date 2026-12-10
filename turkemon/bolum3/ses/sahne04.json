@@ -1,95 +1,145 @@
 {
- "sure": 30.16,
+ "sure": 40.71,
  "olaylar": [
   {
    "k": "s",
-   "id": "sasirma_cin",
-   "t": 1.8,
-   "db": -10,
+   "id": "ayak_toprak",
+   "t": 0.6,
+   "db": -16,
    "pan": 0.0
   },
   {
    "k": "B",
    "dir": "bolum3_duzenli",
-   "who": "ege",
-   "id": "v2_b3s04_ege4",
-   "t": 1.8,
-   "pan": 0.4
+   "who": "deha",
+   "id": "v2_b3s03_deha1",
+   "t": 3.4,
+   "pan": -0.2,
+   "d": 4.93
+  },
+  {
+   "k": "y",
+   "who": "nazarcik",
+   "id": "isim",
+   "t": 8.63,
+   "db": -6,
+   "pan": -0.4
   },
   {
    "k": "B",
    "dir": "bolum3_duzenli",
-   "who": "mira",
-   "id": "v2_b3s04_mira1",
-   "t": 4.74,
-   "pan": 0.3
+   "who": "deha",
+   "id": "v2_b3s03_deha2",
+   "t": 8.98,
+   "pan": -0.2,
+   "d": 5.71
   },
   {
-   "k": "B",
-   "dir": "bolum3_duzenli",
-   "who": "ediz",
-   "id": "v2_b3s04_ediz4",
-   "t": 7.78,
-   "pan": -0.3
+   "k": "s",
+   "id": "kosu",
+   "t": 15.08,
+   "db": -12,
+   "pan": 0.0
   },
   {
-   "k": "B",
-   "dir": "bolum3_duzenli",
-   "who": "tug",
-   "id": "v2_b3s04_tug4",
-   "t": 10.54,
-   "pan": 0.15
-  },
-  {
-   "k": "B",
-   "dir": "bolum3_duzenli",
-   "who": "ege",
-   "id": "v2_b3s04_ege5",
-   "t": 14.26,
-   "pan": 0.4
-  },
-  {
-   "k": "B",
-   "dir": "bolum3_duzenli",
-   "who": "mira",
-   "id": "v2_b3s04_mira2",
-   "t": 18.21,
-   "pan": 0.3
+   "k": "y",
+   "who": "kangalas",
+   "id": "isim",
+   "t": 17.38,
+   "db": -5,
+   "pan": -0.4
   },
   {
    "k": "B",
    "dir": "bolum3_duzenli",
    "who": "karan",
-   "id": "v2_b3s04_karan3",
-   "t": 24.39,
-   "pan": -0.35
+   "id": "v2_b3s03_karan1",
+   "t": 17.53,
+   "pan": -0.35,
+   "d": 2.96
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "karan",
+   "id": "v2_b3s03_karan2",
+   "t": 20.89,
+   "pan": -0.35,
+   "d": 3.62
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ege",
+   "id": "v2_b3s03_ege3",
+   "t": 24.91,
+   "pan": 0.4,
+   "d": 2.04
+  },
+  {
+   "k": "s",
+   "id": "komik_boink",
+   "t": 27.15,
+   "db": -14,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ediz",
+   "id": "v2_b3s03_ediz3",
+   "t": 27.45,
+   "pan": -0.3,
+   "d": 3.36
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "heyecan",
+   "t": 31.01,
+   "db": -5,
+   "pan": -0.4
+  },
+  {
+   "k": "y",
+   "who": "damlu",
+   "id": "mutlu",
+   "t": 31.16,
+   "db": -7,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "tug",
+   "id": "v2_b3s03_tug3",
+   "t": 31.81,
+   "pan": 0.15,
+   "d": 3.6
+  },
+  {
+   "k": "s",
+   "id": "kagit",
+   "t": 35.71,
+   "db": -12,
+   "pan": 0.0
   },
   {
    "k": "m",
-   "id": "gizem",
+   "id": "komik",
    "t": 0.0,
    "db": -19,
-   "sure": 14.26,
-   "dongu": true,
-   "fi": 1.0,
-   "fo": 1.5
-  },
-  {
-   "k": "m",
-   "id": "duygusal",
-   "t": 14.26,
-   "db": -18,
-   "sure": 15.9,
+   "sure": 40.71,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5
   },
   {
    "k": "o",
-   "id": "ruzgar",
+   "id": "cekirge",
    "t": 0,
-   "db": -30,
-   "sure": 30.16,
+   "db": -28,
+   "sure": 40.71,
    "dongu": true,
    "fi": 1.0,
    "fo": 1.5

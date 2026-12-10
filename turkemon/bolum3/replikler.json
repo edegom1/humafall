@@ -148,6 +148,13 @@
    "sahne": 3
   },
   {
+   "id": "b3s2a_ediz6",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Özür dilerim, Közi. | Seni hazırlıksız | soktum.",
+   "sahne": 3
+  },
+  {
    "id": "b3s2a_ege3",
    "who": "ege",
    "emo": "endise",
@@ -243,6 +250,13 @@
    "who": "karan",
    "emo": "heyecan",
    "text": "Közlen mi? | Vay be, | çok havalı olur!",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_deha2",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Ama unutmayın. | Dönüşen bir Türkemon | bir daha eski hâline dönmez.",
    "sahne": 5
   },
   {
@@ -400,6 +414,13 @@
    "sahne": 8
   },
   {
+   "id": "b3s5a_karan3",
+   "who": "karan",
+   "emo": "heyecan",
+   "text": "Kangalaş, | süreyi sen tut! | Hazır... başla!",
+   "sahne": 8
+  },
+  {
    "id": "b3s5a_ediz2",
    "who": "ediz",
    "emo": "savas",
@@ -435,6 +456,20 @@
    "sahne": 8
   },
   {
+   "id": "b3s5a_alya3",
+   "who": "alya",
+   "emo": "mutlu",
+   "text": "Hızlısın, | ama başın dönmesin, | tamam mı?",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_ege3",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Benim başım döndü, | sadece izlerken!",
+   "sahne": 8
+  },
+  {
    "id": "b3s5a_deha4",
    "who": "deha",
    "emo": "mutlu",
@@ -460,6 +495,20 @@
    "who": "ege",
    "emo": "sefkat",
    "text": "Tuğ'un bir sebebi vardır. | Onu tanıyoruz, Ediz.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ege5",
+   "who": "ege",
+   "emo": "sefkat",
+   "text": "Hatırlıyor musun? | Pınarı kurtarırken | Tuğ hep önümüzdeydi.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ediz7",
+   "who": "ediz",
+   "emo": "ciddi",
+   "text": "Hatırlıyorum. | O yüzden | bu kadar acıtıyor.",
    "sahne": 9
   },
   {
@@ -638,6 +687,13 @@
    "sahne": 12
   },
   {
+   "id": "b3s07e_deha1",
+   "who": "deha",
+   "emo": "mutlu",
+   "text": "Gördünüz mü? | En güçlü olan değil, | doğru anda vuran kazanır.",
+   "sahne": 12
+  },
+  {
    "id": "b3s08_mira3",
    "who": "mira",
    "emo": "iddiali",
@@ -684,6 +740,13 @@
    "who": "alya",
    "emo": "kararli",
    "text": "Bu turu verdik. | Ama son söz | henüz söylenmedi.",
+   "sahne": 13
+  },
+  {
+   "id": "b3s08e_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Sorun değil, Alya. | Sıradaki benim. | Ve bir planımız var.",
    "sahne": 13
   },
   {
@@ -810,6 +873,13 @@
    "who": "ediz",
    "emo": "saskin",
    "text": "Kristal mi? | Sen bunu | nereden biliyorsun?",
+   "sahne": 15
+  },
+  {
+   "id": "b3s10e_ediz2",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Kristal bahçede | güvende, Közi. | Bir gün... sen istersen.",
    "sahne": 15
   },
   {

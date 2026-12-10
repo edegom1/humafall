@@ -29,12 +29,17 @@ def visemes(wav, text):
             if c >= 12: gaps.append([round((i - c) * 0.01, 2), round(i * 0.01, 2)])
             c = 0
     return dict(dur=round(len(y) / sr, 3), v=res, gaps=gaps, env=[round(float(x), 3) for x in (rms / (rms.max() + 1e-9))[::4]])
+def taslak_vis(d, text):  # ses dosyası henüz yokken (yalnız görüntü denemesi) metinden eşit aralıklı ağız şekilleri
+    seq = [V[c] if c in V else 'closed' for c in text.lower() if c in V or c in 'mbp']; seq = seq or ['A']
+    return dict(dur=d, v=[[round(i / len(seq) * d * 0.95, 3), s] for i, s in enumerate(seq)], gaps=[], env=[0.6] * max(1, int(d * 25)))
 scenes = []; t0 = 0.0
 for f in sorted(glob.glob(B + "/ses/sahne*.json")):
     no = int(os.path.basename(f)[5:7]); j = json.load(open(f, encoding="utf-8")); lines = []; ev = []
     for e in j["olaylar"]:
         if e["k"] == "B":
-            lid = e["id"][3:]; l = L[lid]; lines.append(dict(id=lid, who=l["who"], emo=l["emo"], t=e["t"], **visemes(f"{KK}{e.get('dir', 'bolum1_duzenli')}/{l['who']}/v2_{lid}.wav", l["text"])))
+            lid = e["id"][3:]; l = L[lid]; wf = f"{KK}{e.get('dir', 'bolum1_duzenli')}/{l['who']}/v2_{lid}.wav"
+            vs = visemes(wf, l["text"]) if os.path.exists(wf) or "d" not in e else taslak_vis(e["d"], l["text"])  # taslak: ses yokken tahmini ağız
+            lines.append(dict(id=lid, who=l["who"], emo=l["emo"], t=e["t"], **vs))
         elif e["k"] in ("s", "y"): ev.append(dict(k=e["k"], id=e["id"], who=e.get("who"), t=e["t"]))
     scenes.append(dict(no=no, start=round(t0, 3), dur=j["sure"], lines=lines, ev=ev)); t0 += j["sure"]
 os.makedirs(R + f"/studio/ses/bolum{N}", exist_ok=True)
