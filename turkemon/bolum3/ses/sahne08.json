@@ -1,0 +1,156 @@
+{
+ "sure": 30.04,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "duduk",
+   "t": 0.6,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "mira",
+   "id": "v2_b3s08_mira3",
+   "t": 1.5,
+   "pan": 0.3
+  },
+  {
+   "k": "y",
+   "who": "leyla",
+   "id": "guc",
+   "t": 3.19,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "kanat_cirpma",
+   "t": 3.34,
+   "db": -7,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "alya",
+   "id": "v2_b3s08_alya4",
+   "t": 4.64,
+   "pan": 0.25
+  },
+  {
+   "k": "y",
+   "who": "cakir",
+   "id": "guc",
+   "t": 9.65,
+   "db": -2,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "elektrik",
+   "t": 9.8,
+   "db": -7,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "deha",
+   "id": "v2_b3s08_deha5",
+   "t": 11.3,
+   "pan": -0.2
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "mira",
+   "id": "v2_b3s08_mira4",
+   "t": 13.52,
+   "pan": 0.3
+  },
+  {
+   "k": "y",
+   "who": "leyla",
+   "id": "guc",
+   "t": 16.89,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "kanat_cirpma",
+   "t": 17.04,
+   "db": -7,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "darbe",
+   "t": 18.64,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "zafer_zili",
+   "t": 19.14,
+   "db": -15,
+   "pan": 0.0
+  },
+  {
+   "k": "s",
+   "id": "tezahurat",
+   "t": 19.14,
+   "db": -15,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ayla",
+   "id": "v2_b3s08_ayla6",
+   "t": 19.54,
+   "pan": 0.1
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "alya",
+   "id": "v2_b3s08_alya5",
+   "t": 23.16,
+   "pan": 0.25
+  },
+  {
+   "k": "m",
+   "id": "mucadele",
+   "t": 0.0,
+   "db": -19,
+   "sure": 19.14,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 19.14,
+   "db": -18,
+   "sure": 10.89,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "kalabalik",
+   "t": 0,
+   "db": -25,
+   "sure": 30.04,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

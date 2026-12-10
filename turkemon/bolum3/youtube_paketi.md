@@ -23,7 +23,17 @@ Ayla Usta duyurdu: Bu yıl İlk Ahit bir takım turnuvası ve her takım tam be�
 🔔 Yeni bölümler her Cumartesi ve Pazar saat 11:00'de! Kaçırmamak için abone ol ve bildirimleri aç.
 
 ⏱️ Bölümler
-(kesin süreler render sonrası `bolum3/bolumler.txt` dosyasından eklenir)
+0:00 Tuğ rakip takımda?!
+0:13 Jenerik
+0:16 İlk Ahit ilanı
+0:48 Çarşıda takım arayışı
+1:29 Panodaki sürpriz
+1:59 Beşinci kişi: Alya ve Çakır
+2:24 Takımlar dizildi
+2:48 1. düello: Lav ve toprak siper
+3:17 2. düello: Gökyüzü
+3:47 Son düello: Ediz ve Tuğ
+4:18 Tuğ'un seçimi
 
 TÜRKEMON, Türk kültüründen ilham alan yaratıklar ve dostluk hikâyeleriyle özgün bir çocuk animasyon dizisidir. Bu bölümde seslendirmeler yapay zekâ ile üretilmiştir.
 

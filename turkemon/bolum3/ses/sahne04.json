@@ -1,0 +1,98 @@
+{
+ "sure": 30.16,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "sasirma_cin",
+   "t": 1.8,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ege",
+   "id": "v2_b3s04_ege4",
+   "t": 1.8,
+   "pan": 0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "mira",
+   "id": "v2_b3s04_mira1",
+   "t": 4.74,
+   "pan": 0.3
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ediz",
+   "id": "v2_b3s04_ediz4",
+   "t": 7.78,
+   "pan": -0.3
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "tug",
+   "id": "v2_b3s04_tug4",
+   "t": 10.54,
+   "pan": 0.15
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ege",
+   "id": "v2_b3s04_ege5",
+   "t": 14.26,
+   "pan": 0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "mira",
+   "id": "v2_b3s04_mira2",
+   "t": 18.21,
+   "pan": 0.3
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "karan",
+   "id": "v2_b3s04_karan3",
+   "t": 24.39,
+   "pan": -0.35
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 0.0,
+   "db": -19,
+   "sure": 14.26,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "m",
+   "id": "duygusal",
+   "t": 14.26,
+   "db": -18,
+   "sure": 15.9,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "ruzgar",
+   "t": 0,
+   "db": -30,
+   "sure": 30.16,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

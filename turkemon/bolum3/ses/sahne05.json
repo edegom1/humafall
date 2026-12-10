@@ -1,0 +1,88 @@
+{
+ "sure": 24.91,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "kanat_cirpma",
+   "t": 1.0,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "y",
+   "who": "cakir",
+   "id": "isim",
+   "t": 1.0,
+   "db": -5,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "alya",
+   "id": "v2_b3s05_alya1",
+   "t": 2.65,
+   "pan": 0.25
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "alya",
+   "id": "v2_b3s05_alya2",
+   "t": 6.08,
+   "pan": 0.25
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "deha",
+   "id": "v2_b3s05_deha3",
+   "t": 10.36,
+   "pan": -0.2
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ediz",
+   "id": "v2_b3s05_ediz5",
+   "t": 13.71,
+   "pan": -0.3
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "heyecan",
+   "t": 16.43,
+   "db": -6,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_duzenli",
+   "who": "ayla",
+   "id": "v2_b3s05_ayla3",
+   "t": 19.18,
+   "pan": 0.1
+  },
+  {
+   "k": "m",
+   "id": "macera",
+   "t": 0.0,
+   "db": -19,
+   "sure": 24.91,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "kalabalik",
+   "t": 0,
+   "db": -30,
+   "sure": 24.91,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}
