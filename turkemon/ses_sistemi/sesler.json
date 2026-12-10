@@ -62,6 +62,78 @@
    "hiz": 0.95,
    "eq": "highpass=f=110,equalizer=f=2800:t=q:w=1.2:g=2,equalizer=f=6000:t=q:w=1.5:g=-2",
    "not": "Ayla Usta: Pınarova su ustası, sakin, berrak yetişkin kadın"
+  },
+  "nine2": {
+   "ad": "Nine Sabiha (v2)",
+   "pitch": 1.1,
+   "formant": 1.0,
+   "hiz": 0.95,
+   "eq": "highpass=f=120,lowpass=f=9000,equalizer=f=320:t=q:w=1.0:g=1.5,equalizer=f=2600:t=q:w=1.2:g=2.5,vibrato=f=5.2:d=0.035",
+   "tanim": "Sıcak, olgun, gerektiğinde otoriter yaşlı kadın sesi; erkeksi perdeden (≈150 Hz) kadın perdesine (≈190 Hz) taşındı."
+  },
+  "deha": {
+   "ad": "Deha",
+   "pitch": 1.32,
+   "formant": 1.04,
+   "hiz": 1.0,
+   "eq": "highpass=f=110,equalizer=f=3500:t=q:w=1.2:g=2.5,equalizer=f=250:t=q:w=1.0:g=-1.5",
+   "tanim": "Zeki, ölçülü, net; hızlı düşünen ama sakin konuşan oğlan."
+  },
+  "karan": {
+   "ad": "Karan",
+   "pitch": 1.14,
+   "formant": 0.95,
+   "hiz": 1.0,
+   "eq": "highpass=f=80,equalizer=f=200:t=q:w=1.0:g=3,equalizer=f=2200:t=q:w=1.2:g=1.5",
+   "tanim": "Güçlü, gür, sıcak oğlan sesi; şakacı ve duygusal."
+  },
+  "alya": {
+   "ad": "Alya",
+   "pitch": 1.5,
+   "formant": 1.1,
+   "hiz": 1.02,
+   "eq": "highpass=f=130,equalizer=f=3000:t=q:w=1.2:g=2.5",
+   "tanim": "Kararlı, özgüvenli, berrak kız sesi."
+  },
+  "mira": {
+   "ad": "Mira",
+   "pitch": 1.36,
+   "formant": 1.06,
+   "hiz": 0.96,
+   "eq": "highpass=f=120,equalizer=f=1800:t=q:w=1.2:g=2,equalizer=f=6000:t=q:w=1.5:g=-3",
+   "tanim": "Soğukkanlı, alaycı lider kız; yavaş ve kendinden emin."
+  },
+  "pars": {
+   "ad": "Pars",
+   "pitch": 1.44,
+   "formant": 1.04,
+   "hiz": 1.08,
+   "eq": "highpass=f=110,equalizer=f=1300:t=q:w=1.0:g=3,equalizer=f=4500:t=q:w=1.5:g=1",
+   "tanim": "Ateşli, hızlı, gürültücü oğlan."
+  },
+  "baran": {
+   "ad": "Baran",
+   "pitch": 1.0,
+   "formant": 0.9,
+   "hiz": 0.92,
+   "eq": "highpass=f=70,equalizer=f=150:t=q:w=1.0:g=3.5,equalizer=f=5000:t=q:w=1.5:g=-3",
+   "tanim": "İri yapılı, az konuşan, tok ve yavaş oğlan."
+  },
+  "liva": {
+   "ad": "Liva",
+   "pitch": 1.78,
+   "formant": 1.16,
+   "hiz": 1.08,
+   "eq": "highpass=f=140,equalizer=f=4500:t=q:w=1.0:g=3",
+   "tanim": "Oyunbaz, kıkırdayan, ince kız sesi."
+  },
+  "golge": {
+   "ad": "Gölge (gizemli)",
+   "pitch": 0.74,
+   "formant": 0.9,
+   "hiz": 0.9,
+   "eq": "highpass=f=60,equalizer=f=120:t=q:w=1.0:g=3,equalizer=f=3000:t=q:w=1.5:g=-2,aecho=0.6:0.5:40:0.25",
+   "tanim": "Tribündeki sarı gözlü gölge: alçak, fısıltılı, yankılı."
   }
  },
  "duygu": {
@@ -163,6 +235,16 @@
  "tempo_v2": {
   "ediz": 1.08,
   "ege": 1.14,
-  "tug": 1.0
+  "tug": 1.0,
+  "nine2": 1.0,
+  "deha": 1.04,
+  "karan": 1.04,
+  "alya": 1.06,
+  "mira": 1.0,
+  "pars": 1.1,
+  "baran": 0.98,
+  "liva": 1.1,
+  "golge": 0.95,
+  "ayla": 1.0
  }
 }

@@ -1,7 +1,8 @@
 // KID — parametrik karakter motoru (Ediz, Ege, Tuğ, Kutlu Hoca, Nine). alp.js'ten türetildi; pilot alp.js'i kullanmaya devam eder.
 // ALP/EDİZ — ana kahraman. Kafa ve saç SİLİNDİRİK koordinatlarla (φ, y, r) tanımlıdır → her açıda (ön, 3/4, yan, arka) aynı tasarım.
 // Oran: ~5,2 baş boyu (TV anime 11 yaş). Işık: sol-üst. Gölgeler parça başına SERT şekillerdir (bulanık filtre yok).
-import { part, ink, taper, pathOf, ell, rot, lerp, clamp, TAU, INK } from './anime.js';
+import { part, ink, taper, pathOf, ell, rot, lerp, clamp, TAU, INK, INKK } from './anime.js';
+const INKK0 = () => INKK;
 export const ALP_PAL = { skin: '#ffdcbc', skinSh: '#f0ae8a', skinHi: '#fff1de', hair: '#7a4527', hairSh: '#4c2812', hairHi: '#b9743f', iris: '#8a4a1e', irisDk: '#3a1c0a', irisLt: '#d99a52', vest: '#27408a', vestSh: '#18285e', vestHi: '#4a6ac0', scarf: '#ff8a1f', scarfSh: '#d85a08', scarfHi: '#ffb455', shirt: '#fbfbff', shirtSh: '#c3cbe6', pants: '#cdb57c', pantsSh: '#a58d58', sock: '#fff', shoe: '#f4f4fa', shoeSh: '#c0c4d8', shoeRed: '#e23a3a', stone: '#31dccb', pack: '#f4c430', packSh: '#c99414' };
 let S = ALP_PAL, C = {}; const sd = [-1, -1.1];
 const PJ = (phi, y, r, th) => [r * Math.sin(phi + th), y, Math.cos(phi + th)];
@@ -21,15 +22,31 @@ function lockPts(L, th, sway = 0) {
   const pts = [...A, ...B.reverse().slice(1)]; return pts.map((q) => [q[0], q[1]]);
 }
 function lockDepth(L, th) { return Math.cos(L.p + th); }
-// ---- YÜZ KONTURU: y'ye göre yarıçap
-const FACE_Y = [-52, -34, -14, 8, 24, 36, 45, 51]; const FACE_R = [36, 43, 44, 42, 36, 26, 13, 5];
-const faceR = (y) => { for (let i = 0; i < FACE_Y.length - 1; i++) if (y <= FACE_Y[i + 1]) { const u = (y - FACE_Y[i]) / (FACE_Y[i + 1] - FACE_Y[i]); return lerp(FACE_R[i], FACE_R[i + 1], clamp(u, 0, 1)); } return 4; };
+// ---- KAFA YÜZEYİ (v3): her y yüksekliğinde elips kesit → rx yarı genişlik, rz ön derinlik, cz çenenin öne kayması.
+// Silüet ve tüm yüz özellikleri AYNI yüzeyden hesaplanır: hiçbir açıda göz/ağız yüzün dışına taşmaz, kafatası yuvarlak (düz alın kutusu yok).
+const HY = [-63, -59, -53, -45, -35, -23, -10, 2, 12, 20, 28, 35, 41, 46, 50, 53, 55.5];
+const HX = [0, 18, 28.5, 36.5, 42.5, 46.5, 48, 47.6, 46, 43.6, 39.6, 34.2, 27.8, 20.8, 13.4, 6.6, 0];
+function hs(y) { let rx = 0; if (y > HY[0] && y < HY[HY.length - 1]) for (let i = 0; i < HY.length - 1; i++) if (y <= HY[i + 1]) { const u = (y - HY[i]) / (HY[i + 1] - HY[i]), k = u * u * (3 - 2 * u); rx = lerp(HX[i], HX[i + 1], lerp(u, k, 0.35)); break; }
+  const lo = Math.max(0, y - 10); return [rx, rx + lo * 0.24, lo * 0.27]; }
+// yüzey noktası: φ (0 = yüzün önü), y, dr (yüzeyden dışarı) → [ekran x, y, yüzün kameraya bakışı]
+function surf(phi, y, dr, th) { const [rx, rz, cz] = hs(y), xL = (rx + dr) * Math.sin(phi), zL = cz + (rz + dr) * Math.cos(phi); return [xL * Math.cos(th) + zL * Math.sin(th), y, Math.cos(phi + th)]; }
+function silX(y, th, dr = 0) { const [rx, rz, cz] = hs(y), c = cz * Math.sin(th), h = Math.hypot((rx + (rx > 0 ? dr : 0)) * Math.cos(th), (rz + (rz > 0 ? dr : 0)) * Math.sin(th)); return [c - h, c + h]; }
+const OUT_Y = [-63, -60, -55, -48, -38, -26, -12, 2, 14, 24, 30, 36, 42, 47, 51, 54];
 function faceOutline(th) {
-  const L = [], R = [], ys = [-48, -30, -10, 8, 22, 34, 43, 50];
-  for (const y of ys) { const r = faceR(y); L.push([-r * 0.995, y]); R.push([r * 0.995, y]); }
-  // çene ucu yön tarafına kayar (3/4 ve profil için)
-  const chinX = 7 * Math.sin(th) * 2.4; const nb = Math.max(0, Math.sin(Math.abs(th))) * Math.sign(th || 1); const pts = [...L, [chinX, 53], ...R.reverse()]; if (Math.abs(th) > 0.7) { const k = Math.sign(th); /* profil: burun ve çene çıkıntısı */ pts.forEach((p) => { if (p[1] > 18 && p[1] < 40) p[0] += k * 3.5 * (Math.abs(th) - 0.7) * (k * p[0] > 0 ? 1 : 0); }); }
-  return pts;
+  const R = [], L = []; const nose = Math.abs(th) > 0.55 ? (hs(30)[2] + hs(30)[1] + 5) * Math.sin(th) : null;
+  for (const y of OUT_Y) { let [l, r] = silX(y, th); if (nose !== null && y >= 28 && y <= 32) { if (th > 0) r = Math.max(r, nose); else l = Math.min(l, nose); } R.push([r, y]); L.push([l, y]); }
+  const chin = surf(0, 55.5, 0, th); return [[(R[0][0] + L[0][0]) / 2, -64], ...R.slice(1), [chin[0], 56.5], ...L.slice(1).reverse()];
+}
+// saç çizgisi (alın → şakak → kulak üstü → ense): |φ|'ye göre y; cfg.hl = [ön, şakak, kulak, ense]
+function hairY(phi, hl) { const a = Math.abs(((phi + Math.PI) % TAU + TAU) % TAU - Math.PI), K = [0, 0.95, 1.4, 1.75, 2.15, Math.PI], V = [hl[0], hl[1], hl[2], (hl[2] + hl[3]) / 2, hl[3], hl[3] + 4];
+  for (let i = 0; i < K.length - 1; i++) if (a <= K[i + 1]) { const u = (a - K[i]) / (K[i + 1] - K[i]); return lerp(V[i], V[i + 1], u * u * (3 - 2 * u)); } return V[V.length - 1]; }
+function hairCapPts(th, hl, dr) {
+  const a0 = -Math.PI / 2 - th + 0.02, a1 = Math.PI / 2 - th - 0.02, N = 26, line = [];
+  for (let i = 0; i <= N; i++) { const ph = lerp(a0, a1, i / N), y = hairY(ph, hl), q = surf(ph, y, dr, th); line.push([q[0], q[1]]); }
+  const yR = line[N][1], yL = line[0][1], up = [], dn = [];
+  for (let k = 1; k <= 10; k++) { const y = lerp(yR, -63 - dr, k / 10); up.push([silX(y, th, dr)[1], y]); }
+  for (let k = 9; k >= 1; k--) { const y = lerp(yL, -63 - dr, k / 10); dn.push([silX(y, th, dr)[0], y]); }
+  return [...line, ...up, [silX(-63 + 0.5, th, dr)[0] * 0 + (up[up.length - 1][0] + dn[0][0]) / 2, -63 - dr - 1.5], ...dn];
 }
 // ---- GÖZ
 function drawEye(ctx, cx, cy, s, side, st, th) {
@@ -82,41 +99,56 @@ export function drawHead(ctx, st = {}) {
   const sway = st.sway ?? 0;
   const back = locks.filter((q) => q.d < 0).sort((a, b) => a.d - b.d), front = locks.filter((q) => q.d >= 0).sort((a, b) => a.d - b.d);
   const dHair = (q) => { const pts = lockPts(q.L, th, sway * (q.L.y1 > 0 ? 1 : 0.5)); part(ctx, pts, { fill: S.hair, shade: S.hairSh, hi: q.d > 0.2 ? S.hairHi : null, sd, sw: 7, hiw: 4, lw: 2.6 }); };
-  // arka saç gövdesi (kafatası kubbe)
-  const dome = []; for (let i = 0; i <= 10; i++) { const a = Math.PI * (i / 10); dome.push([-48 * Math.cos(a), -6 - 56 * Math.sin(a)]); } for (const [x, y] of [[44, 4], [30, 30], [0, 34], [-30, 30], [-44, 4]].slice(0, 5)) dome.push([x * 1.0, y * 0.8]);
+  const hl = C.hl || (C.headscarf ? [-40, -24, 22, 60] : [-36, -24, -4, 30]);
+  // arka saç kütleleri (uzun saç / at kuyruğu / topuz) — kafanın arkasında
+  if (C.longHair) { const L2 = C.longHair, bx = Math.sin(th) * -10; part(ctx, [[-50 + bx, -20], [-56 + bx, 40], [-52 + bx + sway * 6, L2], [-20 + bx + sway * 10, L2 + 14], [20 + bx + sway * 10, L2 + 14], [52 + bx + sway * 6, L2], [56 + bx, 40], [50 + bx, -20]], { fill: S.hair, shade: S.hairSh, sd, sw: 9, lw: 2.8 }); }
+  if (C.pony) { const bx = -Math.sin(th) * 46, vis = Math.cos(th) < 0.92; if (vis) { ctx.save(); ctx.translate(bx, -34); ctx.rotate(-Math.sin(th) * 0.5 + sway * 0.4); part(ctx, [[-10, 0], [-20, 30], [-14, 70], [-4, 104], [6, 76], [14, 36], [10, 0]], { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 6, hiw: 3, lw: 2.6 }); ctx.restore(); } }
+  if (C.buns) for (const sgn of [-1, 1]) { const q = surf(sgn * 1.05, -52, 6, th); if (q[2] > -0.6) { ell(ctx, q[0] + sgn * 6, q[1] - 10, 17, 17); ctx.fillStyle = S.hair; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); taper(ctx, [[q[0] + sgn * 6 - 9, q[1] - 14], [q[0] + sgn * 6 + 6, q[1] - 20]], 2.2, S.hairSh); } }
   if (C.curly) { for (let i = 0; i <= 12; i++) { const a = Math.PI * (-0.08 + 1.16 * i / 12); const x = -50 * Math.cos(a), y = -6 - 58 * Math.sin(a); ell(ctx, x * 1.06, y * 1.04, 17, 17); ctx.fillStyle = S.hair; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); } }
-  if (C.headscarf) { part(ctx, [[-56, -10], [-52, -50], [-30, -72], [0, -78], [30, -72], [52, -50], [56, -10], [54, 30], [40, 58], [0, 70], [-40, 58], [-54, 30]], { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 10, hiw: 5, lw: 3 });
-    for (let i = 0; i < 9; i++) { const a = -2.6 + i * 0.65; ell(ctx, 40 * Math.cos(a), -20 + 44 * Math.sin(a), 3, 3); ctx.fillStyle = C.dot || '#fff6d0'; ctx.fill(); } }
-  part(ctx, dome, { fill: S.hair, shade: S.hairSh, sd, sw: 10, lw: 3 });
+  if (C.headscarf) { part(ctx, [[-56, -10], [-54, -48], [-32, -70], [0, -76], [32, -70], [54, -48], [56, -10], [54, 30], [40, 60], [0, 72], [-40, 60], [-54, 30]], { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 10, hiw: 5, lw: 3 }); }
+  // kafatası arkası saç hacmi
+  if (!C.headscarf) { const dome = []; for (let i = 0; i <= 12; i++) { const a = Math.PI * (i / 12); dome.push([-50 * Math.cos(a), -8 - 57 * Math.sin(a)]); } dome.push([47, 8], [36, 28], [0, 34], [-36, 28], [-47, 8]); part(ctx, dome, { fill: S.hair, shade: S.hairSh, sd, sw: 10, lw: 3 }); }
   back.forEach(dHair);
-  // boyun
-  part(ctx, [[-12, 34], [-11, 62], [11, 62], [12, 34]], { fill: S.skin, shade: S.skinSh, sd, sw: 6, lw: 3 });
-  // kulaklar (görünürse)
-  for (const side of [-1, 1]) { const dd = Math.cos(side * Math.PI / 2 + th); if (dd > -0.05) { const x = 42 * Math.sin(side * Math.PI / 2 + th), sc = clamp(Math.abs(Math.sin(side * Math.PI / 2 + th)) * 0 + 0.55 + dd * 0.5, 0.35, 1); part(ctx, [[x, 6], [x + side * 9 * sc, 8], [x + side * 10 * sc, 20], [x + side * 3, 28], [x, 24]], { fill: S.skin, shade: S.skinSh, sd, sw: 4, lw: 2.4 }); } }
-  // yüz
+  // boyun (gövdeye bindirir: kopukluk yok)
+  part(ctx, [[-13, 34], [-12.5, 80], [12.5, 80], [13, 34]], { fill: S.skin, shade: S.skinSh, sd, sw: 6, lw: 3 }); taper(ctx, [[-11, 52], [0, 58], [11, 52]], 2, S.skinSh);
+  // kulaklar
+  const ear = (side) => { const ph = side * Math.PI / 2, n = Math.cos(ph + th), q = surf(ph, 15, 0, th), cx0 = silX(15, th); const out = Math.sign(q[0] - (cx0[0] + cx0[1]) / 2) || side; const w = 5 + 8 * Math.max(0, n), x = q[0] + out * (1 - Math.max(0, n)) * 4;
+    part(ctx, [[x - out * 2, 2], [x + out * w, 3], [x + out * (w + 2), 14], [x + out * (w - 1), 25], [x + out * 1, 29], [x - out * 2, 24]], { fill: S.skin, shade: S.skinSh, sd, sw: 4, lw: 2.4 }); if (n > 0.2) taper(ctx, [[x + out * w * 0.7, 9], [x + out * w * 0.35, 15], [x + out * w * 0.6, 22]], 2, S.skinSh); };
+  const earN = [-1, 1].map((sd2) => ({ sd2, n: Math.cos(sd2 * Math.PI / 2 + th) }));
+  if (!C.headscarf) earN.filter((e) => e.n <= 0.06 && e.n > -0.5).forEach((e) => ear(e.sd2));
+  // yüz / kafa silüeti
   const fo = faceOutline(th); part(ctx, fo, { fill: S.skin, shade: S.skinSh, hi: S.skinHi, sd: [-0.9, -0.7], sw: 8, hiw: 4, lw: 3.2 });
-  // alın gölgesi (kakül altı): ön tutamların kopyası aşağı kaydırılıp yüze kırpılır
-  ctx.save(); pathOf(ctx, fo, true); ctx.clip(); ctx.translate(0, 11); for (const q of front.filter((q) => q.L.y0 < -50)) { pathOf(ctx, lockPts(q.L, th, sway), true); ctx.fillStyle = S.skinSh; ctx.fill(); } ctx.restore();
-  // yüz özellikleri
-  const R = 38, lookTh = th, pj = (phi, y, r = R) => PJ(phi, y, r, lookTh);
-  const eyeY = 14, em = st.emo || 'neutral';
-  for (const side of [-1, 1]) { const q = pj(side * 0.5, eyeY, 41); if (q[2] > 0.12) { const s = clamp(q[2] + 0.18, 0.4, 1); drawEye(ctx, q[0], q[1], s, side, { open: (st.blink ? 0.05 : (st.open ?? 1)) * (em === 'surprised' ? 1.18 : em === 'angry' ? 0.82 : 1), lx: (st.lx ?? 0), ly: (st.ly ?? 0), sad: em === 'sad' }, th);
-    // kaş
-    const by = eyeY - 25 - (em === 'surprised' ? 7 : 0) + (em === 'sad' ? 0 : 0), a = em === 'angry' ? 0.38 : em === 'sad' ? -0.34 : em === 'surprised' ? 0 : -0.04; const bw = 15 * s; taper(ctx, [[q[0] - bw, by + (a * -bw * side) * 0.9 - side * 0], [q[0], by - 3 + (em === 'angry' ? 2 : 0)], [q[0] + bw, by + (a * bw * side) * 0.9]].map(([x, y]) => [x, y]), 4.4, C.brow || S.hairSh); } }
-  const nose = pj(0, 30, 41); if (nose[2] > 0) { taper(ctx, [[nose[0] - 1, nose[1] - 4], [nose[0] + 2 * Math.sign(Math.sin(th) || 1), nose[1] + 3.5], [nose[0] + 4 * Math.sign(Math.sin(th) || 1), nose[1] + 3]], 2.2, '#c47a5a'); }
-  if (C.beard) { const b = pj(0, 40, 40)[0]; part(ctx, [[b - 40, 20], [b - 30, 40], [b - 18, 70], [b, 96], [b + 18, 70], [b + 30, 40], [b + 40, 20], [b + 22, 34], [b + 12, 50], [b - 12, 50], [b - 22, 34]], { fill: C.beard, shade: C.beardSh, sd, sw: 6, lw: 2.6 }); part(ctx, [[b - 22, 39], [b - 8, 35], [b, 37], [b + 8, 35], [b + 22, 39], [b + 10, 42], [b - 10, 42]], { fill: C.beard, shade: C.beardSh, sd, sw: 3, lw: 2.2 }); }
-  const mp = pj(0, 43, 38); if (mp[2] > 0.1) { ctx.save(); ctx.translate(mp[0], mp[1]); drawMouth(ctx, 0, 0, st.mouth || 'closed', clamp(mp[2] + 0.2, 0.5, 1)); ctx.restore(); }
-  if (C.freckles) for (const side of [-1, 1]) { const q = pj(side * 0.62, 27, 38); if (q[2] > 0.2) for (let i = 0; i < 4; i++) { ell(ctx, q[0] - 6 + (i % 2) * 7 + i, q[1] - 3 + (i >> 1) * 5, 1.6, 1.6); ctx.fillStyle = '#c9783e'; ctx.fill(); } }
-  if (C.wrinkles) for (const side of [-1, 1]) { const q = pj(side * 0.5, 14, 41); if (q[2] > 0.2) { taper(ctx, [[q[0] + side * 16, q[1] + 6], [q[0] + side * 22, q[1] + 10]], 1.4, '#b0785a'); taper(ctx, [[q[0] - 10, q[1] + 16], [q[0] + 8, q[1] + 17]], 1.2, '#c08a6a'); } }
-  // yanak kızarıklığı (sert çizgiler)
-  for (const side of [-1, 1]) { const q = pj(side * 0.78, 30, 38); if (q[2] > 0.25) { for (let i = 0; i < 3; i++) taper(ctx, [[q[0] - 6 + i * 4, q[1] + 2], [q[0] - 4 + i * 4, q[1] - 3]], 1.4, '#f08a8a'); } }
-  // ben (sol yanak)
-  const mole = pj(-0.9, 28, 38); if (C.mole && mole[2] > 0.3) { ell(ctx, mole[0], mole[1], 1.8, 1.8); ctx.fillStyle = '#7a4527'; ctx.fill(); }
+  // alın gölgesi (kakül altı)
+  ctx.save(); pathOf(ctx, fo, true); ctx.clip(); ctx.translate(0, 9); { const cp = hairCapPts(th, hl, 3); pathOf(ctx, cp, true); ctx.fillStyle = S.skinSh; ctx.fill(); } for (const q of front.filter((q) => q.L.y0 < -50)) { pathOf(ctx, lockPts(q.L, th, sway), true); ctx.fillStyle = S.skinSh; ctx.fill(); } ctx.restore();
+  // yüz özellikleri — hepsi yüzeyde ve silüete kırpılı
+  const em = st.emo || 'neutral', eyeY = 14, sx = silX(eyeY, th);
+  ctx.save(); pathOf(ctx, fo, true); ctx.clip();
+  const eyes = [];
+  for (const side of [-1, 1]) { const q = surf(side * 0.5, eyeY, 2, th); if (q[2] > 0.05) { const s = clamp(q[2] + 0.2, 0.42, 1), w = 14.5 * s; let cx = q[0]; if (cx + w * 1.05 > sx[1] - 2) cx = sx[1] - 2 - w * 1.05; if (cx - w * 1.05 < sx[0] + 2) cx = sx[0] + 2 + w * 1.05; eyes.push({ side, cx, cy: q[1], s }); } }
+  // göz çakışmasını önle (yan profilde)
+  if (eyes.length === 2 && eyes[1].cx - eyes[0].cx < 14.5 * (eyes[0].s + eyes[1].s) * 1.02) { const far = eyes[0].s < eyes[1].s ? 0 : 1; eyes.splice(far, 1); }
+  for (const e of eyes) drawEye(ctx, e.cx, e.cy, e.s, e.side, { open: (st.blink ? 0.05 : (st.open ?? 1)) * (em === 'surprised' ? 1.15 : em === 'angry' ? 0.82 : 1), lx: (st.lx ?? 0), ly: (st.ly ?? 0), sad: em === 'sad' }, th);
+  const nose = surf(0, 30, 1, th); if (nose[2] > 0.05) { const k = Math.sign(Math.sin(th) || 1); taper(ctx, [[nose[0] - k * 1, nose[1] - 5], [nose[0] + k * 2.5, nose[1] + 3], [nose[0] + k * 0.5, nose[1] + 4.5]], 2.2, '#c47a5a'); }
+  const mp = surf(0, 43, 1, th); if (mp[2] > 0.05) { ctx.save(); ctx.translate(mp[0], mp[1]); ctx.scale(clamp(0.45 + 0.55 * Math.cos(th), 0.45, 1), 1); drawMouth(ctx, 0, 0, st.mouth || 'closed', 1); ctx.restore(); }
+  if (C.freckles) for (const side of [-1, 1]) { const q = surf(side * 0.62, 27, 1, th); if (q[2] > 0.2) for (let i = 0; i < 4; i++) { ell(ctx, q[0] - 6 + (i % 2) * 7 + i, q[1] - 3 + (i >> 1) * 5, 1.6, 1.6); ctx.fillStyle = '#c9783e'; ctx.fill(); } }
+  if (C.wrinkles) for (const side of [-1, 1]) { const q = surf(side * 0.5, 14, 1, th); if (q[2] > 0.2) { taper(ctx, [[q[0] + side * 16, q[1] + 6], [q[0] + side * 22, q[1] + 10]], 1.4, '#b0785a'); taper(ctx, [[q[0] - 10, q[1] + 16], [q[0] + 8, q[1] + 17]], 1.2, '#c08a6a'); } }
+  for (const side of [-1, 1]) { const q = surf(side * 0.72, 30, 1, th); if (q[2] > 0.25) { ell(ctx, q[0], q[1] + 1, 9 * q[2], 4.5); ctx.fillStyle = 'rgba(255,120,130,.28)'; ctx.fill(); for (let i = 0; i < 3; i++) taper(ctx, [[q[0] - 6 + i * 4, q[1] + 3], [q[0] - 4 + i * 4, q[1] - 2]], 1.3, '#f08a8a'); } }
+  const mole = surf(-0.85, 28, 1, th); if (C.mole && mole[2] > 0.3) { ell(ctx, mole[0], mole[1], 1.8, 1.8); ctx.fillStyle = '#7a4527'; ctx.fill(); }
+  if (C.blush) for (const side of [-1, 1]) { const q = surf(side * 0.7, 29, 1, th); if (q[2] > 0.2) { ell(ctx, q[0], q[1], 8 * q[2], 4); ctx.fillStyle = C.blush; ctx.fill(); } }
+  ctx.restore();
+  // kaşlar (saçın altından görünebilir)
+  for (const e of eyes) { const by = eyeY - 25 - (em === 'surprised' ? 7 : 0), a = em === 'angry' ? 0.38 : em === 'sad' ? -0.34 : em === 'surprised' ? 0 : -0.04, bw = 14 * e.s, side = e.side;
+    taper(ctx, [[e.cx - bw, by + (a * -bw * side) * 0.9], [e.cx, by - 3 + (em === 'angry' ? 2 : 0)], [e.cx + bw, by + (a * bw * side) * 0.9]], (C.thickBrow ? 6 : 4.4), C.brow || S.hairSh); }
+  if (C.beard) { const b = surf(0, 40, 0, th)[0]; part(ctx, [[b - 40, 20], [b - 30, 40], [b - 18, 70], [b, 96], [b + 18, 70], [b + 30, 40], [b + 40, 20], [b + 22, 34], [b + 12, 50], [b - 12, 50], [b - 22, 34]], { fill: C.beard, shade: C.beardSh, sd, sw: 6, lw: 2.6 }); part(ctx, [[b - 22, 39], [b - 8, 35], [b, 37], [b + 8, 35], [b + 22, 39], [b + 10, 42], [b - 10, 42]], { fill: C.beard, shade: C.beardSh, sd, sw: 3, lw: 2.2 }); }
+  // görünen kulak (yüzün önünde), sonra ön saç kapağı (kulağın üstünü örter)
+  if (!C.headscarf) earN.filter((e) => e.n > 0.06).forEach((e) => ear(e.sd2));
+  part(ctx, hairCapPts(th, hl, C.headscarf ? 5 : 3.5), { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 8, hiw: 4, lw: 3 });
+  if (C.headscarf) { const q = surf(0, -44, 6, th); for (let i = -3; i <= 3; i++) { const p2 = surf(i * 0.32, -40 + Math.abs(i) * 6, 6, th); if (p2[2] > 0.1) { ell(ctx, p2[0], p2[1], 3, 3); ctx.fillStyle = C.dot || '#fff6d0'; ctx.fill(); } } }
+  if (C.band) { const pts = []; for (let i = 0; i <= 20; i++) { const ph = lerp(-Math.PI / 2 - th + 0.05, Math.PI / 2 - th - 0.05, i / 20), y = hairY(ph, hl) - 6, q = surf(ph, y, 5, th); pts.push([q[0], q[1]]); } const pts2 = pts.map(([x, y]) => [x, y - 9]).reverse(); part(ctx, [...pts, ...pts2], { fill: C.band, shade: 'rgba(0,0,0,.18)', sd, sw: 3, lw: 2.4 }); }
   drawBackCap(ctx, th, sway);
   front.forEach(dHair);
-  // ahoge (antenli tutam)
   if (C.ahoge) { const ah = [[PJ(0.1, -62, 46, th)], [PJ(0.04, -72, 47, th)], [PJ(-0.1, -81, 47, th)]].map((a) => [a[0][0] + sway * 8, a[0][1]]); const ahP = [[ah[0][0] - 5, ah[0][1] + 4], [ah[1][0] - 3, ah[1][1]], [ah[2][0] + sway * 4, ah[2][1]], [ah[1][0] + 5, ah[1][1] + 3], [ah[0][0] + 5, ah[0][1] + 4]]; part(ctx, ahP, { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 4, lw: 2.6 }); }
-  if (C.glasses) { const g = [-1, 1].map((sd2) => pj(sd2 * 0.5, 14, 41)).filter((q) => q[2] > 0.12); g.forEach((q) => { ell(ctx, q[0], q[1], 19 * clamp(q[2] + 0.2, 0.5, 1), 18); ctx.fillStyle = 'rgba(220,240,255,.18)'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = '#3a2a1a'; ctx.stroke(); taper(ctx, [[q[0] - 10, q[1] - 8], [q[0] - 4, q[1] - 12]], 2.4, 'rgba(255,255,255,.85)'); }); if (g.length === 2) { taper(ctx, [[g[0][0] + 17, g[0][1] - 2], [(g[0][0] + g[1][0]) / 2, g[0][1] - 6], [g[1][0] - 17, g[1][1] - 2]], 3.4, '#3a2a1a'); } }
+  if (C.glasses) { const g = eyes.map((e) => [e.cx, e.cy, e.s]); g.forEach((q) => { ell(ctx, q[0], q[1], 19 * clamp(q[2], 0.45, 1), 18); ctx.fillStyle = 'rgba(220,240,255,.18)'; ctx.fill(); ctx.lineWidth = 4 * INKK0(); ctx.strokeStyle = C.glasses === true ? '#3a2a1a' : C.glasses; ctx.stroke(); taper(ctx, [[q[0] - 10, q[1] - 8], [q[0] - 4, q[1] - 12]], 2.4, 'rgba(255,255,255,.85)'); }); if (g.length === 2) { taper(ctx, [[g[0][0] + 17 * g[0][2], g[0][1] - 2], [(g[0][0] + g[1][0]) / 2, g[0][1] - 6], [g[1][0] - 17 * g[1][2], g[1][1] - 2]], 3.4, C.glasses === true ? '#3a2a1a' : C.glasses); } }
   ctx.restore();
 }
 
@@ -166,26 +198,27 @@ export function drawKid(ctx, P = {}, cfg = EDIZ) {
   S = cfg.pal; C = cfg; LOCKS = cfg.locks || ALP_LOCKS;
   const f = P.face ?? 1, by = P.byaw ?? 0.45, bob = P.bob ?? 0, lean = P.lean ?? 0; const hip = P.hip || [{ a: 0.05, k: 0 }, { a: -0.05, k: 0 }], arm = P.arm || [{ a: 0.08, e: 0.2 }, { a: -0.08, e: 0.2 }];
   ctx.save(); ctx.scale(f, 1); ctx.translate(0, bob);
-  const pelvis = [0, -196], W = lerp(24, 36, by) * (C.wide || 1), sepX = lerp(0, 17, by);
+  const pelvis = [0, -196], W = lerp(26, 39, by) * (C.wide || 1), sepX = lerp(2, 21, by), shX = lerp(4, W * 1.1, by);
   // arka bacak/kol (uzak)
   const farH = [pelvis[0] - sepX * 0.6, pelvis[1] + 4], nearH = [pelvis[0] + sepX * 0.6, pelvis[1] + 4];
   const far = P.step ? 1 : 0, near = 1 - far;
-  const farShP = [-sepX * 1.2 + Math.sin(lean) * 140, -336 + 4], nearShP = [sepX * 1.2 + Math.sin(lean) * 140, -336 + 4];
+  const farShP = [-shX + Math.sin(lean) * 140, -326], nearShP = [shX + Math.sin(lean) * 140, -326];
   // sırt çantası + eşarp kuyruğu (arkada)
   if (C.pack) { const k = C.pack; ctx.save(); ctx.translate(Math.sin(lean) * 70 - 22 - (1 - by) * 8 - (k - 1) * 14, -300 + (k - 1) * 20); ctx.scale(k, k); part(ctx, [[-18, -34], [14, -36], [20, 6], [22, 40], [-14, 46], [-24, 20]], { fill: S.pack, shade: S.packSh, sd, sw: 8, lw: 3.2 }); part(ctx, [[-14, -14], [8, -14], [10, 6], [-14, 6]], { fill: S.packSh, lw: 2.2 }); ctx.restore(); }
-  if (C.hood) { ctx.save(); ctx.translate(Math.sin(lean) * 140 - 8, -352); part(ctx, [[-46, 10], [-40, -30], [-10, -46], [26, -40], [44, -6], [30, 22], [-20, 24]], { fill: S.shirt, shade: S.shirtSh, sd, sw: 8, lw: 3 }); ctx.restore(); }
+  if (C.hood) { ctx.save(); ctx.translate(Math.sin(lean) * 140 - 8, -346); part(ctx, [[-46, 10], [-40, -30], [-10, -46], [26, -40], [44, -6], [30, 22], [-20, 24]], { fill: S.shirt, shade: S.shirtSh, sd, sw: 8, lw: 3 }); ctx.restore(); }
+  if (C.scarf) { const sc = P.scarf ?? 0; ctx.save(); ctx.translate(Math.sin(lean) * 140 - 14, -340); part(ctx, [[6, -6], [-10, -2], [-24 - sc * 18, 30 - sc * 8], [-34 - sc * 46, 70 - sc * 26], [-30 - sc * 62, 92 - sc * 40], [-14 - sc * 50, 84 - sc * 34], [-8 - sc * 30, 50 - sc * 14], [4, 10]], { fill: S.scarf, shade: S.scarfSh, sd, sw: 5, lw: 3 }); ctx.restore(); }
   legDraw(ctx, farH, hip[far], f); armDraw(ctx, farShP, arm[far]); if (C.robe) legDraw(ctx, nearH, hip[near], f);
   // gövde
   ctx.save(); ctx.translate(pelvis[0], pelvis[1]); ctx.rotate(lean * 0.9);
-  part(ctx, [[-W * 1.0, 0], [-W * 1.18, -50], [-W * 1.38, -128], [-W * 1.1, -148], [W * 1.1, -148], [W * 1.38, -128], [W * 1.18, -50], [W * 1.0, 0]], { fill: S.shirt, shade: S.shirtSh, sd, sw: 8, lw: 3.4 });
+  part(ctx, [[-W * 1.0, 0], [-W * 1.1, -50], [-W * 1.2, -112], [-W * 1.16, -136], [-W * 0.86, -149], [-W * 0.36, -152], [W * 0.36, -152], [W * 0.86, -149], [W * 1.16, -136], [W * 1.2, -112], [W * 1.1, -50], [W * 1.0, 0]], { fill: S.shirt, shade: S.shirtSh, sd, sw: 8, lw: 3.4 });
   if (C.robe) { const fl = 1 + 0.25 * Math.abs(Math.sin(hip[0].a)); part(ctx, [[-W * 1.1, -30], [-W * 1.6 * fl, 150], [-W * 0.4, 164], [W * 0.5, 164], [W * 1.6 * fl, 150], [W * 1.1, -30]], { fill: S.pants, shade: S.pantsSh, hi: S.pantsHi, sd, sw: 10, hiw: 4, lw: 3.4 }); taper(ctx, [[0, -10], [-4, 80], [-2, 160]], 2.6, S.pantsSh); }
   // şort kemeri bölgesi
   part(ctx, [[-W * 1.02, 6], [-W * 1.0, -12], [W * 1.0, -12], [W * 1.02, 6], [W * 0.9, 24], [-W * 0.9, 24]], { fill: S.pants, shade: S.pantsSh, sd, sw: 6, lw: 3 });
   // yelek: iki ön panel (yan görünüşte tek panel), kıvrım çizgileri
   if (C.bib) { part(ctx, [[-W * 0.7, -4], [-W * 0.72, -104], [W * 0.72, -104], [W * 0.7, -4]], { fill: S.vest, shade: S.vestSh, sd, sw: 6, lw: 3 }); taper(ctx, [[-W * 0.6, -104], [-W * 0.9, -146]], 7, S.vestSh); taper(ctx, [[W * 0.6, -104], [W * 0.9, -146]], 7, S.vestSh); for (const x of [-W * 0.52, W * 0.52]) { ell(ctx, x, -98, 4.5, 4.5); ctx.fillStyle = '#ffd24a'; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = INK; ctx.stroke(); } part(ctx, [[-W * 0.36, -70], [W * 0.36, -70], [W * 0.32, -40], [-W * 0.32, -40]], { fill: S.vestSh, lw: 2 }); }
-  if (C.stripes) for (let yy = -136; yy < -10; yy += 22) { if (!C.bib || yy < -110) { ctx.save(); ctx.beginPath(); ctx.rect(-W * 1.4, yy, W * 2.8, 8); ctx.clip(); part(ctx, [[-W * 1.0, 0], [-W * 1.18, -50], [-W * 1.38, -128], [-W * 1.1, -148], [W * 1.1, -148], [W * 1.38, -128], [W * 1.18, -50], [W * 1.0, 0]], { fill: C.stripes, lw: 0 }); ctx.restore(); } }
+  if (C.stripes) for (let yy = -136; yy < -10; yy += 22) { if (!C.bib || yy < -110) { ctx.save(); ctx.beginPath(); ctx.rect(-W * 1.4, yy, W * 2.8, 8); ctx.clip(); part(ctx, [[-W * 1.0, 0], [-W * 1.1, -50], [-W * 1.2, -112], [-W * 1.16, -136], [-W * 0.86, -149], [-W * 0.36, -152], [W * 0.36, -152], [W * 0.86, -149], [W * 1.16, -136], [W * 1.2, -112], [W * 1.1, -50], [W * 1.0, 0]], { fill: C.stripes, lw: 0 }); ctx.restore(); } }
   if (C.star) { ctx.save(); ctx.translate(-W * 0.45, -100); ctx.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 6 : 14, a = i / 10 * TAU - Math.PI / 2; ctx.lineTo(Math.cos(a) * r, Math.sin(a) * r); } ctx.closePath(); ctx.fillStyle = '#fff'; ctx.fill(); ctx.restore(); taper(ctx, [[0, -146], [0, -70], [0, 0]], 2.6, S.shirtSh); }
-  const vL = [[-W * 1.38, -128], [-W * 1.18, -50], [-W * 1.0, -4], [-W * 0.18, -8], [-W * 0.22, -100], [-W * 0.46, -146], [-W * 1.1, -148]]; const vR = vL.map(([x, y]) => [-x, y]);
+  const vL = [[-W * 1.2, -112], [-W * 1.1, -50], [-W * 1.0, -4], [-W * 0.18, -8], [-W * 0.22, -100], [-W * 0.42, -150], [-W * 0.86, -149], [-W * 1.16, -136]]; const vR = vL.map(([x, y]) => [-x, y]);
   if (C.vest) part(ctx, vL, { fill: S.vest, shade: S.vestSh, hi: S.vestHi, sd, sw: 7, hiw: 3, lw: 3 }); if (C.vest) part(ctx, vR, { fill: S.vest, shade: S.vestSh, sd, sw: 7, lw: 3 });
   if (C.vest) taper(ctx, [[-W * 0.9, -52], [-W * 0.6, -48], [-W * 0.4, -56]], 2.4, S.vestSh); taper(ctx, [[W * 0.9, -60], [W * 0.62, -56], [W * 0.44, -64]], 2.4, S.vestSh);
   // boyun taşı
@@ -194,13 +227,8 @@ export function drawKid(ctx, P = {}, cfg = EDIZ) {
   // yakın bacak/kol
   if (!C.robe) legDraw(ctx, nearH, hip[near], f); armDraw(ctx, nearShP, { ...arm[near], staff: C.staff });
   // kafa
-  ctx.save(); ctx.translate(Math.sin(lean) * 150 + (P.hx ?? 0), -336 - 98 + (P.hy ?? 0)); ctx.scale(1.2 * (C.head || 1), 1.2 * (C.head || 1)); const H = { ...(P.head || {}) }; H.yaw = (H.yaw ?? 0.5) * 1; drawHead(ctx, H); ctx.restore();
-  if (!C.scarf) { ctx.restore(); return; }
-  // eşarp: boyun halkası + gravite eğrisiyle arkaya sallanan kuyruk
-  ctx.save(); ctx.translate(Math.sin(lean) * 130 + 2, -322); const sc = P.scarf ?? 0;
-  part(ctx, [[-30, -4], [-24, -16], [0, -19], [26, -16], [32, -4], [24, 10], [0, 13], [-24, 10]], { fill: S.scarf, shade: S.scarfSh, hi: S.scarfHi, sd, sw: 5, hiw: 3, lw: 3 });
-  part(ctx, [[-14, 2], [-34 - sc * 14, 12 + sc * 4], [-60 - sc * 30, 24 + sc * 10 - sc * 12], [-82 - sc * 40, 34 + sc * 8 - sc * 18], [-70 - sc * 34, 46 + sc * 8 - sc * 14], [-48 - sc * 20, 38 - sc * 4], [-24, 26], [-8, 16]], { fill: S.scarf, shade: S.scarfSh, sd, sw: 5, lw: 3 });
-  ctx.restore();
+  ctx.save(); ctx.translate(Math.sin(lean) * 150 + (P.hx ?? 0), -336 - 86 + (P.hy ?? 0)); ctx.scale(1.2 * (C.head || 1), 1.2 * (C.head || 1)); const H = { ...(P.head || {}) }; H.yaw = (H.yaw ?? 0.5) * 1; drawHead(ctx, H); ctx.restore();
+  if (C.scarf) { ctx.save(); ctx.translate(Math.sin(lean) * 140 + 2, -343); part(ctx, [[-31, -2], [-25, -11], [0, -14], [26, -11], [32, -2], [25, 9], [0, 12], [-25, 9]], { fill: S.scarf, shade: S.scarfSh, hi: S.scarfHi, sd, sw: 5, hiw: 3, lw: 3 }); part(ctx, [[18, 4], [30, 6], [33, 26 + (P.scarf ?? 0) * 4], [22, 30], [14, 14]], { fill: S.scarf, shade: S.scarfSh, sd, sw: 3, lw: 2.6 }); ctx.restore(); }
   ctx.restore();
 }
 

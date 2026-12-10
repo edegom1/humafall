@@ -1,0 +1,60 @@
+{
+ "lines": [
+  {
+   "id": "s02_nine1",
+   "who": "nine2",
+   "emo": "sakin",
+   "text": "Önce kahvaltı, sonra tören. | Aç karnına Türkemon olmaz.",
+   "sahne": 2,
+   "bolum": 1
+  },
+  {
+   "id": "s02_nine2",
+   "who": "nine2",
+   "emo": "sakin",
+   "text": "Deden de on bir yaşında taşını almıştı. | Taş onu bir ateşe götürmüştü.",
+   "sahne": 2,
+   "bolum": 1
+  },
+  {
+   "id": "s02_nine3",
+   "who": "nine2",
+   "emo": "sakin",
+   "text": "Her hikâyenin bir zamanı var. | Hadi, geç kalma.",
+   "sahne": 2,
+   "bolum": 1
+  },
+  {
+   "id": "s10_nine1",
+   "who": "nine2",
+   "emo": "sakin",
+   "text": "Önce uyu, | yarın yeni bir gün.",
+   "sahne": 10,
+   "bolum": 1
+  },
+  {
+   "id": "s10_nine2",
+   "who": "nine2",
+   "emo": "sakin",
+   "text": "Deden de aynı soruyu sormuştu. | Cevabı Pınarova'da bulmuştu.",
+   "sahne": 10,
+   "bolum": 1
+  },
+  {
+   "id": "b2s02_nine1",
+   "who": "nine2",
+   "emo": "sakin",
+   "text": "Çantana kurabiye koydum. | Bir de yedek çorap.",
+   "sahne": 2,
+   "bolum": 2
+  },
+  {
+   "id": "b2s02_nine2",
+   "who": "nine2",
+   "emo": "sefkat",
+   "text": "Taş acele etmez, Ege. | Doğru dostu bekler.",
+   "sahne": 2,
+   "bolum": 2
+  }
+ ]
+}

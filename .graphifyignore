@@ -1,0 +1,17 @@
+# TÜRKEMON odaklı grafik: diğer projeler ve medya dışarıda
+dino-dizisi/
+kissa-studio/
+oyun/
+v/
+yedek/
+teslim/
+**/.venv/
+**/node_modules/
+**/*.wav
+**/*.mp3
+**/*.mp4
+**/*.png
+**/*.jpg
+turkemon/ses_sistemi/kutuphane/
+turkemon/ses_sistemi/cikti/
+turkemon/ses_sistemi/yedek/

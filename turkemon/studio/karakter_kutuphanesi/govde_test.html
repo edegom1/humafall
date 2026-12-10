@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1920 height=1080></canvas><script type=module>
+import { drawKid, CAST, HEIGHT } from '/engine/kid.js';
+const ctx = document.getElementById('c').getContext('2d'); ctx.fillStyle = '#d8ecf8'; ctx.fillRect(0, 0, 1920, 1080); ctx.fillStyle = '#b8dcb0'; ctx.fillRect(0, 1000, 1920, 80);
+const q = new URLSearchParams(location.search); const who = (q.get('who') || 'ediz,ege,tug').split(','); const by = +(q.get('by') || 0.6);
+const poses = [{ byaw: by, head: { yaw: 0.3 }, arm: [{ a: 0.12, e: 0.2 }, { a: -0.12, e: 0.3 }] }, { byaw: by, head: { yaw: 0.5, mouth: 'A', emo: 'happy' }, arm: [{ a: 2.6, e: 0.3 }, { a: -0.5, e: 1.2 }], hip: [{ a: 0.35, k: 0.5 }, { a: -0.3, k: 0.1 }], scarf: 0.6 }];
+who.forEach((k, i) => poses.forEach((P, j) => { ctx.save(); ctx.translate(170 + (i * 2 + j) * 300, 1000); const s = 1.3 * HEIGHT[k] * 0.72; ctx.scale(s, s); drawKid(ctx, P, CAST[k]); ctx.restore(); }));
+window.__done = true;</script>
