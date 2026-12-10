@@ -1,0 +1,827 @@
+{
+ "lines": [
+  {
+   "id": "b4s00_ediz1",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Dur! | O kristali bırak!",
+   "sahne": 0
+  },
+  {
+   "id": "b4s00_golge1",
+   "who": "golge",
+   "emo": "fisilti",
+   "text": "Yıldız Tuzu | Kurultay'ındır, çocuk.",
+   "sahne": 0
+  },
+  {
+   "id": "b4s00_ege1",
+   "who": "ege",
+   "emo": "korku",
+   "text": "Ediz! | Kaçıyor!",
+   "sahne": 0
+  },
+  {
+   "id": "b4s00_ediz2",
+   "who": "ediz",
+   "emo": "ciddi",
+   "text": "Her şey | bu sabah başladı...",
+   "sahne": 0
+  },
+  {
+   "id": "b4s02_ayla1",
+   "who": "ayla",
+   "emo": "mutlu",
+   "text": "Közpınar Takımı! | İlk Ahit'i kazandınız. | Bu Pınar Nişanı artık sizin.",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_ediz1",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "İlk nişanımız! | Közi, bak, | pınar gibi parlıyor!",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_karan1",
+   "who": "karan",
+   "emo": "utanc",
+   "text": "Ağlamıyorum. | Bu sefer gözüme | nişan kaçtı.",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Nişan göze kaçmaz ki, Karan!",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_alya1",
+   "who": "alya",
+   "emo": "iddiali",
+   "text": "İlk nişan. | Ama son değil.",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_deha1",
+   "who": "deha",
+   "emo": "endise",
+   "text": "Yine de biri eksik. | Tuğ sabahtan beri yok.",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_ayla2",
+   "who": "ayla",
+   "emo": "ciddi",
+   "text": "Tuğ gün doğmadan yola çıktı. | Ediz, | sana bu notu bıraktı.",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_ediz2",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Bana mı? | Ne yazıyor acaba?",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_ediz3",
+   "who": "ediz",
+   "emo": "fisilti",
+   "text": "Kristali sakla. | Onlar geliyor. | Tuğ.",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_ege2",
+   "who": "ege",
+   "emo": "endise",
+   "text": "Onlar kim? | Sarı gözler mi?",
+   "sahne": 2
+  },
+  {
+   "id": "b4s02_ediz4",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Bunu öğrenmenin | tek bir yolu var.",
+   "sahne": 2
+  },
+  {
+   "id": "b4s03_deha1",
+   "who": "deha",
+   "emo": "heyecan",
+   "text": "Dün gece hiç uyumadım. | Sarı gözleri gördüğümüz her yeri | bu haritaya işaretledim.",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_karan1",
+   "who": "karan",
+   "emo": "saskin",
+   "text": "Bu kadar çok mu? | Kaç kere görmüşüz?",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_deha2",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Tam on iki kere. | Ve hepsinde | ortak bir şey var.",
+   "sahne": 3,
+   "okunus": "Tam on iki kere. Ve hepsinde, ortak bir şey var."
+  },
+  {
+   "id": "b4s03_alya1",
+   "who": "alya",
+   "emo": "merak",
+   "text": "Hepsinin yakınında | bir Yıldız Tuzu vardı, | değil mi?",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_deha3",
+   "who": "deha",
+   "emo": "mutlu",
+   "text": "Aynen öyle! | Pınarda, arenada | ve dün gece bahçede.",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_ediz1",
+   "who": "ediz",
+   "emo": "endise",
+   "text": "Yani şimdi | bizim kristalin peşindeler.",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Ama onu gömdük! | Közi'nin hazinesi o!",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_deha4",
+   "who": "deha",
+   "emo": "kararli",
+   "text": "O zaman bir plan lazım. | Kristali Ayla Usta'nın | Pınar Sandığı'na taşıyacağız.",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_alya2",
+   "who": "alya",
+   "emo": "ciddi",
+   "text": "Ya yolda | çalmaya kalkarlarsa?",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_deha5",
+   "who": "deha",
+   "emo": "heyecan",
+   "text": "İşte en güzel kısmı! | İki çanta hazırlıyoruz. | Birinde gerçek kristal, | ötekinde boyalı bir taş.",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_ege2",
+   "who": "ege",
+   "emo": "heyecan",
+   "text": "Sahte çantayı ben taşırım! | Rol yapmaya bayılırım.",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_karan2",
+   "who": "karan",
+   "emo": "merak",
+   "text": "Peki gerçeğini | kim taşıyacak?",
+   "sahne": 3
+  },
+  {
+   "id": "b4s03_ediz2",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi. | Kristali o gömdü. | Ona emanet.",
+   "sahne": 3
+  },
+  {
+   "id": "b4s04_ediz1",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Közi, | hazineni çıkarman lazım. | Sadece kısa bir süre.",
+   "sahne": 4
+  },
+  {
+   "id": "b4s04_karan1",
+   "who": "karan",
+   "emo": "heyecan",
+   "text": "Şuna bakın! | Toprağın altında bile | parlıyor!",
+   "sahne": 4
+  },
+  {
+   "id": "b4s04_ediz2",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Bunu kesene koyup | boynuna bağlıyorum. | Kimseye verme, tamam mı?",
+   "sahne": 4
+  },
+  {
+   "id": "b4s04_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Benim taşım da hazır. | Biraz fazla mavi oldu ama.",
+   "sahne": 4
+  },
+  {
+   "id": "b4s04_alya1",
+   "who": "alya",
+   "emo": "mutlu",
+   "text": "Fazla mı? | Gökyüzü bile kıskanır.",
+   "sahne": 4
+  },
+  {
+   "id": "b4s04_deha1",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Unutmayın. | Kim sorarsa sorsun, | kristal Ege'nin çantasında.",
+   "sahne": 4
+  },
+  {
+   "id": "b4s04_ege3",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Ve Ege | çok iyi bir oyuncudur!",
+   "sahne": 4
+  },
+  {
+   "id": "b4s05_pusat1",
+   "who": "pusat",
+   "emo": "komik",
+   "text": "Fal bakılır! | Geleceğiniz bir altın, | geçmişiniz bedava!",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_calkan1",
+   "who": "calkan",
+   "emo": "komik",
+   "text": "Gel bakalım, küçük. | Yıldızlar bana | çantanda değerli bir şey | olduğunu söylüyor.",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Olamaz! | Kristalimi | nereden bildiniz?",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_deha1",
+   "who": "deha",
+   "emo": "fisilti",
+   "text": "Ege, | biraz abartıyorsun.",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_ege2",
+   "who": "ege",
+   "emo": "merak",
+   "text": "Bir dakika. | Siz pınar suyu satan | o ikili değil misiniz?",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_pusat2",
+   "who": "pusat",
+   "emo": "panik",
+   "text": "Hayır! | Biz başka ikiliyiz! | Yani... falcıyız!",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_calkan2",
+   "who": "calkan",
+   "emo": "komik",
+   "text": "Pusat. | Şimdi!",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_ege3",
+   "who": "ege",
+   "emo": "heyecan",
+   "text": "Çantam! | Kristalimi çaldılar!",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_karan1",
+   "who": "karan",
+   "emo": "savas",
+   "text": "Kangalaş, | peşlerinden!",
+   "sahne": 5
+  },
+  {
+   "id": "b4s05_ediz1",
+   "who": "ediz",
+   "emo": "fisilti",
+   "text": "Közi, | sen yanımda kal.",
+   "sahne": 5
+  },
+  {
+   "id": "b4s06_alya1",
+   "who": "alya",
+   "emo": "savas",
+   "text": "Çakır, | önlerini kes!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_calkan1",
+   "who": "calkan",
+   "emo": "panik",
+   "text": "Pusat, | sola dön!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_pusat1",
+   "who": "pusat",
+   "emo": "panik",
+   "text": "Hangi sola? | Senin solun mu, | benim solum mu?",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_ege1",
+   "who": "ege",
+   "emo": "savas",
+   "text": "Damlu, | Damla Şakır! | Yolu kaydır!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_karan1",
+   "who": "karan",
+   "emo": "savas",
+   "text": "Kangalaş, | Toprak Siper!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_pusat2",
+   "who": "pusat",
+   "emo": "komik",
+   "text": "Ha ha! | Kristal bizim! | Çalkan... | bu kristal boya kokuyor.",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_calkan2",
+   "who": "calkan",
+   "emo": "saskin",
+   "text": "Boyalı taş mı? | Bizi kandırdılar!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_ege2",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Biraz fazla mavi oldu, | demiştim!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_deha1",
+   "who": "deha",
+   "emo": "mutlu",
+   "text": "Plan tıkır tıkır işledi! | Gerçek kristal | hiç yerinden kıpırdamadı.",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_pusat3",
+   "who": "pusat",
+   "emo": "panik",
+   "text": "Sarı Göz | bize çok kızacak!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_calkan3",
+   "who": "calkan",
+   "emo": "panik",
+   "text": "Sus! | O ismi söyleme! | Kaç!",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_alya2",
+   "who": "alya",
+   "emo": "merak",
+   "text": "Sarı Göz... | Artık elimizde | bir isim var.",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_karan2",
+   "who": "karan",
+   "emo": "komik",
+   "text": "Bir de | boyalı bir taş.",
+   "sahne": 6
+  },
+  {
+   "id": "b4s07_ege1",
+   "who": "ege",
+   "emo": "merak",
+   "text": "Ediz, | Tuğ'un notu... | Sence bizi mi korumaya çalışıyor?",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_ediz1",
+   "who": "ediz",
+   "emo": "endise",
+   "text": "Bilmiyorum. | Ama arenada | 'Onlar izliyor' demişti.",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_alya1",
+   "who": "alya",
+   "emo": "ciddi",
+   "text": "Belki de Tuğ | o gözlerden korkuyordur.",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_karan1",
+   "who": "karan",
+   "emo": "endise",
+   "text": "Ben de korkuyorum. | Ama bunu | kimseye söylemeyin.",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_deha1",
+   "who": "deha",
+   "emo": "sefkat",
+   "text": "Korkmak ayıp değil, Karan. | Korksan bile gelmek, | asıl cesaret budur.",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_karan2",
+   "who": "karan",
+   "emo": "mutlu",
+   "text": "Bunu bir yere yazayım. | Gözüme bir şey | kaçmadan.",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_ediz2",
+   "who": "ediz",
+   "emo": "merak",
+   "text": "Közi? | Ne oldu?",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_deha2",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Nazarcık da huzursuz. | Biri bizi izliyor | olabilir.",
+   "sahne": 7
+  },
+  {
+   "id": "b4s07_ediz3",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi'ye güveniyorum. | Hadi, hızlanalım.",
+   "sahne": 7
+  },
+  {
+   "id": "b4s08_ayla1",
+   "who": "ayla",
+   "emo": "ciddi",
+   "text": "Pınar Sandığı | yüz yıldır kimseye açılmadı. | Su onu korur.",
+   "sahne": 8
+  },
+  {
+   "id": "b4s08_ediz1",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Közi, | hazineni bırakabilirsin. | Burada güvende.",
+   "sahne": 8
+  },
+  {
+   "id": "b4s08_ayla2",
+   "who": "ayla",
+   "emo": "sefkat",
+   "text": "Aferin, Közi. | Ben köye haber vereceğim. | Siz burada bekleyin.",
+   "sahne": 8
+  },
+  {
+   "id": "b4s08_alya1",
+   "who": "alya",
+   "emo": "kararli",
+   "text": "Merak etme. | Sırayla nöbet tutarız!",
+   "sahne": 8
+  },
+  {
+   "id": "b4s08_karan1",
+   "who": "karan",
+   "emo": "iddiali",
+   "text": "İlk nöbet benim! | Ben hiç uyumam.",
+   "sahne": 8
+  },
+  {
+   "id": "b4s08_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Karan, | geçen gece | ayakta uyudun.",
+   "sahne": 8
+  },
+  {
+   "id": "b4s08_karan2",
+   "who": "karan",
+   "emo": "utanc",
+   "text": "O... | gözlerimi dinlendiriyordum.",
+   "sahne": 8
+  },
+  {
+   "id": "b4s09_ediz1",
+   "who": "ediz",
+   "emo": "ciddi",
+   "text": "Ve o gece... | pınar hiç olmadığı kadar | sessizdi.",
+   "sahne": 9
+  },
+  {
+   "id": "b4s10_karan1",
+   "who": "karan",
+   "emo": "komik",
+   "text": "Hiç... | uyumam... | ben...",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_ediz1",
+   "who": "ediz",
+   "emo": "fisilti",
+   "text": "Közi, | sen de duydun mu?",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_ediz2",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Sandık açılıyor! | Ege, uyan!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_ediz3",
+   "who": "ediz",
+   "emo": "savas",
+   "text": "Közi, | Alev Kuyruk!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_golge1",
+   "who": "golge",
+   "emo": "iddiali",
+   "text": "Küçük bir kıvılcım | gölgeyi yakamaz.",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_deha1",
+   "who": "deha",
+   "emo": "heyecan",
+   "text": "Gölgeler ışıktan kaçar! | Nazarcık, | Nazar Işığı!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_golge2",
+   "who": "golge",
+   "emo": "korku",
+   "text": "Bu ışık...!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_alya1",
+   "who": "alya",
+   "emo": "savas",
+   "text": "Çakır, | şimdi! | Çakım Dalışı!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_ege2",
+   "who": "ege",
+   "emo": "korku",
+   "text": "Kristal hâlâ onda! | Kaçacak!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_tug1",
+   "who": "tug",
+   "emo": "kararli",
+   "text": "Bozkul, | yolunu dondur!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_ediz4",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Tuğ?!",
+   "sahne": 10,
+   "okunus": "Tuğ?"
+  },
+  {
+   "id": "b4s10_golge3",
+   "who": "golge",
+   "emo": "ciddi",
+   "text": "Tuğ. | Demek tarafını seçtin.",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_tug2",
+   "who": "tug",
+   "emo": "kararli",
+   "text": "Kristali bırak. | Hemen.",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_golge4",
+   "who": "golge",
+   "emo": "fisilti",
+   "text": "Bu daha başlangıç. | Kurultay | hiçbir şeyi unutmaz.",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_ediz5",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Közi, | yakala!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s10_ege3",
+   "who": "ege",
+   "emo": "heyecan",
+   "text": "Yakaladı! | Közi yakaladı!",
+   "sahne": 10
+  },
+  {
+   "id": "b4s11_ediz1",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Tuğ, | geri döndün.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Dönmedim. | Sadece... | kristali onlara bırakamazdım.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_ege1",
+   "who": "ege",
+   "emo": "merak",
+   "text": "Notu sen bıraktın. | Bizi uyardın.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_deha1",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Sarı Göz kim, Tuğ? | Neden hep | senin peşinde?",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_tug2",
+   "who": "tug",
+   "emo": "utanc",
+   "text": "Benden çok değerli | bir şey aldılar. | Onu geri almadan | sizinle olamam.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_ediz2",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "O zaman | birlikte geri alırız!",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_tug3",
+   "who": "tug",
+   "emo": "sefkat",
+   "text": "Bu benim yüküm, Ediz. | Ama... | teşekkür ederim.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_alya1",
+   "who": "alya",
+   "emo": "ciddi",
+   "text": "Tek başına taşımak | cesaret değil, Tuğ. | İnatlık.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_tug4",
+   "who": "tug",
+   "emo": "fisilti",
+   "text": "Biliyorum. | Belki bir gün.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_karan1",
+   "who": "karan",
+   "emo": "endise",
+   "text": "Gitti... | Yine gitti.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_ayla1",
+   "who": "ayla",
+   "emo": "endise",
+   "text": "Çocuklar! | İyi misiniz? | Sandık açık!",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_ediz3",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Kristal güvende, | Ayla Usta. | Közi sayesinde!",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_ayla2",
+   "who": "ayla",
+   "emo": "sefkat",
+   "text": "Közi, | sen gerçek bir | pınar bekçisisin.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s12_calkan1",
+   "who": "calkan",
+   "emo": "utanc",
+   "text": "Efendim, | kristali | yine kaçırdık.",
+   "sahne": 12
+  },
+  {
+   "id": "b4s12_pusat1",
+   "who": "pusat",
+   "emo": "komik",
+   "text": "Ama bakın, | ellerim masmavi oldu!",
+   "sahne": 12
+  },
+  {
+   "id": "b4s12_golge1",
+   "who": "golge",
+   "emo": "ciddi",
+   "text": "Kristal önemli değil. | O çocuğun taşını | gördünüz mü?",
+   "sahne": 12
+  },
+  {
+   "id": "b4s12_calkan2",
+   "who": "calkan",
+   "emo": "merak",
+   "text": "Mavi parlayan | o küçük taş mı?",
+   "sahne": 12
+  },
+  {
+   "id": "b4s12_golge2",
+   "who": "golge",
+   "emo": "fisilti",
+   "text": "O taş, | bütün kristallerden | daha değerli.",
+   "sahne": 12
+  },
+  {
+   "id": "b4s12_pusat2",
+   "who": "pusat",
+   "emo": "panik",
+   "text": "Yine mi o çocuklar? | Onların köpeği | çok havlıyor ama!",
+   "sahne": 12
+  },
+  {
+   "id": "b4s12_calkan3",
+   "who": "calkan",
+   "emo": "komik",
+   "text": "O köpek değil, Pusat. | O bir Kangalaş.",
+   "sahne": 12
+  },
+  {
+   "id": "b4s13_ediz1",
+   "who": "ediz",
+   "emo": "merak",
+   "text": "Taşım... | yine parlıyor. | Sanki bir şey anlatmak istiyor.",
+   "sahne": 13
+  },
+  {
+   "id": "b4s13_deha1",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Belki de anlatıyordur. | Bunu da öğreneceğiz.",
+   "sahne": 13
+  },
+  {
+   "id": "b4s13_ege1",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Sence Tuğ'dan | ne aldılar? | Tahminini yorumlara yaz! | Bir sonraki ipucunu kaçırmamak için | abone olmayı unutma!",
+   "sahne": 13,
+   "okunus": "Sence Tuğ'dan ne aldılar? Tahminini yorumlara yaz! Bir sonraki ipucunu kaçırmamak için, abone olmayı unutma!"
+  },
+  {
+   "id": "b4s13_alya1",
+   "who": "alya",
+   "emo": "iddiali",
+   "text": "Yeni bölümler | her cumartesi ve pazar | saat on birde! | Geç kalan | Çakır'a yetişemez!",
+   "sahne": 13,
+   "okunus": "Yeni bölümler, her cumartesi ve pazar, saat on bir de! Geç kalan, Çakır'a yetişemez!"
+  },
+  {
+   "id": "b4s13_deha2",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Sonraki bölümde: | Tuğ'un sırrına | bir adım daha yaklaşıyoruz.",
+   "sahne": 13
+  },
+  {
+   "id": "b4s13_ediz2",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi, | hazır mısın? | Macera devam ediyor!",
+   "sahne": 13
+  }
+ ]
+}

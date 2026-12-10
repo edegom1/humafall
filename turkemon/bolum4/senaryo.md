@@ -1,0 +1,244 @@
+# TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo
+
+16:9, 1920x1080, 24 fps, Türkçe dublaj (ses kimlikleri v4). Süre hikâyenin ihtiyacı kadar; dolgu yok.
+
+**KANCA (0-5 sn):** Gece pınarında sarı gözlü gölge kristali almış: 'Dur! O kristali bırak!' — 10. sahnede aynen yaşanır.
+
+**Zaman kartları seslendirilir (yeni kural):** 'BU SABAH...' (sahne 0) ve 'O GECE...' (sahne 9) kartlarını Ediz anlatıcı olarak okur.
+
+**Bölüm 3'ten devam:** gömülen Yıldız Tuzu kristali, Tuğ'un gizemi, 'sarı gözlerin peşindeyiz' vaadi. Tuğ'un nedeni yalnızca kısmen açılır ('Benden çok değerli bir şey aldılar').
+
+**Ödüller/ipuçları:** Deha'nın haritasında 12 sarı göz noktası (önceki bölümlerdeki gizli gözler), Pusat'ın ağzından kaçan 'Sarı Göz' adı, Ediz'in taşının hedef olması (Bölüm 1: taş bir Yıldız Tuzu parçası).
+
+**Bölüm sonu yapısı:** final (kristal güvende, Tuğ yalnız gider) → cliffhanger (Sarı Göz: 'O çocuğun taşını gördünüz mü?') → Ege'nin CTA'sı + yorum sorusu → Alya: her cumartesi ve pazar saat 11:00 → Deha: sonraki bölüm tanıtımı → Ediz kapanış.
+
+**Yeni:** Nazarcık'ın 'Nazar Işığı', Pınar Sandığı, Pınar Nişanı; Çalkan & Pusat dönüyor (falcı kılığında).
+
+## Sahne 0 — Soğuk Açılış — Gece Pınarı
+- **Yer:** Pınar başı, gece; kayalıklar, ay ışığı
+- **Müzik:** tehlike • **Ortam:** cekirge
+- **Kamera:** İlk kare doğrudan gölgenin elindeki kristal; ters açı Ediz; donma + 'BU SABAH...' kartı (Ediz anlatır)
+- **Gizli ayrıntı:** Kayalıkta sarı gözler
+- **Özet:** KANCA (0-5 sn): Kayalığın üstünde pelerinli bir gölge; elinde mavi parlayan Yıldız Tuzu kristali, sarı gözler. Ediz ve Közi koşarak gelir. Gölge döner; kare donar. Kart: 'BU SABAH...' — Ediz'in anlatıcı sesiyle (kural: zaman kartı seslendirilir).
+
+  - **EDIZ** (korku): Dur! — O kristali bırak!
+  - **GOLGE** (fisilti): Yıldız Tuzu — Kurultay'ındır, çocuk.
+  - **EGE** (korku): Ediz! — Kaçıyor!
+  - **EDIZ** (ciddi): Her şey — bu sabah başladı...
+
+## Sahne 1 — Başlık
+- **Yer:** Logo kartı (kısa)
+- **Müzik:** macera • **Ortam:** -
+- **Kamera:** Logo, 3 sn
+- **Gizli ayrıntı:** 
+- **Özet:** Kısa logo: 3 sn. 'BÖLÜM 4: SARI GÖZLERİN PEŞİNDE'
+
+
+## Sahne 2 — Nişan Sabahı
+- **Yer:** Pınarova çeşme meydanı, sabah
+- **Müzik:** macera • **Ortam:** kalabalik
+- **Kamera:** Nişan yakın plan (ışık parlaması); not elden ele; notun yazısı ekranda
+- **Gizli ayrıntı:** Çeşmenin arkasında sarı göz
+- **Özet:** Ayla Usta Közpınar Takımı'na ilk nişanı (Pınar Nişanı) verir. Sevinç; Karan'ın 'gözüme bir şey kaçtı' şakası. Deha Tuğ'un yokluğunu fark eder. Ayla, Tuğ'un gün doğmadan bıraktığı notu Ediz'e verir: 'Kristali sakla. Onlar geliyor.'
+
+  - **AYLA** (mutlu): Közpınar Takımı! — İlk Ahit'i kazandınız. — Bu Pınar Nişanı artık sizin.
+  - **EDIZ** (heyecan): İlk nişanımız! — Közi, bak, — pınar gibi parlıyor!
+  - **KARAN** (utanc): Ağlamıyorum. — Bu sefer gözüme — nişan kaçtı.
+  - **EGE** (komik): Nişan göze kaçmaz ki, Karan!
+  - **ALYA** (iddiali): İlk nişan. — Ama son değil.
+  - **DEHA** (endise): Yine de biri eksik. — Tuğ sabahtan beri yok.
+  - **AYLA** (ciddi): Tuğ gün doğmadan yola çıktı. — Ediz, — sana bu notu bıraktı.
+  - **EDIZ** (saskin): Bana mı? — Ne yazıyor acaba?
+  - **EDIZ** (fisilti): Kristali sakla. — Onlar geliyor. — Tuğ.
+  - **EGE** (endise): Onlar kim? — Sarı gözler mi?
+  - **EDIZ** (kararli): Bunu öğrenmenin — tek bir yolu var.
+
+## Sahne 3 — Deha'nın Haritası
+- **Yer:** Pınarova çarşısı, sabah; ilan panosuna asılmış harita
+- **Müzik:** gizem • **Ortam:** kalabalik
+- **Kamera:** Harita yakın plan: kırmızı noktalar tek tek yanar; Deha'nın parmağı çizgi çeker
+- **Gizli ayrıntı:** Tentenin kenarında sarı göz
+- **Özet:** Deha, sarı gözlerin görüldüğü her yeri haritaya işaretlemiştir: on iki nokta (izleyiciye geri dönük ödül: 1-3. bölümlerdeki gizli gözler). Hepsi Yıldız Tuzu'nun yakınında. Plan: kristali Ayla'nın Pınar Sandığı'na taşımak; iki çanta, biri boyalı taşlı yem. Gerçek kristali Közi taşıyacak.
+
+  - **DEHA** (heyecan): Dün gece hiç uyumadım. — Sarı gözleri gördüğümüz her yeri — bu haritaya işaretledim.
+  - **KARAN** (saskin): Bu kadar çok mu? — Kaç kere görmüşüz?
+  - **DEHA** (ciddi): Tam on iki kere. — Ve hepsinde — ortak bir şey var.
+  - **ALYA** (merak): Hepsinin yakınında — bir Yıldız Tuzu vardı, — değil mi?
+  - **DEHA** (mutlu): Aynen öyle! — Pınarda, arenada — ve dün gece bahçede.
+  - **EDIZ** (endise): Yani şimdi — bizim kristalin peşindeler.
+  - **EGE** (komik): Ama onu gömdük! — Közi'nin hazinesi o!
+  - **DEHA** (kararli): O zaman bir plan lazım. — Kristali Ayla Usta'nın — Pınar Sandığı'na taşıyacağız.
+  - **ALYA** (ciddi): Ya yolda — çalmaya kalkarlarsa?
+  - **DEHA** (heyecan): İşte en güzel kısmı! — İki çanta hazırlıyoruz. — Birinde gerçek kristal, — ötekinde boyalı bir taş.
+  - **EGE** (heyecan): Sahte çantayı ben taşırım! — Rol yapmaya bayılırım.
+  - **KARAN** (merak): Peki gerçeğini — kim taşıyacak?
+  - **EDIZ** (kararli): Közi. — Kristali o gömdü. — Ona emanet.
+
+## Sahne 4 — Hazineyi Çıkarmak
+- **Yer:** Konuk evi bahçesi, sabah
+- **Müzik:** komik • **Ortam:** cekirge
+- **Kamera:** Közi'nin kazışı üstten; topraktan mavi ışık; kese yakın plan; Ege'nin mavi elleri
+- **Gizli ayrıntı:** 
+- **Özet:** Közi gömdüğü kristali çıkarır (Bölüm 3'e geri dönüş). Ediz kristali küçük bir keseye koyup Közi'nin boynuna bağlar. Ege taşı maviye boyamıştır; fazla mavi.
+
+  - **EDIZ** (sefkat): Közi, — hazineni çıkarman lazım. — Sadece kısa bir süre.
+  - **KARAN** (heyecan): Şuna bakın! — Toprağın altında bile — parlıyor!
+  - **EDIZ** (sefkat): Bunu kesene koyup — boynuna bağlıyorum. — Kimseye verme, tamam mı?
+  - **EGE** (komik): Benim taşım da hazır. — Biraz fazla mavi oldu ama.
+  - **ALYA** (mutlu): Fazla mı? — Gökyüzü bile kıskanır.
+  - **DEHA** (ciddi): Unutmayın. — Kim sorarsa sorsun, — kristal Ege'nin çantasında.
+  - **EGE** (komik): Ve Ege — çok iyi bir oyuncudur!
+
+## Sahne 5 — Falcılar
+- **Yer:** Pınarova çarşısı, öğle; falcı çadırı
+- **Müzik:** komik • **Ortam:** kalabalik
+- **Kamera:** Çadır önünde orta plan; Pusat'ın kapışı hızlı; Ediz'in Közi'ye göz kırpışı
+- **Gizli ayrıntı:** Çadırın tepesinde sarı göz
+- **Özet:** Çalkan ve Pusat falcı kılığında. Ege rolünü abartır. Ege onları Bölüm 2'deki sahte su satıcıları olarak tanır; Pusat'ın çuvallaması. Pusat Ege'nin çantasını kapıp kaçar. Ediz Közi'yi yanında tutar (gerçek kristal güvende).
+
+  - **PUSAT** (komik): Fal bakılır! — Geleceğiniz bir altın, — geçmişiniz bedava!
+  - **CALKAN** (komik): Gel bakalım, küçük. — Yıldızlar bana — çantanda değerli bir şey — olduğunu söylüyor.
+  - **EGE** (komik): Olamaz! — Kristalimi — nereden bildiniz?
+  - **DEHA** (fisilti): Ege, — biraz abartıyorsun.
+  - **EGE** (merak): Bir dakika. — Siz pınar suyu satan — o ikili değil misiniz?
+  - **PUSAT** (panik): Hayır! — Biz başka ikiliyiz! — Yani... falcıyız!
+  - **CALKAN** (komik): Pusat. — Şimdi!
+  - **EGE** (heyecan): Çantam! — Kristalimi çaldılar!
+  - **KARAN** (savas): Kangalaş, — peşlerinden!
+  - **EDIZ** (fisilti): Közi, — sen yanımda kal.
+
+## Sahne 6 — Kovalamaca
+- **Yer:** Deniz kenarı zeytinli yol, öğle
+- **Müzik:** mucadele • **Ortam:** ruzgar
+- **Kamera:** Takip çekimleri; Çakır'ın şimşek izi; su kayması alçak açı; taş duvar; maviye boyanmış eller yakın; duman
+- **Gizli ayrıntı:** Duman içinde sarı göz
+- **Özet:** Komik kovalamaca: Çakır önlerini keser, Pusat sağı solu karıştırır, Damlu yolu kaydırır, Kangalaş Toprak Siper'le yolu kapatır. Pusat çantayı açar: boyalı taş. Tuzak işledi. Pusat 'Sarı Göz' adını ağzından kaçırır; duman bombasıyla kaçarlar.
+
+  - **ALYA** (savas): Çakır, — önlerini kes!
+  - **CALKAN** (panik): Pusat, — sola dön!
+  - **PUSAT** (panik): Hangi sola? — Senin solun mu, — benim solum mu?
+  - **EGE** (savas): Damlu, — Damla Şakır! — Yolu kaydır!
+  - **KARAN** (savas): Kangalaş, — Toprak Siper!
+  - **PUSAT** (komik): Ha ha! — Kristal bizim! — Çalkan... — bu kristal boya kokuyor.
+  - **CALKAN** (saskin): Boyalı taş mı? — Bizi kandırdılar!
+  - **EGE** (mutlu): Biraz fazla mavi oldu, — demiştim!
+  - **DEHA** (mutlu): Plan tıkır tıkır işledi! — Gerçek kristal — hiç yerinden kıpırdamadı.
+  - **PUSAT** (panik): Sarı Göz — bize çok kızacak!
+  - **CALKAN** (panik): Sus! — O ismi söyleme! — Kaç!
+  - **ALYA** (merak): Sarı Göz... — Artık elimizde — bir isim var.
+  - **KARAN** (komik): Bir de — boyalı bir taş.
+
+## Sahne 7 — Zeytinlikte
+- **Yer:** Pınar yolu, zeytinlik, gün batımı
+- **Müzik:** duygusal • **Ortam:** yaprak
+- **Kamera:** Gün batımı silüetleri, uzun gölgeler; Közi'nin hırlaması yakın; ağaçlarda iki sarı nokta
+- **Gizli ayrıntı:** Zeytin dalları arasında sarı gözler
+- **Özet:** Yürürken Tuğ'u konuşurlar. Karan korktuğunu itiraf eder; Deha: 'Korksan bile gelmek, asıl cesaret budur.' Közi durur, ağaçlara hırlar. Ediz Közi'ye güvenir: hızlanırlar.
+
+  - **EGE** (merak): Ediz, — Tuğ'un notu... — Sence bizi mi korumaya çalışıyor?
+  - **EDIZ** (endise): Bilmiyorum. — Ama arenada — 'Onlar izliyor' demişti.
+  - **ALYA** (ciddi): Belki de Tuğ — o gözlerden korkuyordur.
+  - **KARAN** (endise): Ben de korkuyorum. — Ama bunu — kimseye söylemeyin.
+  - **DEHA** (sefkat): Korkmak ayıp değil, Karan. — Korksan bile gelmek, — asıl cesaret budur.
+  - **KARAN** (mutlu): Bunu bir yere yazayım. — Gözüme bir şey — kaçmadan.
+  - **EDIZ** (merak): Közi? — Ne oldu?
+  - **DEHA** (ciddi): Nazarcık da huzursuz. — Biri bizi izliyor — olabilir.
+  - **EDIZ** (kararli): Közi'ye güveniyorum. — Hadi, hızlanalım.
+
+## Sahne 8 — Pınar Sandığı
+- **Yer:** Pınar başı, akşam
+- **Müzik:** gizem • **Ortam:** su
+- **Kamera:** Sandık kapağı ağır açılır; mavi ışık yüzlerde; kapanınca ışık söner
+- **Gizli ayrıntı:** 
+- **Özet:** Ayla Usta pınarın yanındaki taş sandığı açar; Közi kristali bırakır; sandık kapanır. Ayla köye haber vermeye gider. Çocuklar nöbet tutmaya karar verir; Karan 'hiç uyumam' der.
+
+  - **AYLA** (ciddi): Pınar Sandığı — yüz yıldır kimseye açılmadı. — Su onu korur.
+  - **EDIZ** (sefkat): Közi, — hazineni bırakabilirsin. — Burada güvende.
+  - **AYLA** (sefkat): Aferin, Közi. — Ben köye haber vereceğim. — Siz burada bekleyin.
+  - **ALYA** (kararli): Merak etme. — Sırayla nöbet tutarız!
+  - **KARAN** (iddiali): İlk nöbet benim! — Ben hiç uyumam.
+  - **EGE** (komik): Karan, — geçen gece — ayakta uyudun.
+  - **KARAN** (utanc): O... — gözlerimi dinlendiriyordum.
+
+## Sahne 9 — Kart — O Gece
+- **Yer:** Siyah kart, ay
+- **Müzik:** gizem • **Ortam:** cekirge
+- **Kamera:** Siyah zemin, ay, yazı
+- **Gizli ayrıntı:** 
+- **Özet:** Zaman geçiş kartı 'O GECE...' — Ediz'in anlatıcı sesiyle (kural).
+
+  - **EDIZ** (ciddi): Ve o gece... — pınar hiç olmadığı kadar — sessizdi.
+
+## Sahne 10 — Gece Pınarı — Sarı Göz
+- **Yer:** Pınar başı, gece
+- **Müzik:** tehlike • **Ortam:** cekirge
+- **Kamera:** Ay ışığı; sandıktan yükselen kristal; kancadaki açılar aynen; ışık patlaması; buz duvarı; dumanda kayboluş; Közi'nin sıçrayışı yavaşlatılmış
+- **Gizli ayrıntı:** Kayalıkta sarı gözler (görünür kötü)
+- **Özet:** Karan nöbette uyuklar. Ediz ve Közi uyanıktır. Sandık kendiliğinden açılır, kristal havalanıp kayalıktaki gölgenin eline gider (KANCA anı). Alev Kuyruk gölgeye işlemez; Deha: 'Gölgeler ışıktan kaçar!' Nazar Işığı gölgeyi sarsar; Çakır'ın dalışı ıska geçer. Gölge kaçarken Bozkul'un buzu yolunu keser: Tuğ gelmiştir. Gölge kristali havaya fırlatıp dumanla kaybolur; Közi zıplayıp yakalar.
+
+  - **KARAN** (komik): Hiç... — uyumam... — ben...
+  - **EDIZ** (fisilti): Közi, — sen de duydun mu?
+  - **EDIZ** (korku): Sandık açılıyor! — Ege, uyan!
+  - **EDIZ** (savas): Közi, — Alev Kuyruk!
+  - **GOLGE** (iddiali): Küçük bir kıvılcım — gölgeyi yakamaz.
+  - **DEHA** (heyecan): Gölgeler ışıktan kaçar! — Nazarcık, — Nazar Işığı!
+  - **GOLGE** (korku): Bu ışık...!
+  - **ALYA** (savas): Çakır, — şimdi! — Çakım Dalışı!
+  - **EGE** (korku): Kristal hâlâ onda! — Kaçacak!
+  - **TUG** (kararli): Bozkul, — yolunu dondur!
+  - **EDIZ** (saskin): Tuğ?!
+  - **GOLGE** (ciddi): Tuğ. — Demek tarafını seçtin.
+  - **TUG** (kararli): Kristali bırak. — Hemen.
+  - **GOLGE** (fisilti): Bu daha başlangıç. — Kurultay — hiçbir şeyi unutmaz.
+  - **EDIZ** (heyecan): Közi, — yakala!
+  - **EGE** (heyecan): Yakaladı! — Közi yakaladı!
+
+## Sahne 11 — Tuğ
+- **Yer:** Pınar başı, gece
+- **Müzik:** duygusal • **Ortam:** cekirge
+- **Kamera:** Ediz-Tuğ ters açılar; Tuğ'un yere bakışı; Bozkul'la karanlığa yürüyüş; Közi'nin gururlu pozu
+- **Gizli ayrıntı:** 
+- **Özet:** Tuğ geri dönmediğini söyler; Sarı Göz'ün ondan 'çok değerli bir şey' aldığını kısmen açıklar (ne olduğu söylenmez). Ediz yardım ister; Tuğ teşekkür eder ama yalnız gider. Alya: 'Tek başına taşımak cesaret değil, inatlık.' Ayla döner; kristal güvende: Közi pınar bekçisidir.
+
+  - **EDIZ** (sefkat): Tuğ, — geri döndün.
+  - **TUG** (ciddi): Dönmedim. — Sadece... — kristali onlara bırakamazdım.
+  - **EGE** (merak): Notu sen bıraktın. — Bizi uyardın.
+  - **DEHA** (ciddi): Sarı Göz kim, Tuğ? — Neden hep — senin peşinde?
+  - **TUG** (utanc): Benden çok değerli — bir şey aldılar. — Onu geri almadan — sizinle olamam.
+  - **EDIZ** (kararli): O zaman — birlikte geri alırız!
+  - **TUG** (sefkat): Bu benim yüküm, Ediz. — Ama... — teşekkür ederim.
+  - **ALYA** (ciddi): Tek başına taşımak — cesaret değil, Tuğ. — İnatlık.
+  - **TUG** (fisilti): Biliyorum. — Belki bir gün.
+  - **KARAN** (endise): Gitti... — Yine gitti.
+  - **AYLA** (endise): Çocuklar! — İyi misiniz? — Sandık açık!
+  - **EDIZ** (mutlu): Kristal güvende, — Ayla Usta. — Közi sayesinde!
+  - **AYLA** (sefkat): Közi, — sen gerçek bir — pınar bekçisisin.
+
+## Sahne 12 — Uçurumda
+- **Yer:** Pınarova'ya bakan uçurum, gece; gökte kristaller
+- **Müzik:** gizem • **Ortam:** ruzgar
+- **Kamera:** Uçurum kenarında üç silüet, aşağıda köyün ışıkları; sarı gözler yakın; Pusat'ın mavi elleri
+- **Gizli ayrıntı:** Sarı Göz'ün yüzü görünmez
+- **Özet:** CLIFFHANGER: Sarı Göz, maviye boyanmış elleriyle Çalkan ve Pusat'ı dinler. 'Kristal önemli değil. O çocuğun taşını gördünüz mü?' Ediz'in Boncuk Taşı (Bölüm 1: bir Yıldız Tuzu parçası) hedef olur.
+
+  - **CALKAN** (utanc): Efendim, — kristali — yine kaçırdık.
+  - **PUSAT** (komik): Ama bakın, — ellerim masmavi oldu!
+  - **GOLGE** (ciddi): Kristal önemli değil. — O çocuğun taşını — gördünüz mü?
+  - **CALKAN** (merak): Mavi parlayan — o küçük taş mı?
+  - **GOLGE** (fisilti): O taş, — bütün kristallerden — daha değerli.
+  - **PUSAT** (panik): Yine mi o çocuklar? — Onların köpeği — çok havlıyor ama!
+  - **CALKAN** (komik): O köpek değil, Pusat. — O bir Kangalaş.
+
+## Sahne 13 — Kapanış — Şafak
+- **Yer:** Pınar başı, şafak
+- **Müzik:** macera • **Ortam:** cekirge
+- **Kamera:** Şafak ışığı; taşın mavi parıltısı yakın; izleyiciye bakan CTA; 'Sonraki bölüm' kartı + 'Her Cumartesi & Pazar 11:00'
+- **Gizli ayrıntı:** Son kare: uzakta sarı göz
+- **Özet:** Ediz'in taşı kendiliğinden parlar; Deha: 'Bunu da öğreneceğiz.' Ardından Ege'nin CTA'sı + yorum sorusu, Alya: her cumartesi ve pazar 11:00, Deha: sonraki bölüm tanıtımı (plan dili), Ediz: kapanış.
+
+  - **EDIZ** (merak): Taşım... — yine parlıyor. — Sanki bir şey anlatmak istiyor.
+  - **DEHA** (ciddi): Belki de anlatıyordur. — Bunu da öğreneceğiz.
+  - **EGE** (mutlu): Sence Tuğ'dan — ne aldılar? — Tahminini yorumlara yaz! — Bir sonraki ipucunu kaçırmamak için — abone olmayı unutma!
+  - **ALYA** (iddiali): Yeni bölümler — her cumartesi ve pazar — saat on birde! — Geç kalan — Çakır'a yetişemez!
+  - **DEHA** (ciddi): Sonraki bölümde: — Tuğ'un sırrına — bir adım daha yaklaşıyoruz.
+  - **EDIZ** (kararli): Közi, — hazır mısın? — Macera devam ediyor!

@@ -5,6 +5,7 @@
 2. **Logo:** ≈3 sn, temiz okunur harfler, istenmeyen alev/parçacık artefaktı yok (B3: tek ışık süpürmesi).
 3. Ana hikâye (ipuçları önceden ekilir; karakterler tek boyutlu değildir).
 4. **Kapanış sırası:** final → merak (cliffhanger) → karakter ağzından abone çağrısı + yorum sorusu → sonraki bölüm tanıtımı → yayın günü.
+5. **Zaman geçiş kartları seslendirilir (Bölüm 4'ten itibaren):** "Bir gün önce...", "24 saat önce", "Bu sabah...", "O gece..." gibi her kart ekrandaki yazıyla aynı anlamda bir anlatıcı/karakter sesiyle okunur (varsayılan anlatıcı: Ediz). Sessiz kart yok. Bölüm 3'teki sessiz "Bir gün önce..." kartı olduğu gibi kalır.
 
 ## 2. Abone çağrısı (CTA) kuralları
 - Hikâyeye bağlı, bir karakter söyler; her bölümde **farklı cümle**.
