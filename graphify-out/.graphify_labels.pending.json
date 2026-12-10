@@ -8,7 +8,7 @@
   "6": "kid.js",
   "7": "pilot.js",
   "8": "soundfile",
-  "9": "kozi.js",
+  "9": "anime.js",
   "10": "alp.js",
   "11": "part",
   "12": "dublaj3.py",
@@ -21,7 +21,7 @@
   "19": "dublaj2.py",
   "20": "akis_tani.py",
   "21": "Akış düzeltme raporu (v2 → v2 düzenli)",
-  "22": "fx.js",
+  "22": "kid_v2.js",
   "23": "HumaFall site paketi",
   "24": "subprocess",
   "25": "TÜRKEMON — Bölüm 2: Pınarova'nın Sırrı — YouTube paketi",
@@ -35,7 +35,7 @@
   "33": "TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni",
   "34": "Ses üretim yöntemi araştırması (TÜRKEMON dublajı)",
   "35": "TÜRKEMON Ses Sistemi",
-  "36": "bg.js",
+  "36": "kozi_v2.js",
   "37": "Sezon 1 — 20 Türkemon (özgün)",
   "38": "bolum2_cfg.js",
   "39": "CLAUDE.md",
@@ -50,5 +50,8 @@
   "48": "bolum1_tam.sh",
   "49": "bolum_tam.sh",
   "50": "stills.sh",
-  "51": "yeni-kissa.md"
+  "51": "yeni-kissa.md",
+  "52": "TÜRKEMON – BÖLÜM 3: İLK AHİT — Senaryo",
+  "53": "kozi.js",
+  "54": "bolum2/ses_kurgu.py"
 }

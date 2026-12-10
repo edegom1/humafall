@@ -180,5 +180,26 @@
   "uzun_ara": 0,
   "unlu_sn": 3.3,
   "hareket": 4.6
+ },
+ "b3s05_alya2": {
+  "wer": 0.11,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.0,
+  "hareket": 3.5
+ },
+ "b3s05_deha3": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.7,
+  "hareket": 4.2
+ },
+ "b3s05_ediz5": {
+  "wer": 0.4,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.1,
+  "hareket": 4.2
  }
 }

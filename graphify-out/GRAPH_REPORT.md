@@ -1,17 +1,17 @@
 # Graph Report - humafall  (2026-12-10)
 
 ## Corpus Check
-- 128 files · ~120,403 words
+- 137 files · ~141,337 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
 
 ## Summary
-- 722 nodes · 1584 edges · 52 communities (33 shown, 19 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 58 edges (avg confidence: 0.85)
+- 830 nodes · 1809 edges · 55 communities (35 shown, 20 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 66 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9472ba56`
+- Built from commit: `b7caebd9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,7 +25,7 @@
 - kid.js
 - pilot.js
 - soundfile
-- kozi.js
+- anime.js
 - alp.js
 - part
 - dublaj3.py
@@ -37,7 +37,7 @@
 - dublaj2.py
 - akis_tani.py
 - Akış düzeltme raporu (v2 → v2 düzenli)
-- fx.js
+- kid_v2.js
 - HumaFall site paketi
 - subprocess
 - TÜRKEMON — Bölüm 2: Pınarova'nın Sırrı — YouTube paketi
@@ -51,7 +51,7 @@
 - TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni
 - Ses üretim yöntemi araştırması (TÜRKEMON dublajı)
 - TÜRKEMON Ses Sistemi
-- bg.js
+- kozi_v2.js
 - Sezon 1 — 20 Türkemon (özgün)
 - bolum2_cfg.js
 - CLAUDE.md
@@ -66,35 +66,38 @@
 - bolum1_tam.sh
 - bolum_tam.sh
 - stills.sh
+- TÜRKEMON – BÖLÜM 3: İLK AHİT — Senaryo
+- kozi.js
+- bolum2/ses_kurgu.py
 
 ## God Nodes (most connected - your core abstractions)
-1. `part()` - 42 edges
-2. `taper()` - 28 edges
-3. `ell()` - 27 edges
-4. `drawFrame()` - 19 edges
-5. `lerp()` - 16 edges
-6. `fillStroke()` - 16 edges
-7. `pathOf()` - 15 edges
-8. `drawFrame()` - 15 edges
+1. `part()` - 60 edges
+2. `taper()` - 45 edges
+3. `ell()` - 39 edges
+4. `drawHead()` - 20 edges
+5. `lerp()` - 20 edges
+6. `drawFrame()` - 19 edges
+7. `pathOf()` - 18 edges
+8. `fillStroke()` - 16 edges
 9. `ell()` - 15 edges
-10. `cue()` - 14 edges
+10. `drawFrame()` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `fireBlast()` --calls--> `part()`  [EXTRACTED]
-  turkemon/studio/engine/fx.js → turkemon/studio/engine/anime.js
-- `rocks()` --calls--> `part()`  [EXTRACTED]
-  turkemon/studio/engine/fx.js → turkemon/studio/engine/anime.js
-- `sparks()` --calls--> `part()`  [EXTRACTED]
-  turkemon/studio/engine/fx.js → turkemon/studio/engine/anime.js
 - `ring()` --calls--> `ell()`  [EXTRACTED]
   turkemon/studio/engine/fx.js → turkemon/studio/engine/anime.js
-- `faceR()` --calls--> `clamp()`  [EXTRACTED]
-  turkemon/studio/engine/alp.js → turkemon/studio/engine/anime.js
+- `drawEye()` --calls--> `pathOf()`  [EXTRACTED]
+  turkemon/studio/engine/kid.js → turkemon/studio/engine/anime.js
+- `drawMouth()` --calls--> `ell()`  [EXTRACTED]
+  turkemon/studio/engine/kid.js → turkemon/studio/engine/anime.js
+- `drawMouth()` --calls--> `part()`  [EXTRACTED]
+  turkemon/studio/engine/kid.js → turkemon/studio/engine/anime.js
+- `drawMouth()` --calls--> `pathOf()`  [EXTRACTED]
+  turkemon/studio/engine/kid.js → turkemon/studio/engine/anime.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (52 total, 19 thin omitted)
+## Communities (55 total, 20 thin omitted)
 
 ### Community 0 - "numpy"
 Cohesion: 0.07
@@ -121,32 +124,32 @@ Cohesion: 0.06
 Nodes (38): env, fps, p01, dur, env, file, text, who (+30 more)
 
 ### Community 6 - "kid.js"
-Cohesion: 0.08
-Nodes (32): ALP_LOCKS, ALP_PAL, armDraw(), AYLA, B, C, CALKAN, CAST (+24 more)
+Cohesion: 0.07
+Nodes (51): lerp(), ALP_LOCKS, ALP_PAL, ALYA, armDraw(), AYLA, B, BARAN (+43 more)
 
 ### Community 7 - "pilot.js"
 Cohesion: 0.13
 Nodes (30): ALP_X(), alpState(), BAC_X(), bacState(), bg, blinkAt(), camAt(), drawFrame() (+22 more)
 
 ### Community 8 - "soundfile"
-Cohesion: 0.11
-Nodes (9): dur(), kur(), dur(), kur(), dur(), line(), sd(), visemes() (+1 more)
+Cohesion: 0.13
+Nodes (7): dur(), kur(), dur(), line(), sd(), visemes(), visemes()
 
-### Community 9 - "kozi.js"
-Cohesion: 0.11
-Nodes (18): glowBands(), INK, ink(), INKK, rot(), TAU, bg(), mk() (+10 more)
+### Community 9 - "anime.js"
+Cohesion: 0.17
+Nodes (11): INK, INKK, rot(), TAU, GROUND_Y, makeBG(), mk(), rng() (+3 more)
 
 ### Community 10 - "alp.js"
-Cohesion: 0.16
-Nodes (20): ALP_PAL, armDraw(), drawAlp(), FACE_R, FACE_Y, faceOutline(), faceR(), joint() (+12 more)
+Cohesion: 0.15
+Nodes (25): ALP_PAL, armDraw(), drawAlp(), drawBackCap(), drawEye(), drawHead(), drawMouth(), FACE_R (+17 more)
 
 ### Community 11 - "part"
-Cohesion: 0.26
-Nodes (17): part(), drawCrystals(), drawTree(), fairy(), fountain(), house(), interior(), makeSet() (+9 more)
+Cohesion: 0.16
+Nodes (22): part(), FC, fireBlast(), ring(), rocks(), sparks(), drawCrystals(), drawTree() (+14 more)
 
 ### Community 12 - "dublaj3.py"
-Cohesion: 0.21
-Nodes (7): hareket(), main(), uzun_bosluk(), main(), olc(), robotik(), son()
+Cohesion: 0.33
+Nodes (4): main(), olc(), robotik(), son()
 
 ### Community 13 - "bolum2_ek.js"
 Cohesion: 0.20
@@ -161,24 +164,24 @@ Cohesion: 0.15
 Nodes (12): Sahne 0 — Soğuk Açılış — Gece Pınarı, Sahne 10 — Kapanış — Takım, Sahne 1 — Başlık, Sahne 2 — Yola Çıkış, Sahne 3 — Yolda Tuğ, Sahne 4 — Ayla Usta, Sahne 5 — Sahte Satıcılar, Sahne 6 — Zeytinlikte (+4 more)
 
 ### Community 17 - "taper"
-Cohesion: 0.42
-Nodes (13): drawBackCap(), drawEye(), drawHead(), drawMouth(), clamp(), ell(), pathOf(), taper() (+5 more)
+Cohesion: 0.19
+Nodes (27): ell(), glowBands(), taper(), drawEye(), BOZKUL, bozkul(), CAKIR, cakir() (+19 more)
 
 ### Community 18 - "akis_duzelt.py"
 Cohesion: 0.33
 Nodes (6): breath_down(), hedef(), isle(), main(), pembe(), xfade()
 
 ### Community 19 - "dublaj2.py"
-Cohesion: 0.31
-Nodes (4): fisilti(), main(), nefes_ornek(), ses_hareketi()
+Cohesion: 0.20
+Nodes (7): fisilti(), main(), nefes_ornek(), ses_hareketi(), hareket(), main(), uzun_bosluk()
 
 ### Community 21 - "Akış düzeltme raporu (v2 → v2 düzenli)"
 Cohesion: 0.25
 Nodes (7): Akış düzeltme raporu (v2 → v2 düzenli), Sonuçlar, Tanı: sorun nereden geliyor?, Uygulanan düzenlemeler (`tools/akis_duzelt.py`), v3 güncelleme, v3 – hedefli yeniden üretim (7 şüpheli replik), Yapılamayanlar (dürüst)
 
-### Community 22 - "fx.js"
-Cohesion: 0.25
-Nodes (5): FC, fireBlast(), ring(), rocks(), sparks()
+### Community 22 - "kid_v2.js"
+Cohesion: 0.08
+Nodes (36): ALP_LOCKS, ALP_PAL, armDraw(), AYLA, B, C, CALKAN, CAST (+28 more)
 
 ### Community 23 - "HumaFall site paketi"
 Cohesion: 0.29
@@ -224,12 +227,20 @@ Nodes (4): Bu oturumdaki karşılaştırma, Robotiklik ölçümü hakkında, Ses
 Cohesion: 0.40
 Nodes (4): Dürüst notlar, Klasörler, TÜRKEMON Ses Sistemi, Yeni yaratığa ses vermek
 
-### Community 36 - "bg.js"
-Cohesion: 0.60
-Nodes (4): GROUND_Y, makeBG(), mk(), rng()
+### Community 36 - "kozi_v2.js"
+Cohesion: 0.18
+Nodes (11): BOZKUL_P, DAMLU_P, drawFlame(), drawKozi(), flame(), KOZI_AK, KOZI_ALEV, KOZI_KIZGIN (+3 more)
+
+### Community 52 - "TÜRKEMON – BÖLÜM 3: İLK AHİT — Senaryo"
+Cohesion: 0.15
+Nodes (12): Sahne 0 — Soğuk Açılış — Karşı Tarafta, Sahne 10 — Final — Sır, Sahne 1 — Başlık, Sahne 2 — Ahit Sabahı, Sahne 3 — Takım Kuruluyor, Sahne 4 — İhanet, Sahne 5 — Beşinci Kişi, Sahne 6 — Arena — Takımlar (+4 more)
+
+### Community 53 - "kozi.js"
+Cohesion: 0.21
+Nodes (11): BOZKUL_P, DAMLU_P, drawFlame(), drawKozi(), flame(), KOZI_AK, KOZI_ALEV, KOZI_KIZGIN (+3 more)
 
 ## Knowledge Gaps
-- **19 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -238,12 +249,12 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.022) - this node is a cross-community bridge._
 - **Should `numpy` be split into smaller, more focused modules?**
   _Cohesion score 0.06641697877652934 - nodes in this community are weakly interconnected._
-- **Why does `part()` connect `part` to `bg.js`, `kid.js`, `kozi.js`, `alp.js`, `taper`, `fx.js`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Why does `part()` connect `part` to `kid.js`, `anime.js`, `alp.js`, `taper`, `kozi.js`?**
+  _High betweenness centrality (0.014) - this node is a cross-community bridge._
 - **Should `bolum2.js` be split into smaller, more focused modules?**
   _Cohesion score 0.08771929824561403 - nodes in this community are weakly interconnected._
-- **Why does `ell()` connect `taper` to `bg.js`, `kid.js`, `kozi.js`, `alp.js`, `part`, `fx.js`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Why does `taper()` connect `taper` to `kid.js`, `anime.js`, `alp.js`, `part`, `kozi.js`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Should `bolum1_render.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.0517120894479385 - nodes in this community are weakly interconnected._
 - **Should `karakterler.js` be split into smaller, more focused modules?**

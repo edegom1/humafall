@@ -324,9 +324,9 @@
     "semantic_hash": ""
   },
   "turkemon/ses_sistemi/sesler.json": {
-    "mtime": 1796507486.5165908,
-    "seen": 1796884648.5900226,
-    "ast_hash": "03fcb83c2c3403e5a8c10863fa43c4ce",
+    "mtime": 1796885035.9701412,
+    "seen": 1796888619.384718,
+    "ast_hash": "101eb05dcf63f706e8aa55c9c0da9926",
     "semantic_hash": ""
   },
   "turkemon/ses_sistemi/tools/akis_duzelt.py": {
@@ -462,9 +462,9 @@
     "semantic_hash": ""
   },
   "turkemon/studio/engine/kid.js": {
-    "mtime": 1796532380.9015925,
-    "seen": 1796884648.5900621,
-    "ast_hash": "cc43e498aac7bb9d98584fa94d736f1d",
+    "mtime": 1796888435.4975028,
+    "seen": 1796888619.3847678,
+    "ast_hash": "4d997564f733166ded58cce7384d8015",
     "semantic_hash": ""
   },
   "turkemon/studio/engine/kozi.js": {
@@ -855,6 +855,84 @@
     "mtime": 1796470474.9586568,
     "seen": 1796884648.5901878,
     "ast_hash": "dc3b83516ed5a34425c34dfa304e879a",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum3/replikler.json": {
+    "mtime": 1796885007.4451044,
+    "seen": 1796888619.384644,
+    "ast_hash": "bb7e568d7bfd6d5b2b9e5699c4d1f1fa",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum3/senaryo.py": {
+    "mtime": 1796885007.4199936,
+    "seen": 1796888619.3846471,
+    "ast_hash": "d3557c0cb1ff23651feebefeac12d683",
+    "semantic_hash": ""
+  },
+  "turkemon/ses_sistemi/metin/nine2_replikler.json": {
+    "mtime": 1796885045.8944843,
+    "seen": 1796888619.3846493,
+    "ast_hash": "7effdaa841b15599f930ad16974472ba",
+    "semantic_hash": ""
+  },
+  "turkemon/ses_sistemi/rapor/bolum3.json": {
+    "mtime": 1796888567.7030833,
+    "seen": 1796888619.384695,
+    "ast_hash": "62aec7fcccd3c5995d7d8024d80d86d2",
+    "semantic_hash": ""
+  },
+  "turkemon/ses_sistemi/rapor/nine2.json": {
+    "mtime": 1796886177.9052253,
+    "seen": 1796888619.384702,
+    "ast_hash": "33fbc7e5d28ae88e212e28b641a93a6d",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/engine/yaratik.js": {
+    "mtime": 1796888609.8045235,
+    "seen": 1796888619.3847744,
+    "ast_hash": "d191ac398c0a50ca32bd6b84f35df1b8",
+    "semantic_hash": ""
+  },
+  "turkemon/yedek_motor/kid_v2.js": {
+    "mtime": 1796885135.0892496,
+    "seen": 1796888619.3848403,
+    "ast_hash": "cc43e498aac7bb9d98584fa94d736f1d",
+    "semantic_hash": ""
+  },
+  "turkemon/yedek_motor/kozi_v2.js": {
+    "mtime": 1796885135.090795,
+    "seen": 1796888619.3848422,
+    "ast_hash": "78c08dd176673d9e7cb6eeed62a4cb3a",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum3/senaryo.md": {
+    "mtime": 1796885007.44539,
+    "seen": 1796888619.3848822,
+    "ast_hash": "7125dcbbdffe4ed61a9fdca29f54bf4a",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/karakter_kutuphanesi/govde_test.html": {
+    "mtime": 1796885234.914241,
+    "seen": 1796888619.3849182,
+    "ast_hash": "5e957c457069af3094e41bfbf1ef0db5",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/karakter_kutuphanesi/yaratik3_test.html": {
+    "mtime": 1796888597.169851,
+    "seen": 1796888619.3849254,
+    "ast_hash": "6e1b9638a2bae3fd320237df69a2cb82",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/karakter_kutuphanesi/yuz_test.html": {
+    "mtime": 1796884693.6751535,
+    "seen": 1796888619.3849301,
+    "ast_hash": "c1d80e3fed8813fbe49cf4c215dc555e",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/karakter_kutuphanesi/yuz_yakin.html": {
+    "mtime": 1796885215.0631845,
+    "seen": 1796888619.384932,
+    "ast_hash": "8324554b470aa8a67fe28c27883d658c",
     "semantic_hash": ""
   }
 }

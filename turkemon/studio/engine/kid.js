@@ -92,6 +92,14 @@ function drawBackCap(ctx, th, sway) {
   part(ctx, pts, { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 9, hiw: 5, lw: 2.8 });
   for (let i = 1; i < 5; i++) { const x = lerp(x0, x1, i / 5); taper(ctx, [[x, top(x) + 4], [x + (i - 2.5) * 2 + sway * 4, 8], [x + (i - 2.5) * 3 + sway * 7, ny + 8]], 2.6, S.hairSh); }
 }
+// uzun saç / at kuyruğu: gövdenin ARKASINDA çizilir (kafa koordinatında)
+function drawBackHair(ctx, th, sway) {
+  const k = Math.sin(th), bk = -(Math.sign(k) || 1);
+  if (C.longHair) { const L2 = C.longHair, bx = -k * 14; part(ctx, [[-46 + bx, -30], [-54 + bx, 30], [-50 + bx + sway * 6, L2 * 0.75], [-36 + bx + sway * 10, L2], [-12 + bx + sway * 10, L2 + 10], [12 + bx + sway * 10, L2 + 10], [36 + bx + sway * 10, L2], [50 + bx + sway * 6, L2 * 0.75], [54 + bx, 30], [46 + bx, -30]], { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 10, hiw: 4, lw: 2.8 });
+    for (let i = -2; i <= 2; i++) taper(ctx, [[bx + i * 16, 20], [bx + i * 18 + sway * 6, L2 * 0.6], [bx + i * 15 + sway * 10, L2 + 4]], 2.2, S.hairSh); }
+  if (C.pony) { const ax = bk * (34 + 14 * Math.abs(k)), ay = -56; ctx.save(); ctx.translate(ax, ay); ctx.rotate(-bk * (0.42 + 0.15 * Math.abs(k)) + sway * 0.5); part(ctx, [[-12, -4], [12, -4], [20, 28], [16, 64], [6, 98], [-2, 112], [-8, 88], [-16, 50], [-18, 18]], { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 7, hiw: 3, lw: 2.8 }); taper(ctx, [[0, 20], [4, 60], [0, 100]], 2, S.hairSh); ctx.restore();
+    ctx.save(); ctx.translate(ax * 0.92, ay + 2); ell(ctx, 0, 0, 9, 7); ctx.fillStyle = C.band || '#ffd23a'; ctx.fill(); ctx.lineWidth = 2.2; ctx.strokeStyle = INK; ctx.stroke(); ctx.restore(); }
+}
 // ---- KAFA
 export function drawHead(ctx, st = {}) {
   const th = st.yaw ?? 0; ctx.save(); ctx.rotate(st.tilt ?? 0);
@@ -101,8 +109,6 @@ export function drawHead(ctx, st = {}) {
   const dHair = (q) => { const pts = lockPts(q.L, th, sway * (q.L.y1 > 0 ? 1 : 0.5)); part(ctx, pts, { fill: S.hair, shade: S.hairSh, hi: q.d > 0.2 ? S.hairHi : null, sd, sw: 7, hiw: 4, lw: 2.6 }); };
   const hl = C.hl || (C.headscarf ? [-40, -24, 22, 60] : [-36, -24, -4, 30]);
   // arka saç kütleleri (uzun saç / at kuyruğu / topuz) — kafanın arkasında
-  if (C.longHair) { const L2 = C.longHair, bx = Math.sin(th) * -10; part(ctx, [[-50 + bx, -20], [-56 + bx, 40], [-52 + bx + sway * 6, L2], [-20 + bx + sway * 10, L2 + 14], [20 + bx + sway * 10, L2 + 14], [52 + bx + sway * 6, L2], [56 + bx, 40], [50 + bx, -20]], { fill: S.hair, shade: S.hairSh, sd, sw: 9, lw: 2.8 }); }
-  if (C.pony) { const bx = -Math.sin(th) * 46, vis = Math.cos(th) < 0.92; if (vis) { ctx.save(); ctx.translate(bx, -34); ctx.rotate(-Math.sin(th) * 0.5 + sway * 0.4); part(ctx, [[-10, 0], [-20, 30], [-14, 70], [-4, 104], [6, 76], [14, 36], [10, 0]], { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 6, hiw: 3, lw: 2.6 }); ctx.restore(); } }
   if (C.buns) for (const sgn of [-1, 1]) { const q = surf(sgn * 1.05, -52, 6, th); if (q[2] > -0.6) { ell(ctx, q[0] + sgn * 6, q[1] - 10, 17, 17); ctx.fillStyle = S.hair; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); taper(ctx, [[q[0] + sgn * 6 - 9, q[1] - 14], [q[0] + sgn * 6 + 6, q[1] - 20]], 2.2, S.hairSh); } }
   if (C.curly) { for (let i = 0; i <= 12; i++) { const a = Math.PI * (-0.08 + 1.16 * i / 12); const x = -50 * Math.cos(a), y = -6 - 58 * Math.sin(a); ell(ctx, x * 1.06, y * 1.04, 17, 17); ctx.fillStyle = S.hair; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); } }
   if (C.headscarf) { part(ctx, [[-56, -10], [-54, -48], [-32, -70], [0, -76], [32, -70], [54, -48], [56, -10], [54, 30], [40, 60], [0, 72], [-40, 60], [-54, 30]], { fill: S.hair, shade: S.hairSh, hi: S.hairHi, sd, sw: 10, hiw: 5, lw: 3 }); }
@@ -207,6 +213,7 @@ export function drawKid(ctx, P = {}, cfg = EDIZ) {
   if (C.pack) { const k = C.pack; ctx.save(); ctx.translate(Math.sin(lean) * 70 - 22 - (1 - by) * 8 - (k - 1) * 14, -300 + (k - 1) * 20); ctx.scale(k, k); part(ctx, [[-18, -34], [14, -36], [20, 6], [22, 40], [-14, 46], [-24, 20]], { fill: S.pack, shade: S.packSh, sd, sw: 8, lw: 3.2 }); part(ctx, [[-14, -14], [8, -14], [10, 6], [-14, 6]], { fill: S.packSh, lw: 2.2 }); ctx.restore(); }
   if (C.hood) { ctx.save(); ctx.translate(Math.sin(lean) * 140 - 8, -346); part(ctx, [[-46, 10], [-40, -30], [-10, -46], [26, -40], [44, -6], [30, 22], [-20, 24]], { fill: S.shirt, shade: S.shirtSh, sd, sw: 8, lw: 3 }); ctx.restore(); }
   if (C.scarf) { const sc = P.scarf ?? 0; ctx.save(); ctx.translate(Math.sin(lean) * 140 - 14, -340); part(ctx, [[6, -6], [-10, -2], [-24 - sc * 18, 30 - sc * 8], [-34 - sc * 46, 70 - sc * 26], [-30 - sc * 62, 92 - sc * 40], [-14 - sc * 50, 84 - sc * 34], [-8 - sc * 30, 50 - sc * 14], [4, 10]], { fill: S.scarf, shade: S.scarfSh, sd, sw: 5, lw: 3 }); ctx.restore(); }
+  if (C.longHair || C.pony) { const H0 = P.head || {}; ctx.save(); ctx.translate(Math.sin(lean) * 150 + (P.hx ?? 0), -336 - 86 + (P.hy ?? 0)); ctx.scale(1.2 * (C.head || 1), 1.2 * (C.head || 1)); ctx.rotate(H0.tilt ?? 0); drawBackHair(ctx, H0.yaw ?? 0.5, H0.sway ?? 0); ctx.restore(); }
   legDraw(ctx, farH, hip[far], f); armDraw(ctx, farShP, arm[far]); if (C.robe) legDraw(ctx, nearH, hip[near], f);
   // gövde
   ctx.save(); ctx.translate(pelvis[0], pelvis[1]); ctx.rotate(lean * 0.9);
@@ -257,6 +264,31 @@ export const CALKAN = { pal: { ...B, skin: '#e8b890', skinSh: '#c08a64', hair: '
   locks: [L(-1.42, -34, -4, 0.22, 44.5, 0.05), L(1.42, -34, -4, 0.22, 44.5, -0.05), L(-0.5, -64, -46, 0.4, 47, -0.1), L(0.4, -64, -46, 0.4, 47, -0.1)], beard: '#1a1620', beardSh: '#0c0a10', vest: true, longPants: true, longSleeve: true, wide: 1.32, brow: '#0c0a10', head: 1.02 };
 export const PUSAT = { pal: { ...B, skin: '#ffd8b8', skinSh: '#eaa888', hair: '#e86a2a', hairSh: '#b04414', hairHi: '#ffa060', iris: '#3a6a2a', irisDk: '#1a3a10', irisLt: '#8ac06a', shirt: '#5a4a6e', shirtSh: '#3c3050', pants: '#3a3448', pantsSh: '#22202c', shoe: '#5a3a2a', shoeSh: '#38221a', stone: '#5a3a7a' },
   locks: [L(-1.42, -34, -10, 0.2, 44.5, 0.05), L(1.42, -34, -10, 0.2, 44.5, -0.05), L(-0.6, -66, -52, 0.3, 47, -0.4), L(0.0, -68, -56, 0.3, 48, 0.4), L(0.6, -66, -52, 0.3, 47, -0.4)], ahoge: true, freckles: true, longPants: true, longSleeve: true, wide: 0.86, brow: '#b04414' };
-export const CAST = { ediz: EDIZ, ege: EGE, tug: TUG, kutlu: KUTLU, nine: NINE, ayla: AYLA, calkan: CALKAN, pusat: PUSAT };
-export const HEIGHT = { ediz: 1, ege: 0.94, tug: 1.07, kutlu: 1.24, nine: 1.1, ayla: 1.2, calkan: 1.3, pusat: 1.18 };
+// ---- Bölüm 3 kadrosu (İlk Ahit) ----
+// KÖZPINAR: Deha, Karan, Alya — AYAZ: Mira, Pars, Baran, Liva (Ayaz takımı buz mavisi saç bandı takar). Silüetle ayırt edilir: gözlük+düzgün saç / iri+bantlı / at kuyruğu / uzun düz saç / dikenli / iri+kısa / çift topuz.
+const AYAZ_BAND = '#8fdcff';
+export const DEHA = { pal: { ...B, skin: '#eab98e', skinSh: '#c98d66', hair: '#1f2a48', hairSh: '#111830', hairHi: '#4a5c8a', iris: '#2a5a6a', irisDk: '#0e2a34', irisLt: '#6aaab8', shirt: '#f4f6fa', shirtSh: '#c4cad8', vest: '#2a9a8e', vestSh: '#1a6a62', vestHi: '#4ac0b2', pants: '#5a6272', pantsSh: '#3a4050', shoe: '#3a3e4a', shoeSh: '#22252e', stone: '#7ad8ff' },
+  locks: [L(-1.42, -34, 2, 0.2, 44.5, 0.04), L(1.42, -34, 2, 0.2, 44.5, -0.04), L(-0.75, -62, -30, 0.34, 47, 0.32), L(-0.2, -64, -36, 0.32, 48, 0.32), L(0.38, -64, -32, 0.3, 48, 0.3), L(0.9, -60, -14, 0.24, 46.5, 0.1)],
+  hl: [-38, -26, -6, 28], glasses: '#2a3a6a', vest: true, longPants: true, brow: '#111830', wide: 0.95 };
+export const KARAN = { pal: { ...B, skin: '#e0a878', skinSh: '#bc7e54', hair: '#7a2e18', hairSh: '#4e1a0c', hairHi: '#b4532e', iris: '#6a3a1a', irisDk: '#2e1808', irisLt: '#b07a4a', shirt: '#e8572a', shirtSh: '#b23a14', pants: '#2e3a5a', pantsSh: '#1c243a', shoe: '#f4f4fa', shoeSh: '#c0c4d8', shoeRed: '#e8572a', stone: '#c08a4a' },
+  locks: [L(-1.42, -34, -6, 0.22, 44.5, 0.05), L(1.42, -34, -6, 0.22, 44.5, -0.05), L(-0.8, -64, -48, 0.3, 47, -0.3), L(-0.3, -68, -52, 0.3, 48, 0.2), L(0.2, -68, -50, 0.3, 48, -0.2), L(0.7, -64, -46, 0.3, 47, 0.3)],
+  hl: [-42, -28, -8, 26], band: '#ffffff', stripes: '#ffffff', longPants: true, longSleeve: true, wide: 1.32, thickBrow: true, brow: '#4e1a0c', head: 1.03 };
+export const ALYA = { pal: { ...B, skin: '#f6d0ae', skinSh: '#dca482', hair: '#3a1f1c', hairSh: '#1e0e0c', hairHi: '#6a3a30', iris: '#c08a14', irisDk: '#5a3a04', irisLt: '#ffd25a', shirt: '#e8365a', shirtSh: '#b01e3e', pants: '#2a2632', pantsSh: '#16141c', shoe: '#ffd23a', shoeSh: '#c89a10', stone: '#ffe14a' },
+  locks: [L(-1.42, -34, 24, 0.2, 44.5, 0.06), L(1.42, -34, 24, 0.2, 44.5, -0.06), L(-0.6, -62, -24, 0.32, 47, 0.28), L(0.0, -64, -30, 0.3, 48, 0.22), L(0.55, -62, -20, 0.3, 47, 0.2)],
+  hl: [-36, -24, -4, 30], pony: true, band: '#ffd23a', longPants: true, longSleeve: true, blush: 'rgba(255,110,130,.3)', brow: '#1e0e0c', wide: 0.9 };
+export const MIRA = { pal: { ...B, skin: '#fbe2cc', skinSh: '#e0b49a', hair: '#d6dcf2', hairSh: '#9aa2c8', hairHi: '#ffffff', iris: '#3a7ad0', irisDk: '#123a7a', irisLt: '#9ad0ff', shirt: '#2a5aa8', shirtSh: '#1a3a78', pants: '#f0f4fa', pantsSh: '#b8c2d8', shoe: '#2a3a5a', shoeSh: '#16203a', stone: '#9ad0ff' },
+  locks: [L(-1.42, -34, 40, 0.24, 44.5, 0.03), L(1.42, -34, 40, 0.24, 44.5, -0.03), L(-1.05, -52, 34, 0.22, 46, 0.04), L(1.05, -52, 34, 0.22, 46, -0.04), L(-0.4, -64, -28, 0.36, 47.5, -0.05), L(0.35, -64, -30, 0.36, 47.5, 0.05)],
+  hl: [-36, -24, -4, 30], longHair: 120, band: AYAZ_BAND, longPants: true, longSleeve: true, brow: '#7a82a8', wide: 0.9 };
+export const PARS = { pal: { ...B, skin: '#f4c8a0', skinSh: '#d49a74', hair: '#ff6a1a', hairSh: '#c03a08', hairHi: '#ffb060', iris: '#c03a1a', irisDk: '#5a1006', irisLt: '#ff9a5a', shirt: '#3a7ac8', shirtSh: '#245694', pants: '#2a2a3a', pantsSh: '#16161e', shoe: '#ff6a1a', shoeSh: '#c03a08', stone: '#ff5a2a' },
+  locks: [L(-1.42, -34, -14, 0.2, 44.5, 0.05), L(1.42, -34, -14, 0.2, 44.5, -0.05), L(-0.9, -60, -84, 0.22, 46, -0.35), L(-0.45, -64, -94, 0.22, 47, -0.2), L(0.0, -66, -100, 0.22, 48, 0.0), L(0.45, -64, -94, 0.22, 47, 0.2), L(0.9, -60, -84, 0.22, 46, 0.35), L(-0.2, -60, -26, 0.28, 48, 0.2)],
+  hl: [-40, -26, -6, 26], band: AYAZ_BAND, longPants: true, brow: '#c03a08', thickBrow: true, wide: 0.95 };
+export const BARAN = { pal: { ...B, skin: '#c98e62', skinSh: '#a46a42', hair: '#16141a', hairSh: '#08070a', hairHi: '#34303c', iris: '#3a2a1a', irisDk: '#160e06', irisLt: '#6a5a3a', shirt: '#5a6a7e', shirtSh: '#3a4656', pants: '#3a3a42', pantsSh: '#22222a', shoe: '#2a2a2e', shoeSh: '#141416', stone: '#a08a6a' },
+  locks: [L(-1.42, -34, -16, 0.22, 44.5, 0.03), L(1.42, -34, -16, 0.22, 44.5, -0.03)],
+  hl: [-46, -30, -10, 24], band: AYAZ_BAND, hood: true, longPants: true, longSleeve: true, wide: 1.45, thickBrow: true, brow: '#08070a', head: 0.98 };
+export const LIVA = { pal: { ...B, skin: '#ffe0c4', skinSh: '#f0b49a', hair: '#ff8ac8', hairSh: '#d8569e', hairHi: '#ffc4e6', iris: '#3a9a4a', irisDk: '#145a1e', irisLt: '#9ae09a', shirt: '#7ad07a', shirtSh: '#4aa24e', pants: '#f4f0fa', pantsSh: '#c8c0d8', shoe: '#ff8ac8', shoeSh: '#d8569e', stone: '#ff9ad8' },
+  locks: [L(-1.42, -34, 16, 0.2, 44.5, 0.06), L(1.42, -34, 16, 0.2, 44.5, -0.06), L(-0.6, -62, -22, 0.3, 47, 0.3), L(0.0, -64, -28, 0.3, 48, -0.2), L(0.6, -62, -22, 0.3, 47, -0.3)],
+  hl: [-36, -24, -4, 30], buns: true, band: AYAZ_BAND, blush: 'rgba(255,100,150,.35)', freckles: true, brow: '#d8569e', wide: 0.85 };
+export const TUG_AYAZ = { ...TUG, band: AYAZ_BAND };
+export const CAST = { ediz: EDIZ, ege: EGE, tug: TUG, kutlu: KUTLU, nine: NINE, ayla: AYLA, calkan: CALKAN, pusat: PUSAT, deha: DEHA, karan: KARAN, alya: ALYA, mira: MIRA, pars: PARS, baran: BARAN, liva: LIVA, tug_ayaz: TUG_AYAZ };
+export const HEIGHT = { ediz: 1, ege: 0.94, tug: 1.07, kutlu: 1.24, nine: 1.1, ayla: 1.2, calkan: 1.3, pusat: 1.18, deha: 0.98, karan: 1.08, alya: 1.0, mira: 1.05, pars: 0.97, baran: 1.14, liva: 0.9, tug_ayaz: 1.07 };
 
