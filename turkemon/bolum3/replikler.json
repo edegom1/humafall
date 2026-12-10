@@ -78,361 +78,760 @@
    "sahne": 2
   },
   {
+   "id": "b3s2a_tug1",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Ediz, | turnuvadan önce | küçük bir deneme maçı yapalım mı?",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ediz1",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Hem de nasıl! | Közi, hazır mısın?",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Ben hakemim! | Tek kural: | kimse Damlu'ya çarpmasın!",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ediz2",
+   "who": "ediz",
+   "emo": "savas",
+   "text": "Közi, | Alev Kuyruk!",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_tug2",
+   "who": "tug",
+   "emo": "savas",
+   "text": "Bozkul, | Kırağı Ulumu!",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ege2",
+   "who": "ege",
+   "emo": "korku",
+   "text": "Közi! | Kuyruğundaki köz | sönüyor gibi!",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ediz3",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Közi, | iyi misin?",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_tug3",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Güçsüz kalan kaybeder, Ediz. | Turnuvada | kimse acımaz.",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ediz4",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Tuğ... | Bu sen değilsin.",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_tug4",
+   "who": "tug",
+   "emo": "fisilti",
+   "text": "Özür dilerim. | Ben... | biraz yürüyeceğim.",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ege3",
+   "who": "ege",
+   "emo": "endise",
+   "text": "Tuğ son günlerde | çok garip. | Sence de öyle değil mi?",
+   "sahne": 3
+  },
+  {
+   "id": "b3s2a_ediz5",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Bozkul çok güçlü. | Közi'yi daha güçlü | yapmamız lazım.",
+   "sahne": 3
+  },
+  {
    "id": "b3s03_deha1",
    "who": "deha",
    "emo": "ciddi",
    "text": "Takım mı arıyorsunuz? | Hesapladım. | Ateş ve suyla dengelisiniz.",
-   "sahne": 3
+   "sahne": 4
   },
   {
    "id": "b3s03_deha2",
    "who": "deha",
    "emo": "ciddi",
    "text": "Ama havadan gelen saldırıya | açıksınız. | Nazarcık ışıkla bunu kapatır.",
-   "sahne": 3
+   "sahne": 4
   },
   {
    "id": "b3s03_karan1",
    "who": "karan",
    "emo": "heyecan",
    "text": "Ben de varım! | Kangalaş'la | en sağlam siperi biz kurarız!",
-   "sahne": 3
+   "sahne": 4
   },
   {
    "id": "b3s03_karan2",
    "who": "karan",
    "emo": "utanc",
    "text": "Takım mı oluyoruz şimdi? | Ağlamıyorum, | gözüme toz kaçtı.",
-   "sahne": 3
+   "sahne": 4
   },
   {
    "id": "b3s03_ege3",
    "who": "ege",
    "emo": "komik",
    "text": "Takımın adı | Poğaça olsun!",
-   "sahne": 3
+   "sahne": 4
   },
   {
    "id": "b3s03_ediz3",
    "who": "ediz",
    "emo": "mutlu",
    "text": "Közi ateş, | Damlu pınar... | Közpınar Takımı!",
-   "sahne": 3
+   "sahne": 4
   },
   {
    "id": "b3s03_tug3",
    "who": "tug",
    "emo": "ciddi",
    "text": "Kayıt kâğıdını | ben götürürüm. | Siz burada bekleyin.",
-   "sahne": 3
+   "sahne": 4
+  },
+  {
+   "id": "b3s3a_ayla1",
+   "who": "ayla",
+   "emo": "sefkat",
+   "text": "Ediz, | Közi'nin sabah yenildiğini duydum. | Sana bir şey getirdim.",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_deha1",
+   "who": "deha",
+   "emo": "heyecan",
+   "text": "Bu... | bir Yıldız Tuzu kristali! | Kitaplarda okumuştum!",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_ayla2",
+   "who": "ayla",
+   "emo": "ciddi",
+   "text": "Bir Türkemon hazırsa, | bu kristal onu | bir sonraki formuna taşır.",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_ediz1",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Közi Közlen olursa | alevi üç kat büyür! | Bozkul'u kolayca yeneriz!",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_karan1",
+   "who": "karan",
+   "emo": "heyecan",
+   "text": "Közlen mi? | Vay be, | çok havalı olur!",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_ege1",
+   "who": "ege",
+   "emo": "merak",
+   "text": "Ediz... | Közi neden | arkana saklanıyor?",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_ayla3",
+   "who": "ayla",
+   "emo": "sefkat",
+   "text": "Unutma Ediz. | Yıldız Tuzu zorla değil, | hazır olunca parlar.",
+   "sahne": 5
+  },
+  {
+   "id": "b3s3a_ediz2",
+   "who": "ediz",
+   "emo": "ciddi",
+   "text": "Tamam. | Şimdilik | cebimde dursun.",
+   "sahne": 5
   },
   {
    "id": "b3s04_ege4",
    "who": "ege",
    "emo": "saskin",
    "text": "Ediz... | Tuğ'un adı | Ayaz Takımı'nda yazıyor.",
-   "sahne": 4
+   "sahne": 6
   },
   {
    "id": "b3s04_mira1",
    "who": "mira",
    "emo": "iddiali",
    "text": "Doğru okudun. | Tuğ artık bizimle.",
-   "sahne": 4
+   "sahne": 6
   },
   {
    "id": "b3s04_ediz4",
    "who": "ediz",
    "emo": "korku",
    "text": "Tuğ! | Bu doğru mu? | Sen bizimleydin!",
-   "sahne": 4
+   "sahne": 6
   },
   {
    "id": "b3s04_tug4",
    "who": "tug",
    "emo": "ciddi",
    "text": "Sormayın. | Lütfen... | sadece sormayın.",
-   "sahne": 4
+   "sahne": 6
   },
   {
    "id": "b3s04_ege5",
    "who": "ege",
    "emo": "utanc",
    "text": "Birlikte yürüdük, | birlikte pınarı kurtardık. | Bu mu yani?",
-   "sahne": 4
+   "sahne": 6
   },
   {
    "id": "b3s04_mira2",
    "who": "mira",
    "emo": "iddiali",
    "text": "Dört kişiyle | turnuvaya giremezsiniz. | Görüşürüz, Közpınar.",
-   "sahne": 4
+   "sahne": 6
   },
   {
    "id": "b3s04_karan3",
    "who": "karan",
    "emo": "korku",
    "text": "Dört kişiyiz... | Elendik mi şimdi?",
-   "sahne": 4
+   "sahne": 6
   },
   {
    "id": "b3s05_alya1",
    "who": "alya",
    "emo": "iddiali",
    "text": "Beşinci kişi mi lazım? | İşte geldim.",
-   "sahne": 5
+   "sahne": 7
   },
   {
    "id": "b3s05_alya2",
    "who": "alya",
    "emo": "kararli",
    "text": "Ben Alya, | bu da Çakır. | Hızlıyız ve kaybetmeyi sevmeyiz.",
-   "sahne": 5
+   "sahne": 7
   },
   {
    "id": "b3s05_deha3",
    "who": "deha",
    "emo": "heyecan",
    "text": "Bir şimşek şahini! | Hava açığımız kapandı!",
-   "sahne": 5
+   "sahne": 7
   },
   {
    "id": "b3s05_ediz5",
    "who": "ediz",
    "emo": "kararli",
    "text": "Hoş geldin, Alya. | Közpınar tamam!",
-   "sahne": 5
+   "sahne": 7
   },
   {
    "id": "b3s05_ayla3",
    "who": "ayla",
    "emo": "mutlu",
    "text": "Takımlar beşer kişi. | İlk Ahit başlasın!",
-   "sahne": 5
+   "sahne": 7
+  },
+  {
+   "id": "b3s5a_karan1",
+   "who": "karan",
+   "emo": "mutlu",
+   "text": "Şuna bakın! | Çarşının topaç şampiyonu | iş başında!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Topaç mı çevireceğiz? | Turnuva yarın, Karan!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_deha1",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Durun. | Topaca bakın. | Dönerken hiç devrilmiyor.",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_deha2",
+   "who": "deha",
+   "emo": "heyecan",
+   "text": "Bozkul'un ulumu | dümdüz gidiyor | ve dönerken yavaşlıyor!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_deha3",
+   "who": "deha",
+   "emo": "kararli",
+   "text": "Közi küçük ve hızlı. | Güçle değil, | dönerek kaçacak!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_ediz1",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Topaç Kaçışı! | Bunu yapabiliriz!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_alya1",
+   "who": "alya",
+   "emo": "iddiali",
+   "text": "Çakır, Bozkul olsun. | Ama çok hızlıdır, | sonra uyarmadın deme!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_ediz2",
+   "who": "ediz",
+   "emo": "savas",
+   "text": "Közi, | Topaç Kaçışı!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_ege2",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Közi'nin başı döndü! | Yıldızları sayıyor!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_karan2",
+   "who": "karan",
+   "emo": "mutlu",
+   "text": "Gözünü tek bir noktaya dik! | Topaççılar | hep böyle yapar.",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_ediz3",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Bir daha, Közi! | Bana bak | ve dön!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_alya2",
+   "who": "alya",
+   "emo": "mutlu",
+   "text": "İşte bu! | Çakır bile | yakalayamadı!",
+   "sahne": 8
+  },
+  {
+   "id": "b3s5a_deha4",
+   "who": "deha",
+   "emo": "mutlu",
+   "text": "Güç farkını | strateji kapatır. | Bu daha başlangıç.",
+   "sahne": 8
+  },
+  {
+   "id": "b3s4a_ege1",
+   "who": "ege",
+   "emo": "sefkat",
+   "text": "Uyuyamadın, | değil mi? | Ben de.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ediz1",
+   "who": "ediz",
+   "emo": "endise",
+   "text": "Ya yarın plan tutmazsa? | Ya Bozkul yine | Közi'yi devirirse?",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ege2",
+   "who": "ege",
+   "emo": "sefkat",
+   "text": "Tuğ'un bir sebebi vardır. | Onu tanıyoruz, Ediz.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ediz2",
+   "who": "ediz",
+   "emo": "ciddi",
+   "text": "Belki de en iyisi | kristali kullanmak.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ediz3",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Közi, | Közlen olmak ister misin? | Sen karar ver.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ege3",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Közi kristali | gömüyor! | Kemik gibi!",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ediz4",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Tamam, tamam! | Anladım.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ediz5",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Közlen olmak istersen, | zamanını sen seçeceksin. | Ben Közi'yi seviyorum.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ege4",
+   "who": "ege",
+   "emo": "merak",
+   "text": "Peki yarın | güç değilse | ne olacak?",
+   "sahne": 9
+  },
+  {
+   "id": "b3s4a_ediz6",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Plan. | Ve birbirimiz.",
+   "sahne": 9
+  },
+  {
+   "id": "b3s5b_tug1",
+   "who": "tug",
+   "emo": "fisilti",
+   "text": "Çantamı alıp gideceğim. | Kimse uyanmasın...",
+   "sahne": 10
+  },
+  {
+   "id": "b3s5b_tug2",
+   "who": "tug",
+   "emo": "fisilti",
+   "text": "Yıldız Tuzu... | Gömmüşsün, ha?",
+   "sahne": 10
+  },
+  {
+   "id": "b3s5b_tug3",
+   "who": "tug",
+   "emo": "sefkat",
+   "text": "Bozkul. | Sen olduğun gibi kal, | tamam mı?",
+   "sahne": 10
+  },
+  {
+   "id": "b3s5b_tug4",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Hadi. | Bizi bekliyorlar.",
+   "sahne": 10
   },
   {
    "id": "b3s06_ayla4",
    "who": "ayla",
    "emo": "heyecan",
    "text": "Sağımda Ayaz Takımı! | Solumda Közpınar! | Üç düello, iki galibiyet!",
-   "sahne": 6
+   "sahne": 11
   },
   {
    "id": "b3s06_pars1",
    "who": "pars",
    "emo": "iddiali",
    "text": "Kıvrım'ın lavı | sizi pişirir!",
-   "sahne": 6
+   "sahne": 11
   },
   {
    "id": "b3s06_liva1",
    "who": "liva",
    "emo": "komik",
    "text": "Lalen'in çiçek tozu | gözünüzü kamaştırır, hi hi!",
-   "sahne": 6
+   "sahne": 11
   },
   {
    "id": "b3s06_baran1",
    "who": "baran",
    "emo": "ciddi",
    "text": "Bacalı. | Kaya gibi.",
-   "sahne": 6
+   "sahne": 11
   },
   {
    "id": "b3s06_karan4",
    "who": "karan",
    "emo": "heyecan",
    "text": "Kangalaş'ın siperi | kayadan da sağlam!",
-   "sahne": 6
+   "sahne": 11
   },
   {
    "id": "b3s06_alya3",
    "who": "alya",
    "emo": "iddiali",
    "text": "Konuşmayı bırakın. | Sahada görelim.",
-   "sahne": 6
+   "sahne": 11
   },
   {
    "id": "b3s07_pars2",
    "who": "pars",
    "emo": "savas",
    "text": "Kıvrım, | Lav Tüküren!",
-   "sahne": 7
+   "sahne": 12
+  },
+  {
+   "id": "b3s07e_karan1",
+   "who": "karan",
+   "emo": "kararli",
+   "text": "Bekle, Kangalaş... | Güç değil, | zamanlama!",
+   "sahne": 12
   },
   {
    "id": "b3s07_karan5",
    "who": "karan",
    "emo": "savas",
    "text": "Kangalaş, | Toprak Siper!",
-   "sahne": 7
+   "sahne": 12
   },
   {
    "id": "b3s07_deha4",
    "who": "deha",
    "emo": "heyecan",
    "text": "Ege, şimdi! | Lavı suyla soğut!",
-   "sahne": 7
+   "sahne": 12
   },
   {
    "id": "b3s07_ege6",
    "who": "ege",
    "emo": "heyecan",
    "text": "Damlu, | Damla Şakır!",
-   "sahne": 7
+   "sahne": 12
   },
   {
    "id": "b3s07_baran2",
    "who": "baran",
    "emo": "saskin",
    "text": "Buhar... | hiçbir şey göremiyorum.",
-   "sahne": 7
+   "sahne": 12
   },
   {
    "id": "b3s07_karan6",
    "who": "karan",
    "emo": "heyecan",
    "text": "Kangalaş, | Bekçi Havlaması! | Hücum!",
-   "sahne": 7
+   "sahne": 12
   },
   {
    "id": "b3s07_ayla5",
    "who": "ayla",
    "emo": "heyecan",
    "text": "Birinci düello | Közpınar'ın!",
-   "sahne": 7
+   "sahne": 12
   },
   {
    "id": "b3s08_mira3",
    "who": "mira",
    "emo": "iddiali",
    "text": "Leyla, | Göç Rüzgârı!",
-   "sahne": 8
+   "sahne": 13
+  },
+  {
+   "id": "b3s08e_alya1",
+   "who": "alya",
+   "emo": "ciddi",
+   "text": "Rüzgâr dümdüz esiyor. | Tıpkı Bozkul'un | ulumu gibi.",
+   "sahne": 13
   },
   {
    "id": "b3s08_alya4",
    "who": "alya",
    "emo": "kararli",
    "text": "Rüzgâra karşı değil, | rüzgârın içinden! | Çakır, Çakım Dalışı!",
-   "sahne": 8
+   "sahne": 13
   },
   {
    "id": "b3s08_deha5",
    "who": "deha",
    "emo": "saskin",
    "text": "Bunu hesaplamamıştım. | Harika!",
-   "sahne": 8
+   "sahne": 13
   },
   {
    "id": "b3s08_mira4",
    "who": "mira",
    "emo": "iddiali",
    "text": "Ben hesapladım. | Leyla, rüzgârı ters çevir!",
-   "sahne": 8
+   "sahne": 13
   },
   {
    "id": "b3s08_ayla6",
    "who": "ayla",
    "emo": "ciddi",
    "text": "İkinci düello | Ayaz Takımı'nın! | Skor bir bir!",
-   "sahne": 8
+   "sahne": 13
   },
   {
    "id": "b3s08_alya5",
    "who": "alya",
    "emo": "kararli",
    "text": "Bu turu verdik. | Ama son söz | henüz söylenmedi.",
-   "sahne": 8
+   "sahne": 13
   },
   {
    "id": "b3s09_ayla7",
    "who": "ayla",
    "emo": "heyecan",
    "text": "Son düello! | Ediz ve Tuğ!",
-   "sahne": 9
+   "sahne": 14
   },
   {
    "id": "b3s09_tug5",
    "who": "tug",
    "emo": "kararli",
    "text": "Bozkul, | Kırağı Ulumu!",
-   "sahne": 9
+   "sahne": 14
+  },
+  {
+   "id": "b3s09e_ediz1",
+   "who": "ediz",
+   "emo": "savas",
+   "text": "Közi, | Topaç Kaçışı!",
+   "sahne": 14
+  },
+  {
+   "id": "b3s09e_ege1",
+   "who": "ege",
+   "emo": "heyecan",
+   "text": "Kaçtı! | Ulumu ıskaladı!",
+   "sahne": 14
+  },
+  {
+   "id": "b3s09e_tug1",
+   "who": "tug",
+   "emo": "savas",
+   "text": "Bir daha! | Kırağı Ulumu!",
+   "sahne": 14
+  },
+  {
+   "id": "b3s09e_deha1",
+   "who": "deha",
+   "emo": "heyecan",
+   "text": "Yine kaçtı! | Bozkul dönüşe | yetişemiyor!",
+   "sahne": 14
+  },
+  {
+   "id": "b3s09e_tug2",
+   "who": "tug",
+   "emo": "kararli",
+   "text": "O zaman dönemesin. | Bozkul, | yeri dondur!",
+   "sahne": 14
   },
   {
    "id": "b3s09_ediz6",
    "who": "ediz",
    "emo": "korku",
    "text": "Közi'nin ayakları dondu!",
-   "sahne": 9
+   "sahne": 14
   },
   {
    "id": "b3s09_ediz7",
    "who": "ediz",
    "emo": "kararli",
    "text": "Tuğ, söyle bana! | Neden?",
-   "sahne": 9
+   "sahne": 14
   },
   {
    "id": "b3s09_tug6",
    "who": "tug",
    "emo": "fisilti",
    "text": "Kazanmak zorundayım. | Onlar izliyor...",
-   "sahne": 9
+   "sahne": 14
   },
   {
    "id": "b3s09_deha6",
    "who": "deha",
    "emo": "heyecan",
    "text": "Ediz! | Buz eriyince su olur! | Yeri ısıt!",
-   "sahne": 9
+   "sahne": 14
   },
   {
    "id": "b3s09_ediz8",
    "who": "ediz",
    "emo": "heyecan",
    "text": "Közi, | Kıvılcım Dansı! | Yere!",
-   "sahne": 9
+   "sahne": 14
+  },
+  {
+   "id": "b3s09e_ediz2",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Ve dön, Közi! | Topaç gibi!",
+   "sahne": 14
   },
   {
    "id": "b3s09_ayla8",
    "who": "ayla",
    "emo": "heyecan",
    "text": "Bozkul kaydı! | Kazanan Ediz ve Közi! | İlk Ahit Közpınar'ın!",
-   "sahne": 9
+   "sahne": 14
   },
   {
    "id": "b3s10_ediz9",
    "who": "ediz",
    "emo": "sefkat",
    "text": "Tuğ, | hâlâ dostuz. | Ne olursa olsun.",
-   "sahne": 10
+   "sahne": 15
   },
   {
    "id": "b3s10_tug7",
    "who": "tug",
    "emo": "utanc",
    "text": "Bunu anlamazsın, Ediz. | Henüz değil.",
-   "sahne": 10
+   "sahne": 15
+  },
+  {
+   "id": "b3s10e_tug1",
+   "who": "tug",
+   "emo": "fisilti",
+   "text": "Kristali gömmekle | iyi yaptınız.",
+   "sahne": 15
+  },
+  {
+   "id": "b3s10e_ediz1",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Kristal mi? | Sen bunu | nereden biliyorsun?",
+   "sahne": 15
   },
   {
    "id": "b3s10_golge1",
    "who": "golge",
    "emo": "fisilti",
    "text": "Tuğ başaramadı. | Sıra bizde.",
-   "sahne": 10
+   "sahne": 15
   },
   {
    "id": "b3s10_ege7",
    "who": "ege",
    "emo": "saskin",
    "text": "Ediz! | O sarı gözler... | Her yerde gördüğümüz gözler!",
-   "sahne": 10
+   "sahne": 15
   },
   {
    "id": "b3s10_alya6",
    "who": "alya",
    "emo": "iddiali",
    "text": "Sence Tuğ neden takım değiştirdi? | Tahminini yorumlara yaz. | Cevabı ilk sen duymak için | Türkemon'a abone ol!",
-   "sahne": 10,
+   "sahne": 15,
    "okunus": "Sence Tuğ neden takım değiştirdi? Tahminini yorumlara yaz. Cevabı ilk sen duymak için, Türkemon'a, abone ol!"
   },
   {
@@ -440,7 +839,7 @@
    "who": "karan",
    "emo": "mutlu",
    "text": "Yeni bölümler | her cumartesi ve pazar | saat on birde! | Kaçırmak yok!",
-   "sahne": 10,
+   "sahne": 15,
    "okunus": "Yeni bölümler, her cumartesi ve pazar, saat on bir de! Kaçırmak yok!"
   },
   {
@@ -448,14 +847,14 @@
    "who": "deha",
    "emo": "ciddi",
    "text": "Sonraki bölümde: | sarı gözlerin peşindeyiz.",
-   "sahne": 10
+   "sahne": 15
   },
   {
    "id": "b3s10_ediz10",
    "who": "ediz",
    "emo": "kararli",
    "text": "Tuğ'u | yalnız bırakmayacağız!",
-   "sahne": 10
+   "sahne": 15
   }
  ]
 }
