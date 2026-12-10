@@ -100,7 +100,7 @@
   "98": "interface",
   "99": "interface",
   "100": "interface",
-  "101": "sys",
+  "101": "os",
   "102": "__init__.py",
   "103": "investigate-first/SKILL.md",
   "104": "lean-build/SKILL.md",
@@ -115,6 +115,7 @@
   "113": "caveman-learn/SKILL.md",
   "114": "bolum2/ses_kurgu.py",
   "115": "TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo",
-  "116": "ses_kurgu_b3_oncesi_uzun.py",
-  "117": "ses_kurgu_b4_oncesi_ani.py"
+  "116": "bolum1/ses_kurgu.py",
+  "117": "ses_kurgu_b4_oncesi_ani.py",
+  "118": "bolum_v4_tekrar.sh"
 }

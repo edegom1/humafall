@@ -232,7 +232,7 @@ sahne("Kapanış — Şafak", "Pınar başı, şafak", "macera", "cekirge",
  "Şafak ışığı; taşın mavi parıltısı yakın; izleyiciye bakan CTA; 'Sonraki bölüm' kartı + 'Her Cumartesi & Pazar 11:00'", "Son kare: uzakta sarı göz")
 OKUNUS = {"b4s13_alya1": "Yeni bölümler, her cumartesi ve pazar, saat on bir de! Geç kalan, Çakır'a yetişemez!",
           "b4s13_ege1": "Sence Tuğ'dan ne aldılar? Tahminini yorumlara yaz! Bir sonraki ipucunu kaçırmamak için, abone olmayı unutma!",
-          "b4s10_ediz4": "Tuğ?", "b4s03_deha2": "Tam on iki kere. Ve hepsinde, ortak bir şey var."}
+          "b4s10_ediz4": "Tuğ?", "b4a3_deha5": "Şşşt... Kimse sana, zarar vermeyecek.", "b4a5_deha3": "Şimdi, üstteki taş! Yavaşça!", "b4s03_deha2": "Tam on iki kere. Ve hepsinde, ortak bir şey var."}
 js = {"lines": [dict(id=i, who=w, emo=e, text=t, sahne=s["no"], **({"okunus": OKUNUS[i]} if i in OKUNUS else {})) for s in S for (i, w, e, t) in s["satirlar"]]}
 json.dump(js, open(D + "/replikler.json", "w"), ensure_ascii=False, indent=1)
 md = ["# TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo\n", "16:9, 1920x1080, 24 fps, Türkçe dublaj (ses kimlikleri v4). Süre hikâyenin ihtiyacı kadar; dolgu yok.\n",

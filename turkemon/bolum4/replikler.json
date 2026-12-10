@@ -601,7 +601,8 @@
    "who": "deha",
    "emo": "fisilti",
    "text": "Şşş... | Kimse sana | zarar vermeyecek.",
-   "sahne": 11
+   "sahne": 11,
+   "okunus": "Şşşt... Kimse sana, zarar vermeyecek."
   },
   {
    "id": "b4a3_deha6",
@@ -664,7 +665,8 @@
    "who": "deha",
    "emo": "kararli",
    "text": "Şimdi üstteki! | Yavaşça!",
-   "sahne": 13
+   "sahne": 13,
+   "okunus": "Şimdi, üstteki taş! Yavaşça!"
   },
   {
    "id": "b4a5_karan5",

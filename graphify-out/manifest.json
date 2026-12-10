@@ -1512,15 +1512,15 @@
     "semantic_hash": ""
   },
   "turkemon/bolum4/replikler.json": {
-    "mtime": 1796923130.8981447,
-    "seen": 1796923322.5724583,
-    "ast_hash": "69e207ca62d4b1caf39d70cdf47a2453",
+    "mtime": 1796931013.870179,
+    "seen": 1796931024.1388965,
+    "ast_hash": "55121532c3f46803f61fe2a220ec967f",
     "semantic_hash": ""
   },
   "turkemon/bolum4/senaryo.py": {
-    "mtime": 1796923130.8722925,
-    "seen": 1796923322.5724614,
-    "ast_hash": "725afcadfac3e9016a49d31adcb1463c",
+    "mtime": 1796931013.8402443,
+    "seen": 1796931024.138898,
+    "ast_hash": "19d5d4efd8d6e02ab9224d3d099277b6",
     "semantic_hash": ""
   },
   "turkemon/bolum4/ses/sahne00.json": {
@@ -1614,9 +1614,9 @@
     "semantic_hash": ""
   },
   "turkemon/ses_sistemi/rapor/bolum4_v4.json": {
-    "mtime": 1796923268.4428036,
-    "seen": 1796923322.5725722,
-    "ast_hash": "4ebb72f5ce9699005d1ad650eeefe466",
+    "mtime": 1796930581.0291371,
+    "seen": 1796931024.1389606,
+    "ast_hash": "6bb9f9bebd2c083c4d0eaef4efa6b9a8",
     "semantic_hash": ""
   },
   "turkemon/studio/sahneler/bolum4.js": {
@@ -1644,8 +1644,8 @@
     "semantic_hash": ""
   },
   "turkemon/bolum4/senaryo.md": {
-    "mtime": 1796923130.9008934,
-    "seen": 1796923322.5729513,
+    "mtime": 1796931013.8715389,
+    "seen": 1796931024.1391387,
     "ast_hash": "64d1eed722c06a9642d3cbcd9ff120d5",
     "semantic_hash": ""
   },
@@ -1725,6 +1725,18 @@
     "mtime": 1796923095.3413606,
     "seen": 1796923322.5727952,
     "ast_hash": "253e993c96922640c4634f40578dfcd5",
+    "semantic_hash": ""
+  },
+  "turkemon/ses_sistemi/tools/bolum_v4_tekrar.sh": {
+    "mtime": 1796931013.87673,
+    "seen": 1796931024.1389794,
+    "ast_hash": "eb80e2cbb62b9c7944e3e4d6416d1a79",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/tekrar_listesi.txt": {
+    "mtime": 1796931013.8834317,
+    "seen": 1796931024.1391401,
+    "ast_hash": "fcbfb7c40b50f1af9ea6fae68d1ab39e",
     "semantic_hash": ""
   }
 }
