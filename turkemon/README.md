@@ -38,3 +38,11 @@ Yayın: KurgumTV (YouTube). Mevcut Dino Dizisi dosyalarına dokunulmaz; bu klas�
 
 ## Yayın
 Yeni bölümler **her Cumartesi ve Pazar saat 11:00** (değişmez; bkz. STANDART.md).
+
+## Durum ve devam notu (Bölüm 3)
+- Bölüm 3 "İlk Ahit" tamamlandı: `bolum3/video/turkemon_bolum3.mp4` (5:03, 1080p; git'e girmez, `bolum3/.gitignore`). Sesli animatik: `bolum3/ses/bolum3_sesli_animatik.mp3`.
+- Dublaj 65/65. Hatalı çıkan 8 replik yeniden üretildi; ilk sürümleri ve reddedilen adaylar `ses_sistemi/kutuphane/bolum3_ham_ilk/` içinde (silinmedi).
+- Okunuş düzeltmesi: `replikler.json` satırına `"okunus"` alanı eklenirse TTS onu okur, ekranda `text` kalır (ör. yayın saati "on bir de").
+- Yeniden deneme: `DUBLAJ_TOHUM=<n> tools/bolum_devam.sh 3 M 5` — önce hatalı wav'ı `bolum3_ham`'dan çıkar.
+- Düello sahnelerinde (`wideBz`) geniş plan yaratıkları çerçeveler; her iki replikten biri dövüşü gösterir.
+- Açık işler: Nene (Bölüm 1–2) ses profili düzeltildi (vibrato kaldırıldı) ama o bölümler kullanıcı isteğiyle yeniden üretilmedi. Tüm sesler tek Chatterbox taban sesinden türetilir; karakter farkı perde/formant/EQ ile sağlanır. Ad telaffuzları (Tuğ, Közpınar, Bozkul) bazı satırlarda kusurlu — dinleyip onaylayın.

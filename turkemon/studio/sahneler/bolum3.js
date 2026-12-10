@@ -43,17 +43,17 @@ const CFG = {
   6: { set: 'arena', ayaz: true, cast: { alya: { x: 600, face: 1 }, karan: { x: 740, face: 1 }, deha: { x: 880, face: 1 }, ege: { x: 1020, face: 1 }, ediz: { x: 1160, face: 1 }, ayla: { x: 1520, face: 1 },
          tug: { x: 1880, face: -1 }, mira: { x: 2020, face: -1 }, pars: { x: 2160, face: -1 }, baran: { x: 2300, face: -1 }, liva: { x: 2440, face: -1 } },
        bz: { kangalas: { x: 690, face: 1 }, kivrim: { x: 2110, face: -1 }, bacali: { x: 2370, face: -1 }, lalen: { x: 2540, face: -1, alt: [[0, 60]] } }, crowd: true, eyes: [2900, 480, 'L:b3s06_baran1', 'L:b3s06_alya3'] },
-  7: { set: 'arena', ayaz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 380, face: 1 }, ege: { x: 560, face: 1 }, karan: { x: 740, face: 1 }, pars: { x: 2280, face: -1 }, baran: { x: 2440, face: -1 } },
+  7: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 380, face: 1 }, ege: { x: 560, face: 1 }, karan: { x: 740, face: 1 }, pars: { x: 2280, face: -1 }, baran: { x: 2440, face: -1 } },
        bz: { damlu: { x: 900, face: 1 }, kangalas: { kf: [[0, 1110], ['Y:kangalas:guc+0.35', 1110], ['Y:kangalas:guc+1.15', 1800], ['L:b3s07_ayla5-0.6', 1800], ['L:b3s07_ayla5+0.6', 1240]], face: 1, lock: true },
          kivrim: { kf: [[0, 1960], ['Y:kangalas:guc+1.0', 1960], ['Y:kangalas:guc+1.5', 2180]], face: -1, lock: true }, bacali: { kf: [[0, 2120], ['Y:kangalas:guc+1.05', 2120], ['Y:kangalas:guc+1.55', 2330]], face: -1, lock: true } },
        tg: { kivrim: 'wall', damlu: 'lava', kangalas: 'kivrim' }, wall: { x: 1460, end: 'Y:kangalas:guc+0.85' }, hurt: [['kivrim', 'Y:kangalas:guc+0.95', 1.6], ['bacali', 'Y:kangalas:guc+1.0', 1.6]],
        crowd: true, eyes: [2820, 470, 'L:b3s07_baran2', 'L:b3s07_ayla5'] },
-  8: { set: 'arena', ayaz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 440, face: 1 }, alya: { x: 620, face: 1 }, mira: { x: 2300, face: -1 } },
+  8: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 440, face: 1 }, alya: { x: 620, face: 1 }, mira: { x: 2300, face: -1 } },
        bz: { cakir: { kf: [[0, 820], ['Y:leyla:guc+0.2', 820], ['Y:leyla:guc+1.3', 640], ['Y:cakir:guc', 640], ['Y:cakir:guc+0.7', 1840], ['Y:cakir:guc+1.5', 1480], ['Y:leyla:guc#1+0.2', 1480], ['Y:leyla:guc#1+1.3', 840]], face: 1, lock: true,
            alt: [[0, 0], ['Y:leyla:guc-0.7', 0], ['Y:leyla:guc+0.1', 260], ['Y:cakir:guc+0.7', 330], ['Y:leyla:guc#1+0.4', 300], ['Y:leyla:guc#1+1.4', 0]] },
          leyla: { x: 1990, face: -1, lock: true, alt: [[0, 0], ['Y:leyla:guc-0.7', 0], ['Y:leyla:guc+0.1', 340]] } },
        tg: { leyla: 'cakir', cakir: 'leyla' }, hurt: [['leyla', 'Y:cakir:guc+0.7', 1.1], ['cakir', 'Y:leyla:guc#1+0.5', 1.6]], crowd: true, eyes: [2850, 500, 'L:b3s08_deha5', 'L:b3s08_ayla6'] },
-  9: { set: 'arena', ayaz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 420, face: 1 }, ediz: { x: 700, face: 1 }, tug: { x: 2290, face: -1 } },
+  9: { set: 'arena', ayaz: true, wideBz: true, cast: { ayla: { x: 120, face: 1 }, deha: { x: 420, face: 1 }, ediz: { x: 700, face: 1 }, tug: { x: 2290, face: -1 } },
        bz: { kozi: { x: 1080, face: 1, lock: true }, bozkul: { kf: [[0, 1880], ['Y:kozi:guc+1.0', 1880], ['Y:kozi:guc+2.0', 2140]], face: -1, lock: true } },
        tg: { bozkul: 'kozi', kozi: 'bozkul' }, ice: { from: 'bozkul', melt: 'Y:kozi:guc+0.4' }, slip: 'bozkul', hurt: [['bozkul', 'Y:kozi:guc+1.0', 1.8]], crowd: true,
        eyes: [2780, 460, 'L:b3s09_tug6-0.4', 'L:b3s09_deha6'] },
@@ -103,6 +103,7 @@ function planShots(sc) {
     else if (strong.has(l.emo) && prevType !== 'cu') type = 'cu';
     else if (prevWho === l.who) type = prevType === 'ms' ? 'two' : 'ms';
     else type = ['ms', 'two', 'ms', 'ots'][i % 4];
+    if (c.wideBz && i % 2 === 1) type = 'wide';   // düello sahnelerinde her iki replikten biri yaratık dövüşünü gösterir
     shots.push({ t0, type, who: l.who, other: prevWho && prevWho !== l.who && prevWho !== 'golge' ? prevWho : null, line: l }); prevWho = l.who; prevType = type;
   });
   const last = ls.length ? ls[ls.length - 1] : null; if (last && sc.dur - (last.t + last.dur) > 2.5 && !c.end) shots.push({ t0: last.t + last.dur + 0.4, type: 'wide' });
@@ -133,7 +134,8 @@ function camAt(sc, t, A) {
   const TX = (tg, a) => tg === 'wall' && c.wall ? c.wall.x : tg === 'lava' ? lavaEnd(sc, t, A) : typeof tg === 'number' ? tg : A[tg] ? A[tg].x : a + 600;
   let cx, cy, z, rot = 0;
   switch (cur.type) {
-    case 'wide': cx = (mn + mx) / 2; z = clamp(1500 / (mx - mn + 700), 0.62, c.wideZ || 1.0) * 1.15 * (1 + 0.05 * u); cy = FEET - 200; break;
+    case 'wide': if (c.wideBz) { const bz = Object.values(A).filter((o) => c.bz && c.bz[o.who]); if (bz.length) { const bx = bz.map((o) => o.x), lo = Math.min(...bx), hi = Math.max(...bx), al = Math.max(...bz.map((o) => o.alt)); cx = (lo + hi) / 2; z = clamp(1500 / (hi - lo + 650), 0.95, 1.7) * (1 + 0.05 * u); cy = FEET - 190 - al * 0.55; break; } }
+      cx = (mn + mx) / 2; z = clamp(1500 / (mx - mn + 700), 0.62, c.wideZ || 1.0) * 1.15 * (1 + 0.05 * u); cy = FEET - 200; break;
     case 'faceoff': { const a = S('ediz'), b = S('tug'); cx = (a + b) / 2; z = clamp(1500 / (Math.abs(a - b) + 520), 1.2, 2.4) * (1 + 0.05 * u); cy = FEET - 250; break; }
     case 'two': { const o = cur.other || nearest(A, cur.who); const a = S(cur.who), b = o ? S(o) : a + 200; if (Math.abs(a - b) > 800) { cx = a + Math.sign(b - a) * 70; z = 4.0 * (1 + 0.05 * u); cy = CHESTY(cur.who) - 38 * (HEIGHT[cur.who] || 1); break; } cx = (a + b) / 2; z = clamp(1650 / (Math.abs(a - b) + 330), 2.1, 3.4) * (1 + 0.04 * u); cy = FEET - 250; break; }
     case 'ms': { const o = nearest(A, cur.who); const dir = o ? Math.sign(S(o) - S(cur.who)) || 1 : 1; cx = S(cur.who) + dir * 70; z = 4.0 * (1 + 0.05 * u); cy = CHESTY(cur.who) - 38 * (HEIGHT[cur.who] || 1); break; }
@@ -144,7 +146,8 @@ function camAt(sc, t, A) {
     case 'duel': { const a = A[cur.a]; if (!a) { cx = (mn + mx) / 2; z = 1; cy = FEET - 200; break; } const bx = TX(cur.b, a.x); const bAlt = A[cur.b] ? A[cur.b].alt : 0; cx = (a.x + bx) / 2; z = clamp(1450 / (Math.abs(a.x - bx) + 620), 0.9, 1.9) * (1 + 0.06 * u); cy = FEET - 210 - (a.alt + bAlt) * 0.5; rot = 0.02 * Math.sin(t * 2); break; }
     case 'beast': { const a = A[cur.a] || Object.values(A)[0]; cx = a.x; z = 3.0 * (1 + 0.08 * u); cy = FEET - 110 - a.alt; rot = -0.03; break; }
     case 'wallcam': cx = c.wall.x - 100; z = 1.6 * (1 + 0.06 * u); cy = FEET - 200; break;
-    case 'crowd': cx = (mn + mx) / 2; z = 0.75; cy = FEET - 420; break;
+    case 'crowd': if (c.wideBz) { const bz = Object.values(A).filter((o) => c.bz && c.bz[o.who]); const bx = bz.length ? bz.map((o) => o.x) : [mn, mx]; cx = (Math.min(...bx) + Math.max(...bx)) / 2; z = 1.05 * (1 + 0.04 * u); cy = FEET - 300; break; }
+      cx = (mn + mx) / 2; z = 0.75; cy = FEET - 420; break;
     case 'golge': cx = c.golge.x; z = 3.4 * (1 + 0.08 * u); cy = FEET - c.golge.h - 120; break;
   }
   return { cx, cy, z, rot, type: cur.type, who: cur.who };

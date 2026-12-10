@@ -1,17 +1,17 @@
 # Graph Report - humafall  (2026-12-10)
 
 ## Corpus Check
-- 144 files · ~161,438 words
+- 157 files · ~173,941 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 5 file(s) not represented in the graph (top: (none) 5)
+- Unclassified: 6 file(s) not represented in the graph (top: (none) 6)
 
 ## Summary
-- 1002 nodes · 2330 edges · 60 communities (42 shown, 18 thin omitted)
+- 1003 nodes · 2331 edges · 60 communities (42 shown, 18 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 134 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `edf16526`
+- Built from commit: `bbcbb524`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -82,21 +82,21 @@
 4. `sweep_noise()` - 26 edges
 5. `drawFrame()` - 23 edges
 6. `crackle()` - 21 edges
-7. `drawHead()` - 20 edges
-8. `sat()` - 20 edges
-9. `lerp()` - 20 edges
-10. `at()` - 19 edges
+7. `sat()` - 20 edges
+8. `lerp()` - 20 edges
+9. `drawHead()` - 20 edges
+10. `drawFrame()` - 19 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `ag_firlatma()` --calls--> `sweep_noise()`  [INFERRED]
+- `alev_kasirgasi()` --calls--> `crackle()`  [INFERRED]
   turkemon/yedek_motor/sfx_kutuphane_oncesi_b3.py → turkemon/ses_sistemi/tools/yaratik_sesi.py
-- `alev_kasirgasi()` --calls--> `sweep_noise()`  [INFERRED]
+- `ates_citirti()` --calls--> `crackle()`  [INFERRED]
   turkemon/yedek_motor/sfx_kutuphane_oncesi_b3.py → turkemon/ses_sistemi/tools/yaratik_sesi.py
-- `donusum()` --calls--> `sweep_noise()`  [INFERRED]
+- `buz_donma()` --calls--> `crackle()`  [INFERRED]
   turkemon/yedek_motor/sfx_kutuphane_oncesi_b3.py → turkemon/ses_sistemi/tools/yaratik_sesi.py
-- `guc_biriktirme()` --calls--> `sweep_noise()`  [INFERRED]
+- `donusum()` --calls--> `crackle()`  [INFERRED]
   turkemon/yedek_motor/sfx_kutuphane_oncesi_b3.py → turkemon/ses_sistemi/tools/yaratik_sesi.py
-- `hisirdama()` --calls--> `sweep_noise()`  [INFERRED]
+- `patlama()` --calls--> `crackle()`  [INFERRED]
   turkemon/yedek_motor/sfx_kutuphane_oncesi_b3.py → turkemon/ses_sistemi/tools/yaratik_sesi.py
 
 ## Import Cycles
@@ -229,8 +229,8 @@ Cohesion: 0.14
 Nodes (38): skor(), ag_firlatma(), alev_kasirgasi(), ates_citirti(), ayak_cim(), ayak_toprak(), bp(), buz_donma() (+30 more)
 
 ### Community 33 - "TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni"
-Cohesion: 0.29
-Nodes (6): Klasörler, Mevcut altyapı incelemesi (özet), Onay sırası (kurallar gereği), TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni, Yayın, Üretim hattı (Bölüm N)
+Cohesion: 0.25
+Nodes (7): Durum ve devam notu (Bölüm 3), Klasörler, Mevcut altyapı incelemesi (özet), Onay sırası (kurallar gereği), TÜRKEMON — Özgün Türk Kültürü Esinli Macera Evreni, Yayın, Üretim hattı (Bölüm N)
 
 ### Community 34 - "Ses üretim yöntemi araştırması (TÜRKEMON dublajı)"
 Cohesion: 0.40
@@ -278,16 +278,16 @@ Nodes (6): Açıklama, Başlık, Etiketler (virgülle — 500 karakter sınırı
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `part()` connect `part` to `kid.js`, `anime.js`, `alp.js`, `taper`, `kozi.js`?**
+- **Why does `L()` connect `karakterler.js` to `kid.js`?**
   _High betweenness centrality (0.009) - this node is a cross-community bridge._
 - **Should `sfx_kutuphane.py` be split into smaller, more focused modules?**
   _Cohesion score 0.08311688311688312 - nodes in this community are weakly interconnected._
-- **Why does `L()` connect `karakterler.js` to `kid.js`?**
-  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **Why does `part()` connect `part` to `kid.js`, `anime.js`, `alp.js`, `taper`, `kozi.js`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **Should `bolum2.js` be split into smaller, more focused modules?**
   _Cohesion score 0.08771929824561403 - nodes in this community are weakly interconnected._
 - **Why does `taper()` connect `taper` to `kid.js`, `anime.js`, `alp.js`, `part`, `kozi.js`?**
-  _High betweenness centrality (0.005) - this node is a cross-community bridge._
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `bolum1_render.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.0517120894479385 - nodes in this community are weakly interconnected._
 - **Should `karakterler.js` be split into smaller, more focused modules?**
