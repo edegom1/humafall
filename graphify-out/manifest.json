@@ -324,9 +324,9 @@
     "semantic_hash": ""
   },
   "turkemon/ses_sistemi/sesler.json": {
-    "mtime": 1796900021.0530794,
-    "seen": 1796914752.2247813,
-    "ast_hash": "78399c88cb5f8edf24f9b07096c5552f",
+    "mtime": 1796920682.6200135,
+    "seen": 1796921062.8310328,
+    "ast_hash": "c3470e829787bc615e70712bafa57e03",
     "semantic_hash": ""
   },
   "turkemon/ses_sistemi/tools/akis_duzelt.py": {
@@ -462,9 +462,9 @@
     "semantic_hash": ""
   },
   "turkemon/studio/engine/kid.js": {
-    "mtime": 1796898907.8875535,
-    "seen": 1796914752.2248325,
-    "ast_hash": "bb79a500598a3f67db68b36cb1f7dae3",
+    "mtime": 1796920503.8029664,
+    "seen": 1796921062.8310845,
+    "ast_hash": "43dcaede47605d9ed9d051c3df85e744",
     "semantic_hash": ""
   },
   "turkemon/studio/engine/kozi.js": {
@@ -474,9 +474,9 @@
     "semantic_hash": ""
   },
   "turkemon/studio/engine/sets.js": {
-    "mtime": 1796898907.8864734,
-    "seen": 1796914752.2248368,
-    "ast_hash": "315e9ca5aac265da07d893cd6f6869bd",
+    "mtime": 1796920496.5048432,
+    "seen": 1796921062.8310888,
+    "ast_hash": "cfc1c92be5f9a2a0fb6a871d025ce675",
     "semantic_hash": ""
   },
   "turkemon/studio/sahneler/bolum1.js": {
@@ -966,9 +966,9 @@
     "semantic_hash": ""
   },
   "turkemon/STANDART.md": {
-    "mtime": 1796889789.7823045,
-    "seen": 1796889835.8718827,
-    "ast_hash": "c1e930f2117cc0373a30b9b907220646",
+    "mtime": 1796920216.5571177,
+    "seen": 1796921062.8312964,
+    "ast_hash": "9871a26377569fe02e88feb586a57c77",
     "semantic_hash": ""
   },
   "turkemon/bolum3/youtube_paketi.md": {
@@ -1509,6 +1509,150 @@
     "mtime": 1796913460.907493,
     "seen": 1796914752.2250981,
     "ast_hash": "520a093e1a31439b625ca8198c5db1df",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/replikler.json": {
+    "mtime": 1796920363.6349301,
+    "seen": 1796921062.8309069,
+    "ast_hash": "182fc55a7ef34108cdd7630b039d84fc",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/senaryo.py": {
+    "mtime": 1796920363.6061516,
+    "seen": 1796921062.8309097,
+    "ast_hash": "b26ffe0834e67d48fe2317baadd99891",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne00.json": {
+    "mtime": 1796920898.2928176,
+    "seen": 1796921062.830912,
+    "ast_hash": "c4a5d973e29d26348b4b4169877ec121",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne01.json": {
+    "mtime": 1796920898.293384,
+    "seen": 1796921062.8309145,
+    "ast_hash": "af62a51f32d40a970183265c6906ab30",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne02.json": {
+    "mtime": 1796920898.2941728,
+    "seen": 1796921062.8309171,
+    "ast_hash": "e1e7372498a02c4c330f5d45d5178c3e",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne03.json": {
+    "mtime": 1796920898.2949362,
+    "seen": 1796921062.830919,
+    "ast_hash": "770833ed5f22b2106156d2b06bf4436c",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne04.json": {
+    "mtime": 1796920898.2955194,
+    "seen": 1796921062.830921,
+    "ast_hash": "8262af875ea4449069a3c8e6c2678be3",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne05.json": {
+    "mtime": 1796920898.2960784,
+    "seen": 1796921062.830923,
+    "ast_hash": "5e0dac33e991f59c8766bd237edccc0c",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne06.json": {
+    "mtime": 1796920898.2966475,
+    "seen": 1796921062.830925,
+    "ast_hash": "f60c4860a9f5e13ce8e4665ab2d4168c",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne07.json": {
+    "mtime": 1796920898.2972112,
+    "seen": 1796921062.830927,
+    "ast_hash": "fb0c53e7cf33b7a3d590ef9c42cde6c5",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne08.json": {
+    "mtime": 1796920898.2979348,
+    "seen": 1796921062.8309288,
+    "ast_hash": "eae30abf9499b936784e52d88a9587e3",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne09.json": {
+    "mtime": 1796920898.2984562,
+    "seen": 1796921062.830931,
+    "ast_hash": "889fa2d9f4c506ea11cc1933fd6c87bf",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne10.json": {
+    "mtime": 1796920898.2991204,
+    "seen": 1796921062.8309326,
+    "ast_hash": "ecf0838fc42df6887240ca3b56e3a9ab",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne11.json": {
+    "mtime": 1796920898.2996624,
+    "seen": 1796921062.8309348,
+    "ast_hash": "eb0761a706b6675f4eb926a2c7fae719",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne12.json": {
+    "mtime": 1796920898.3000567,
+    "seen": 1796921062.8309367,
+    "ast_hash": "0a81f4303fc4deb91f2ef3e8671e75bc",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses/sahne13.json": {
+    "mtime": 1796920898.3005266,
+    "seen": 1796921062.8309386,
+    "ast_hash": "1ec5e8b5fa6759de0fd37ee7c71ffe9b",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/ses_kurgu.py": {
+    "mtime": 1796920356.5634186,
+    "seen": 1796921062.8309407,
+    "ast_hash": "253e993c96922640c4634f40578dfcd5",
+    "semantic_hash": ""
+  },
+  "turkemon/ses_sistemi/rapor/bolum4_v4.json": {
+    "mtime": 1796921016.052672,
+    "seen": 1796921062.8310108,
+    "ast_hash": "054a5e2a010882cc43a4745a8c991bb6",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/sahneler/bolum4.js": {
+    "mtime": 1796920948.956493,
+    "seen": 1796921062.8311005,
+    "ast_hash": "fa93990255fa4483a43b1e04980173bc",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/ses/bolum4/veri.json": {
+    "mtime": 1796920901.7201288,
+    "seen": 1796921062.8311532,
+    "ast_hash": "a7cf5933c35aa5447ff27c8c1ba12127",
+    "semantic_hash": ""
+  },
+  "turkemon/yedek_motor/atama_v4_oncesi_b4.json": {
+    "mtime": 1796920682.5873485,
+    "seen": 1796921062.831167,
+    "ast_hash": "5467ff34037121775a114908fb339f9d",
+    "semantic_hash": ""
+  },
+  "turkemon/yedek_motor/sesler_oncesi_b4.json": {
+    "mtime": 1796920682.5855567,
+    "seen": 1796921062.8311853,
+    "ast_hash": "78399c88cb5f8edf24f9b07096c5552f",
+    "semantic_hash": ""
+  },
+  "turkemon/bolum4/senaryo.md": {
+    "mtime": 1796920363.635847,
+    "seen": 1796921062.8313231,
+    "ast_hash": "360bd8bf3a8c57270558d5270a107296",
+    "semantic_hash": ""
+  },
+  "turkemon/studio/sahneler/bolum4.html": {
+    "mtime": 1796920889.5346642,
+    "seen": 1796921062.831378,
+    "ast_hash": "ab0db50ded7a303289ff05fe73d922db",
     "semantic_hash": ""
   }
 }

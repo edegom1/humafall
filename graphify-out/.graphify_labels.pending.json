@@ -23,7 +23,7 @@
   "21": "Akış düzeltme raporu (v2 → v2 düzenli)",
   "22": "kid_v2.js",
   "23": "HumaFall site paketi",
-  "24": "sys",
+  "24": "bolum3/ses_kurgu.py",
   "25": "TÜRKEMON — Bölüm 2: Pınarova'nın Sırrı — YouTube paketi",
   "26": "Evren: ANADİYAR",
   "27": "TÜRKEMON — Görsel Stil Rehberi: Klasik 2D Japon Anime (3B YOK)",
@@ -58,7 +58,7 @@
   "56": "sfx_pilot.py",
   "57": "TÜRKEMON — Seri Standardı (her bölümde uygulanır)",
   "58": "TÜRKEMON — Bölüm 3: İlk Ahit — YouTube paketi",
-  "59": "bolum1/ses_kurgu.py",
+  "59": "bolum4.js",
   "60": "kid_oncesi_b3uzun.js",
   "61": "sfx_kutuphane_oncesi_b3uzun.py",
   "62": "validate.py",
@@ -100,7 +100,7 @@
   "98": "interface",
   "99": "interface",
   "100": "interface",
-  "101": "bolum2/ses_kurgu.py",
+  "101": "sys",
   "102": "__init__.py",
   "103": "investigate-first/SKILL.md",
   "104": "lean-build/SKILL.md",
@@ -112,5 +112,8 @@
   "110": "verify-and-stop/SKILL.md",
   "111": "bolum_v4.sh",
   "112": "caveman-explore/SKILL.md",
-  "113": "caveman-learn/SKILL.md"
+  "113": "caveman-learn/SKILL.md",
+  "114": "os",
+  "115": "TÜRKEMON – BÖLÜM 4: SARI GÖZLERİN PEŞİNDE — Senaryo",
+  "116": "ses_kurgu_b3_oncesi_uzun.py"
 }

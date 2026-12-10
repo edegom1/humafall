@@ -180,4 +180,6 @@ export const SETS = {
   pinar_safak: { pal: 'safak', deco: 'olive', pool: 2000, seed: 59, noFore: true },
   carsi_aksam: { pal: 'gunbatimi', deco: 'whitevillage', square: true, stalls: [1100, 2150], seed: 73, noFore: true }, // Bölüm 3: topaç antrenmanı
   bahce_gece: { pal: 'gece', deco: 'village', tree: 2500, seed: 79, noFore: true }, // Bölüm 3: konuk evi bahçesi, ocak başı
+  bahce: { pal: 'sabah', deco: 'village', tree: 2500, seed: 79, noFore: true }, // Bölüm 4: konuk evi bahçesi, sabah
+  pinar_aksam: { pal: 'gunbatimi', deco: 'olive', pool: 2000, seed: 59, noFore: true }, // Bölüm 4: Pınar Sandığı
 };

@@ -10,7 +10,7 @@
 
 **Ödüller/ipuçları:** Deha'nın haritasında 12 sarı göz noktası (önceki bölümlerdeki gizli gözler), Pusat'ın ağzından kaçan 'Sarı Göz' adı, Ediz'in taşının hedef olması (Bölüm 1: taş bir Yıldız Tuzu parçası).
 
-**Bölüm sonu yapısı:** final (kristal güvende, Tuğ yalnız gider) → cliffhanger (Sarı Göz: 'O çocuğun taşını gördünüz mü?') → Ege'nin CTA'sı + yorum sorusu → Alya: her cumartesi ve pazar saat 11:00 → Deha: sonraki bölüm tanıtımı → Ediz kapanış.
+**Bölüm sonu yapısı:** final (kristal güvende, Tuğ yalnız gider) → cliffhanger (Sarı Göz: 'O çocuğun taşını gördünüz mü?') → Ege'nin CTA'sı + yorum sorusu → Deha: sonraki bölüm tanıtımı → Alya: her cumartesi ve pazar saat 11:00 → Ediz kapanış.
 
 **Yeni:** Nazarcık'ın 'Nazar Işığı', Pınar Sandığı, Pınar Nişanı; Çalkan & Pusat dönüyor (falcı kılığında).
 
@@ -63,6 +63,7 @@
   - **DEHA** (heyecan): Dün gece hiç uyumadım. — Sarı gözleri gördüğümüz her yeri — bu haritaya işaretledim.
   - **KARAN** (saskin): Bu kadar çok mu? — Kaç kere görmüşüz?
   - **DEHA** (ciddi): Tam on iki kere. — Ve hepsinde — ortak bir şey var.
+  - **EGE** (merak): On iki mi? — Ben sadece üç tane saydım. — Sen kaç tane saydın?
   - **ALYA** (merak): Hepsinin yakınında — bir Yıldız Tuzu vardı, — değil mi?
   - **DEHA** (mutlu): Aynen öyle! — Pınarda, arenada — ve dün gece bahçede.
   - **EDIZ** (endise): Yani şimdi — bizim kristalin peşindeler.
@@ -117,6 +118,7 @@
   - **ALYA** (savas): Çakır, — önlerini kes!
   - **CALKAN** (panik): Pusat, — sola dön!
   - **PUSAT** (panik): Hangi sola? — Senin solun mu, — benim solum mu?
+  - **CALKAN** (panik): Benim solum! — Her zaman — benim solum!
   - **EGE** (savas): Damlu, — Damla Şakır! — Yolu kaydır!
   - **KARAN** (savas): Kangalaş, — Toprak Siper!
   - **PUSAT** (komik): Ha ha! — Kristal bizim! — Çalkan... — bu kristal boya kokuyor.
@@ -192,6 +194,7 @@
   - **GOLGE** (fisilti): Bu daha başlangıç. — Kurultay — hiçbir şeyi unutmaz.
   - **EDIZ** (heyecan): Közi, — yakala!
   - **EGE** (heyecan): Yakaladı! — Közi yakaladı!
+  - **ALYA** (mutlu): Çakır ıskaladı, — ama Közi'nin sıçrayışı — tam isabet!
 
 ## Sahne 11 — Tuğ
 - **Yer:** Pınar başı, gece
@@ -210,6 +213,7 @@
   - **ALYA** (ciddi): Tek başına taşımak — cesaret değil, Tuğ. — İnatlık.
   - **TUG** (fisilti): Biliyorum. — Belki bir gün.
   - **KARAN** (endise): Gitti... — Yine gitti.
+  - **EGE** (sefkat): Gitti ama — bu sefer kendi isteğiyle — yardıma geldi.
   - **AYLA** (endise): Çocuklar! — İyi misiniz? — Sandık açık!
   - **EDIZ** (mutlu): Kristal güvende, — Ayla Usta. — Közi sayesinde!
   - **AYLA** (sefkat): Közi, — sen gerçek bir — pınar bekçisisin.
@@ -234,11 +238,11 @@
 - **Müzik:** macera • **Ortam:** cekirge
 - **Kamera:** Şafak ışığı; taşın mavi parıltısı yakın; izleyiciye bakan CTA; 'Sonraki bölüm' kartı + 'Her Cumartesi & Pazar 11:00'
 - **Gizli ayrıntı:** Son kare: uzakta sarı göz
-- **Özet:** Ediz'in taşı kendiliğinden parlar; Deha: 'Bunu da öğreneceğiz.' Ardından Ege'nin CTA'sı + yorum sorusu, Alya: her cumartesi ve pazar 11:00, Deha: sonraki bölüm tanıtımı (plan dili), Ediz: kapanış.
+- **Özet:** Ediz'in taşı kendiliğinden parlar; Deha: 'Bunu da öğreneceğiz.' Ardından Ege'nin CTA'sı + yorum sorusu, Deha: sonraki bölüm tanıtımı (plan dili), Alya: her cumartesi ve pazar 11:00, Ediz: kapanış.
 
   - **EDIZ** (merak): Taşım... — yine parlıyor. — Sanki bir şey anlatmak istiyor.
   - **DEHA** (ciddi): Belki de anlatıyordur. — Bunu da öğreneceğiz.
   - **EGE** (mutlu): Sence Tuğ'dan — ne aldılar? — Tahminini yorumlara yaz! — Bir sonraki ipucunu kaçırmamak için — abone olmayı unutma!
-  - **ALYA** (iddiali): Yeni bölümler — her cumartesi ve pazar — saat on birde! — Geç kalan — Çakır'a yetişemez!
   - **DEHA** (ciddi): Sonraki bölümde: — Tuğ'un sırrına — bir adım daha yaklaşıyoruz.
+  - **ALYA** (iddiali): Yeni bölümler — her cumartesi ve pazar — saat on birde! — Geç kalan — Çakır'a yetişemez!
   - **EDIZ** (kararli): Közi, — hazır mısın? — Macera devam ediyor!

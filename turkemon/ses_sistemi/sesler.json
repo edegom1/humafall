@@ -284,6 +284,12 @@
   },
   "golge": {
    "eq": "highpass=f=55,equalizer=f=120:t=q:w=1.0:g=2.5,equalizer=f=3500:t=q:w=1.5:g=-2,aecho=0.6:0.5:40:0.2"
+  },
+  "calkan": {
+   "eq": "highpass=f=65,equalizer=f=160:t=q:w=1.0:g=1.5,equalizer=f=2200:t=q:w=1.2:g=1"
+  },
+  "pusat": {
+   "eq": "highpass=f=100,equalizer=f=1400:t=q:w=1.0:g=3,equalizer=f=5000:t=q:w=1.5:g=-1.5"
   }
  },
  "tempo_v4": {
@@ -298,6 +304,8 @@
   "karan": 1.0,
   "pars": 1.0,
   "baran": 1.0,
-  "golge": 1.0
+  "golge": 1.0,
+  "calkan": 1.0,
+  "pusat": 1.0
  }
 }

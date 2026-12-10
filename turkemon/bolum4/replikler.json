@@ -128,6 +128,13 @@
    "okunus": "Tam on iki kere. Ve hepsinde, ortak bir şey var."
   },
   {
+   "id": "b4s03_ege3",
+   "who": "ege",
+   "emo": "merak",
+   "text": "On iki mi? | Ben sadece üç tane saydım. | Sen kaç tane saydın?",
+   "sahne": 3
+  },
+  {
    "id": "b4s03_alya1",
    "who": "alya",
    "emo": "merak",
@@ -335,6 +342,13 @@
    "who": "pusat",
    "emo": "panik",
    "text": "Hangi sola? | Senin solun mu, | benim solum mu?",
+   "sahne": 6
+  },
+  {
+   "id": "b4s06_calkan4",
+   "who": "calkan",
+   "emo": "panik",
+   "text": "Benim solum! | Her zaman | benim solum!",
    "sahne": 6
   },
   {
@@ -640,6 +654,13 @@
    "sahne": 10
   },
   {
+   "id": "b4s10_alya2",
+   "who": "alya",
+   "emo": "mutlu",
+   "text": "Çakır ıskaladı, | ama Közi'nin sıçrayışı | tam isabet!",
+   "sahne": 10
+  },
+  {
    "id": "b4s11_ediz1",
    "who": "ediz",
    "emo": "sefkat",
@@ -707,6 +728,13 @@
    "who": "karan",
    "emo": "endise",
    "text": "Gitti... | Yine gitti.",
+   "sahne": 11
+  },
+  {
+   "id": "b4s11_ege2",
+   "who": "ege",
+   "emo": "sefkat",
+   "text": "Gitti ama | bu sefer kendi isteğiyle | yardıma geldi.",
    "sahne": 11
   },
   {
@@ -802,19 +830,19 @@
    "okunus": "Sence Tuğ'dan ne aldılar? Tahminini yorumlara yaz! Bir sonraki ipucunu kaçırmamak için, abone olmayı unutma!"
   },
   {
+   "id": "b4s13_deha2",
+   "who": "deha",
+   "emo": "ciddi",
+   "text": "Sonraki bölümde: | Tuğ'un sırrına | bir adım daha yaklaşıyoruz.",
+   "sahne": 13
+  },
+  {
    "id": "b4s13_alya1",
    "who": "alya",
    "emo": "iddiali",
    "text": "Yeni bölümler | her cumartesi ve pazar | saat on birde! | Geç kalan | Çakır'a yetişemez!",
    "sahne": 13,
    "okunus": "Yeni bölümler, her cumartesi ve pazar, saat on bir de! Geç kalan, Çakır'a yetişemez!"
-  },
-  {
-   "id": "b4s13_deha2",
-   "who": "deha",
-   "emo": "ciddi",
-   "text": "Sonraki bölümde: | Tuğ'un sırrına | bir adım daha yaklaşıyoruz.",
-   "sahne": 13
   },
   {
    "id": "b4s13_ediz2",

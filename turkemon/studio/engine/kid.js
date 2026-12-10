@@ -195,6 +195,14 @@ export function drawGem(ctx, g) {
     const m = ctx.getTransform(); HAND.x = m.e; HAND.y = m.f; HAND.s = Math.hypot(m.a, m.b); HAND.ok = true; ctx.restore();
     part(ctx, [[7, 8], [13, 16], [9, 22], [4, 14]], { fill: S.hand || S.skin, shade: S.handSh || S.skinSh, sd, sw: 2, lw: 2.2 }); return;
   }
+  if (g === 'nisan' || g === 'tas' || g === 'canta') { // Bölüm 4: Pınar Nişanı / maviye boyanmış taş / bez çanta
+    ctx.save(); ctx.translate(0, 24);
+    if (g === 'nisan') { part(ctx, [[-9, -16], [-3, -16], [-6, 4]], { fill: '#2a7ab8', lw: 2 }); part(ctx, [[3, -16], [9, -16], [6, 4]], { fill: '#c84a3a', lw: 2 }); ell(ctx, 0, 6, 15, 15); ctx.fillStyle = '#f2c23a'; ctx.fill(); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); ell(ctx, 0, 6, 8, 8); ctx.fillStyle = '#5ac8ff'; ctx.fill(); ctx.lineWidth = 1.6; ctx.stroke(); }
+    else if (g === 'tas') { part(ctx, [[-14, -6], [-6, -15], [9, -13], [16, -2], [11, 12], [-6, 14], [-15, 5]], { fill: '#3a8cff', shade: '#1e58c0', hi: '#9ad0ff', sd: [-1, -1], sw: 6, lw: 2.4 }); }
+    else { part(ctx, [[-16, -4], [16, -4], [19, 26], [-19, 26]], { fill: '#c8a070', shade: '#8a6a40', sd: [-1, -1], sw: 6, lw: 2.4 }); ctx.beginPath(); ctx.moveTo(-9, -4); ctx.lineTo(-6, -16); ctx.lineTo(6, -16); ctx.lineTo(9, -4); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.stroke(); }
+    const m = ctx.getTransform(); HAND.x = m.e; HAND.y = m.f; HAND.s = Math.hypot(m.a, m.b); HAND.ok = true; ctx.restore();
+    part(ctx, [[7, 8], [13, 16], [9, 22], [4, 14]], { fill: S.hand || S.skin, shade: S.handSh || S.skinSh, sd, sw: 2, lw: 2.2 }); return;
+  }
   const [lt, md, dk] = GEM[g] || GEM.ediz; ctx.save(); ctx.translate(0, 22); ctx.rotate(Math.PI);
   const r = 15, O = [[0, -r * 1.55], [r * 0.85, -r * 0.45], [r * 0.7, r * 0.75], [0, r * 1.25], [-r * 0.7, r * 0.75], [-r * 0.85, -r * 0.45]];
   part(ctx, O, { fill: md, lw: 2.6, line: '#0e2240' });

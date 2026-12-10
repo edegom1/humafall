@@ -60,6 +60,17 @@
    "taban": "im_nicola",
    "yarim_ton": -1,
    "formant": "preserved"
+  },
+  "calkan": {
+   "taban": "am_onyx",
+   "yarim_ton": 1,
+   "formant": "preserved"
+  },
+  "pusat": {
+   "taban": "bm_george",
+   "yarim_ton": 3,
+   "formant": "preserved"
   }
- }
+ },
+ "_not_b4": "Bölüm 4: Çalkan (am_onyx +1) ve Pusat (bm_george +3) eklendi; pilot WER 0.11 / 0.0, birbirine benzerlik 0.63."
 }

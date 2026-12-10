@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#000"><canvas id=c width=1920 height=1080 style="width:960px;display:block"></canvas><script type=module>
+import { init, drawFrame } from '/sahneler/bolum4.js';
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+init(await (await fetch('/ses/bolum4/veri.json')).json());
+window.__draw = (t) => { drawFrame(ctx, t); return true; };
+window.__jpeg = (q = 0.92) => cv.toDataURL('image/jpeg', q).slice(23);
+const T = +(new URLSearchParams(location.search).get('t') || 0); window.__draw(T); window.__done = true;</script>
