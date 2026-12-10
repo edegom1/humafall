@@ -1,0 +1,191 @@
+{
+ "b3s00_ediz1": {
+  "wer": 0.25,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.1,
+  "hareket": 8.0
+ },
+ "b3s00_tug1": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 0,
+  "unlu_sn": 2.9,
+  "hareket": 4.2
+ },
+ "b3s00_ege1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 0,
+  "unlu_sn": 3.9,
+  "hareket": 3.4
+ },
+ "b3s02_ayla1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.5,
+  "hareket": 2.9
+ },
+ "b3s02_ayla2": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.5,
+  "hareket": 3.8
+ },
+ "b3s02_ediz1": {
+  "wer": 0.57,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.0,
+  "hareket": 8.1
+ },
+ "b3s02_ege1": {
+  "wer": 0.29,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 4.1,
+  "hareket": 3.8
+ },
+ "b3s02_ediz2": {
+  "wer": 0.25,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.7,
+  "hareket": 2.4
+ },
+ "b3s02_tug1": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 2.9,
+  "hareket": 5.1
+ },
+ "b3s02_ege2": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 0,
+  "unlu_sn": 4.6,
+  "hareket": 3.6
+ },
+ "b3s02_tug2": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.4,
+  "hareket": 2.7
+ },
+ "b3s2a_tug1": {
+  "wer": 0.44,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 1,
+  "unlu_sn": 4.3,
+  "hareket": 3.1
+ },
+ "b3s2a_ediz1": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.7,
+  "hareket": 3.0
+ },
+ "b3s2a_ege1": {
+  "wer": 0.25,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 3,
+  "unlu_sn": 3.2,
+  "hareket": 3.5
+ },
+ "b3s2a_ediz2": {
+  "wer": 0.67,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 3.5,
+  "hareket": 2.6
+ },
+ "b3s2a_tug2": {
+  "wer": 1.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.1,
+  "hareket": 5.1
+ },
+ "b3s2a_ege2": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 4.9,
+  "hareket": 2.7
+ },
+ "b3s2a_ediz3": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 5.1,
+  "hareket": 1.3
+ },
+ "b3s2a_tug3": {
+  "wer": 0.14,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 3.9,
+  "hareket": 5.8
+ },
+ "b3s2a_ediz4": {
+  "wer": 0.25,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 1,
+  "unlu_sn": 1.8,
+  "hareket": 2.1
+ },
+ "b3s2a_tug4": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 3.3,
+  "hareket": 4.3
+ },
+ "b3s2a_ediz6": {
+  "wer": 0.17,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 0,
+  "unlu_sn": 3.4,
+  "hareket": 5.0
+ },
+ "b3s2a_ege3": {
+  "wer": 0.1,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 0,
+  "unlu_sn": 5.1,
+  "hareket": 2.8
+ },
+ "b3s2a_ediz5": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 3.3,
+  "hareket": 5.2
+ },
+ "b3s03_deha1": {
+  "wer": 0.38,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 4.0,
+  "hareket": 2.1
+ },
+ "b3s03_deha2": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 1,
+  "unlu_sn": 4.2,
+  "hareket": 4.6
+ },
+ "b3s03_karan1": {
+  "wer": 0.2,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 2,
+  "unlu_sn": 3.7,
+  "hareket": 4.1
+ }
+}
