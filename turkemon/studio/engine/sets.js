@@ -61,6 +61,16 @@ export function makeSet(name) {
     if (cfg.deco === 'rocks' || cfg.deco === 'cliff') for (let i = 0; i < 24; i++) { const x = rr() * w, s = 60 + rr() * 110; part(c, [[x - s, 830], [x - s * 0.7, 830 - s * 0.7], [x - s * 0.1, 830 - s], [x + s * 0.6, 830 - s * 0.8], [x + s, 830]], { fill: p.mid, shade: p.midSh, hi: p.far, sd: [-1, -0.6], sw: s * 0.3, hiw: 8, lw: 3.2 }); }
     if (cfg.deco === 'olive') for (let i = 0; i < 14; i++) drawTree(c, 160 + i * 430 + rr() * 140, 840, 0.3 + rr() * 0.1, cfg.pal === 'gece' ? '#3a5048' : '#8a9a5a', cfg.pal === 'gece' ? '#26382f' : '#66763e', cfg.pal === 'gece' ? '#4e6a5a' : '#b0c07a', '#6a5a4a');
     if (cfg.deco === 'whitevillage') for (let i = 0; i < 18; i++) { const x = 140 + i * 330 + rr() * 60; house(c, x, 830, 150 + rr() * 60, 120 + rr() * 50, '#c8603a', '#fbfaf2', rr); part(c, [[x - 14, 830], [x - 14, 784], [x + 14, 784], [x + 14, 830]], { fill: '#2a7ac8', lw: 2.6 }); }
+    if (cfg.deco === 'arena') { // tribünler: basamaklı oturma + renkli seyirci + iki takımın bayrakları
+      const cols = ['#e84a4a', '#4a8ae8', '#ffd24a', '#5ac06a', '#c06ad8', '#ff8a3a', '#f4f4f4', '#3ab8b8'], skin = ['#ffdcbc', '#e8b890', '#c98e62', '#f6d0ae'];
+      for (let row = 0; row < 7; row++) { const y = 470 + row * 52; c.fillStyle = row % 2 ? '#b89a7a' : '#a8886a'; c.fillRect(0, y, w, 52); c.fillStyle = '#8a6a50'; c.fillRect(0, y + 44, w, 8);
+        for (let x = 10 + (row % 2) * 22; x < w; x += 44) { if (rr() < 0.12) continue; const cc = cols[Math.floor(rr() * cols.length)]; c.fillStyle = cc; c.beginPath(); c.ellipse(x, y + 40, 15, 16, 0, Math.PI, 0); c.fill(); c.fillStyle = skin[Math.floor(rr() * 4)]; c.beginPath(); c.arc(x, y + 14, 11, 0, TAU); c.fill(); c.fillStyle = rr() < 0.5 ? '#3a2418' : '#1a1410'; c.beginPath(); c.arc(x, y + 9, 11, Math.PI, 0); c.fill(); } }
+      c.fillStyle = '#7a5a40'; c.fillRect(0, 834, w, 14); c.fillStyle = '#e8d8b8'; c.fillRect(0, 822, w, 14);
+      for (let i = 0; i < 30; i++) { const x = 120 + i * 230, blue = i % 2; taper(c, [[x, 470], [x, 300]], 6, '#5a4030'); part(c, [[x, 300], [x + 90, 312 + 6], [x + 84, 350], [x, 360]], { fill: blue ? '#8fdcff' : '#ff8a1f', shade: blue ? '#4aa8d8' : '#d85a08', sd: [-1, -0.4], sw: 8, lw: 3 }); part(c, [[x + 30, 318], [x + 44, 330], [x + 30, 344], [x + 36, 330]], { fill: blue ? '#ffffff' : '#fff3a0', lw: 0 }); }
+      part(c, [[0, 470], [w, 470], [w, 440], [0, 440]], { fill: '#d8c0a0', shade: '#b89a7a', sd: [0, -1], sw: 10, lw: 3 }); }
+    if (cfg.gate) { const x = (cfg.gate + XOFF) * 0.7; part(c, [[x - 330, 840], [x - 330, 330], [x + 330, 330], [x + 330, 840]], { fill: '#d8c0a0', shade: '#b0967a', hi: '#efe0c4', sd: [-1, -0.5], sw: 30, hiw: 8, lw: 3.6 });
+      part(c, [[x - 150, 840], [x - 150, 560], [x - 110, 470], [x, 440], [x + 110, 470], [x + 150, 560], [x + 150, 840]], { fill: '#3a2a22', lw: 3.4 });
+      for (const dx of [-250, 250]) part(c, [[x + dx - 40, 300], [x + dx - 40, 250], [x + dx + 40, 250], [x + dx + 40, 300]], { fill: '#c8a880', lw: 3 }); part(c, [[x - 220, 380], [x + 220, 380], [x + 220, 420], [x - 220, 420]], { fill: '#ff8a1f', shade: '#d85a08', sd: [0, -1], sw: 6, lw: 3 }); }
     if (cfg.deco === 'forest') for (let i = 0; i < 26; i++) drawTree(c, 100 + i * 230 + rr() * 80, 840, 0.45 + rr() * 0.2, p.grassSh, p.tuft, p.grass);
     if (cfg.tree) drawTree(c, (cfg.tree + XOFF) * 0.7, 840, 1.25, cfg.pal === 'gece' ? '#2e5a4a' : '#4e8a3e', cfg.pal === 'gece' ? '#1e3e36' : '#36683a', cfg.pal === 'gece' ? '#3e7060' : '#78b058', cfg.pal === 'gece' ? '#4a3428' : '#7a4f30');
     if (cfg.cave) { const x = (cfg.cave + XOFF) * 0.7; part(c, [[x - 420, 840], [x - 360, 520], [x - 140, 380], [x + 120, 400], [x + 360, 540], [x + 440, 840]], { fill: '#8a7a8a', shade: '#665a6a', hi: '#a89aa6', sd: [-1, -0.6], sw: 40, hiw: 10, lw: 3.6 }); part(c, [[x - 160, 840], [x - 150, 640], [x - 60, 560], [x + 60, 560], [x + 150, 640], [x + 160, 840]], { fill: '#1a1424', lw: 3.4 }); }
@@ -77,6 +87,11 @@ export function makeSet(name) {
     if (cfg.pool) poolBack(c, cfg.pool + XOFF, p, cfg);
     if (cfg.fountain) fountain(c, cfg.fountain + XOFF);
     if (cfg.stall) stall(c, cfg.stall + XOFF);
+    if (cfg.stalls) cfg.stalls.forEach((x) => stall(c, x + XOFF));
+    if (cfg.board) { const x = cfg.board + XOFF; for (const dx of [-190, 190]) part(c, [[x + dx - 10, 880], [x + dx - 10, 500], [x + dx + 10, 500], [x + dx + 10, 880]], { fill: '#7a5030', shade: '#4a3018', sd: [-1, 0], sw: 6, lw: 3 });
+      part(c, [[x - 230, 520], [x + 230, 520], [x + 230, 790], [x - 230, 790]], { fill: '#9a6a40', shade: '#6a4424', hi: '#c08a5a', sd: [-1, -0.6], sw: 12, hiw: 4, lw: 3.6 }); part(c, [[x - 250, 500], [x + 250, 500], [x + 236, 530], [x - 236, 530]], { fill: '#c84a3a', shade: '#8a2a1e', sd: [0, -1], sw: 6, lw: 3 }); }
+    if (cfg.arenaFloor) { c.fillStyle = '#e8d4a8'; c.fillRect(0, 764, w, 1140); c.fillStyle = '#d8c094'; c.fillRect(0, 764, w, 10); c.strokeStyle = '#c8a878'; c.lineWidth = 6; for (const cx0 of cfg.arenaFloor) { c.beginPath(); c.ellipse(cx0 + XOFF, 960, 620, 70, 0, 0, TAU); c.stroke(); c.beginPath(); c.ellipse(cx0 + XOFF, 960, 120, 16, 0, 0, TAU); c.stroke(); } c.fillStyle = '#d4bc8a'; for (let i = 0; i < 260; i++) c.fillRect(rr() * w, 880 + rr() * 150, 7, 3); }
+
     if (cfg.deco === 'cliff') { const E = cfg.edge + XOFF; c.fillStyle = '#0c0a1e'; c.beginPath(); c.moveTo(E, 760); c.lineTo(E + 60, 1900); c.lineTo(w, 1900); c.lineTo(w, 760); c.closePath(); c.fill(); part(c, [[E - 20, 762], [E + 20, 800], [E + 50, 1100], [E + 10, 1900], [E - 80, 1900]], { fill: '#4a3e5a', shade: '#2e2640', sd: [1, -0.3], sw: 30, lw: 3.4 }); }
   });
   const fore = mk((WORLD + XOFF) * 1.6 + W, H, (c, w) => { const rr = rng(77); for (let i = 0; i < 130; i++) { const x = rr() * w, y = 1040 + rr() * 40; for (let k = -2; k <= 2; k++) taper(c, [[x + k * 7, y], [x + k * 14, y - 70 - rr() * 60]], 6, p.tuft); } });
@@ -157,5 +172,10 @@ export const SETS = {
   sahil: { pal: 'gunduz', deco: 'olive', sea: 'open', sand: true, stall: 1600, seed: 47, noFore: true },
   zeytinlik: { pal: 'gunbatimi', deco: 'olive', sea: true, seed: 53 },
   pinar_gece: { pal: 'gece', deco: 'olive', pool: 2000, crystals: true, seed: 59, noFore: true },
+  arena: { pal: 'gunduz', deco: 'arena', arenaFloor: [1500], seed: 61, noFore: true, farY: 420 },
+  arena_aksam: { pal: 'gunbatimi', deco: 'arena', arenaFloor: [1500], seed: 61, noFore: true, farY: 420 },
+  arena_kapi: { pal: 'gunduz', deco: 'arena', gate: 1600, square: true, seed: 67, noFore: true },
+  meydan_pano: { pal: 'sabah', deco: 'whitevillage', square: true, seed: 71, noFore: true }, // ilan panosu yönetmende dünya koordinatında çizilir (yazılar için)
+  carsi: { pal: 'sabah', deco: 'whitevillage', square: true, stalls: [1100, 2150], seed: 73, noFore: true },
   pinar_safak: { pal: 'safak', deco: 'olive', pool: 2000, seed: 59, noFore: true },
 };

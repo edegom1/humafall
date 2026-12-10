@@ -188,6 +188,13 @@ function armDraw(ctx, shP, A, tone) {
 export const HAND = { x: 0, y: 0, s: 1, ok: false };
 const GEM = { ege: ['#bfe6ff', '#4a9cf0', '#1e4fa8'], ediz: ['#c8fff4', '#31dccb', '#127a78'] };
 export function drawGem(ctx, g) {
+  if (g === 'note' || g === 'form') { // elde kâğıt: mor not (ipucu) / beyaz kayıt formu
+    const [f, sh] = g === 'note' ? ['#9a5ad8', '#6a2ea8'] : ['#fbf8ee', '#d8d0b8']; ctx.save(); ctx.translate(2, 20); ctx.rotate(0.35);
+    part(ctx, [[-15, -11], [15, -13], [17, 13], [-13, 15]], { fill: f, shade: sh, sd: [-1, -1], sw: 6, lw: 2.4 }); ctx.strokeStyle = g === 'note' ? 'rgba(255,255,255,.55)' : 'rgba(60,60,90,.5)'; ctx.lineWidth = 1.5;
+    for (const y of [-5, 1, 7]) { ctx.beginPath(); ctx.moveTo(-9, y); ctx.lineTo(10, y - 1); ctx.stroke(); }
+    const m = ctx.getTransform(); HAND.x = m.e; HAND.y = m.f; HAND.s = Math.hypot(m.a, m.b); HAND.ok = true; ctx.restore();
+    part(ctx, [[7, 8], [13, 16], [9, 22], [4, 14]], { fill: S.hand || S.skin, shade: S.handSh || S.skinSh, sd, sw: 2, lw: 2.2 }); return;
+  }
   const [lt, md, dk] = GEM[g] || GEM.ediz; ctx.save(); ctx.translate(0, 22); ctx.rotate(Math.PI);
   const r = 15, O = [[0, -r * 1.55], [r * 0.85, -r * 0.45], [r * 0.7, r * 0.75], [0, r * 1.25], [-r * 0.7, r * 0.75], [-r * 0.85, -r * 0.45]];
   part(ctx, O, { fill: md, lw: 2.6, line: '#0e2240' });

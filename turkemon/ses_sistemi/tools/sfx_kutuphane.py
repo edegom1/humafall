@@ -131,6 +131,61 @@ def alev_kasirgasi(sure=2.4, r=RNG(42)):  # dönen alev sütunu: kükreme + gird
 EFEKTLER = {"donusum": donusum, "alev_kasirgasi": alev_kasirgasi, "dalga": dalga, "cekirge": cekirge, "su_sicrama": su_sicrama, "kabarcik": kabarcik, "ag_firlatma": ag_firlatma, "pompa": pompa, "buz_donma": buz_donma, "ayak_toprak": ayak_toprak, "ayak_cim": ayak_cim, "kosu": kosu, "hisirdama": hisirdama, "yaprak_hisirti": yaprak_hisirti, "ruzgar": ruzgar, "su_akinti": su_akinti, "magara_ortam": magara,
  "kanat_cirpma": kanat, "nefes": nefes, "homurtu": homurtu, "ates_citirti": ates_citirti, "elektrik": elektrik, "guc_biriktirme": guc_biriktirme, "saldiri_firlatma": saldiri_firlatma,
  "darbe": darbe, "carpisma_tas": carpisma_tas, "patlama": patlama, "ates_puskurme": ates_puskurme, "zafer_zili": zafer_zili, "sasirma_cin": sasirma_cin, "komik_boink": komik_boink, "gizem_yankisi": gizem_yankisi}
+# ======================= BÖLÜM 3: arena / turnuva efektleri =======================
+def _dongu(y, xf=0.5):  # uçları çapraz geçişle dikişsiz döngü
+    k = int(xf * SR); w = np.linspace(0, 1, k); z = y[k:].copy(); z[-k:] = z[-k:] * (1 - w) + y[:k] * w; return z
+def kalabalik(sure=10.0, r=RNG(61)):  # arena uğultusu: çok sayıda uzak 'ses' (biçimlendirilmiş gürültü) + ara ara alkış
+    n = int((sure + 0.5) * SR); t = np.arange(n) / SR; x = r.standard_normal(n)
+    babble = sum(signal.lfilter(*signal.iirpeak(f / (SR / 2), 4), x * (0.6 + 0.4 * np.sin(2 * np.pi * r.uniform(0.2, 0.7) * t + r.uniform(0, 6)))) for f in (420, 650, 900, 1250, 1900))
+    clap = np.zeros(n)
+    for _ in range(int(sure * 9)):
+        i = r.integers(0, n - 300); L = r.integers(80, 220); clap[i:i + L] += r.standard_normal(L) * np.exp(-np.arange(L) / (L / 5)) * r.uniform(0.1, 0.5)
+    clap = signal.lfilter(*signal.butter(2, [900 / (SR / 2), 6000 / (SR / 2)], "band"), clap)
+    y = lp(babble, 2600) / 6 + clap * 0.7; return _dongu(y)
+def tezahurat(r=RNG(62)):  # gol/zafer coşkusu: yükselip sönen kalabalık + yoğun alkış
+    L = 3.2; n = int(L * SR); e = curve_env(n, [(0, 0), (0.12, 1), (0.5, 0.85), (1, 0)])
+    k = kalabalik(L + 0.6, r)[:n]; hoo = sweep_noise(L, 500, 1400, 0.4, 2.0, r)
+    return (k * 1.6 + hoo) * e
+def curve_env(n, pts): return np.interp(np.linspace(0, 1, n), [p[0] for p in pts], [p[1] for p in pts])
+def lav(r=RNG(63)):  # lav akıntısı: koyu gürleme + fokurtu + çıtırtı
+    L = 2.2; n = int(L * SR); rum = lp(r.standard_normal(n), 200, 2) * 3
+    bub = np.zeros(n)
+    for _ in range(26):
+        i = int(r.uniform(0, n - 0.15 * SR)); m = int(0.12 * SR); tt = np.arange(m) / SR
+        bub[i:i + m] += np.sin(2 * np.pi * np.cumsum(r.uniform(80, 200) * (1 + 1.8 * tt / 0.12)) / SR) * np.exp(-tt * 28)
+    return (rum + bub * 0.5 + crackle(L, 60, 0.35, r)) * curve_env(n, [(0, 0), (0.1, 1), (0.8, 0.9), (1, 0)])
+def toprak_siper(r=RNG(64)):  # topraktan duvar yükselir: gürleme + taş tıkırtısı + son darbe
+    L = 1.5; n = int(L * SR); rum = lp(r.standard_normal(n), 160, 2) * 3 * curve_env(n, [(0, 0), (0.7, 1), (0.8, 0.4), (1, 0)])
+    peb = np.zeros(n)
+    for _ in range(40):
+        i = int(r.uniform(0, n * 0.85)); m = r.integers(60, 400); peb[i:i + m] += r.standard_normal(m) * np.exp(-np.arange(m) / (m / 6)) * r.uniform(0.1, 0.6)
+    peb = signal.lfilter(*signal.butter(2, [600 / (SR / 2), 5000 / (SR / 2)], "band"), peb)
+    y = rum + peb; return at(y, patlama(r)[:int(0.7 * SR)] * 0.6, 1050)
+def buhar(r=RNG(65)):  # su lav üstüne: kuvvetli tıslama + hafif köpürme
+    L = 2.0; n = int(L * SR); h = signal.lfilter(*signal.butter(2, 2500 / (SR / 2), "high"), r.standard_normal(n))
+    return h / np.max(np.abs(h)) * curve_env(n, [(0, 0), (0.05, 1), (0.4, 0.7), (1, 0)]) + crackle(L, 40, 0.25, r)
+def buz_catlama(r=RNG(66)):  # buz zemin çatlar: keskin 'krak' + uzayan çatırtılar
+    L = 1.2; n = int(L * SR); t = np.arange(n) / SR; y = np.zeros(n); y[:600] += r.standard_normal(600) * np.exp(-np.arange(600) / 120)
+    for k in range(9):
+        i = int((0.05 + k * 0.09) * SR); m = int(0.06 * SR); y[i:i + m] += r.standard_normal(m) * np.exp(-np.arange(m) / (m / 5)) * (0.8 - k * 0.07)
+    y = signal.lfilter(*signal.butter(2, 1200 / (SR / 2), "high"), y)
+    return y + np.sin(2 * np.pi * 3100 * t) * np.exp(-t * 7) * 0.15
+def kayma(r=RNG(67)):  # buzda kayma + 'puf' yere düşüş
+    L = 0.9; n = int(L * SR); s = sweep_noise(L, 2500, 900, 0.5, 2.5, r)
+    return at(s, lp(r.standard_normal(int(0.3 * SR)), 300) * np.exp(-np.arange(int(0.3 * SR)) / (0.06 * SR)) * 1.5, 780)
+def duduk(r=RNG(68)):  # hakem düdüğü: iki kısa + bir uzun (titreşimli)
+    def b(d):
+        n = int(d * SR); t = np.arange(n) / SR; f = 2900 * (1 + 0.03 * np.sign(np.sin(2 * np.pi * 38 * t)))
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, np.minimum(t / 0.01, (d - t) / 0.02)) * 0.6 + r.standard_normal(n) * 0.03
+    return cat(b(0.12), gap(70), b(0.12), gap(90), b(0.55))
+def gong(r=RNG(69)):  # turnuva açılış gongu
+    L = 3.0; n = int(L * SR); t = np.arange(n) / SR
+    y = sum(np.sin(2 * np.pi * f * t * (1 + 0.004 * np.exp(-t * 2))) * np.exp(-t * d) * a for f, d, a in ((98, 0.9, 1), (147, 1.2, 0.6), (231, 1.6, 0.45), (318, 2.0, 0.3), (447, 2.6, 0.2)))
+    return y + r.standard_normal(n) * np.exp(-t * 30) * 0.3
+def kagit(r=RNG(70)):  # kâğıt hışırtısı (mor not / kayıt formu)
+    L = 0.5; n = int(L * SR); x = signal.lfilter(*signal.butter(2, [1500 / (SR / 2), 7000 / (SR / 2)], "band"), r.standard_normal(n))
+    return x * (0.4 + 0.6 * np.abs(np.sin(2 * np.pi * 9 * np.arange(n) / SR))) * curve_env(n, [(0, 0), (0.1, 1), (0.8, 0.6), (1, 0)])
+EFEKTLER.update({"kalabalik": kalabalik, "tezahurat": tezahurat, "lav": lav, "toprak_siper": toprak_siper, "buhar": buhar, "buz_catlama": buz_catlama, "kayma": kayma, "duduk": duduk, "gong": gong, "kagit": kagit})
 if __name__ == "__main__":
     sec = sys.argv[1:]  # yalnızca adı verilen efektler (mevcut dosyaların üzerine yazmamak için)
     mf = f"{D}/kutuphane/sfx/manifest.json"; man = json.load(open(mf)) if os.path.exists(mf) else {}

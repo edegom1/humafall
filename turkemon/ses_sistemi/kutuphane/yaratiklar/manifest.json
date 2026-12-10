@@ -52,5 +52,88 @@
   "guc": {
    "sure": 1.3
   }
+ },
+ "bozkul": {
+  "isim": {
+   "sure": 1.45
+  },
+  "saldiri_oncesi": {
+   "sure": 1.02
+  },
+  "guc": {
+   "sure": 1.5
+  },
+  "korku": {
+   "sure": 0.54
+  }
+ },
+ "nazarcik": {
+  "isim": {
+   "sure": 1.0
+  },
+  "cagri": {
+   "sure": 0.42
+  },
+  "guc": {
+   "sure": 1.4
+  }
+ },
+ "kangalas": {
+  "isim": {
+   "sure": 1.26
+  },
+  "saldiri_oncesi": {
+   "sure": 1.0
+  },
+  "guc": {
+   "sure": 1.3
+  },
+  "mutlu": {
+   "sure": 1.01
+  }
+ },
+ "cakir": {
+  "isim": {
+   "sure": 0.68
+  },
+  "saldiri_oncesi": {
+   "sure": 0.82
+  },
+  "guc": {
+   "sure": 1.3
+  }
+ },
+ "leyla": {
+  "isim": {
+   "sure": 1.09
+  },
+  "guc": {
+   "sure": 1.4
+  },
+  "korku": {
+   "sure": 0.72
+  }
+ },
+ "kivrim": {
+  "isim": {
+   "sure": 1.2
+  },
+  "saldiri_oncesi": {
+   "sure": 0.9
+  },
+  "guc": {
+   "sure": 1.6
+  }
+ },
+ "lalen": {
+  "isim": {
+   "sure": 1.0
+  },
+  "mutlu": {
+   "sure": 0.5
+  },
+  "guc": {
+   "sure": 1.3
+  }
  }
 }

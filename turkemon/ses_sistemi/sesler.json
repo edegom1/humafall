@@ -68,8 +68,8 @@
    "pitch": 1.1,
    "formant": 1.0,
    "hiz": 0.95,
-   "eq": "highpass=f=120,lowpass=f=9000,equalizer=f=320:t=q:w=1.0:g=1.5,equalizer=f=2600:t=q:w=1.2:g=2.5,vibrato=f=5.2:d=0.035",
-   "tanim": "Sıcak, olgun, gerektiğinde otoriter yaşlı kadın sesi; erkeksi perdeden (≈150 Hz) kadın perdesine (≈190 Hz) taşındı."
+   "eq": "highpass=f=120,lowpass=f=9000,equalizer=f=320:t=q:w=1.0:g=1.5,equalizer=f=2600:t=q:w=1.2:g=2.5",
+   "tanim": "Sıcak, olgun, gerektiğinde otoriter yaşlı kadın sesi; erkeksi perdeden (≈150 Hz) kadın perdesine (≈190 Hz) taşındı. Not: ffmpeg vibrato filtresi aralıklı olarak tamamen sessiz çıktı ürettiği için zincirden çıkarıldı (Bölüm 3 oturumu)."
   },
   "deha": {
    "ad": "Deha",

@@ -30,5 +30,15 @@
  "pompa": 4.0,
  "buz_donma": 1.6,
  "donusum": 4.2,
- "alev_kasirgasi": 2.4
+ "alev_kasirgasi": 2.4,
+ "kalabalik": 10.0,
+ "tezahurat": 3.2,
+ "lav": 2.2,
+ "toprak_siper": 1.75,
+ "buhar": 2.0,
+ "buz_catlama": 1.2,
+ "kayma": 1.08,
+ "duduk": 0.95,
+ "gong": 3.0,
+ "kagit": 0.5
 }

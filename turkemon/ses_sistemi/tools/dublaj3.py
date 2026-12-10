@@ -37,9 +37,9 @@ def main():
     asr = WhisperModel("small", device="cpu", compute_type="int8"); from chatterbox.mtl_tts import ChatterboxMultilingualTTS; model = ChatterboxMultilingualTTS.from_pretrained(device="cpu"); sr = model.sr
     tmp = D + "/rapor/_t"; os.makedirs(tmp, exist_ok=True); rf = D + "/rapor/" + os.environ.get("DUBLAJ_RAPOR", "v3") + ".json"; rep = json.load(open(rf)) if os.path.exists(rf) else {}
     for lid in ids:
-        ln = lines[lid]; who = ln["who"]; emo = ln["emo"]; ex, cfg = EM3[emo] if emo in EM3 else (0.7, 0.4); text = re.sub(r"\{[^}]*\}", "", ln["text"]).replace("|", "").replace("—", "").strip(); text = re.sub(r"\s+", " ", text); best = None; t1 = time.time(); vow = sum(ch in V for ch in text.lower())
+        ln = lines[lid]; who = ln["who"]; emo = ln["emo"]; ex, cfg = EM3[emo] if emo in EM3 else (0.7, 0.4); text = re.sub(r"\{[^}]*\}", "", ln.get("okunus", ln["text"])).replace("|", "").replace("—", "").strip(); text = re.sub(r"\s+", " ", text); best = None; t1 = time.time(); vow = sum(ch in V for ch in text.lower())
         for si in range(n):
-            torch.manual_seed(7000 + sum(map(ord, lid)) * 7 + si * 977)
+            torch.manual_seed(7000 + int(os.environ.get("DUBLAJ_TOHUM", "0")) + sum(map(ord, lid)) * 7 + si * 977)  # DUBLAJ_TOHUM: yeniden üretimde farklı adaylar
             w = model.generate(text, language_id="tr", audio_prompt_path=f"{D}/kutuphane/referans/{who}.wav", exaggeration=min(1.0, ex + 0.03 * si), cfg_weight=cfg, temperature=0.85)
             y = trim_silence(w.squeeze().numpy().astype(np.float32), sr, top_db=36, pad=0.04); c = f"{tmp}/c3.wav"; sf.write(c, y, sr)
             ic, ar, tx, dur = uzun_bosluk(c, asr); e = wer(norm(text), norm(tx)); rate = vow / dur; mv = hareket(y, sr)
@@ -49,6 +49,10 @@ def main():
         sf.write(f"{tmp}/b3.wav", best[1], sr); v = CH[who]; whisper = emo == "fisilti"; dst = f"{D}/kutuphane/{os.environ.get('DUBLAJ_CIKTI', 'diyalog_v3')}/{who}/v2_{lid}.wav"; os.makedirs(os.path.dirname(dst), exist_ok=True)
         af = f"{v['eq']},acompressor=threshold=-20dB:ratio=2.2:attack=8:release=90,atempo={1.0 if whisper else TEMPO.get(who, 1.0)},loudnorm=I={-24 if whisper else -19}:TP=-2:LRA=9"
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f"{tmp}/b3.wav", "-af", af, "-ar", "24000", "-ac", "1", dst], check=True)
+        yo, _ = sf.read(dst)
+        if not np.isfinite(yo).all() or np.sqrt(np.mean(np.square(yo))) < 1e-4:  # koruma: ffmpeg vibrato vb. aralıklı sessiz/NaN çıktı → vibrato'suz yeniden işle
+            af2 = re.sub(r",?vibrato=[^,]*", "", af).lstrip(","); print(f"  UYARI {lid}: sessiz çıktı, vibrato'suz yeniden işleniyor", flush=True)
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f"{tmp}/b3.wav", "-af", af2, "-ar", "24000", "-ac", "1", dst], check=True)
         rep[lid] = dict(wer=round(best[2], 2), kelime_ici_uzun=best[3], uzun_ara=best[4], unlu_sn=round(best[5], 1), hareket=round(best[6], 1)); json.dump(rep, open(rf, "w"), ensure_ascii=False, indent=1)
         print(f"-> {lid} seçildi WER={best[2]:.2f} ic={best[3]} ({time.time()-t1:.0f}s)", flush=True)
 if __name__ == "__main__": main()
