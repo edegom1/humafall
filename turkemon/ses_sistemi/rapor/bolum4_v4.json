@@ -768,5 +768,19 @@
   "uzun_ara": 0,
   "unlu_sn": 4.8,
   "hareket": 3.6
+ },
+ "b4s09_ediz1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 1,
+  "uzun_ara": 0,
+  "unlu_sn": 4.5,
+  "hareket": 4.1
+ },
+ "b4s10_karan1": {
+  "wer": 0.0,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 3.1,
+  "hareket": 4.0
  }
 }
