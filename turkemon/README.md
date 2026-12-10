@@ -39,6 +39,12 @@ Yayın: KurgumTV (YouTube). Mevcut Dino Dizisi dosyalarına dokunulmaz; bu klas�
 ## Yayın
 Yeni bölümler **her Cumartesi ve Pazar saat 11:00** (değişmez; bkz. STANDART.md).
 
+## Durum ve devam notu (Bölüm 3 uzun sürüm)
+- Uzun sürüm: `bolum3/video/turkemon_bolum3_uzun.mp4` (10:34, 1080p, -15.8 LUFS; git'e girmez). 16 sahne, 132 replik (eski 65 replik aynen; 67 yeni). Kısa sürüm (5:03) `turkemon_bolum3.mp4` korunuyor.
+- Senaryo eki: `bolum3/genisletme_onerisi.md`, `bolum3/senaryo.py` (sahne `eski` alanı taslak numarasıdır). Yönetmen: `studio/sahneler/bolum3.js` (yeni efektler: kristal, Közlen hayali, topaç, ocak, dönüş, kazma, Alev Kuyruk). Ses kurgusu: `bolum3/ses_kurgu.py` (`B3_DIR=bolum3_v4_duzenli`; ses yokken görüntü denemesi için `B3_TASLAK=1`).
+- Ses v4: her karakter ayrı sentetik taban ses (kokoro-onnx, Apache-2.0; klon yok) → `ses_sistemi/kutuphane/referans_v4/` (+`atama.json`). Dublaj: `ses_sistemi/tools/bolum_v4.sh <no>`; ham `bolum3_v4_ham*`, seçilen `bolum3_v4_sec`, akış düzeltilmiş `bolum3_v4_duzenli`, seçim raporu `rapor/bolum3_v4_secim.json`. Karakter benzerliği 0.81 → 0.69; ortalama WER 0.17 → 0.12.
+- Dikkat: Bölüm 1–2 eski seslerle; Bölüm 3'te karakter sesleri farklı duyulur. Sonraki bölümler v4 referanslarıyla üretilmeli.
+
 ## Durum ve devam notu (Bölüm 3)
 - Bölüm 3 "İlk Ahit" tamamlandı: `bolum3/video/turkemon_bolum3.mp4` (5:03, 1080p; git'e girmez, `bolum3/.gitignore`). Sesli animatik: `bolum3/ses/bolum3_sesli_animatik.mp3`.
 - Dublaj 65/65. Hatalı çıkan 8 replik yeniden üretildi; ilk sürümleri ve reddedilen adaylar `ses_sistemi/kutuphane/bolum3_ham_ilk/` içinde (silinmedi).

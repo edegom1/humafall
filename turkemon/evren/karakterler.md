@@ -48,3 +48,7 @@ Takımlar tam 5 kişi. Yaratık tasarımları `studio/engine/yaratik.js` (her bi
 | Liva (kız) | pembe topuz saç, çiller, yeşil tişört | `liva` perde 1.78 | Lalen (lale perisi) |
 
 **Tuğ'un ihaneti (kasıtlı olarak açıklanmadı):** mor not ipucu (2. sahne), "Sormayın", "Kazanmak zorundayım. Onlar izliyor...", "Henüz değil". Sarı gözlü gölge ("Tuğ başaramadı. Sıra bizde.") Gölge Kurultayı'na bağlanır. Tuğ tek boyutlu kötü değildir; baskı altındadır. Gelecek bölümde neden açıklanacağı kesin söz verilmez.
+
+
+## Ses kimlikleri v4 (Bölüm 3 uzun sürümden itibaren)
+Her karakter ayrı bir sentetik taban sesten (kokoro-onnx, Apache-2.0) türetilir; ayrıntı: `ses_sistemi/kutuphane/referans_v4/atama.json`. Ediz: af_aoede +4, Ege: pf_dora +3, Deha: af_nicole +3, Alya: bf_isabella +2, Mira: af_river +3, Liva: af_sarah +5, Ayla: af_kore +1, Tuğ: am_puck +5, Karan: am_liam +6, Pars: em_alex +6, Baran: am_michael +3, Gölge: im_nicola −1 (yarım ton).
