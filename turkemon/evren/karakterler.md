@@ -25,3 +25,26 @@
 
 ## Yardımcı kadro (S1)
 Kutlu Hoca (yaşlı eğitmen/öğretmen, hikâye rehberi), Nine Sabiha (Ediz'in ninesi, Közi ile bağ), Çalkan & Pusat (komik kötüler, rakibe değil Gölge Kurultayı'na bağlı).
+
+## Bölüm 3 ile eklenen turnuva kadrosu (kilitli tasarım — `studio/engine/kid.js` CAST)
+Takımlar tam 5 kişi. Yaratık tasarımları `studio/engine/yaratik.js` (her birinin ayrı anatomisi: kafa, göz, kulak/boynuz, gövde oranı, bacak, kuyruk, desen, duruş) + Közi (`kozi.js`) + Bacalı (`bacali.js`).
+
+**Közpınar Takımı** (ad: Közi ateş + Damlu pınar)
+| Kim | Yaş/rol | Görünüş (değişmez) | Ses (sesler.json) | Türkemon |
+|---|---|---|---|---|
+| Ediz | kahraman | kahverengi kirpi saç, turuncu atkı, mavi yelek | mevcut | Közi (ateş tilkisi) |
+| Ege | komik dost | sarı kıvırcık saç, yeşil tulum, sarı-siyah çizgili tişört | mevcut | Damlu (su kedisi) |
+| Deha (erkek) | akıllı/stratejist | lacivert düzgün saç, lacivert çerçeveli gözlük, turkuaz yelek | `deha` perde 1.32 | Nazarcık (uçan nazar boncuğu, ışık) |
+| Karan (erkek) | cesur, güçlü, komik, duygusal | kızıl-kahve dikenli saç, beyaz alın bandı, turuncu çizgili tişört, iri gövde | `karan` perde 1.14 | Kangalaş (iri çoban köpeği, toprak) |
+| Alya (kız) | akıllı, cesur, kendinden emin, kararlı | koyu at kuyruğu, sarı saç bandı, ahududu tişört | `alya` perde 1.5 | Çakır (şimşek şahini) |
+
+**Ayaz Takımı** (tüm üyelerde açık mavi `AYAZ_BAND`)
+| Kim | Görünüş | Ses | Türkemon |
+|---|---|---|---|
+| Tuğ | mor kapüşonlu (Bölüm 3'ten itibaren Ayaz bandı: `tug_ayaz`) | mevcut | Bozkul (buz kurdu) |
+| Mira (kız, kaptan) | gümüş-lila uzun saç, mavi ceket, beyaz pantolon | `mira` perde 1.36 | Leyla (leylek, hava) |
+| Pars (erkek) | turuncu yukarı dikenli saç, mavi tişört | `pars` perde 1.44 | Kıvrım (lav semenderi) |
+| Baran (erkek) | koyu kısa saç, kapüşon, iri | `baran` perde 1.0 | Bacalı (peri bacası taş cücesi) |
+| Liva (kız) | pembe topuz saç, çiller, yeşil tişört | `liva` perde 1.78 | Lalen (lale perisi) |
+
+**Tuğ'un ihaneti (kasıtlı olarak açıklanmadı):** mor not ipucu (2. sahne), "Sormayın", "Kazanmak zorundayım. Onlar izliyor...", "Henüz değil". Sarı gözlü gölge ("Tuğ başaramadı. Sıra bizde.") Gölge Kurultayı'na bağlanır. Tuğ tek boyutlu kötü değildir; baskı altındadır. Gelecek bölümde neden açıklanacağı kesin söz verilmez.

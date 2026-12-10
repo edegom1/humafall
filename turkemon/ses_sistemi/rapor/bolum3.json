@@ -299,5 +299,12 @@
   "uzun_ara": 1,
   "unlu_sn": 3.1,
   "hareket": 4.7
+ },
+ "b3s08_mira3": {
+  "wer": 0.33,
+  "kelime_ici_uzun": 0,
+  "uzun_ara": 0,
+  "unlu_sn": 3.4,
+  "hareket": 4.5
  }
 }
