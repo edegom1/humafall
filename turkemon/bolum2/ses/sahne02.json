@@ -1,0 +1,87 @@
+{
+ "sure": 36.15,
+ "olaylar": [
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "nine",
+   "id": "v2_b2s02_nine1",
+   "t": 1.8,
+   "pan": -0.1
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "ediz",
+   "id": "v2_b2s02_ediz1",
+   "t": 4.79,
+   "pan": -0.3
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "kutlu",
+   "id": "v2_b2s02_kutlu1",
+   "t": 8.04,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "kutlu",
+   "id": "v2_b2s02_kutlu2",
+   "t": 13.49,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "ediz",
+   "id": "v2_b2s02_ediz2",
+   "t": 18.82,
+   "pan": -0.3
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "heyecan",
+   "t": 22.15,
+   "db": -4,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "ege",
+   "id": "v2_b2s02_ege1",
+   "t": 22.8,
+   "pan": 0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "nine",
+   "id": "v2_b2s02_nine2",
+   "t": 26.59,
+   "pan": -0.1
+  },
+  {
+   "k": "B",
+   "dir": "bolum2_duzenli",
+   "who": "ege",
+   "id": "v2_b2s02_ege2",
+   "t": 30.02,
+   "pan": 0.4
+  },
+  {
+   "k": "m",
+   "id": "macera",
+   "t": 0.0,
+   "db": -19,
+   "sure": 36.15,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

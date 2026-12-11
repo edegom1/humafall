@@ -1,0 +1,30 @@
+{
+ "sure": 8.75,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "ates_citirti",
+   "t": 0.6,
+   "db": -10,
+   "pan": 0.0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "isim",
+   "t": 1.6,
+   "db": -3,
+   "pan": -0.4
+  },
+  {
+   "k": "m",
+   "id": "macera",
+   "t": 0.0,
+   "db": -14,
+   "sure": 8.75,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "t01": {
+  "text": "Günaydın Közi! Bak, güneş yeni doğuyor.",
+  "who": "ediz",
+  "emo": "sakin",
+  "wer": 0.17,
+  "robotik": 0.0,
+  "f0med": 227,
+  "f0rng": 27.7,
+  "dyn": 7.8,
+  "wps": 1.74,
+  "sure": 3.17
+ },
+ "t02": {
+  "text": "Ediz! Ediz, bekle beni! Sandviçlerimi düşürdüm!",
+  "who": "ege",
+  "emo": "komik",
+  "wer": 0.0,
+  "robotik": 0.0,
+  "f0med": 271,
+  "f0rng": 17.2,
+  "dyn": 5.5,
+  "wps": 1.33,
+  "sure": 4.53
+ },
+ "t03": {
+  "text": "Ege, bu sabah yine mi geç kaldın?",
+  "who": "ediz",
+  "emo": "mutlu",
+  "wer": 0.0,
+  "robotik": 0.0,
+  "f0med": 212,
+  "f0rng": 14.2,
+  "dyn": 5.7,
+  "wps": 2.62,
+  "sure": 2.84
+ },
+ "t04": {
+  "text": "Geç kalmadım ya, sadece biraz yavaş geldim!",
+  "who": "ege",
+  "emo": "komik",
+  "wer": 0.0,
+  "robotik": 0.0,
+  "f0med": 299,
+  "f0rng": 20.6,
+  "dyn": 4.1,
+  "wps": 1.92,
+  "sure": 3.68
+ },
+ "t05": {
+  "text": "Bir dakika... Közi, sen de mi duydun? Yerden bir ses geliyor!",
+  "who": "ediz",
+  "emo": "saskin",
+  "wer": 0.09,
+  "robotik": 0.0,
+  "f0med": 211,
+  "f0rng": 17.9,
+  "dyn": 4.8,
+  "wps": 2.37,
+  "sure": 5.03
+ },
+ "t06": {
+  "text": "Ben duymadım, duymak da istemiyorum!",
+  "who": "ege",
+  "emo": "korku",
+  "wer": 0.0,
+  "robotik": 0.0,
+  "f0med": 281,
+  "f0rng": 19.8,
+  "dyn": 4.3,
+  "wps": 1.77,
+  "sure": 2.81
+ },
+ "t07": {
+  "text": "Közi, hazır ol! Kıvılcım Dansı!",
+  "who": "ediz",
+  "emo": "savas",
+  "wer": 0.6,
+  "robotik": 0.0,
+  "f0med": 271,
+  "f0rng": 21.2,
+  "dyn": 4.3,
+  "wps": 1.89,
+  "sure": 2.65
+ },
+ "t08": {
+  "text": "Harika! Bunu başardık, Közi!",
+  "who": "ediz",
+  "emo": "heyecan",
+  "wer": 0.25,
+  "robotik": 0.0,
+  "f0med": 200,
+  "f0rng": 16.9,
+  "dyn": 5.3,
+  "wps": 1.69,
+  "sure": 2.55
+ },
+ "t09": {
+  "text": "Fena değil, Ediz. Ama asıl mücadele daha yeni başlıyor.",
+  "who": "tug",
+  "emo": "iddiali",
+  "wer": 0.11,
+  "robotik": 0.0,
+  "f0med": 162,
+  "f0rng": 21.6,
+  "dyn": 8.6,
+  "wps": 1.43,
+  "sure": 5.97
+ },
+ "t10": {
+  "text": "Tuğ... Demek sen de buradasın.",
+  "who": "ediz",
+  "emo": "ciddi",
+  "wer": 0.2,
+  "robotik": 0.0,
+  "f0med": 131,
+  "f0rng": 18.1,
+  "dyn": 5.3,
+  "wps": 1.33,
+  "sure": 3.91
+ }
+}

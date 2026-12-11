@@ -1,0 +1,322 @@
+{
+ "sure": 48.9,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "kosu",
+   "t": 0.2,
+   "db": -12,
+   "pan": 0.5
+  },
+  {
+   "k": "V",
+   "who": "ege",
+   "id": "v2_s01",
+   "t": 1.0,
+   "pan": 0.45,
+   "db": 0
+  },
+  {
+   "k": "V",
+   "who": "ediz",
+   "id": "v2_s02",
+   "t": 4.64,
+   "pan": -0.3,
+   "db": 0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "mutlu",
+   "t": 7.11,
+   "db": -3,
+   "pan": -0.5
+  },
+  {
+   "k": "V",
+   "who": "ediz",
+   "id": "v2_s03",
+   "t": 7.51,
+   "pan": -0.3,
+   "db": 0
+  },
+  {
+   "k": "s",
+   "id": "homurtu",
+   "t": 9.11,
+   "db": -9,
+   "pan": 0.1
+  },
+  {
+   "k": "s",
+   "id": "darbe",
+   "t": 11.58,
+   "db": -17,
+   "pan": 0.0
+  },
+  {
+   "k": "V",
+   "who": "ege",
+   "id": "v2_s04",
+   "t": 12.48,
+   "pan": 0.5,
+   "db": 0
+  },
+  {
+   "k": "V",
+   "who": "ediz",
+   "id": "v2_s05",
+   "t": 15.05,
+   "pan": -0.3,
+   "db": 0
+  },
+  {
+   "k": "V",
+   "who": "ege",
+   "id": "v2_s06",
+   "t": 17.09,
+   "pan": 0.45,
+   "db": 0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "korku",
+   "t": 18.09,
+   "db": -3,
+   "pan": -0.5
+  },
+  {
+   "k": "y",
+   "who": "bacali",
+   "id": "isim",
+   "t": 20.27,
+   "db": -2,
+   "pan": 0.7
+  },
+  {
+   "k": "y",
+   "who": "bacali",
+   "id": "saldiri_oncesi",
+   "t": 20.9,
+   "db": -3,
+   "pan": 0.7
+  },
+  {
+   "k": "V",
+   "who": "ediz",
+   "id": "v2_s07",
+   "t": 21.4,
+   "pan": -0.2,
+   "db": 0
+  },
+  {
+   "k": "s",
+   "id": "carpisma_tas",
+   "t": 21.9,
+   "db": -8,
+   "pan": 0.5
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "saldiri_oncesi",
+   "t": 22.3,
+   "db": -4,
+   "pan": -0.4
+  },
+  {
+   "k": "s",
+   "id": "guc_biriktirme",
+   "t": 22.1,
+   "db": -8,
+   "pan": -0.4
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "guc",
+   "t": 24.68,
+   "db": -4,
+   "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "saldiri_firlatma",
+   "t": 25.58,
+   "db": -8,
+   "pan": 0.2
+  },
+  {
+   "k": "s",
+   "id": "patlama",
+   "t": 26.18,
+   "db": -6,
+   "pan": 0.6
+  },
+  {
+   "k": "s",
+   "id": "ates_puskurme",
+   "t": 26.18,
+   "db": -14,
+   "pan": 0.5
+  },
+  {
+   "k": "V",
+   "who": "ediz",
+   "id": "v2_ediz_heyecan",
+   "t": 27.18,
+   "pan": -0.3,
+   "db": 0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "mutlu",
+   "t": 28.08,
+   "db": -4,
+   "pan": -0.5
+  },
+  {
+   "k": "s",
+   "id": "zafer_zili",
+   "t": 27.08,
+   "db": -14,
+   "pan": 0.0
+  },
+  {
+   "k": "V",
+   "who": "ege",
+   "id": "v2_ege_sevinc",
+   "t": 31.33,
+   "pan": 0.45,
+   "db": 0
+  },
+  {
+   "k": "s",
+   "id": "ayak_toprak",
+   "t": 35.27,
+   "db": -14,
+   "pan": 0.3
+  },
+  {
+   "k": "V",
+   "who": "tug",
+   "id": "v2_tug_rekabet",
+   "t": 35.77,
+   "pan": 0.1,
+   "db": 0
+  },
+  {
+   "k": "V",
+   "who": "tug",
+   "id": "v2_tug_ciddi",
+   "t": 39.68,
+   "pan": 0.1,
+   "db": 0
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "korku",
+   "t": 40.88,
+   "db": -4,
+   "pan": -0.5
+  },
+  {
+   "k": "V",
+   "who": "ediz",
+   "id": "v2_ediz_sefkat",
+   "t": 42.61,
+   "pan": -0.3,
+   "db": 0
+  },
+  {
+   "k": "s",
+   "id": "gizem_yankisi",
+   "t": 46.3,
+   "db": -18,
+   "pan": 0.0
+  },
+  {
+   "k": "o",
+   "id": "ruzgar",
+   "t": 0,
+   "db": -26,
+   "pan": 0,
+   "sure": 48.9,
+   "dongu": 1,
+   "fo": 2
+  },
+  {
+   "k": "o",
+   "id": "yaprak_hisirti",
+   "t": 0,
+   "db": -24,
+   "pan": 0,
+   "sure": 48.9,
+   "dongu": 1,
+   "fo": 2
+  },
+  {
+   "k": "m",
+   "id": "macera",
+   "t": 0,
+   "db": -17,
+   "pan": 0,
+   "sure": 8.1,
+   "fi": 1.5,
+   "fo": 2.5
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 8.11,
+   "db": -19,
+   "pan": 0,
+   "sure": 13.8,
+   "fi": 2.0,
+   "fo": 2.5
+  },
+  {
+   "k": "m",
+   "id": "tehlike",
+   "t": 19.32,
+   "db": -18,
+   "pan": 0,
+   "sure": 3.5,
+   "fi": 1.0,
+   "fo": 1.0
+  },
+  {
+   "k": "m",
+   "id": "mucadele",
+   "t": 21.3,
+   "db": -17,
+   "pan": 0,
+   "sure": 5.6,
+   "fi": 0.4,
+   "fo": 2.0
+  },
+  {
+   "k": "m",
+   "id": "zafer",
+   "t": 26.98,
+   "db": -18,
+   "pan": 0,
+   "sure": 9.6,
+   "fi": 0.8,
+   "fo": 2.0
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 35.57,
+   "db": -20,
+   "pan": 0,
+   "sure": 13.3,
+   "fi": 2.0,
+   "fo": 3.0
+  }
+ ]
+}

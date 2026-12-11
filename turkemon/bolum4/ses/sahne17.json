@@ -1,0 +1,33 @@
+{
+ "sure": 6.24,
+ "olaylar": [
+  {
+   "k": "B",
+   "dir": "bolum4_v4_duzenli",
+   "who": "ediz",
+   "id": "v2_b4s09_ediz1",
+   "t": 1.2,
+   "pan": -0.3
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 0.0,
+   "db": -22,
+   "sure": 6.24,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "cekirge",
+   "t": 0,
+   "db": -30,
+   "sure": 6.24,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

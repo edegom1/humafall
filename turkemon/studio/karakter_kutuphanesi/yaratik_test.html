@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1700 height=800></canvas><script type=module>
+import { drawKozi } from '/engine/kozi.js'; import { drawBacali } from '/engine/bacali.js';
+const c = document.getElementById('c').getContext('2d'); c.fillStyle = '#d8ecff'; c.fillRect(0, 0, 1700, 800);
+const run = { fa: 0.9, fb: -0.5, ha: -0.7, hb: 0.9, fa2: -0.5, fb2: 0.6, ha2: 0.7, hb2: 0.5 };
+c.save(); c.translate(280, 700); c.scale(1.7, 1.7); drawKozi(c, { t: 0.3, flame: 0.4 }); c.restore();
+c.save(); c.translate(780, 700); c.scale(1.7, 1.7); drawKozi(c, { t: 0.5, gait: run, mouth: 0.8, flame: 1, pitch: -0.08, lx: 0.5 }); c.restore();
+c.save(); c.translate(1380, 720); c.scale(1.5, 1.5); drawBacali(c, { t: 0 }); c.restore();
+window.__done = true;</script>

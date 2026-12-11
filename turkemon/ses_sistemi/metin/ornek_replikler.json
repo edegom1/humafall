@@ -1,0 +1,14 @@
+{"id":"ornek","lines":[
+ {"id":"ediz_saskin","who":"ediz","emo":"saskin","text":"Vay canına! Bu da ne? Gerçek bir Türkemon mu bu?!"},
+ {"id":"ediz_heyecan","who":"ediz","emo":"heyecan","text":"Yaşasın! Başardık Közi, başardık!"},
+ {"id":"ediz_savas","who":"ediz","emo":"savas","text":"Pes etmek yok! Közi, bütün gücünle!"},
+ {"id":"ediz_sakin","who":"ediz","emo":"sakin","text":"Korkma küçük dostum, ben buradayım."},
+ {"id":"ege_komik","who":"ege","emo":"komik","text":"Ben mi? Korkmak mı? Hayır hayır, dizlerim sadece dans ediyor!"},
+ {"id":"ege_korku","who":"ege","emo":"korku","text":"İmdat! Ediz, arkana bak, bu çok büyük!"},
+ {"id":"ege_saskin","who":"ege","emo":"saskin","text":"Dur dur dur, bir dakika! Bu bir ağaç mıydı, yoksa yürüyen bir dev mi?"},
+ {"id":"ege_yemek","who":"ege","emo":"komik","text":"Ay karnım zil çalıyor, bir şey yiyelim mi artık?"},
+ {"id":"tug_iddia","who":"tug","emo":"iddiali","text":"Bir Türkemon yakalamak o kadar kolay sanıyorsan, çok yanılıyorsun."},
+ {"id":"tug_rekabet","who":"tug","emo":"iddiali","text":"Bir sonraki karşılaşmada kazanan ben olacağım, Ediz."},
+ {"id":"tug_ciddi","who":"tug","emo":"ciddi","text":"Güçlü olmak şans işi değil, çalışmak ister."},
+ {"id":"tug_meydan","who":"tug","emo":"savas","text":"Hazırsan başlayalım. Seni bekliyorum."}
+]}

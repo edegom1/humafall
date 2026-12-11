@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1920 height=1080></canvas><script type=module>
+import { drawYaratik } from '/engine/yaratik.js'; import { drawKozi } from '/engine/kozi.js'; import { drawBacali } from '/engine/bacali.js';
+const ctx = document.getElementById('c').getContext('2d'); ctx.fillStyle = '#d8ecf8'; ctx.fillRect(0, 0, 1920, 1080); ctx.fillStyle = '#b8dcb0'; ctx.fillRect(0, 480, 1920, 60); ctx.fillRect(0, 1000, 1920, 80);
+const q = new URLSearchParams(location.search); const atk = +(q.get('atk') || 0), m = +(q.get('m') || 0);
+const L = [['kozi', 0.82], ['damlu', 0.9], ['bozkul', 1], ['nazarcik', 0.9], ['kangalas', 1], ['cakir', 1], ['leyla', 1], ['kivrim', 1], ['lalen', 1], ['bacali', 1]];
+L.forEach(([k, s], i) => { const x = 200 + (i % 5) * 370, y = i < 5 ? 480 : 1000; ctx.save(); ctx.translate(x, y); ctx.scale(s * 1.1, s * 1.1);
+  if (k === 'kozi') drawKozi(ctx, { t: 1, mouth: m }); else if (k === 'bacali') drawBacali(ctx, { face: 1, t: 1 }); else drawYaratik(ctx, k, { t: 1.3, atk, mouth: m, fly: q.get('fly') ? 1 : 0 });
+  ctx.restore(); ctx.font = '700 28px sans-serif'; ctx.fillStyle = '#223'; ctx.fillText(k, x - 40, y + 40); });
+window.__done = true;</script>

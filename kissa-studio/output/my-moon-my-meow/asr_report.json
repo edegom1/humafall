@@ -1,0 +1,30 @@
+[
+ {
+  "id": "b01a",
+  "who": "anlatici",
+  "wer": 0.0,
+  "ref": "Her büyük fikir bir taslakla başlar.",
+  "hyp": "Her büyük fikir bir taslakla başlar."
+ },
+ {
+  "id": "b01b",
+  "who": "anlatici",
+  "wer": 0.5,
+  "ref": "Bazılarıysa… bir pati onayıyla.",
+  "hyp": "Bazıları ise bir pati onayıyla..."
+ },
+ {
+  "id": "b02a",
+  "who": "anlatici",
+  "wer": 0.0,
+  "ref": "Ve o gün anladılar: Kediler sadece onaylamaz.",
+  "hyp": "ve o gün anladılar, kediler sadece onaylamaz."
+ },
+ {
+  "id": "b02b",
+  "who": "anlatici",
+  "wer": 0.0,
+  "ref": "Bazen… sanat yönetmenliği de yapar.",
+  "hyp": "Bazen sanat yönetmenliği de yapar."
+ }
+]

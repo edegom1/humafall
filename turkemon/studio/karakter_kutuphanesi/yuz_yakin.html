@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1920 height=1080></canvas><script type=module>
+import { drawKid, CAST } from '/engine/kid.js';
+const ctx = document.getElementById('c').getContext('2d'); ctx.fillStyle = '#d8ecf8'; ctx.fillRect(0, 0, 1920, 1080);
+const q = new URLSearchParams(location.search); const who = (q.get('who') || 'ediz,tug').split(','); const yaws = (q.get('yaw') || '0,0.45,0.9,-0.6').split(',').map(Number);
+const emos = ['neutral', 'happy', 'surprised', 'angry', 'sad'], mouths = ['closed', 'E', 'O', 'A', 'closed'];
+const off = document.createElement('canvas'); off.width = 900; off.height = 1200; const o = off.getContext('2d');
+const cw = 1920 / yaws.length, ch = 1080 / who.length;
+who.forEach((k, r) => yaws.forEach((yw, i) => { o.clearRect(0, 0, 900, 1200); o.save(); o.translate(450, 1150); o.scale(1.6, 1.6);
+  drawKid(o, { byaw: 0.6, head: { yaw: yw, mouth: mouths[i % 5], emo: emos[i % 5] }, arm: [{ a: 0.2, e: 0.3 }, { a: -0.3, e: 0.5 }] }, CAST[k]); o.restore();
+  const hy = 1150 - 434 * 1.6; const s = Math.min(cw, ch) * 1.0; ctx.drawImage(off, 450 - 190, hy - 160, 380, 380 * ch / cw, i * cw, r * ch, cw, ch); }));
+window.__done = true;</script>

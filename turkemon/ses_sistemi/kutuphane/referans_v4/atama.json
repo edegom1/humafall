@@ -1,0 +1,76 @@
+{
+ "_not": "Taban sesler: kokoro-onnx v1.0 sentetik sesleri (Apache-2.0, gerçek kişi klonu değil). rubberband ile yarım ton kaydırma; Chatterbox bu referansları Türkçe konuşturur. Seçim: 2 pilot, ses kodlayıcı benzerliği (ort. 0.81 -> 0.69) + Whisper WER + DNSMOS.",
+ "atama": {
+  "ediz": {
+   "taban": "af_aoede",
+   "yarim_ton": 4,
+   "formant": "shifted"
+  },
+  "ege": {
+   "taban": "pf_dora",
+   "yarim_ton": 3,
+   "formant": "shifted"
+  },
+  "deha": {
+   "taban": "af_nicole",
+   "yarim_ton": 3,
+   "formant": "shifted"
+  },
+  "alya": {
+   "taban": "bf_isabella",
+   "yarim_ton": 2,
+   "formant": "shifted"
+  },
+  "mira": {
+   "taban": "af_river",
+   "yarim_ton": 3,
+   "formant": "shifted"
+  },
+  "liva": {
+   "taban": "af_sarah",
+   "yarim_ton": 5,
+   "formant": "shifted"
+  },
+  "ayla": {
+   "taban": "af_kore",
+   "yarim_ton": 1,
+   "formant": "preserved"
+  },
+  "tug": {
+   "taban": "am_puck",
+   "yarim_ton": 5,
+   "formant": "preserved"
+  },
+  "karan": {
+   "taban": "am_liam",
+   "yarim_ton": 6,
+   "formant": "preserved"
+  },
+  "pars": {
+   "taban": "em_alex",
+   "yarim_ton": 6,
+   "formant": "shifted"
+  },
+  "baran": {
+   "taban": "am_michael",
+   "yarim_ton": 3,
+   "formant": "shifted"
+  },
+  "golge": {
+   "taban": "im_nicola",
+   "yarim_ton": -1,
+   "formant": "preserved"
+  },
+  "calkan": {
+   "taban": "am_onyx",
+   "yarim_ton": 1,
+   "formant": "preserved"
+  },
+  "pusat": {
+   "taban": "bm_george",
+   "yarim_ton": 3,
+   "formant": "preserved"
+  }
+ },
+ "_not_b4": "Bölüm 4: Çalkan (am_onyx +1) ve Pusat (bm_george +3) eklendi; pilot WER 0.11 / 0.0, birbirine benzerlik 0.63."
+}

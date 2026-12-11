@@ -1,0 +1,777 @@
+{
+"b4s00_ediz1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.25,
+"ic": 0
+},
+"b4s00_golge1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s00_ege1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s00_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s02_ayla1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.27,
+"ic": 0
+},
+"b4s02_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s02_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s02_ege1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.4,
+"ic": 0
+},
+"b4s02_alya1": {
+"kaynak": "bolum4_v4_ham3",
+"wer": 0.0,
+"ic": 0
+},
+"b4s02_deha1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s02_ayla2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s02_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s02_ediz3": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.2,
+"ic": 0
+},
+"b4s02_ege2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.2,
+"ic": 0
+},
+"b4s02_ediz4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s03_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s03_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.14,
+"ic": 0
+},
+"b4s03_deha2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.3,
+"ic": 1
+},
+"b4s03_ege3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.25,
+"ic": 0
+},
+"b4s03_alya1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.12,
+"ic": 0
+},
+"b4s03_deha3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.5,
+"ic": 1
+},
+"b4s03_ediz1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.2,
+"ic": 0
+},
+"b4s03_ege1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.29,
+"ic": 0
+},
+"b4s03_deha4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.08,
+"ic": 0
+},
+"b4s03_alya2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s03_deha5": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.14,
+"ic": 1
+},
+"b4s03_ege2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s03_karan2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s03_ediz2": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.17,
+"ic": 0
+},
+"b4s04_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.25,
+"ic": 0
+},
+"b4s04_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s04_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.11,
+"ic": 0
+},
+"b4s04_ege1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.11,
+"ic": 1
+},
+"b4s04_alya1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.4,
+"ic": 0
+},
+"b4s04_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s04_ege3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s05_pusat1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.14,
+"ic": 0
+},
+"b4s05_calkan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.09,
+"ic": 0
+},
+"b4s05_ege1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s05_deha1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s05_ege2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s05_pusat2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.17,
+"ic": 0
+},
+"b4s05_calkan2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s05_ege3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s05_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s05_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.25,
+"ic": 0
+},
+"b4s06_alya1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_calkan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_pusat1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.12,
+"ic": 0
+},
+"b4s06_calkan4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_ege1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_karan1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_pusat2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s06_calkan2": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_ege2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_deha1": {
+"kaynak": "bolum4_v4_ham3",
+"wer": 0.0,
+"ic": 1
+},
+"b4s06_pusat3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_calkan3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s06_alya2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.29,
+"ic": 0
+},
+"b4s06_karan2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s07_ege1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.11,
+"ic": 1
+},
+"b4s07_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.33,
+"ic": 1
+},
+"b4s07_alya1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s07_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s07_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 2
+},
+"b4s07_karan2": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s07_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s07_deha2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s07_ediz3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.4,
+"ic": 0
+},
+"b4s08_ayla1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.11,
+"ic": 0
+},
+"b4s08_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.2,
+"ic": 0
+},
+"b4s08_ayla2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s08_alya1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s08_karan1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.17,
+"ic": 0
+},
+"b4s08_ege1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s08_karan2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a1_ege1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a1_alya1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.11,
+"ic": 0
+},
+"b4a1_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.12,
+"ic": 1
+},
+"b4a1_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.43,
+"ic": 0
+},
+"b4a2_deha1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 1
+},
+"b4a3_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4a3_deha2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4a3_deha3": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4a3_deha4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4a3_deha5": {
+"kaynak": "bolum4_v4_ham3",
+"wer": 0.2,
+"ic": 1
+},
+"b4a3_deha6": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.12,
+"ic": 0
+},
+"b4a4_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a5_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.14,
+"ic": 0
+},
+"b4a5_karan2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.12,
+"ic": 0
+},
+"b4a5_deha1": {
+"kaynak": "bolum4_v4_ham3",
+"wer": 0.0,
+"ic": 0
+},
+"b4a5_karan3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a5_deha2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.27,
+"ic": 1
+},
+"b4a5_karan4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a5_deha3": {
+"kaynak": "bolum4_v4_ham3",
+"wer": 0.0,
+"ic": 2
+},
+"b4a5_karan5": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a5_deha4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4a5_karan6": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a5_karan7": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.18,
+"ic": 0
+},
+"b4a6_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.25,
+"ic": 1
+},
+"b4a7_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a7_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a7_deha2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.12,
+"ic": 0
+},
+"b4a8_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4a8_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a8_ege1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4a8_deha2": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.33,
+"ic": 0
+},
+"b4a8_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a8_alya1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4a8_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s09_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s10_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s10_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s10_ediz3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.33,
+"ic": 0
+},
+"b4s10_golge1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.33,
+"ic": 1
+},
+"b4s10_golge2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_alya1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_ege2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.25,
+"ic": 0
+},
+"b4s10_tug1": {
+"kaynak": "bolum4_v4_ham3",
+"wer": 0.33,
+"ic": 0
+},
+"b4s10_ediz4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_golge3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_tug2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.67,
+"ic": 0
+},
+"b4s10_golge4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_ediz5": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s10_ege3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s10_alya2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.25,
+"ic": 1
+},
+"b4s11_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.33,
+"ic": 0
+},
+"b4s11_tug1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.4,
+"ic": 0
+},
+"b4s11_ege1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.4,
+"ic": 0
+},
+"b4s11_deha1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s11_tug2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s11_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s11_tug3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s11_alya1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.0,
+"ic": 0
+},
+"b4s11_tug4": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s11_karan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s11_ege2": {
+"kaynak": "bolum4_v4_ham3",
+"wer": 0.0,
+"ic": 1
+},
+"b4s11_ayla1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s11_ediz3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s11_ayla2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s12_calkan1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s12_pusat1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s12_golge1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.12,
+"ic": 0
+},
+"b4s12_calkan2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.33,
+"ic": 0
+},
+"b4s12_golge2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.17,
+"ic": 1
+},
+"b4s12_pusat2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.11,
+"ic": 0
+},
+"b4s12_calkan3": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 1
+},
+"b4s13_ediz1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s13_deha1": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.0,
+"ic": 0
+},
+"b4s13_ege1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.12,
+"ic": 1
+},
+"b4s13_deha2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.33,
+"ic": 1
+},
+"b4s13_alya1": {
+"kaynak": "bolum4_v4_ham2",
+"wer": 0.2,
+"ic": 1
+},
+"b4s13_ediz2": {
+"kaynak": "bolum4_v4_ham",
+"wer": 0.17,
+"ic": 1
+}
+}

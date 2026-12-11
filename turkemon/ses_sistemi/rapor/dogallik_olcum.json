@@ -1,0 +1,242 @@
+{
+ "robot": {
+  "f0sd": 1.339621302330332,
+  "f0rng": 3.8999999999999986,
+  "f0hiz": 9.349455040871938,
+  "dyn": 4.785923480987549,
+  "paus_sn": 0.5184436322160874,
+  "paus_ort": 0.272,
+  "ritim_cv": 0.5965924438347583
+ },
+ "insan": {
+  "f0sd": 4.160317803271057,
+  "f0rng": 12.475000000000001,
+  "f0hiz": 13.40317919075144,
+  "dyn": 4.714122295379639,
+  "paus_sn": 0.0,
+  "paus_ort": 0.0,
+  "ritim_cv": 0.5618597939592911
+ },
+ "sonuc": {
+  "kutuphane/diyalog/ediz/ediz_heyecan.wav": {
+   "skor": 0.43,
+   "f0sd": 4.47,
+   "f0rng": 14.48,
+   "f0hiz": 25.11,
+   "dyn": 4.95,
+   "paus_sn": 0.95,
+   "paus_ort": 0.33,
+   "ritim_cv": 0.69
+  },
+  "kutuphane/diyalog/ediz/ediz_sakin.wav": {
+   "skor": 0.9,
+   "f0sd": 5.75,
+   "f0rng": 16.83,
+   "f0hiz": 31.45,
+   "dyn": 5.09,
+   "paus_sn": 0.54,
+   "paus_ort": 0.26,
+   "ritim_cv": 0.56
+  },
+  "kutuphane/diyalog/ediz/ediz_saskin.wav": {
+   "skor": 1.05,
+   "f0sd": 5.53,
+   "f0rng": 21.6,
+   "f0hiz": 28.57,
+   "dyn": 4.42,
+   "paus_sn": 0.99,
+   "paus_ort": 0.51,
+   "ritim_cv": 0.77
+  },
+  "kutuphane/diyalog/ediz/ediz_savas.wav": {
+   "skor": 1.04,
+   "f0sd": 5.46,
+   "f0rng": 16.5,
+   "f0hiz": 26.08,
+   "dyn": 4.13,
+   "paus_sn": 1.18,
+   "paus_ort": 0.23,
+   "ritim_cv": 0.65
+  },
+  "kutuphane/diyalog/ediz/t01.wav": {
+   "skor": 0.87,
+   "f0sd": 3.51,
+   "f0rng": 10.49,
+   "f0hiz": 24.85,
+   "dyn": 5.45,
+   "paus_sn": 0.95,
+   "paus_ort": 0.26,
+   "ritim_cv": 0.28
+  },
+  "kutuphane/diyalog/ediz/t03.wav": {
+   "skor": 0.35,
+   "f0sd": 3.58,
+   "f0rng": 12.0,
+   "f0hiz": 26.75,
+   "dyn": 4.92,
+   "paus_sn": 0.7,
+   "paus_ort": 0.29,
+   "ritim_cv": 0.69
+  },
+  "kutuphane/diyalog/ediz/t05.wav": {
+   "skor": 1.01,
+   "f0sd": 5.11,
+   "f0rng": 15.42,
+   "f0hiz": 29.89,
+   "dyn": 4.38,
+   "paus_sn": 0.8,
+   "paus_ort": 0.21,
+   "ritim_cv": 0.7
+  },
+  "kutuphane/diyalog/ediz/t07.wav": {
+   "skor": 0.85,
+   "f0sd": 2.6,
+   "f0rng": 9.32,
+   "f0hiz": 24.8,
+   "dyn": 4.36,
+   "paus_sn": 0.75,
+   "paus_ort": 0.32,
+   "ritim_cv": 0.61
+  },
+  "kutuphane/diyalog/ediz/t08.wav": {
+   "skor": 0.38,
+   "f0sd": 3.92,
+   "f0rng": 13.5,
+   "f0hiz": 29.73,
+   "dyn": 5.05,
+   "paus_sn": 0.78,
+   "paus_ort": 0.25,
+   "ritim_cv": 0.74
+  },
+  "kutuphane/diyalog/ediz/t10.wav": {
+   "skor": 1.08,
+   "f0sd": 6.26,
+   "f0rng": 23.46,
+   "f0hiz": 22.05,
+   "dyn": 4.55,
+   "paus_sn": 0.51,
+   "paus_ort": 0.42,
+   "ritim_cv": 0.66
+  },
+  "kutuphane/diyalog/ege/ege_komik.wav": {
+   "skor": 0.9,
+   "f0sd": 5.2,
+   "f0rng": 17.88,
+   "f0hiz": 23.88,
+   "dyn": 4.95,
+   "paus_sn": 0.85,
+   "paus_ort": 0.38,
+   "ritim_cv": 0.56
+  },
+  "kutuphane/diyalog/ege/ege_korku.wav": {
+   "skor": 1.3,
+   "f0sd": 2.82,
+   "f0rng": 9.2,
+   "f0hiz": 15.35,
+   "dyn": 4.49,
+   "paus_sn": 1.51,
+   "paus_ort": 0.22,
+   "ritim_cv": 0.52
+  },
+  "kutuphane/diyalog/ege/ege_saskin.wav": {
+   "skor": 1.07,
+   "f0sd": 5.77,
+   "f0rng": 19.88,
+   "f0hiz": 23.03,
+   "dyn": 4.42,
+   "paus_sn": 0.72,
+   "paus_ort": 0.29,
+   "ritim_cv": 0.63
+  },
+  "kutuphane/diyalog/ege/ege_yemek.wav": {
+   "skor": 1.08,
+   "f0sd": 6.36,
+   "f0rng": 20.98,
+   "f0hiz": 25.3,
+   "dyn": 4.42,
+   "paus_sn": 0.63,
+   "paus_ort": 0.34,
+   "ritim_cv": 0.62
+  },
+  "kutuphane/diyalog/ege/t02.wav": {
+   "skor": 1.03,
+   "f0sd": 6.27,
+   "f0rng": 18.45,
+   "f0hiz": 25.0,
+   "dyn": 4.68,
+   "paus_sn": 0.88,
+   "paus_ort": 0.32,
+   "ritim_cv": 0.68
+  },
+  "kutuphane/diyalog/ege/t04.wav": {
+   "skor": 1.6,
+   "f0sd": 6.76,
+   "f0rng": 19.8,
+   "f0hiz": 19.31,
+   "dyn": 4.42,
+   "paus_sn": 0.27,
+   "paus_ort": 0.22,
+   "ritim_cv": 0.52
+  },
+  "kutuphane/diyalog/ege/t06.wav": {
+   "skor": 1.08,
+   "f0sd": 6.41,
+   "f0rng": 19.8,
+   "f0hiz": 28.66,
+   "dyn": 4.93,
+   "paus_sn": 0.71,
+   "paus_ort": 0.18,
+   "ritim_cv": 0.39
+  },
+  "kutuphane/diyalog/tug/t09.wav": {
+   "skor": 1.01,
+   "f0sd": 5.13,
+   "f0rng": 16.32,
+   "f0hiz": 27.71,
+   "dyn": 4.88,
+   "paus_sn": 0.67,
+   "paus_ort": 0.41,
+   "ritim_cv": 0.52
+  },
+  "kutuphane/diyalog/tug/tug_ciddi.wav": {
+   "skor": 0.41,
+   "f0sd": 4.23,
+   "f0rng": 12.96,
+   "f0hiz": 21.32,
+   "dyn": 5.03,
+   "paus_sn": 0.72,
+   "paus_ort": 0.29,
+   "ritim_cv": 0.65
+  },
+  "kutuphane/diyalog/tug/tug_iddia.wav": {
+   "skor": 0.43,
+   "f0sd": 4.52,
+   "f0rng": 13.65,
+   "f0hiz": 28.62,
+   "dyn": 4.89,
+   "paus_sn": 0.96,
+   "paus_ort": 0.32,
+   "ritim_cv": 0.8
+  },
+  "kutuphane/diyalog/tug/tug_meydan.wav": {
+   "skor": 1.28,
+   "f0sd": 3.66,
+   "f0rng": 10.4,
+   "f0hiz": 29.0,
+   "dyn": 4.7,
+   "paus_sn": 0.93,
+   "paus_ort": 0.34,
+   "ritim_cv": 0.54
+  },
+  "kutuphane/diyalog/tug/tug_rekabet.wav": {
+   "skor": 1.0,
+   "f0sd": 4.97,
+   "f0rng": 17.1,
+   "f0hiz": 22.41,
+   "dyn": 4.57,
+   "paus_sn": 0.77,
+   "paus_ort": 0.28,
+   "ritim_cv": 0.67
+  }
+ }
+}

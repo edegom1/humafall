@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><body style="margin:0;background:#9ec8e8"><canvas id=c width=1920 height=1080></canvas><script type=module>
+import { drawKid, CAST, HEIGHT } from '/engine/kid.js';
+const ctx = document.getElementById('c').getContext('2d'); ctx.fillStyle = '#b8dcb0'; ctx.fillRect(0, 760, 1920, 320);
+const yaw = +(new URLSearchParams(location.search).get('yaw') || 0.35);
+['ediz', 'ege', 'tug', 'kutlu', 'nine'].forEach((k, i) => { ctx.save(); ctx.translate(250 + i * 360, 900); const s = 0.95 * HEIGHT[k]; ctx.scale(s, s); drawKid(ctx, { byaw: 0.6, head: { yaw, mouth: i % 2 ? 'A' : 'closed', emo: 'neutral' }, arm: [{ a: 0.1, e: 0.2 }, { a: -0.1, e: 0.3 }] }, CAST[k]); ctx.restore(); });
+window.__done = true;</script>

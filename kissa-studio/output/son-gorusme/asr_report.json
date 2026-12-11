@@ -1,0 +1,135 @@
+[
+ {
+  "id": "b01a",
+  "who": "anlatici",
+  "wer": 0.0,
+  "ref": "On bir yıldır her pazar hastaneye geliyor. Kimseyi ziyaret etmiyor. Ama iki bardak çay getiriyor.",
+  "hyp": "On bir yıldır her pazar hastaneye geliyor, kimseyi ziyaret etmiyor ama iki bardak çay getiriyor."
+ },
+ {
+  "id": "b02a",
+  "who": "anlatici",
+  "wer": 0.231,
+  "ref": "Herkes onun bir hastayı beklediğini sanırdı. Yeni güvenlik görevlisi Selim de öyle sanıyordu.",
+  "hyp": "Herkes onun bir hastayı beklediğini sanırdı.  Yeni güvenlik görev işi senin de öyle sanıyordu."
+ },
+ {
+  "id": "b03a",
+  "who": "selim",
+  "wer": 0.333,
+  "ref": "Amca, kimi bekliyorsunuz? Hangi odada yatıyor?",
+  "hyp": "Amca kimi bekliyorsunuz? Hangi oda da yatıyor?"
+ },
+ {
+  "id": "b03b",
+  "who": "rifat",
+  "wer": 0.375,
+  "ref": "Hastanede yatan yok evladım. Beklediğim kişi, hastanede değil.",
+  "hyp": "Hastanede yatan yok evladım beklediğin şahsane de değil."
+ },
+ {
+  "id": "b03c",
+  "who": "selim",
+  "wer": 0.0,
+  "ref": "O zaman neden her pazar buradasınız?",
+  "hyp": "O zaman neden her pazar buradasınız?"
+ },
+ {
+  "id": "b04a",
+  "who": "anlatici",
+  "wer": 0.364,
+  "ref": "Saat on beşte zil çaldı. Rıfat Amca, ikinci bardağı saksıya boşalttı.",
+  "hyp": "Saat 15'te zil çaldı. Rüfat amca 2. bardağı saksıya boşalttı."
+ },
+ {
+  "id": "b04b",
+  "who": "selim",
+  "wer": 0.0,
+  "ref": "Çiçeğe mi içiriyorsunuz?",
+  "hyp": "Çiçeğe mi içiriyorsunuz?"
+ },
+ {
+  "id": "b04c",
+  "who": "rifat",
+  "wer": 0.667,
+  "ref": "Soğuyunca ziyan olmasın.",
+  "hyp": "Soğuyunca bir an olmasın."
+ },
+ {
+  "id": "b05a",
+  "who": "rifat",
+  "wer": 0.1,
+  "ref": "Küstük. Sebebini ikimiz de unuttuk. Ama kimin önce geleceğini unutmadık.",
+  "hyp": "Kuşçuk, sebebini ikimiz de unuttuk ama kimin önce geleceğini unutmadık."
+ },
+ {
+  "id": "b05b",
+  "who": "selim",
+  "wer": 0.0,
+  "ref": "Gelen oldu mu hiç?",
+  "hyp": "Gelen oldu mu hiç?"
+ },
+ {
+  "id": "b05c",
+  "who": "rifat",
+  "wer": 0.1,
+  "ref": "On bir yıldır yok. Ama ben gelmezsem, gelmeyen ben olurum.",
+  "hyp": "10 bir yıldır yok ama ben gelmezsem, gelmeyen ben olurum."
+ },
+ {
+  "id": "b06a",
+  "who": "anlatici",
+  "wer": 0.214,
+  "ref": "Ertesi pazar Selim kameraya baktı. Kapıdaki adam yine oradaydı. Elinde soğumuş bir kâğıt bardak.",
+  "hyp": "Ertesi pazarlı senin kameraya baktı kapıdaki adam yine oradaydı elinde soğumuş bir tiyat bardak."
+ },
+ {
+  "id": "b07a",
+  "who": "anlatici",
+  "wer": 0.118,
+  "ref": "Aynı saat. Aynı çay. Aynı kaşlar. On bir yıldır ikisi de aynı kapının iki yanında, ötekini bekliyordu.",
+  "hyp": "Aynı saat, aynı çay, aynı kaşlar, 11 yıldır ikisi de aynı kapının iki yanında ötekini bekliyordu."
+ },
+ {
+  "id": "b08a",
+  "who": "selim",
+  "wer": 0.0,
+  "ref": "Siz Rıfat Amcanın oğlu musunuz?",
+  "hyp": "Siz Rıfat amcanın oğlu musunuz?"
+ },
+ {
+  "id": "b08b",
+  "who": "cem",
+  "wer": 0.2,
+  "ref": "Ben ilk gelirsem, kaybetmiş olurum.",
+  "hyp": "Ben ilk gelirse kaybetmiş olurum."
+ },
+ {
+  "id": "b08c",
+  "who": "selim",
+  "wer": 0.25,
+  "ref": "O da aynısını söyledi.",
+  "hyp": "O da aynısına söyledi."
+ },
+ {
+  "id": "b09a",
+  "who": "rifat",
+  "wer": 0.0,
+  "ref": "Geç kaldın evladım. Çay soğudu.",
+  "hyp": "Geç kaldın evladım. Çay soğudu."
+ },
+ {
+  "id": "b09b",
+  "who": "cem",
+  "wer": 0.0,
+  "ref": "Soğuk içerim, baba.",
+  "hyp": "Soğuk içerim baba."
+ },
+ {
+  "id": "b10a",
+  "who": "anlatici",
+  "wer": 0.125,
+  "ref": "Bazı mesafeler, kilometreyle değil, atılmamış bir adımla ölçülür.",
+  "hyp": "Bazı mesafeler kilometreyle değil, atılmamış bir adımla ölçürür."
+ }
+]

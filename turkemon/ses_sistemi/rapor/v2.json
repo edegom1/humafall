@@ -1,0 +1,526 @@
+{
+ "ediz_saskin": {
+  "text": "Vay be! | Bunu nasıl yaptın sen?!",
+  "who": "ediz",
+  "emo": "saskin",
+  "sure": 2.1,
+  "gruplar": [
+   {
+    "g": "Vay be!",
+    "wer": 0.0,
+    "hareket": 2.33,
+    "wps": 3.37
+   },
+   {
+    "g": "Bunu nasıl yaptın sen?!",
+    "wer": 0.75,
+    "hareket": 5.15,
+    "wps": 2.72
+   }
+  ]
+ },
+ "ediz_heyecan": {
+  "text": "Başardık! | Közi, | başardık yaa!",
+  "who": "ediz",
+  "emo": "heyecan",
+  "sure": 5.03,
+  "gruplar": [
+   {
+    "g": "Başardık!",
+    "wer": 0.0,
+    "hareket": 3.42,
+    "wps": 0.56
+   },
+   {
+    "g": "Közi,",
+    "wer": 0.0,
+    "hareket": 7.42,
+    "wps": 0.5
+   },
+   {
+    "g": "başardık yaa!",
+    "wer": 0.5,
+    "hareket": 4.48,
+    "wps": 1.47
+   }
+  ]
+ },
+ "ediz_kararli": {
+  "text": "Pes yok! | Hadi Közi, | göster kendini!",
+  "who": "ediz",
+  "emo": "savas",
+  "sure": 3.64,
+  "gruplar": [
+   {
+    "g": "Pes yok!",
+    "wer": 0.0,
+    "hareket": 0.0,
+    "wps": 2.65
+   },
+   {
+    "g": "Hadi Közi,",
+    "wer": 0.5,
+    "hareket": 3.5,
+    "wps": 1.37
+   },
+   {
+    "g": "göster kendini!",
+    "wer": 0.0,
+    "hareket": 1.05,
+    "wps": 1.4
+   }
+  ]
+ },
+ "ediz_sefkat": {
+  "text": "Tamam tamam, | korkma. | Ben buradayım.",
+  "who": "ediz",
+  "emo": "sakin",
+  "sure": 5.38,
+  "gruplar": [
+   {
+    "g": "Tamam tamam,",
+    "wer": 0.0,
+    "hareket": 5.23,
+    "wps": 1.13
+   },
+   {
+    "g": "korkma.",
+    "wer": 0.0,
+    "hareket": 4.36,
+    "wps": 1.18
+   },
+   {
+    "g": "Ben buradayım.",
+    "wer": 0.0,
+    "hareket": 5.47,
+    "wps": 0.69
+   }
+  ]
+ },
+ "ediz_endise": {
+  "text": "Bir dakika... | orada bir şey mi var? | Közi, sen de gördün mü?!",
+  "who": "ediz",
+  "emo": "endise",
+  "sure": 5.32,
+  "gruplar": [
+   {
+    "g": "Bir dakika...",
+    "wer": 0.0,
+    "hareket": 2.49,
+    "wps": 1.5
+   },
+   {
+    "g": "orada bir şey mi var?",
+    "wer": 0.0,
+    "hareket": 4.19,
+    "wps": 3.76
+   },
+   {
+    "g": "Közi, sen de gördün mü?!",
+    "wer": 0.2,
+    "hareket": 4.5,
+    "wps": 2.37
+   }
+  ]
+ },
+ "ege_panik": {
+  "text": "Aaa! | Ediz, arkana bak, | arkana bak!",
+  "who": "ege",
+  "emo": "korku",
+  "sure": 3.68,
+  "gruplar": [
+   {
+    "g": "Aaa!",
+    "wer": 1.0,
+    "hareket": 6.03,
+    "wps": 1.2
+   },
+   {
+    "g": "Ediz, arkana bak,",
+    "wer": 0.33,
+    "hareket": 3.04,
+    "wps": 1.65
+   },
+   {
+    "g": "arkana bak!",
+    "wer": 0.5,
+    "hareket": 3.73,
+    "wps": 1.61
+   }
+  ]
+ },
+ "ege_saskin": {
+  "text": "Dur dur dur... | bu ağaç az önce yürümedi, | değil mi?",
+  "who": "ege",
+  "emo": "saskin",
+  "sure": 6.1,
+  "gruplar": [
+   {
+    "g": "Dur dur dur...",
+    "wer": 0.0,
+    "hareket": 5.38,
+    "wps": 2.21
+   },
+   {
+    "g": "bu ağaç az önce yürümedi,",
+    "wer": 0.0,
+    "hareket": 6.23,
+    "wps": 1.33
+   },
+   {
+    "g": "değil mi?",
+    "wer": 0.0,
+    "hareket": 4.59,
+    "wps": 2.09
+   }
+  ]
+ },
+ "ege_komik": {
+  "text": "Ben mi korkuyorum? | {gulus} | Yok ya, | dizlerim sadece dans ediyor!",
+  "who": "ege",
+  "emo": "komik",
+  "sure": 6.78,
+  "gruplar": [
+   {
+    "g": "Ben mi korkuyorum?",
+    "wer": 0.0,
+    "hareket": 5.78,
+    "wps": 2.12
+   },
+   {
+    "g": "{gulus}",
+    "wer": 0.0,
+    "hareket": 4.48,
+    "wps": 2.84
+   },
+   {
+    "g": "Yok ya,",
+    "wer": 0.0,
+    "hareket": 4.59,
+    "wps": 1.61
+   },
+   {
+    "g": "dizlerim sadece dans ediyor!",
+    "wer": 0.0,
+    "hareket": 5.91,
+    "wps": 1.37
+   }
+  ]
+ },
+ "ege_sevinc": {
+  "text": "Yaşasın! | Bu çok havalıydı, | bir daha yapsana!",
+  "who": "ege",
+  "emo": "mutlu",
+  "sure": 4.47,
+  "gruplar": [
+   {
+    "g": "Yaşasın!",
+    "wer": 0.0,
+    "hareket": 2.75,
+    "wps": 0.94
+   },
+   {
+    "g": "Bu çok havalıydı,",
+    "wer": 0.0,
+    "hareket": 3.68,
+    "wps": 1.21
+   },
+   {
+    "g": "bir daha yapsana!",
+    "wer": 0.0,
+    "hareket": 4.91,
+    "wps": 2.39
+   }
+  ]
+ },
+ "ege_utanc": {
+  "text": "Şey... | ben düşürmedim, | yerçekimi düşürdü.",
+  "who": "ege",
+  "emo": "utanc",
+  "sure": 6.09,
+  "gruplar": [
+   {
+    "g": "Şey...",
+    "wer": 0.0,
+    "hareket": 5.11,
+    "wps": 1.54
+   },
+   {
+    "g": "ben düşürmedim,",
+    "wer": 0.0,
+    "hareket": 5.44,
+    "wps": 0.71
+   },
+   {
+    "g": "yerçekimi düşürdü.",
+    "wer": 1.0,
+    "hareket": 4.51,
+    "wps": 0.77
+   }
+  ]
+ },
+ "tug_kendinden_emin": {
+  "text": "Yakalamak o kadar kolay mı sanıyorsun?",
+  "who": "tug",
+  "emo": "iddiali",
+  "sure": 2.67,
+  "gruplar": [
+   {
+    "g": "Yakalamak o kadar kolay mı sanıyorsun?",
+    "wer": 0.0,
+    "hareket": 4.13,
+    "wps": 2.24
+   }
+  ]
+ },
+ "tug_rekabet": {
+  "text": "Bir dahaki sefere | kazanan ben olacağım, | Ediz.",
+  "who": "tug",
+  "emo": "iddiali",
+  "sure": 4.47,
+  "gruplar": [
+   {
+    "g": "Bir dahaki sefere",
+    "wer": 0.0,
+    "hareket": 5.56,
+    "wps": 1.35
+   },
+   {
+    "g": "kazanan ben olacağım,",
+    "wer": 0.0,
+    "hareket": 5.13,
+    "wps": 2.0
+   },
+   {
+    "g": "Ediz.",
+    "wer": 1.0,
+    "hareket": 3.83,
+    "wps": 1.72
+   }
+  ]
+ },
+ "tug_ciddi": {
+  "text": "Güçlü olmak şans işi değil. | Çalışmak lazım.",
+  "who": "tug",
+  "emo": "ciddi",
+  "sure": 2.8,
+  "gruplar": [
+   {
+    "g": "Güçlü olmak şans işi değil.",
+    "wer": 0.0,
+    "hareket": 4.48,
+    "wps": 2.86
+   },
+   {
+    "g": "Çalışmak lazım.",
+    "wer": 0.0,
+    "hareket": 2.08,
+    "wps": 2.33
+   }
+  ]
+ },
+ "tug_meydan": {
+  "text": "Hazırsan başlayalım. | Seni bekliyorum.",
+  "who": "tug",
+  "emo": "savas",
+  "sure": 6.02,
+  "gruplar": [
+   {
+    "g": "Hazırsan başlayalım.",
+    "wer": 0.0,
+    "hareket": 6.57,
+    "wps": 0.73
+   },
+   {
+    "g": "Seni bekliyorum.",
+    "wer": 0.0,
+    "hareket": 6.52,
+    "wps": 0.65
+   }
+  ]
+ },
+ "tug_isteksiz_kabul": {
+  "text": "Hım... | fena değilmiş. | Tamam, | kabul.",
+  "who": "tug",
+  "emo": "ciddi",
+  "sure": 4.65,
+  "gruplar": [
+   {
+    "g": "Hım...",
+    "wer": 1.0,
+    "hareket": 4.9,
+    "wps": 2.37
+   },
+   {
+    "g": "fena değilmiş.",
+    "wer": 0.0,
+    "hareket": 5.51,
+    "wps": 1.1
+   },
+   {
+    "g": "Tamam,",
+    "wer": 0.0,
+    "hareket": 5.85,
+    "wps": 2.55
+   },
+   {
+    "g": "kabul.",
+    "wer": 0.0,
+    "hareket": 6.7,
+    "wps": 0.76
+   }
+  ]
+ },
+ "s01": {
+  "text": "{nefes} | Ediz! | Ediz, bekle! | Sandviçlerimi düşürdüm!",
+  "who": "ege",
+  "emo": "komik",
+  "sure": 5.0,
+  "gruplar": [
+   {
+    "g": "Ediz!",
+    "wer": 1.0,
+    "hareket": 2.23,
+    "wps": 1.67
+   },
+   {
+    "g": "Ediz, bekle!",
+    "wer": 0.5,
+    "hareket": 6.17,
+    "wps": 1.39
+   },
+   {
+    "g": "Sandviçlerimi düşürdüm!",
+    "wer": 1.0,
+    "hareket": 5.42,
+    "wps": 0.69
+   }
+  ]
+ },
+ "s02": {
+  "text": "Yine mi Ege? | Daha yeni yola çıktık!",
+  "who": "ediz",
+  "emo": "mutlu",
+  "sure": 2.5,
+  "gruplar": [
+   {
+    "g": "Yine mi Ege?",
+    "wer": 0.0,
+    "hareket": 4.93,
+    "wps": 2.93
+   },
+   {
+    "g": "Daha yeni yola çıktık!",
+    "wer": 0.0,
+    "hareket": 5.54,
+    "wps": 2.72
+   }
+  ]
+ },
+ "s03": {
+  "text": "Bir dakika... | Közi, sen de mi duydun? | Yerden bir ses—",
+  "who": "ediz",
+  "emo": "fisilti",
+  "sure": 5.88,
+  "gruplar": [
+   {
+    "g": "Bir dakika...",
+    "wer": 1.0,
+    "hareket": 2.65,
+    "wps": 2.42
+   },
+   {
+    "g": "Közi, sen de mi duydun?",
+    "wer": 0.2,
+    "hareket": 6.23,
+    "wps": 1.74
+   },
+   {
+    "g": "Yerden bir ses—",
+    "wer": 0.0,
+    "hareket": 2.63,
+    "wps": 1.89
+   }
+  ]
+ },
+ "s04": {
+  "text": "Ben duymadım! | Duymak da istemiyorum!",
+  "who": "ege",
+  "emo": "korku",
+  "sure": 2.59,
+  "gruplar": [
+   {
+    "g": "Ben duymadım!",
+    "wer": 1.0,
+    "hareket": 6.62,
+    "wps": 1.57
+   },
+   {
+    "g": "Duymak da istemiyorum!",
+    "wer": 0.0,
+    "hareket": 4.44,
+    "wps": 2.04
+   }
+  ]
+ },
+ "s05": {
+  "text": "Şşt! | Sessiz ol.",
+  "who": "ediz",
+  "emo": "fisilti",
+  "sure": 2.01,
+  "gruplar": [
+   {
+    "g": "Şşt!",
+    "wer": 1.0,
+    "hareket": 0.0,
+    "wps": 1.43
+   },
+   {
+    "g": "Sessiz ol.",
+    "wer": 0.0,
+    "hareket": 4.06,
+    "wps": 1.77
+   }
+  ]
+ },
+ "s06": {
+  "text": "Sessizim... | ama dizlerim sessiz değil.",
+  "who": "ege",
+  "emo": "fisilti",
+  "sure": 3.52,
+  "gruplar": [
+   {
+    "g": "Sessizim...",
+    "wer": 0.0,
+    "hareket": 3.89,
+    "wps": 0.73
+   },
+   {
+    "g": "ama dizlerim sessiz değil.",
+    "wer": 0.25,
+    "hareket": 3.72,
+    "wps": 2.31
+   }
+  ]
+ },
+ "s07": {
+  "text": "Közi, şimdi! | Kıvılcım Dansı!",
+  "who": "ediz",
+  "emo": "savas",
+  "sure": 4.22,
+  "gruplar": [
+   {
+    "g": "Közi, şimdi!",
+    "wer": 0.5,
+    "hareket": 5.02,
+    "wps": 1.5
+   },
+   {
+    "g": "Kıvılcım Dansı!",
+    "wer": 0.0,
+    "hareket": 7.72,
+    "wps": 0.66
+   }
+  ]
+ }
+}

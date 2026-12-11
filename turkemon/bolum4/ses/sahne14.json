@@ -1,0 +1,30 @@
+{
+ "sure": 4.94,
+ "olaylar": [
+  {
+   "k": "s",
+   "id": "gizem_yankisi",
+   "t": 0.5,
+   "db": -17,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum4_v4_duzenli",
+   "who": "deha",
+   "id": "v2_b4a6_deha1",
+   "t": 1.0,
+   "pan": -0.2
+  },
+  {
+   "k": "m",
+   "id": "duygusal",
+   "t": 0.0,
+   "db": -23,
+   "sure": 4.94,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

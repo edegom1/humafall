@@ -1,0 +1,9 @@
+chatterbox-tts==0.1.7
+setuptools<81
+faster-whisper
+soundfile
+pyloudnorm
+librosa
+scipy
+numpy
+Pillow

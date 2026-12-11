@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/jsm/"}}</script></head><body><canvas id=c></canvas>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/RoomEnvironment.js';
+import { Character, EXPR } from './src/rig.js';
+const W=+new URLSearchParams(location.search).get('w')||1080,H=+new URLSearchParams(location.search).get('h')||1920;
+const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H,false);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.0;renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x56626e);
+const pm=new THREE.PMREMGenerator(renderer);scene.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;scene.environmentIntensity=0.5;
+const key=new THREE.DirectionalLight(0xfff0e0,2.4);key.position.set(2,3,3);key.castShadow=true;key.shadow.mapSize.set(2048,2048);Object.assign(key.shadow.camera,{left:-2,right:2,top:2.5,bottom:-1,near:0.5,far:12});key.shadow.bias=-0.0004;scene.add(key);
+const rim=new THREE.DirectionalLight(0x9fc4ff,1.6);rim.position.set(-3,2,-2);scene.add(rim);
+scene.add(new THREE.HemisphereLight(0xcfe0ff,0x554433,0.7));
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(30,30),new THREE.MeshStandardMaterial({color:0x7a8088,roughness:.5}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+const specs={
+ rifat:{name:'rifat',height:1.68,age:'old',skin:0xd9a283,seed:3,stoop:0.10,belly:0.03,eyeColor:0x3a2616,nose:1.25,browThick:1.5,browColor:0x9a9a9a,hair:{style:'cap-gray',color:0xb8b8b8,mustache:0xbdbdbd},hat:{type:'flatcap',color:0x6b5a46},outfit:{type:'cardigan',top:0x8a7552,bottom:0x3b3a3d,shoes:0x2b221c,collar:0xe8e1cf,shirt:0xd9d2c0,accent:0x4a3720}},
+ selim:{name:'selim',height:1.80,age:'young',skin:0xe2ad8b,seed:5,eyeColor:0x2a1a10,hair:{style:'short',color:0x1a1210},hat:{type:'kep',color:0x16233f},outfit:{type:'uniform',top:0x1b2c4e,bottom:0x151c2e,shoes:0x0e0e10,collar:0xe9edf2}},
+ cem:{name:'cem',height:1.78,age:'adult',skin:0xdca585,seed:11,eyeColor:0x3a2616,eyeBags:true,nose:1.15,browThick:1.45,hair:{style:'short',color:0x2c2a2c,stubble:true,sideburns:true},outfit:{type:'coat',top:0x6d737c,bottom:0x23252b,shoes:0x161412,scarf:0x7a2a2e,collar:0xe9e6df}},
+};
+const which=new URLSearchParams(location.search).get('c')||'rifat';const ex=new URLSearchParams(location.search).get('e')||'neutral';
+const ch=new Character(specs[which]);window.__ch=ch;scene.add(ch.root);
+const cam=new THREE.PerspectiveCamera(30,W/H,0.05,100);
+const mode=new URLSearchParams(location.search).get('m')||'full';
+window.go=(t)=>{ if(new URLSearchParams(location.search).get('dbg')){ for(const k of ['L','R']){ch.brow[k].m.material=new THREE.MeshBasicMaterial({color:0xff0000});} }
+  const walk=mode==='walk'?{w:1,phase:t*0.9}:{w:0,phase:0};
+  ch.update({pos:[0,0],yaw:mode==='side'?1.2:0.35,sit:mode==='sit'?1:0,t,walk,expr:EXPR[ex],talk:+(new URLSearchParams(location.search).get('talk')||0),look:new THREE.Vector3(0.5,1.6,5),lookW:1,lapHands:1});
+  if(mode==='face'){cam.position.set(0.25,ch.s*1.62,1.15);cam.lookAt(0,ch.s*1.60,0);cam.fov=25;}
+  else if(mode==='sit'){cam.position.set(3.6,1.2,4.2);cam.lookAt(0,0.8,0);cam.fov=30;}
+  else {cam.position.set(0,1.0,6.6);cam.lookAt(0,0.9,0);cam.fov=32;}
+  cam.updateProjectionMatrix();
+  renderer.render(scene,cam);return true;};
+window.ready=true;
+</script></body></html>

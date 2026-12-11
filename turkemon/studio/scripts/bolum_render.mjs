@@ -1,0 +1,11 @@
+// Bölüm parça render (genel): node bolum_render.mjs <bolum_no> <başlangıç_sn> <bitiş_sn> <çıktı.mp4>  — kareler doğrudan ffmpeg'e akar (diske JPEG yazılmaz), 1920x1080, 24 fps
+import { createRequire } from 'module'; const require = createRequire('/home/user/humafall/dino-dizisi/tools/x.js');
+const { chromium } = require('/opt/node-tools/node_modules/playwright'); import http from 'http'; import fs from 'fs'; import path from 'path'; import { spawn } from 'child_process'; import { fileURLToPath } from 'url';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'); const MIME = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json' };
+const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]); try { const d = fs.readFileSync(path.join(root, u)); r.writeHead(200, { 'content-type': MIME[path.extname(u)] || 'text/plain' }); r.end(d); } catch { r.writeHead(404); r.end(); } }).listen(0);
+const [BN, s0, s1, out] = process.argv.slice(2); const FPS = 24, a = Math.round(+s0 * FPS), b = Math.round(+s1 * FPS);
+const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-r', String(FPS), out], { stdio: ['pipe', 'inherit', 'inherit'] });
+const br = await chromium.launch(); const p = await br.newPage({ viewport: { width: 1920, height: 1080 } }); p.on('pageerror', (e) => console.log('ERR', e.message)); p.on('console', (m) => { if (m.text().startsWith('eksik')) console.log(m.text()); });
+await p.goto(`http://localhost:${srv.address().port}/sahneler/bolum${BN}.html?t=${s0}`); await p.waitForFunction('window.__done'); const t0 = Date.now();
+for (let n = a; n < b; n++) { const j = await p.evaluate((t) => { window.__draw(t); return window.__jpeg(0.92); }, n / FPS); if (!ff.stdin.write(Buffer.from(j, 'base64'))) await new Promise((r) => ff.stdin.once('drain', r)); if ((n - a) % 240 === 0) console.log(out, n - a, '/', b - a, ((Date.now() - t0) / 1000).toFixed(0) + 's'); }
+ff.stdin.end(); await new Promise((r) => ff.on('close', r)); await br.close(); srv.close(); console.log('bitti', out, b - a, 'kare');

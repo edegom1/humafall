@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1920 height=1080></canvas><script type=module>
+import { makeSet, drawCrystals } from '/engine/sets.js'; import { drawKid, CAST, HEIGHT } from '/engine/kid.js'; import { drawKozi, DAMLU_P } from '/engine/kozi.js';
+const q = new URLSearchParams(location.search), name = q.get('set'); const ctx = document.getElementById('c').getContext('2d'); const S = makeSet(name); const cx = +(q.get('x') || 600);
+S.draw(ctx, cx, 0, 1, 0); if (S.crystals) drawCrystals(ctx, 1, 0.6);
+const kids = (q.get('k') || 'ayla,calkan,pusat,ediz,ege').split(','); kids.forEach((k, i) => { ctx.save(); ctx.translate(380 + i * 280, 880); const s = 0.62 * HEIGHT[k]; ctx.scale(s, s); drawKid(ctx, { byaw: 0.6, head: { yaw: 0.4, mouth: i % 2 ? 'A' : 'closed' } }, CAST[k]); ctx.restore(); });
+ctx.save(); ctx.translate(1700, 880); ctx.scale(0.45, 0.45); drawKozi(ctx, { face: -1, pal: DAMLU_P, flame: 0.6 }); ctx.restore();
+S.drawFore(ctx, cx, 0, 1); if (S.tint) { ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = S.tint; ctx.fillRect(0, 0, 1920, 1080); ctx.globalCompositeOperation = 'source-over'; }
+window.__done = true;</script>

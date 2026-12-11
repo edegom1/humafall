@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><body style="margin:0"><canvas id=c width=1920 height=1080></canvas><script type=module>
+import { makeSet, drawCrystals } from '/engine/sets.js'; import { drawKid, CAST, HEIGHT } from '/engine/kid.js'; import { drawKozi, BOZKUL_P } from '/engine/kozi.js';
+const q = new URLSearchParams(location.search), name = q.get('set'); const ctx = document.getElementById('c').getContext('2d'); const S = makeSet(name);
+S.draw(ctx, 600, 0, 1, 0); if (S.crystals) drawCrystals(ctx, 1, 0.6);
+const kids = [['ediz', 700], ['ege', 960], ['tug', 1220]]; for (const [k, x] of kids) { ctx.save(); ctx.translate(x, 880); const s = 0.62 * HEIGHT[k]; ctx.scale(s, s); drawKid(ctx, { byaw: 0.6, head: { yaw: 0.4 } }, CAST[k]); ctx.restore(); }
+ctx.save(); ctx.translate(1450, 880); ctx.scale(0.55, 0.55); drawKozi(ctx, { face: -1 }); ctx.restore(); ctx.save(); ctx.translate(420, 880); ctx.scale(0.62, 0.62); drawKozi(ctx, { pal: BOZKUL_P }); ctx.restore();
+S.drawFore(ctx, 600, 0, 1); if (S.tint) { ctx.globalCompositeOperation = 'soft-light'; ctx.fillStyle = S.tint; ctx.fillRect(0, 0, 1920, 1080); ctx.globalCompositeOperation = 'source-over'; }
+if (S.fog) { ctx.fillStyle = `rgba(200,200,230,${S.fog * 0.5})`; ctx.fillRect(0, 0, 1920, 1080); }
+window.__done = true;</script>

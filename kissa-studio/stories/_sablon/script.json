@@ -1,0 +1,11 @@
+{
+  "id": "yeni-hikaye", "title": "BAŞLIK", "language": "tr", "logline": "Tek cümlelik özet",
+  "voices": {
+    "anlatici": { "label": "Anlatıcı", "exaggeration": 0.45, "cfg_weight": 0.30, "temperature": 0.7, "pitch": 0.96, "tempo": 0.97, "seed": 11 },
+    "kahraman": { "label": "Kahraman", "exaggeration": 0.5, "cfg_weight": 0.4, "temperature": 0.75, "pitch": 1.0, "tempo": 1.0, "formant": "shifted", "seed": 23 }
+  },
+  "beats": [
+    { "id": "b01", "gap": 0.0, "lines": [ { "id": "b01a", "who": "anlatici", "text": "İlk 3 saniyede şaşırtan kanca cümlesi.", "alts": [] } ] }
+  ],
+  "emphasis": [], "no_subtitle": [], "cta": "Yorum daveti"
+}

@@ -1,0 +1,146 @@
+{
+ "sure": 50.49,
+ "olaylar": [
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "ayla",
+   "id": "v2_b3s3a_ayla1",
+   "t": 3.7,
+   "pan": 0.1
+  },
+  {
+   "k": "s",
+   "id": "kristal",
+   "t": 9.97,
+   "db": -11,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "deha",
+   "id": "v2_b3s3a_deha1",
+   "t": 10.27,
+   "pan": -0.2
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "ayla",
+   "id": "v2_b3s3a_ayla2",
+   "t": 14.21,
+   "pan": 0.1
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "ediz",
+   "id": "v2_b3s3a_ediz1",
+   "t": 19.06,
+   "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "kristal",
+   "t": 24.09,
+   "db": -13,
+   "pan": 0.0
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "karan",
+   "id": "v2_b3s3a_karan1",
+   "t": 25.29,
+   "pan": -0.35
+  },
+  {
+   "k": "y",
+   "who": "kozi",
+   "id": "korku",
+   "t": 27.88,
+   "db": -8,
+   "pan": -0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "deha",
+   "id": "v2_b3s3a_deha2",
+   "t": 29.03,
+   "pan": -0.2
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "ege",
+   "id": "v2_b3s3a_ege1",
+   "t": 34.84,
+   "pan": 0.4
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "ayla",
+   "id": "v2_b3s3a_ayla3",
+   "t": 38.68,
+   "pan": 0.1
+  },
+  {
+   "k": "B",
+   "dir": "bolum3_v4_duzenli",
+   "who": "ediz",
+   "id": "v2_b3s3a_ediz2",
+   "t": 43.66,
+   "pan": -0.3
+  },
+  {
+   "k": "s",
+   "id": "kagit",
+   "t": 46.69,
+   "db": -14,
+   "pan": 0.0
+  },
+  {
+   "k": "m",
+   "id": "gizem",
+   "t": 0.0,
+   "db": -19,
+   "sure": 19.06,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "m",
+   "id": "macera",
+   "t": 19.06,
+   "db": -18,
+   "sure": 15.78,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "m",
+   "id": "duygusal",
+   "t": 34.84,
+   "db": -19,
+   "sure": 15.65,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  },
+  {
+   "k": "o",
+   "id": "cekirge",
+   "t": 0,
+   "db": -29,
+   "sure": 50.49,
+   "dongu": true,
+   "fi": 1.0,
+   "fo": 1.5
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "lines": [
+  {
+   "id": "s00_ediz1",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Közi, | dur! | Beni tanımıyor musun?",
+   "sahne": 0
+  },
+  {
+   "id": "s00_ege1",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Ediz, | gözleri değişti! | Sana saldıracak!",
+   "sahne": 0
+  },
+  {
+   "id": "s00_ediz2",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Hayır. | O bana asla zarar vermez.",
+   "sahne": 0
+  },
+  {
+   "id": "s00_ediz3",
+   "who": "ediz",
+   "emo": "korku",
+   "text": "Közi! | Lütfen!",
+   "sahne": 0
+  },
+  {
+   "id": "s02_ediz1",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Aaa! | Geç kaldım, geç kaldım! | Bugün tören var!",
+   "sahne": 2
+  },
+  {
+   "id": "s02_nine1",
+   "who": "nine",
+   "emo": "sakin",
+   "text": "Önce kahvaltı, sonra tören. | Aç karnına Türkemon olmaz.",
+   "sahne": 2
+  },
+  {
+   "id": "s02_nine2",
+   "who": "nine",
+   "emo": "sakin",
+   "text": "Deden de on bir yaşında taşını almıştı. | Taş onu bir ateşe götürmüştü.",
+   "sahne": 2
+  },
+  {
+   "id": "s02_ediz3",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Ateşe mi? | Nine, bunu bana hiç anlatmadın!",
+   "sahne": 2
+  },
+  {
+   "id": "s02_nine3",
+   "who": "nine",
+   "emo": "sakin",
+   "text": "Her hikâyenin bir zamanı var. | Hadi, geç kalma.",
+   "sahne": 2
+  },
+  {
+   "id": "s02_ege1",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Ediz! | Sıcak poğaça getirdim! | Heyecan poğaçayla geçer.",
+   "sahne": 2
+  },
+  {
+   "id": "s02_ediz2",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Ege, sen hiç mi heyecanlanmıyorsun?",
+   "sahne": 2
+  },
+  {
+   "id": "s02_ege2",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Ben heyecanlanınca acıkıyorum. | O yüzden sürekli heyecanlıyım.",
+   "sahne": 2
+  },
+  {
+   "id": "s02_ege3",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Poğaçanın da bir zamanı var. | O zaman şimdi!",
+   "sahne": 2
+  },
+  {
+   "id": "s03_ege1",
+   "who": "ege",
+   "emo": "saskin",
+   "text": "Şuna bak, | Damlu su fışkırtıyor! | Keşke benim de olsa.",
+   "sahne": 3
+  },
+  {
+   "id": "s03_tug1",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Bakın kim gelmiş. | Ediz, Boncuk Taşını bulabildin mi?",
+   "sahne": 3
+  },
+  {
+   "id": "s03_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Tuğ! | Bugün benim günüm. | Göreceksin.",
+   "sahne": 3
+  },
+  {
+   "id": "s03_tug2",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Bunu bekliyordum. | Şanslısın.",
+   "sahne": 3
+  },
+  {
+   "id": "s03_tug3",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Bozkul, | göster onlara.",
+   "sahne": 3
+  },
+  {
+   "id": "s03_ege3",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Ay ay ay! | Burnum dondu! | Burnumu hissetmiyorum!",
+   "sahne": 3
+  },
+  {
+   "id": "s03_ediz2",
+   "who": "ediz",
+   "emo": "komik",
+   "text": "Ege, burnun yerinde. | Sadece biraz mavi.",
+   "sahne": 3
+  },
+  {
+   "id": "s03_ege2",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Şans demişken, | benim poğaçam hâlâ sıcak.",
+   "sahne": 3
+  },
+  {
+   "id": "s03_tug4",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Taşını aldığında konuşuruz, Ediz. | Türkemonu olmayan düello yapamaz.",
+   "sahne": 3
+  },
+  {
+   "id": "s03_ediz3",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "O zaman bekle. | Bu akşam bir Türkemonum olacak.",
+   "sahne": 3
+  },
+  {
+   "id": "s04_kutlu1",
+   "who": "kutlu",
+   "emo": "sakin",
+   "text": "Çocuklar, | Anadiyar'da herkesin bir dostu vardır. | Taş sizi, dostunuza çağırır.",
+   "sahne": 4
+  },
+  {
+   "id": "s04_kutlu3",
+   "who": "kutlu",
+   "emo": "sakin",
+   "text": "Taş bir emir değildir. | Bir davettir. | Dostunuz sizi seçer.",
+   "sahne": 4
+  },
+  {
+   "id": "s04_ege1",
+   "who": "ege",
+   "emo": "saskin",
+   "text": "Benimki mavi! | Ay ay ay, | taşım parlıyor!",
+   "sahne": 4
+  },
+  {
+   "id": "s04_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Benimkini zaten biliyordum.",
+   "sahne": 4
+  },
+  {
+   "id": "s04_ege2",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Ediz, | belki seninki bir ejderhadır!",
+   "sahne": 4
+  },
+  {
+   "id": "s04_tug2",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Ya da bir kertenkele.",
+   "sahne": 4
+  },
+  {
+   "id": "s04_ediz1",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Benim taşım... | neden böyle sallanıyor?",
+   "sahne": 4
+  },
+  {
+   "id": "s04_kutlu2",
+   "who": "kutlu",
+   "emo": "endise",
+   "text": "Ediz... | Bu taş başka bir yerden çağrılıyor. | Işığı takip et. | Ama dikkatli ol.",
+   "sahne": 4
+  },
+  {
+   "id": "s04_ediz2",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Ne olursa olsun, | onu bulacağım.",
+   "sahne": 4
+  },
+  {
+   "id": "s05_ege1",
+   "who": "ege",
+   "emo": "endise",
+   "text": "Ediz, | geri dönelim mi? | Bu yer biraz ürkütücü.",
+   "sahne": 5
+  },
+  {
+   "id": "s05_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Taş burayı gösteriyor. | Yarım kalmayacağım.",
+   "sahne": 5
+  },
+  {
+   "id": "s05_ege2",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Çantamda ekmek var. | Gerekirse korkak ama tok olalım.",
+   "sahne": 5
+  },
+  {
+   "id": "s05_ege3",
+   "who": "ege",
+   "emo": "korku",
+   "text": "Ediz, | bir ses duydun mu? | Çalılar kıpırdıyor.",
+   "sahne": 5
+  },
+  {
+   "id": "s05_ediz3",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Şşş... | Taş daha da parladı.",
+   "sahne": 5
+  },
+  {
+   "id": "s05_ege4",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Eğer bu bir ayıysa, | ben poğaça değilim!",
+   "sahne": 5
+  },
+  {
+   "id": "s05_ediz2",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Bak! | Yerde yanık izleri var.",
+   "sahne": 5
+  },
+  {
+   "id": "s06_ediz1",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Şşş... | Korkma. | Sana zarar vermeyeceğim.",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ege1",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Ediz, | kuyruğu yanıyor! | Su getireyim mi?",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ediz2",
+   "who": "ediz",
+   "emo": "komik",
+   "text": "Yanmıyor ki, | bu onun kuyruğu. | Köz gibi parlıyor.",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ege3",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Kaçtı! | Ediz, kaçıyor!",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ediz4",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Dur küçük! | Sana bir şey yapmayacağım!",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ege4",
+   "who": "ege",
+   "emo": "komik",
+   "text": "Ediz, tilki senden hızlı. | Ben ikinizden de yavaşım.",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ediz5",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Bak. | Taşım sana ışık veriyor. | Korkma.",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ediz3",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Adın ne senin? | Bilmiyorum ama... | sana Közi diyeceğim.",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ediz6",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Geldi! | Ege, kendisi geldi!",
+   "sahne": 6
+  },
+  {
+   "id": "s06_ege2",
+   "who": "ege",
+   "emo": "saskin",
+   "text": "Ediz! | Taşın parlıyor, | ona doğru!",
+   "sahne": 6
+  },
+  {
+   "id": "s07_ege1",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Bak, | poğaçayı kokladı! | O artık bizden.",
+   "sahne": 7
+  },
+  {
+   "id": "s07_ediz1",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Yavaş yavaş, Közi. | Kıvılcımı içinden çıkar, | dışarı değil.",
+   "sahne": 7
+  },
+  {
+   "id": "s07_ege3",
+   "who": "ege",
+   "emo": "saskin",
+   "text": "Kutlu Hoca, | Türkemon dostunu seçerse gelir demişti.",
+   "sahne": 7
+  },
+  {
+   "id": "s07_ediz4",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "O zaman Közi beni seçti. | Ben de onu.",
+   "sahne": 7
+  },
+  {
+   "id": "s07_ege4",
+   "who": "ege",
+   "emo": "mutlu",
+   "text": "Ben de ikinizi seçtim. | Bu da üçlü dostluk.",
+   "sahne": 7
+  },
+  {
+   "id": "s07_ediz2",
+   "who": "ediz",
+   "emo": "mutlu",
+   "text": "Yaptın! | Küçücük bir kıvılcım! | Aferin bana, ay yani sana!",
+   "sahne": 7
+  },
+  {
+   "id": "s07_ediz3",
+   "who": "ediz",
+   "emo": "heyecan",
+   "text": "Bir isim lazım, bir çağrı! | Közlük! | Evet, Közlük!",
+   "sahne": 7
+  },
+  {
+   "id": "s07_ediz5",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Ama bu yanık izleri... | Közi bu kayalarda neden yalnızdı?",
+   "sahne": 7
+  },
+  {
+   "id": "s08_ege1",
+   "who": "ege",
+   "emo": "korku",
+   "text": "Ediz, | sis çöküyor. | Etraf kapanıyor.",
+   "sahne": 8
+  },
+  {
+   "id": "s08_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Geri çekilin. | Bu gölgeler köylü değil.",
+   "sahne": 8
+  },
+  {
+   "id": "s08_ege3",
+   "who": "ege",
+   "emo": "fisilti",
+   "text": "Ediz, | orada iki kişi var. | Sisin içinde.",
+   "sahne": 8
+  },
+  {
+   "id": "s08_tug2",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Gölge Kurultayı. | Hocam onlardan bahsetmişti.",
+   "sahne": 8
+  },
+  {
+   "id": "s08_ediz2",
+   "who": "ediz",
+   "emo": "endise",
+   "text": "Közi titriyor. | Onu arıyorlar.",
+   "sahne": 8
+  },
+  {
+   "id": "s08_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi, | arkamdayım. | Seni bırakmam.",
+   "sahne": 8
+  },
+  {
+   "id": "s08_tug3",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Ediz, kaçmak yok. | Birlikte duracağız.",
+   "sahne": 8
+  },
+  {
+   "id": "s09_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi, | Kıvılcım Dansı! | Bütün kalbinle!",
+   "sahne": 9
+  },
+  {
+   "id": "s09_ege2",
+   "who": "ege",
+   "emo": "panik",
+   "text": "Ediz, | arkanda! | Gölge arkanda!",
+   "sahne": 9
+  },
+  {
+   "id": "s09_ediz3",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi, şimdi! | Közlük!",
+   "sahne": 9
+  },
+  {
+   "id": "s09_tug1",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Bozkul, | Kırağı Ulumu.",
+   "sahne": 9
+  },
+  {
+   "id": "s09_ege1",
+   "who": "ege",
+   "emo": "heyecan",
+   "text": "Başardılar! | Ediz, | başardık!",
+   "sahne": 9
+  },
+  {
+   "id": "s09_tug3",
+   "who": "tug",
+   "emo": "ciddi",
+   "text": "Gölge kaçıyor. | Ama geri dönecek.",
+   "sahne": 9
+  },
+  {
+   "id": "s09_ediz2",
+   "who": "ediz",
+   "emo": "sefkat",
+   "text": "Sana güvenmiştim, Közi. | Hiç şüphem yoktu.",
+   "sahne": 9
+  },
+  {
+   "id": "s09_tug2",
+   "who": "tug",
+   "emo": "iddiali",
+   "text": "Fena değildi. | Bir dahaki sefere | yalnız kalmayacaksın.",
+   "sahne": 9
+  },
+  {
+   "id": "s10_kutlu1",
+   "who": "kutlu",
+   "emo": "endise",
+   "text": "Ediz'in taşı... | Yıldız Tuzlarından biriydi. | Bunu kimse bilmemeliydi.",
+   "sahne": 10
+  },
+  {
+   "id": "s10_ediz3",
+   "who": "ediz",
+   "emo": "endise",
+   "text": "Hocam, | gökyüzündeki tuzlar neden çatlıyor?",
+   "sahne": 10
+  },
+  {
+   "id": "s10_kutlu3",
+   "who": "kutlu",
+   "emo": "ciddi",
+   "text": "Çünkü biri onları çağırıyor. | Ve senin taşın, | bu çağrıya cevap verdi.",
+   "sahne": 10
+  },
+  {
+   "id": "s10_ediz1",
+   "who": "ediz",
+   "emo": "kararli",
+   "text": "Közi'yle birlikte | hepsini öğreneceğim.",
+   "sahne": 10
+  },
+  {
+   "id": "s10_nine1",
+   "who": "nine",
+   "emo": "sakin",
+   "text": "Önce uyu, | yarın yeni bir gün.",
+   "sahne": 10
+  },
+  {
+   "id": "s10_nine2",
+   "who": "nine",
+   "emo": "sakin",
+   "text": "Deden de aynı soruyu sormuştu. | Cevabı Pınarova'da bulmuştu.",
+   "sahne": 10
+  },
+  {
+   "id": "s10_ediz2",
+   "who": "ediz",
+   "emo": "saskin",
+   "text": "Bu bölümde sarı gözleri kaç kez gördün? | Yorumlara yaz, | Közi'ye de söyleriz!",
+   "sahne": 10
+  },
+  {
+   "id": "s10_kutlu2",
+   "who": "kutlu",
+   "emo": "ciddi",
+   "text": "Bir sonraki bölümde | Pınarova'nın ilk ahdi | bizi bekliyor.",
+   "sahne": 10
+  }
+ ]
+}
